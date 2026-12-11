@@ -70,7 +70,11 @@ test("Los doce mazos visuales integrados tienen 40 imágenes neutrales listas pa
   const vegetables = JSON.parse(fs.readFileSync(path.join(ROOT, "content/decks/verduras-vegetales/cards.json"), "utf8"));
   assert.equal(vegetables.cards[9].answer, "Aguacate");
   assert.match(vegetables.cards[9].source.origin, /frutas\/asset-011\.png/);
-  assert.equal(fs.existsSync(path.join(ROOT, "assets/deck-source-originals/verduras-vegetales/hogwarts.jpg")), true);
+  assert.equal(vegetables.cards.some((card) => /hogwarts\.jpg$/i.test(card.image)), false);
+  assert.match(
+    fs.readFileSync(path.join(ROOT, "content/decks/verduras-vegetales/FUENTES.md"), "utf8"),
+    /hogwarts\.jpg.*fuera de la carpeta pública/i,
+  );
 
   const people = JSON.parse(fs.readFileSync(path.join(ROOT, "content/decks/personas-influyentes/cards.json"), "utf8"));
   const correctedPortrait = people.cards.find(card => card.source.origin.endsWith("nikola_tesla.png."));
