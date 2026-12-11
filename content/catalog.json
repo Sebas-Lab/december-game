@@ -589,8 +589,8 @@
       "deckFile": "decks/himnos-coros-estrofa/cards.json"
     },
     {
-      "id": "pokemon",
-      "name": "Pokémon",
+      "id": "pokemon-1ra-generacion",
+      "name": "Pokémon 1ra generación",
       "mode": "image",
       "difficultyMode": "gradual",
       "supportsEra": true,
@@ -598,7 +598,19 @@
       "pilotAllowed": true,
       "pilotOnly": false,
       "targetCards": 40,
-      "deckFile": "decks/pokemon/cards.json"
+      "deckFile": "decks/pokemon-1ra-generacion/cards.json"
+    },
+    {
+      "id": "pokemon-4ta-generacion",
+      "name": "Pokémon 4ta generación",
+      "mode": "image",
+      "difficultyMode": "gradual",
+      "supportsEra": true,
+      "progressionStyle": "stepped",
+      "pilotAllowed": false,
+      "pilotOnly": false,
+      "targetCards": 40,
+      "deckFile": "decks/pokemon-4ta-generacion/cards.json"
     },
     {
       "id": "palabras-incompletas",

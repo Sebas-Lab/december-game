@@ -14,7 +14,7 @@ El servidor muestra las URLs de la pantalla pública (`/principalscreen`) y del 
 
 ## Contenido
 
-- `content/catalog.json` es el catálogo estable de las 60 categorías. Las tarjetas van en `content/decks/<id-de-categoría>/cards.json`; ya están preparadas las 60 carpetas con sus plantillas vacías.
+- `content/catalog.json` es el catálogo estable de las 61 categorías. Las tarjetas van en `content/decks/<id-de-categoría>/cards.json`; ya están preparadas las 61 carpetas con sus plantillas vacías.
 - `content/sources/` guarda fuentes compartidas. Las dos direcciones bíblicas referencian el mismo registro RVR1960.
 - `content/decks/<id-de-categoría>/` contiene `cards.json` y las imágenes exclusivas de esa categoría; las compartidas van en `public/media/`. El servidor sirve ambos tipos de ruta `/media/...` sin exponer los JSON.
 - `npm run validate-content` comprueba IDs, respuestas, fuentes y archivos locales. `npm run generate:math` genera el lote matemático determinista en `content/decks/operaciones-matematicas/cards.json`; para ampliarlo a 80: `npm run generate:math -- --count=80`.
@@ -31,7 +31,7 @@ El archivo `content/sources/versiculos-rvr1960.json` conserva el aviso: “Texto
 
 ## Sonido
 
-La pantalla pública sirve los originales `sounds/duel_song.mp3`, `sounds/correct_answer.mp3` y `sounds/end_round.mp3` sin convertirlos (MP3/MPEG Layer III, 44.1 kHz, estéreo). `duel_song` hace loop durante el duelo; `correct_answer` se dispara solo al pasar a la revelación y `end_round` solo al terminar por tiempo. Hay un control discreto de altavoz en espera para desbloquear audio con un toque; si Chrome bloquea la reproducción, se expande a **Activar sonido**. El juego sigue funcionando sin audio.
+La pantalla pública sirve `sounds/duel_song.mp3`, `sounds/correct_answer.mp3`, `sounds/wrong_answer.mp3` y `sounds/end_round.mp3` (MPEG Layer III, 44.1 kHz, estéreo). `duel_song` hace loop durante el duelo; `correct_answer` suena al revelar una respuesta correcta, `wrong_answer` al pulsar **Pasar** y `end_round` al terminar por tiempo. Hay un control discreto de altavoz en espera para desbloquear audio con un toque; si Chrome bloquea la reproducción, se expande a **Activar sonido**. El juego sigue funcionando sin audio.
 
 ## Despliegue temporal en Netlify Server
 

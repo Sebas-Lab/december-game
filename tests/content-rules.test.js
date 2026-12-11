@@ -70,7 +70,7 @@ test("stepped agota easy, luego medium y al final hard sin saltar niveles", () =
 
 test("todas las categorías del catálogo usan progresión estricta stepped", () => {
   const catalog = JSON.parse(fs.readFileSync(path.join(ROOT, "content/catalog.json"), "utf8"));
-  assert.equal(catalog.categories.length, 60);
+  assert.equal(catalog.categories.length, 61);
   for (const category of catalog.categories) assert.equal(category.progressionStyle, "stepped", category.id);
 });
 
@@ -207,14 +207,14 @@ test("Pokémon, videojuegos y banderas: 40 nombres, archivos y rutas únicos por
   const expectedGames = ["Bomberman", "Bowser", "Carl Johnson", "César Vialpando", "Coco Bandicoot", "Crash Bandicoot", "Dante", "Donkey Kong", "Ellie", "GLaDOS", "Gustave", "Jill Valentine", "Joel Miller", "Kirby", "Knuckles", "Kratos", "Lara Croft", "Link", "Luigi", "Mario", "Mega Man", "Miles Morales", "Nathan Drake", "The Onion King", "Pac-Man", "Princess Peach", "Rayman", "Ryu", "Ryu Hayabusa", "Samus Aran", "Scorpion", "Simon Belmont", "Sonic", "Sora", "Spyro", "Steve", "Sub-Zero", "Tails", "Terry Bogard", "Yoshi"];
   const expectedCountries = ["Alemania", "Arabia Saudita", "Argentina", "Australia", "Brasil", "Canadá", "China", "Colombia", "Corea del Sur", "Cuba", "Dinamarca", "Egipto", "España", "Estados Unidos", "Filipinas", "Finlandia", "Francia", "Grecia", "India", "Indonesia", "Irlanda", "Israel", "Italia", "Jamaica", "Japón", "México", "Nepal", "Noruega", "Nueva Zelanda", "Países Bajos", "Portugal", "Reino Unido", "Rusia", "Sudáfrica", "Suecia", "Suiza", "Tailandia", "Turquía", "Ucrania", "Vietnam"];
 
-  for (const [id, expected] of [["pokemon", expectedPokemon], ["personajes-videojuegos", expectedGames], ["banderas", expectedCountries]]) {
+  for (const [id, expected] of [["pokemon-1ra-generacion", expectedPokemon], ["personajes-videojuegos", expectedGames], ["banderas", expectedCountries]]) {
     const directory = path.join(ROOT, "content/decks", id);
     const deck = JSON.parse(fs.readFileSync(path.join(directory, "cards.json"), "utf8"));
     const category = catalog.categories.find(item => item.id === id);
     assert.equal(deck.cards.length, 40, id);
     assert.equal(category.targetCards, 40, id);
     assert.equal(category.pilotOnly, false, id);
-    assert.equal(category.pilotAllowed, id === "pokemon", id);
+    assert.equal(category.pilotAllowed, id === "pokemon-1ra-generacion", id);
     assert.equal(isDeckPlayable(category, { availableCards: 39, minimumNormalCards: 40, mode: "normal" }), false, id);
     assert.equal(isDeckPlayable(category, { availableCards: 40, minimumNormalCards: 40, mode: "normal" }), true, id);
     assert.deepEqual(new Set(deck.cards.map(card => card.answer)), new Set(expected), `${id} respuestas correctas y completas`);
@@ -231,15 +231,15 @@ test("Pokémon, videojuegos y banderas: 40 nombres, archivos y rutas únicos por
       assert.equal(card.type, "image", card.id);
       assert.ok(["easy", "medium", "hard"].includes(card.difficulty), card.id);
       assert.ok(card.answer && card.alt, card.id);
-      assert.match(card.image, /^\/media\/[a-z-]+\/(?:[a-zA-Z0-9_-]|%[0-9a-f]{2})+\.(?:png|jpe?g)$/i, card.id);
+      assert.match(card.image, /^\/media\/[a-z0-9-]+\/(?:[a-zA-Z0-9_-]|%[0-9a-f]{2})+\.(?:png|jpe?g)$/i, card.id);
       const filePath = path.join(directory, decodeURIComponent(path.posix.basename(card.image)));
       const dimensions = imageDimensions(filePath);
       assert.ok(["png", "jpeg"].includes(dimensions.format), `${card.id} format`);
       assert.ok(dimensions.width >= 1920 && dimensions.height >= 1080, `${card.id} ${dimensions.width}x${dimensions.height}`);
-      if (id === "pokemon") assert.deepEqual([dimensions.width, dimensions.height], [1920, 1080], `${card.id} Pokémon source size`);
+      if (id === "pokemon-1ra-generacion") assert.deepEqual([dimensions.width, dimensions.height], [1920, 1080], `${card.id} Pokémon source size`);
     }
   }
-  const pokemon = JSON.parse(fs.readFileSync(path.join(ROOT, "content/decks/pokemon/cards.json"), "utf8"));
+  const pokemon = JSON.parse(fs.readFileSync(path.join(ROOT, "content/decks/pokemon-1ra-generacion/cards.json"), "utf8"));
   assert.equal(pokemon.cards.filter(card => /^pokemon-\d{3}$/.test(card.id)).length, 17, "17 IDs Pokémon correctos conservados");
 });
 
@@ -297,11 +297,11 @@ test("Números romanos conserva los 40 valores y sus niveles de dificultad", () 
   });
 });
 
-test("Pokémon: las imágenes integradas existen, son únicas y conservan resolución original", () => {
+test("Pokémon 1ra generación: las imágenes integradas existen, son únicas y conservan resolución original", () => {
   const catalog = JSON.parse(fs.readFileSync(path.join(ROOT, "content/catalog.json"), "utf8"));
-  const deck = JSON.parse(fs.readFileSync(path.join(ROOT, "content/decks/pokemon/cards.json"), "utf8"));
-  const category = catalog.categories.find(item => item.id === "pokemon");
-  const directory = path.join(ROOT, "content/decks/pokemon");
+  const deck = JSON.parse(fs.readFileSync(path.join(ROOT, "content/decks/pokemon-1ra-generacion/cards.json"), "utf8"));
+  const category = catalog.categories.find(item => item.id === "pokemon-1ra-generacion");
+  const directory = path.join(ROOT, "content/decks/pokemon-1ra-generacion");
   const originalFiles = fs.readdirSync(directory).filter(file => file.endsWith(".png"));
   assert.equal(originalFiles.length, 40);
   assert.equal(deck.cards.length, 40);
@@ -317,13 +317,53 @@ test("Pokémon: las imágenes integradas existen, son únicas y conservan resolu
   for (const card of deck.cards) {
     assert.equal(card.type, "image");
     assert.ok(card.answer);
-    assert.match(card.image, /^\/media\/pokemon\/.+\.png$/);
+    assert.match(card.image, /^\/media\/pokemon-1ra-generacion\/.+\.png$/);
     const filename = decodeURIComponent(path.posix.basename(card.image));
     assert.ok(originalFiles.includes(filename));
     const bytes = fs.readFileSync(path.join(directory, filename));
     assert.equal(bytes.readUInt32BE(16), 1920, `${card.id} width`);
     assert.equal(bytes.readUInt32BE(20), 1080, `${card.id} height`);
   }
+});
+
+test("Pokémon 4ta generación integra sus 40 imágenes, respuestas y dificultades", () => {
+  const catalog = JSON.parse(fs.readFileSync(path.join(ROOT, "content/catalog.json"), "utf8"));
+  const category = catalog.categories.find(item => item.id === "pokemon-4ta-generacion");
+  const directory = path.join(ROOT, "content/decks/pokemon-4ta-generacion");
+  const deck = JSON.parse(fs.readFileSync(path.join(directory, "cards.json"), "utf8"));
+  const expectedAnswers = [
+    "Shinx", "Luxio", "Rampardos", "Shieldon", "Bastiodon", "Wormadam (Sandy Cloak)", "Mothim", "Combee",
+    "Shellos (East Sea)", "Gastrodon (West Sea)", "Ambipom", "Drifloon", "Stunky", "Skuntank", "Bronzor",
+    "Bonsly", "Chatot", "Spiritomb", "Gible", "Gabite", "Munchlax", "Croagunk", "Toxicroak", "Carnivine",
+    "Finneon", "Lumineon", "Mantyke", "Snover", "Weavile", "Magnezone", "Lickilicky", "Tangrowth", "Yanmega",
+    "Uxie", "Mesprit", "Azelf", "Dialga", "Palkia", "Heatran", "Regigigas",
+  ];
+  assert.equal(category.name, "Pokémon 4ta generación");
+  assert.equal(category.deckFile, "decks/pokemon-4ta-generacion/cards.json");
+  assert.equal(category.targetCards, 40);
+  assert.equal(category.pilotAllowed, false);
+  assert.equal(deck.id, "pokemon-4ta-generacion");
+  assert.equal(deck.cards.length, 40);
+  assert.deepEqual(deck.cards.map(card => card.answer), expectedAnswers);
+  assert.equal(new Set(deck.cards.map(card => card.id)).size, 40);
+  assert.equal(new Set(deck.cards.map(card => card.image)).size, 40);
+  const difficultyCounts = { easy: 0, medium: 0, hard: 0 };
+  for (const [index, card] of deck.cards.entries()) {
+    difficultyCounts[card.difficulty]++;
+    assert.equal(card.id, `pokemon-4ta-generacion-${String(index + 1).padStart(3, "0")}`);
+    assert.equal(card.type, "image");
+    assert.equal(card.alt, "Ilustración de un Pokémon de cuarta generación");
+    assert.doesNotMatch(card.alt, new RegExp(card.answer, "i"));
+    assert.match(card.image, /^\/media\/pokemon-4ta-generacion\/asset-\d{3}\.jpg$/);
+    assert.equal(card.source.author, null);
+    assert.match(card.source.license, /pendientes de verificación/);
+    const imagePath = path.join(directory, path.posix.basename(card.image));
+    assert.ok(fs.existsSync(imagePath), `${card.id} imagen local`);
+    assert.deepEqual([imageDimensions(imagePath).width, imageDimensions(imagePath).height], [1920, 1080], card.id);
+  }
+  assert.deepEqual(difficultyCounts, { easy: 12, medium: 20, hard: 8 });
+  assert.equal(isDeckPlayable(category, { availableCards: 40, minimumNormalCards: 40, mode: "normal" }), true);
+  assert.equal(isDeckPlayable(category, { availableCards: 40, minimumNormalCards: 40, mode: "test" }), false);
 });
 
 test("las 40 operaciones matemáticas tienen una sola etapa y respuesta correcta", () => {

@@ -105,7 +105,18 @@ test("Render: las rutas, APIs, mazos, medios y audio funcionan con host público
   const decksResponse = await fetch(`${baseUrl}/api/decks`);
   assert.equal(decksResponse.status, 200);
   const decks = await decksResponse.json();
-  assert.ok(decks.categories.length >= 60);
+  assert.equal(decks.categories.length, 61);
+  const firstGeneration = decks.categories.find(category => category.id === "pokemon-1ra-generacion");
+  assert.equal(firstGeneration?.name, "Pokémon 1ra generación");
+  const fourthGeneration = decks.categories.find(category => category.id === "pokemon-4ta-generacion");
+  assert.equal(fourthGeneration?.name, "Pokémon 4ta generación");
+  assert.equal(fourthGeneration?.readiness, "ready");
+  assert.equal(fourthGeneration?.totalCards, 40);
+  assert.equal(fourthGeneration?.availableCards, 40);
+  assert.equal(fourthGeneration?.normalPlayable, true);
+  assert.equal(fourthGeneration?.testPlayable, false);
+  const fourthGenerationDeck = await fetch(`${baseUrl}/api/host/decks/pokemon-4ta-generacion/cards`).then(response => response.json());
+  assert.equal(fourthGenerationDeck.cards.length, 40);
   assert.equal((await fetch(`${baseUrl}/api/host/state`)).status, 200);
   const deckCardsResponse = await fetch(`${baseUrl}/api/host/decks/animales/cards`);
   assert.equal(deckCardsResponse.status, 200);
@@ -139,9 +150,9 @@ test("Render: las rutas, APIs, mazos, medios y audio funcionan con host público
   assert.equal(sharedImage.headers.get("content-type"), "image/png");
   assert.equal((await consumeStream(sharedImage)).bytes, fs.statSync(path.join(ROOT, "public", "media", "shared-asset-001.png")).size);
 
-  const sound = await fetch(`${baseUrl}/sounds/wrong_answer.wav`);
+  const sound = await fetch(`${baseUrl}/sounds/wrong_answer.mp3`);
   assert.equal(sound.status, 200);
-  assert.equal(sound.headers.get("content-type"), "audio/wav");
+  assert.equal(sound.headers.get("content-type"), "audio/mpeg");
   assert.ok((await consumeStream(sound)).bytes > 44);
   assert.equal(fs.existsSync(usagePath), false, "el estado de uso no se escribe en disco");
 });

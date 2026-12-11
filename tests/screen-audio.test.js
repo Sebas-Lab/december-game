@@ -168,7 +168,7 @@ test("el gesto de pantalla desbloquea audio en silencio, sin un control visible"
   await screen.pointerDown();
   const music = screen.audio.find((audio) => audio.src.endsWith("duel_song.mp3"));
   const correct = screen.audio.find((audio) => audio.src.endsWith("correct_answer.mp3"));
-  const wrong = screen.audio.find((audio) => audio.src.endsWith("wrong_answer.wav"));
+  const wrong = screen.audio.find((audio) => audio.src.endsWith("wrong_answer.mp3"));
   const ending = screen.audio.find((audio) => audio.src.endsWith("end_round.mp3"));
   assert.deepEqual([music.playVolumes[0], correct.playVolumes[0], wrong.playVolumes[0], ending.playVolumes[0]], [0, 0, 0, 0]);
   assert.equal(correct.paused, true);
@@ -199,7 +199,7 @@ test("la pantalla pública no repite los efectos al sondear o recargar y detiene
   await screen.poll(playing);
   const music = screen.audio.find((audio) => audio.src.endsWith("duel_song.mp3"));
   const correct = screen.audio.find((audio) => audio.src.endsWith("correct_answer.mp3"));
-  const wrong = screen.audio.find((audio) => audio.src.endsWith("wrong_answer.wav"));
+  const wrong = screen.audio.find((audio) => audio.src.endsWith("wrong_answer.mp3"));
   const ending = screen.audio.find((audio) => audio.src.endsWith("end_round.mp3"));
   assert.equal(music.playRequests, 1, "la música empieza una sola vez al iniciar");
 
@@ -229,7 +229,7 @@ test("la pantalla pública no repite los efectos al sondear o recargar y detiene
   const reloadedScreen = await createScreenHarness(revealing);
   const reloadedMusic = reloadedScreen.audio.find((audio) => audio.src.endsWith("duel_song.mp3"));
   const reloadedCorrect = reloadedScreen.audio.find((audio) => audio.src.endsWith("correct_answer.mp3"));
-  const reloadedWrong = reloadedScreen.audio.find((audio) => audio.src.endsWith("wrong_answer.wav"));
+  const reloadedWrong = reloadedScreen.audio.find((audio) => audio.src.endsWith("wrong_answer.mp3"));
   assert.equal(reloadedMusic.playRequests, 1, "al recargar se reanuda una instancia de música");
   assert.equal(reloadedCorrect.playRequests, 0, "la recarga no repite el acierto anterior");
   assert.equal(reloadedWrong.playRequests, 0, "la recarga no repite el fallo anterior");

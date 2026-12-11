@@ -62,7 +62,8 @@ Cada carpeta contiene `cards.json`. Agrega las tarjetas al array `cards` de la c
 | `escuela-aprendizaje/` | Escuela y aprendizaje |
 | `herramientas-reparaciones/` | Herramientas y reparaciones |
 | `himnos-coros-estrofa/` | Himnos y coros por estrofa |
-| `pokemon/` | Pokémon |
+| `pokemon-1ra-generacion/` | Pokémon 1ra generación |
+| `pokemon-4ta-generacion/` | Pokémon 4ta generación |
 | `palabras-incompletas/` | Palabras incompletas |
 
 Las imágenes de cada categoría se guardan junto a `cards.json` en `content/decks/<id-de-categoría>/` y se referencian como `/media/<id-de-categoría>/<archivo>`. Usa nombres neutrales como `asset-001.png` para que las rutas no revelen las respuestas; registra el mapeo de nombres originales en `FUENTES.md`. Consulta `content/README.md` para el formato de cada tarjeta y ejecuta `npm run validate-content` al terminar.

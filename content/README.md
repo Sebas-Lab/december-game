@@ -1,8 +1,8 @@
 # Esquema de contenido
 
-`catalog.json` es el índice de las 60 categorías. Cada carpeta usa el ID permanente como nombre: `content/decks/<category-id>/cards.json`. El `deckFile` del catálogo apunta a ese archivo. No cambies los IDs de categoría ni reutilices IDs de tarjetas: el registro local de uso los conserva entre duelos y reinicios.
+`catalog.json` es el índice de las 61 categorías. Cada carpeta usa el ID permanente como nombre: `content/decks/<category-id>/cards.json`. El `deckFile` del catálogo apunta a ese archivo. No cambies los IDs de categoría ni reutilices IDs de tarjetas: el registro local de uso los conserva entre duelos y reinicios.
 
-Las 60 carpetas ya están creadas. Las que todavía no tienen contenido incluyen un `cards.json` vacío listo para completar. Dentro de `cards.json`, agrega tarjetas al array `cards`; no crees un JSON distinto por tarjeta.
+Las 61 carpetas ya están creadas. Las que todavía no tienen contenido incluyen un `cards.json` vacío listo para completar. Dentro de `cards.json`, agrega tarjetas al array `cards`; no crees un JSON distinto por tarjeta.
 
 Ejemplo visual:
 

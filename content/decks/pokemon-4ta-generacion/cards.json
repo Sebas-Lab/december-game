@@ -1,0 +1,566 @@
+{
+  "schemaVersion": 1,
+  "id": "pokemon-4ta-generacion",
+  "cards": [
+    {
+      "id": "pokemon-4ta-generacion-001",
+      "type": "image",
+      "difficulty": "easy",
+      "image": "/media/pokemon-4ta-generacion/asset-001.jpg",
+      "alt": "Ilustración de un Pokémon de cuarta generación",
+      "answer": "Shinx",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: 403shinx1920x1080.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución pendientes de verificación"
+      }
+    },
+    {
+      "id": "pokemon-4ta-generacion-002",
+      "type": "image",
+      "difficulty": "easy",
+      "image": "/media/pokemon-4ta-generacion/asset-002.jpg",
+      "alt": "Ilustración de un Pokémon de cuarta generación",
+      "answer": "Luxio",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: 404luxio1920x1080.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución pendientes de verificación"
+      }
+    },
+    {
+      "id": "pokemon-4ta-generacion-003",
+      "type": "image",
+      "difficulty": "easy",
+      "image": "/media/pokemon-4ta-generacion/asset-003.jpg",
+      "alt": "Ilustración de un Pokémon de cuarta generación",
+      "answer": "Rampardos",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: 409rampardos1920x1080.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución pendientes de verificación"
+      }
+    },
+    {
+      "id": "pokemon-4ta-generacion-004",
+      "type": "image",
+      "difficulty": "easy",
+      "image": "/media/pokemon-4ta-generacion/asset-004.jpg",
+      "alt": "Ilustración de un Pokémon de cuarta generación",
+      "answer": "Shieldon",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: 410shieldon1920x1080.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución pendientes de verificación"
+      }
+    },
+    {
+      "id": "pokemon-4ta-generacion-005",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/pokemon-4ta-generacion/asset-005.jpg",
+      "alt": "Ilustración de un Pokémon de cuarta generación",
+      "answer": "Bastiodon",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: 411bastiodon1920x1080.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución pendientes de verificación"
+      }
+    },
+    {
+      "id": "pokemon-4ta-generacion-006",
+      "type": "image",
+      "difficulty": "hard",
+      "image": "/media/pokemon-4ta-generacion/asset-006.jpg",
+      "alt": "Ilustración de un Pokémon de cuarta generación",
+      "answer": "Wormadam (Sandy Cloak)",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: 413wormadam-sandy1920x1080.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución pendientes de verificación"
+      }
+    },
+    {
+      "id": "pokemon-4ta-generacion-007",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/pokemon-4ta-generacion/asset-007.jpg",
+      "alt": "Ilustración de un Pokémon de cuarta generación",
+      "answer": "Mothim",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: 414mothim1920x1080.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución pendientes de verificación"
+      }
+    },
+    {
+      "id": "pokemon-4ta-generacion-008",
+      "type": "image",
+      "difficulty": "easy",
+      "image": "/media/pokemon-4ta-generacion/asset-008.jpg",
+      "alt": "Ilustración de un Pokémon de cuarta generación",
+      "answer": "Combee",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: 415combee1920x1080.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución pendientes de verificación"
+      }
+    },
+    {
+      "id": "pokemon-4ta-generacion-009",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/pokemon-4ta-generacion/asset-009.jpg",
+      "alt": "Ilustración de un Pokémon de cuarta generación",
+      "answer": "Shellos (East Sea)",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: 422shellos-e1920x1080.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución pendientes de verificación"
+      }
+    },
+    {
+      "id": "pokemon-4ta-generacion-010",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/pokemon-4ta-generacion/asset-010.jpg",
+      "alt": "Ilustración de un Pokémon de cuarta generación",
+      "answer": "Gastrodon (West Sea)",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: 423gastrodon-w1920x1080.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución pendientes de verificación"
+      }
+    },
+    {
+      "id": "pokemon-4ta-generacion-011",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/pokemon-4ta-generacion/asset-011.jpg",
+      "alt": "Ilustración de un Pokémon de cuarta generación",
+      "answer": "Ambipom",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: 424ambipom1920x1080.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución pendientes de verificación"
+      }
+    },
+    {
+      "id": "pokemon-4ta-generacion-012",
+      "type": "image",
+      "difficulty": "easy",
+      "image": "/media/pokemon-4ta-generacion/asset-012.jpg",
+      "alt": "Ilustración de un Pokémon de cuarta generación",
+      "answer": "Drifloon",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: 425drifloon1920x1080.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución pendientes de verificación"
+      }
+    },
+    {
+      "id": "pokemon-4ta-generacion-013",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/pokemon-4ta-generacion/asset-013.jpg",
+      "alt": "Ilustración de un Pokémon de cuarta generación",
+      "answer": "Stunky",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: 434stunky1920x1080.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución pendientes de verificación"
+      }
+    },
+    {
+      "id": "pokemon-4ta-generacion-014",
+      "type": "image",
+      "difficulty": "hard",
+      "image": "/media/pokemon-4ta-generacion/asset-014.jpg",
+      "alt": "Ilustración de un Pokémon de cuarta generación",
+      "answer": "Skuntank",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: 435skuntank1920x1080.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución pendientes de verificación"
+      }
+    },
+    {
+      "id": "pokemon-4ta-generacion-015",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/pokemon-4ta-generacion/asset-015.jpg",
+      "alt": "Ilustración de un Pokémon de cuarta generación",
+      "answer": "Bronzor",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: 436bronzor1920x1080.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución pendientes de verificación"
+      }
+    },
+    {
+      "id": "pokemon-4ta-generacion-016",
+      "type": "image",
+      "difficulty": "hard",
+      "image": "/media/pokemon-4ta-generacion/asset-016.jpg",
+      "alt": "Ilustración de un Pokémon de cuarta generación",
+      "answer": "Bonsly",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: 438bonsly1920x1080.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución pendientes de verificación"
+      }
+    },
+    {
+      "id": "pokemon-4ta-generacion-017",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/pokemon-4ta-generacion/asset-017.jpg",
+      "alt": "Ilustración de un Pokémon de cuarta generación",
+      "answer": "Chatot",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: 441chatot1920x1080.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución pendientes de verificación"
+      }
+    },
+    {
+      "id": "pokemon-4ta-generacion-018",
+      "type": "image",
+      "difficulty": "hard",
+      "image": "/media/pokemon-4ta-generacion/asset-018.jpg",
+      "alt": "Ilustración de un Pokémon de cuarta generación",
+      "answer": "Spiritomb",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: 442spiritomb1920x1080.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución pendientes de verificación"
+      }
+    },
+    {
+      "id": "pokemon-4ta-generacion-019",
+      "type": "image",
+      "difficulty": "easy",
+      "image": "/media/pokemon-4ta-generacion/asset-019.jpg",
+      "alt": "Ilustración de un Pokémon de cuarta generación",
+      "answer": "Gible",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: 443gible1920x1080.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución pendientes de verificación"
+      }
+    },
+    {
+      "id": "pokemon-4ta-generacion-020",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/pokemon-4ta-generacion/asset-020.jpg",
+      "alt": "Ilustración de un Pokémon de cuarta generación",
+      "answer": "Gabite",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: 444gabite1920x1080.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución pendientes de verificación"
+      }
+    },
+    {
+      "id": "pokemon-4ta-generacion-021",
+      "type": "image",
+      "difficulty": "easy",
+      "image": "/media/pokemon-4ta-generacion/asset-021.jpg",
+      "alt": "Ilustración de un Pokémon de cuarta generación",
+      "answer": "Munchlax",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: 446munchlax1920x1080.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución pendientes de verificación"
+      }
+    },
+    {
+      "id": "pokemon-4ta-generacion-022",
+      "type": "image",
+      "difficulty": "easy",
+      "image": "/media/pokemon-4ta-generacion/asset-022.jpg",
+      "alt": "Ilustración de un Pokémon de cuarta generación",
+      "answer": "Croagunk",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: 453croagunk1920x1080.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución pendientes de verificación"
+      }
+    },
+    {
+      "id": "pokemon-4ta-generacion-023",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/pokemon-4ta-generacion/asset-023.jpg",
+      "alt": "Ilustración de un Pokémon de cuarta generación",
+      "answer": "Toxicroak",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: 454toxicroak1920x1080.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución pendientes de verificación"
+      }
+    },
+    {
+      "id": "pokemon-4ta-generacion-024",
+      "type": "image",
+      "difficulty": "hard",
+      "image": "/media/pokemon-4ta-generacion/asset-024.jpg",
+      "alt": "Ilustración de un Pokémon de cuarta generación",
+      "answer": "Carnivine",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: 455carnivine1920x1080.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución pendientes de verificación"
+      }
+    },
+    {
+      "id": "pokemon-4ta-generacion-025",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/pokemon-4ta-generacion/asset-025.jpg",
+      "alt": "Ilustración de un Pokémon de cuarta generación",
+      "answer": "Finneon",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: 456finneon1920x1080.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución pendientes de verificación"
+      }
+    },
+    {
+      "id": "pokemon-4ta-generacion-026",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/pokemon-4ta-generacion/asset-026.jpg",
+      "alt": "Ilustración de un Pokémon de cuarta generación",
+      "answer": "Lumineon",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: 457lumineon1920x1080.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución pendientes de verificación"
+      }
+    },
+    {
+      "id": "pokemon-4ta-generacion-027",
+      "type": "image",
+      "difficulty": "hard",
+      "image": "/media/pokemon-4ta-generacion/asset-027.jpg",
+      "alt": "Ilustración de un Pokémon de cuarta generación",
+      "answer": "Mantyke",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: 458mantyke1920x1080.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución pendientes de verificación"
+      }
+    },
+    {
+      "id": "pokemon-4ta-generacion-028",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/pokemon-4ta-generacion/asset-028.jpg",
+      "alt": "Ilustración de un Pokémon de cuarta generación",
+      "answer": "Snover",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: 459snover1920x1080.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución pendientes de verificación"
+      }
+    },
+    {
+      "id": "pokemon-4ta-generacion-029",
+      "type": "image",
+      "difficulty": "easy",
+      "image": "/media/pokemon-4ta-generacion/asset-029.jpg",
+      "alt": "Ilustración de un Pokémon de cuarta generación",
+      "answer": "Weavile",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: 461weavile1920x1080.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución pendientes de verificación"
+      }
+    },
+    {
+      "id": "pokemon-4ta-generacion-030",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/pokemon-4ta-generacion/asset-030.jpg",
+      "alt": "Ilustración de un Pokémon de cuarta generación",
+      "answer": "Magnezone",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: 462magnezone1920x1080.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución pendientes de verificación"
+      }
+    },
+    {
+      "id": "pokemon-4ta-generacion-031",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/pokemon-4ta-generacion/asset-031.jpg",
+      "alt": "Ilustración de un Pokémon de cuarta generación",
+      "answer": "Lickilicky",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: 463lickilicky1920x1080.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución pendientes de verificación"
+      }
+    },
+    {
+      "id": "pokemon-4ta-generacion-032",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/pokemon-4ta-generacion/asset-032.jpg",
+      "alt": "Ilustración de un Pokémon de cuarta generación",
+      "answer": "Tangrowth",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: 465tangrowth1920x1080.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución pendientes de verificación"
+      }
+    },
+    {
+      "id": "pokemon-4ta-generacion-033",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/pokemon-4ta-generacion/asset-033.jpg",
+      "alt": "Ilustración de un Pokémon de cuarta generación",
+      "answer": "Yanmega",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: 469yanmega1920x1080.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución pendientes de verificación"
+      }
+    },
+    {
+      "id": "pokemon-4ta-generacion-034",
+      "type": "image",
+      "difficulty": "hard",
+      "image": "/media/pokemon-4ta-generacion/asset-034.jpg",
+      "alt": "Ilustración de un Pokémon de cuarta generación",
+      "answer": "Uxie",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: 480uxie1920x1080.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución pendientes de verificación"
+      }
+    },
+    {
+      "id": "pokemon-4ta-generacion-035",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/pokemon-4ta-generacion/asset-035.jpg",
+      "alt": "Ilustración de un Pokémon de cuarta generación",
+      "answer": "Mesprit",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: 481mesprit1920x1080.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución pendientes de verificación"
+      }
+    },
+    {
+      "id": "pokemon-4ta-generacion-036",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/pokemon-4ta-generacion/asset-036.jpg",
+      "alt": "Ilustración de un Pokémon de cuarta generación",
+      "answer": "Azelf",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: 482azelf1920x1080.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución pendientes de verificación"
+      }
+    },
+    {
+      "id": "pokemon-4ta-generacion-037",
+      "type": "image",
+      "difficulty": "easy",
+      "image": "/media/pokemon-4ta-generacion/asset-037.jpg",
+      "alt": "Ilustración de un Pokémon de cuarta generación",
+      "answer": "Dialga",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: 483dialga1920x1080.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución pendientes de verificación"
+      }
+    },
+    {
+      "id": "pokemon-4ta-generacion-038",
+      "type": "image",
+      "difficulty": "easy",
+      "image": "/media/pokemon-4ta-generacion/asset-038.jpg",
+      "alt": "Ilustración de un Pokémon de cuarta generación",
+      "answer": "Palkia",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: 484palkia1920x1080.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución pendientes de verificación"
+      }
+    },
+    {
+      "id": "pokemon-4ta-generacion-039",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/pokemon-4ta-generacion/asset-039.jpg",
+      "alt": "Ilustración de un Pokémon de cuarta generación",
+      "answer": "Heatran",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: 485heatran1920x1080.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución pendientes de verificación"
+      }
+    },
+    {
+      "id": "pokemon-4ta-generacion-040",
+      "type": "image",
+      "difficulty": "hard",
+      "image": "/media/pokemon-4ta-generacion/asset-040.jpg",
+      "alt": "Ilustración de un Pokémon de cuarta generación",
+      "answer": "Regigigas",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: 486regigigas1920x1080.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución pendientes de verificación"
+      }
+    }
+  ]
+}

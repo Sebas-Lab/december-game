@@ -104,9 +104,9 @@ test("la excepción de Normal solo habilita instrumentos y Pasar revela la respu
   assert.equal(failed.body.revealOutcome, "pass");
   assert.equal(failed.body.revealedAnswer, privateBefore.body.correctAnswer);
 
-  const sound = await fetch(`${server.baseUrl}/sounds/wrong_answer.wav`);
+  const sound = await fetch(`${server.baseUrl}/sounds/wrong_answer.mp3`);
   assert.equal(sound.status, 200);
-  assert.equal(sound.headers.get("content-type"), "audio/wav");
+  assert.equal(sound.headers.get("content-type"), "audio/mpeg");
   assert.equal((await sound.arrayBuffer()).byteLength > 44, true);
 });
 
@@ -142,14 +142,22 @@ test("las imágenes anidadas con nombres codificados se sirven y se rechaza trav
     assert.equal(bytes.readUInt32BE(16), 1920, `${card.id} served image width`);
     assert.equal(bytes.readUInt32BE(20), 1080, `${card.id} served image height`);
   }
-  const pokemonDeck = JSON.parse(fs.readFileSync(path.join(ROOT, "content/decks/pokemon/cards.json"), "utf8"));
+  const pokemonDeck = JSON.parse(fs.readFileSync(path.join(ROOT, "content/decks/pokemon-1ra-generacion/cards.json"), "utf8"));
   for (const card of pokemonDeck.cards) {
     const image = await fetch(`${server.baseUrl}${card.image}`);
-    assert.equal(image.status, 200, `${card.id} se sirve desde la carpeta Pokémon`);
+    assert.equal(image.status, 200, `${card.id} se sirve desde la carpeta Pokémon 1ra generación`);
     assert.equal(image.headers.get("content-type"), "image/png");
     const bytes = Buffer.from(await image.arrayBuffer());
     assert.equal(bytes.readUInt32BE(16), 1920, `${card.id} image width`);
     assert.equal(bytes.readUInt32BE(20), 1080, `${card.id} image height`);
+  }
+  const pokemonFourthGeneration = JSON.parse(fs.readFileSync(path.join(ROOT, "content/decks/pokemon-4ta-generacion/cards.json"), "utf8"));
+  assert.equal(pokemonFourthGeneration.cards.length, 40);
+  for (const card of pokemonFourthGeneration.cards) {
+    const image = await fetch(`${server.baseUrl}${card.image}`);
+    assert.equal(image.status, 200, `${card.id} se sirve desde Pokémon 4ta generación`);
+    assert.equal(image.headers.get("content-type"), "image/jpeg");
+    assert.ok((await image.arrayBuffer()).byteLength > 1_000, `${card.id} tiene contenido`);
   }
   for (const categoryId of ["personajes-videojuegos", "banderas"]) {
     const deck = JSON.parse(fs.readFileSync(path.join(ROOT, `content/decks/${categoryId}/cards.json`), "utf8"));

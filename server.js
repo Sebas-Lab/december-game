@@ -692,7 +692,7 @@ const server = http.createServer(async (req, res) => {
     serveFile(res, deckImagePath && fs.existsSync(deckImagePath) ? deckImagePath : publicImagePath);
     return;
   }
-  if (req.method === "GET" && (/^\/sounds\/(?:duel_song|correct_answer|end_round)\.mp3$/i.test(url.pathname) || url.pathname === "/sounds/wrong_answer.wav")) {
+  if (req.method === "GET" && /^\/sounds\/(?:duel_song|correct_answer|wrong_answer|end_round)\.mp3$/i.test(url.pathname)) {
     serveFile(res, path.join(__dirname, "sounds", path.basename(url.pathname)));
     return;
   }
