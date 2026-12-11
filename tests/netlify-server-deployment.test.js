@@ -27,6 +27,11 @@ test("el entry de Netlify exporta el servidor Node sin abrir otro listener", () 
   assert.match(result.stdout, /Netlify HTTP server export OK/);
 });
 
+test("Netlify Server incluye explícitamente el catálogo raíz requerido para arrancar", () => {
+  const config = fs.readFileSync(path.join(ROOT, "netlify.toml"), "utf8");
+  assert.match(config, /includedFiles\s*=\s*\[[^\]]*"content\/catalog\.json"/);
+});
+
 test("el despliegue temporal publica el panel y conserva el juego solo en memoria", { timeout: 20_000 }, async (t) => {
   const directory = fs.mkdtempSync(path.join(os.tmpdir(), "december-netlify-test-"));
   const usagePath = path.join(directory, "deck-usage.json");
