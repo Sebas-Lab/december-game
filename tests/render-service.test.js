@@ -107,7 +107,9 @@ test("Render: las rutas, APIs, mazos, medios y audio funcionan con host público
   const decks = await decksResponse.json();
   assert.ok(decks.categories.length >= 60);
   assert.equal((await fetch(`${baseUrl}/api/host/state`)).status, 200);
-  assert.equal((await fetch(`${baseUrl}/api/host/decks/animales/cards`)).status, 200);
+  const deckCardsResponse = await fetch(`${baseUrl}/api/host/decks/animales/cards`);
+  assert.equal(deckCardsResponse.status, 200);
+  const deckCards = await deckCardsResponse.json();
 
   const start = await fetch(`${baseUrl}/api/start`, {
     method: "POST",
@@ -121,6 +123,8 @@ test("Render: las rutas, APIs, mazos, medios y audio funcionan con host público
   assert.equal(publicState.revealedAnswer, null, "la respuesta continúa privada antes de revelarla");
   assert.ok(hostState.correctAnswer);
   assert.ok(publicState.image.src.startsWith("/media/animales/"));
+  const currentCard = deckCards.cards.find((card) => card.image === publicState.image.src);
+  assert.equal(currentCard?.difficulty, "easy", "una partida nueva debe empezar con una tarjeta fácil");
 
   const deckImage = await fetch(`${baseUrl}${publicState.image.src}`);
   assert.equal(deckImage.status, 200);

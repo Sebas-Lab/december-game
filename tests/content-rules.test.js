@@ -3,7 +3,7 @@ const assert = require("node:assert/strict");
 const fs = require("node:fs");
 const path = require("node:path");
 const { evaluateMathPrompt, validateMathCard } = require("../lib/math");
-const { isDeckPlayable } = require("../lib/game-rules");
+const { cardsAtCurrentDifficulty, isDeckPlayable } = require("../lib/game-rules");
 
 const ROOT = path.resolve(__dirname, "..");
 
@@ -40,6 +40,68 @@ test("Prueba permite pilotos con tarjetas disponibles y bloquea pilotos agotados
   assert.equal(isDeckPlayable(pilot, { availableCards: 1, minimumNormalCards: 40, mode: "test" }), true);
   assert.equal(isDeckPlayable(pilot, { availableCards: 0, minimumNormalCards: 40, mode: "test" }), false);
   assert.equal(isDeckPlayable(pilot, { availableCards: 1, minimumNormalCards: 40, invalid: true, mode: "test" }), false);
+});
+
+test("stepped agota easy, luego medium y al final hard sin saltar niveles", () => {
+  const allCards = [
+    { id: "h1", difficulty: "hard" },
+    { id: "m1", difficulty: "medium" },
+    { id: "e1", difficulty: "easy" },
+    { id: "m2", difficulty: "medium" },
+    { id: "e2", difficulty: "easy" },
+  ];
+  let available = allCards;
+  const sequence = [];
+  while (available.length) {
+    const eligible = cardsAtCurrentDifficulty(available, {
+      totalCards: allCards.length,
+      usedCount: sequence.length,
+      difficultyMode: "gradual",
+      progressionStyle: "stepped",
+    });
+    assert.ok(eligible.length, "si quedan tarjetas, debe haber un nivel elegible");
+    const level = eligible[0].difficulty;
+    assert.ok(eligible.every((card) => card.difficulty === level), "solo ofrece el nivel más fácil disponible");
+    sequence.push(level);
+    available = available.filter((card) => card.id !== eligible[0].id);
+  }
+  assert.deepEqual(sequence, ["easy", "easy", "medium", "medium", "hard"]);
+});
+
+test("todas las categorías del catálogo usan progresión estricta stepped", () => {
+  const catalog = JSON.parse(fs.readFileSync(path.join(ROOT, "content/catalog.json"), "utf8"));
+  assert.equal(catalog.categories.length, 60);
+  for (const category of catalog.categories) assert.equal(category.progressionStyle, "stepped", category.id);
+});
+
+test("todos los mazos integrados agotan easy, medium y hard en orden sin saltos", () => {
+  const catalog = JSON.parse(fs.readFileSync(path.join(ROOT, "content/catalog.json"), "utf8"));
+  const rank = { easy: 0, medium: 1, hard: 2 };
+  for (const category of catalog.categories) {
+    if (!category.deckFile) continue;
+    const file = path.join(ROOT, "content", category.deckFile);
+    const deck = JSON.parse(fs.readFileSync(file, "utf8"));
+    let available = deck.cards;
+    let previousRank = -1;
+    let usedCount = 0;
+    while (available.length) {
+      const eligible = cardsAtCurrentDifficulty(available, {
+        totalCards: deck.cards.length,
+        usedCount,
+        difficultyMode: category.difficultyMode,
+        progressionStyle: category.progressionStyle,
+      });
+      assert.ok(eligible.length, `${category.id} conserva tarjetas elegibles`);
+      const difficultyRank = rank[eligible[0].difficulty];
+      assert.notEqual(difficultyRank, undefined, `${category.id} tiene dificultad válida`);
+      assert.ok(eligible.every((card) => card.difficulty === eligible[0].difficulty), `${category.id} no mezcla niveles`);
+      assert.ok(difficultyRank >= previousRank, `${category.id} no retrocede de nivel`);
+      previousRank = difficultyRank;
+      available = available.filter((card) => card.id !== eligible[0].id);
+      usedCount++;
+    }
+    assert.equal(usedCount, deck.cards.length, category.id);
+  }
 });
 
 test("evalúa las operaciones sin eval y valida respuestas correctas e incorrectas", () => {

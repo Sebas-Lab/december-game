@@ -10,7 +10,7 @@
       "supportsEra": true,
       "deckFile": "decks/personajes-marvel/cards.json",
       "pilotAllowed": false,
-      "progressionStyle": "gentle",
+      "progressionStyle": "stepped",
       "pilotOnly": false,
       "targetCards": 40
     },
@@ -20,7 +20,7 @@
       "mode": "image",
       "difficultyMode": "gradual",
       "supportsEra": true,
-      "progressionStyle": "gentle",
+      "progressionStyle": "stepped",
       "deckFile": "decks/personajes-dc/cards.json"
     },
     {
@@ -29,7 +29,7 @@
       "mode": "image",
       "difficultyMode": "gradual",
       "supportsEra": true,
-      "progressionStyle": "gentle",
+      "progressionStyle": "stepped",
       "deckFile": "decks/personajes-harry-potter/cards.json",
       "targetCards": 40,
       "pilotAllowed": false,
@@ -41,7 +41,7 @@
       "mode": "image",
       "difficultyMode": "gradual",
       "supportsEra": true,
-      "progressionStyle": "gentle",
+      "progressionStyle": "stepped",
       "deckFile": "decks/personajes-star-wars/cards.json"
     },
     {
@@ -50,7 +50,7 @@
       "mode": "image",
       "difficultyMode": "gradual",
       "supportsEra": true,
-      "progressionStyle": "gentle",
+      "progressionStyle": "stepped",
       "deckFile": "decks/personajes-disney/cards.json"
     },
     {
@@ -59,7 +59,7 @@
       "mode": "image",
       "difficultyMode": "gradual",
       "supportsEra": true,
-      "progressionStyle": "gentle",
+      "progressionStyle": "stepped",
       "deckFile": "decks/personajes-pixar/cards.json"
     },
     {
@@ -68,7 +68,7 @@
       "mode": "image",
       "difficultyMode": "gradual",
       "supportsEra": true,
-      "progressionStyle": "gentle",
+      "progressionStyle": "stepped",
       "deckFile": "decks/personajes-dreamworks/cards.json"
     },
     {
@@ -77,7 +77,7 @@
       "mode": "image",
       "difficultyMode": "gradual",
       "supportsEra": true,
-      "progressionStyle": "gentle",
+      "progressionStyle": "stepped",
       "deckFile": "decks/titulos-animes/cards.json"
     },
     {
@@ -87,7 +87,7 @@
       "difficultyMode": "gradual",
       "supportsEra": true,
       "scope": "Incluye personajes, lugares, técnicas y objetos de Dragon Ball Z; excluye Dragon Ball Super.",
-      "progressionStyle": "gentle",
+      "progressionStyle": "stepped",
       "deckFile": "decks/dragon-ball-z/cards.json",
       "targetCards": 40,
       "pilotAllowed": false,
@@ -99,7 +99,7 @@
       "mode": "image",
       "difficultyMode": "gradual",
       "supportsEra": true,
-      "progressionStyle": "gentle",
+      "progressionStyle": "stepped",
       "deckFile": "decks/series/cards.json"
     },
     {
@@ -108,7 +108,7 @@
       "mode": "image",
       "difficultyMode": "gradual",
       "supportsEra": true,
-      "progressionStyle": "gentle",
+      "progressionStyle": "stepped",
       "deckFile": "decks/peliculas/cards.json"
     },
     {
@@ -135,7 +135,7 @@
       "mode": "image",
       "difficultyMode": "gradual",
       "supportsEra": true,
-      "progressionStyle": "gentle",
+      "progressionStyle": "stepped",
       "deckFile": "decks/artistas-musicales/cards.json"
     },
     {
@@ -144,7 +144,7 @@
       "mode": "image",
       "difficultyMode": "gradual",
       "supportsEra": true,
-      "progressionStyle": "gentle",
+      "progressionStyle": "stepped",
       "deckFile": "decks/futbolistas/cards.json"
     },
     {
@@ -153,7 +153,7 @@
       "mode": "image",
       "difficultyMode": "gradual",
       "supportsEra": true,
-      "progressionStyle": "gentle",
+      "progressionStyle": "stepped",
       "deckFile": "decks/marcas-carros/cards.json",
       "targetCards": 40
     },
@@ -163,7 +163,7 @@
       "mode": "image",
       "difficultyMode": "gradual",
       "supportsEra": true,
-      "progressionStyle": "gentle",
+      "progressionStyle": "stepped",
       "deckFile": "decks/dispositivos-tecnologicos/cards.json",
       "targetCards": 40
     },
@@ -173,7 +173,7 @@
       "mode": "image",
       "difficultyMode": "gradual",
       "supportsEra": false,
-      "progressionStyle": "gentle",
+      "progressionStyle": "stepped",
       "deckFile": "decks/comidas/cards.json",
       "targetCards": 40
     },
@@ -183,7 +183,7 @@
       "mode": "image",
       "difficultyMode": "gradual",
       "supportsEra": true,
-      "progressionStyle": "gentle",
+      "progressionStyle": "stepped",
       "deckFile": "decks/empresas-cadenas-comida/cards.json"
     },
     {
@@ -192,7 +192,7 @@
       "mode": "image",
       "difficultyMode": "gradual",
       "supportsEra": false,
-      "progressionStyle": "gentle",
+      "progressionStyle": "stepped",
       "deckFile": "decks/verduras-vegetales/cards.json",
       "targetCards": 40,
       "pilotAllowed": false,
@@ -204,7 +204,7 @@
       "mode": "image",
       "difficultyMode": "gradual",
       "supportsEra": false,
-      "progressionStyle": "gentle",
+      "progressionStyle": "stepped",
       "targetCards": 40,
       "deckFile": "decks/frutas/cards.json"
     },
@@ -214,7 +214,7 @@
       "mode": "image",
       "difficultyMode": "gradual",
       "supportsEra": false,
-      "progressionStyle": "gentle",
+      "progressionStyle": "stepped",
       "deckFile": "decks/objetos-hogar/cards.json",
       "targetCards": 40
     },
@@ -224,7 +224,7 @@
       "mode": "image",
       "difficultyMode": "gradual",
       "supportsEra": true,
-      "progressionStyle": "gentle",
+      "progressionStyle": "stepped",
       "deckFile": "decks/juegos-mesa/cards.json"
     },
     {
@@ -233,7 +233,7 @@
       "mode": "image",
       "difficultyMode": "gradual",
       "supportsEra": false,
-      "progressionStyle": "gentle",
+      "progressionStyle": "stepped",
       "deckFile": "decks/animales/cards.json",
       "targetCards": 40,
       "pilotAllowed": false,
@@ -245,7 +245,7 @@
       "mode": "image",
       "difficultyMode": "gradual",
       "supportsEra": false,
-      "progressionStyle": "gentle",
+      "progressionStyle": "stepped",
       "pilotAllowed": false,
       "pilotOnly": false,
       "targetCards": 40,
@@ -257,7 +257,7 @@
       "mode": "image",
       "difficultyMode": "gradual",
       "supportsEra": true,
-      "progressionStyle": "gentle",
+      "progressionStyle": "stepped",
       "deckFile": "decks/monumentos-lugares-emblematicos/cards.json"
     },
     {
@@ -266,7 +266,7 @@
       "mode": "image",
       "difficultyMode": "gradual",
       "supportsEra": true,
-      "progressionStyle": "gentle",
+      "progressionStyle": "stepped",
       "deckFile": "decks/electrodomesticos/cards.json",
       "targetCards": 40
     },
@@ -276,7 +276,7 @@
       "mode": "image",
       "difficultyMode": "gradual",
       "supportsEra": true,
-      "progressionStyle": "gentle",
+      "progressionStyle": "stepped",
       "deckFile": "decks/personajes-senor-anillos/cards.json"
     },
     {
@@ -285,7 +285,7 @@
       "mode": "image",
       "difficultyMode": "gradual",
       "supportsEra": true,
-      "progressionStyle": "gentle",
+      "progressionStyle": "stepped",
       "deckFile": "decks/personajes-caricaturas-clasicas/cards.json"
     },
     {
@@ -294,7 +294,7 @@
       "mode": "image",
       "difficultyMode": "gradual",
       "supportsEra": true,
-      "progressionStyle": "gentle",
+      "progressionStyle": "stepped",
       "deckFile": "decks/actores-actrices/cards.json"
     },
     {
@@ -303,7 +303,7 @@
       "mode": "image",
       "difficultyMode": "gradual",
       "supportsEra": true,
-      "progressionStyle": "gentle",
+      "progressionStyle": "stepped",
       "deckFile": "decks/objetos-iconicos-peliculas-series/cards.json"
     },
     {
@@ -324,7 +324,7 @@
       "mode": "image",
       "difficultyMode": "gradual",
       "supportsEra": true,
-      "progressionStyle": "gentle",
+      "progressionStyle": "stepped",
       "deckFile": "decks/consolas/cards.json",
       "targetCards": 40,
       "pilotAllowed": false,
@@ -336,7 +336,7 @@
       "mode": "image",
       "difficultyMode": "gradual",
       "supportsEra": false,
-      "progressionStyle": "gentle",
+      "progressionStyle": "stepped",
       "deckFile": "decks/instrumentos-musicales/cards.json",
       "targetCards": 30,
       "minimumNormalCards": 30,
@@ -349,7 +349,7 @@
       "mode": "image",
       "difficultyMode": "gradual",
       "supportsEra": true,
-      "progressionStyle": "gentle",
+      "progressionStyle": "stepped",
       "deckFile": "decks/logos-bandas-grupos/cards.json"
     },
     {
@@ -358,7 +358,7 @@
       "mode": "image",
       "difficultyMode": "gradual",
       "supportsEra": true,
-      "progressionStyle": "gentle",
+      "progressionStyle": "stepped",
       "deckFile": "decks/medios-transporte/cards.json",
       "targetCards": 40,
       "pilotAllowed": false,
@@ -370,7 +370,7 @@
       "mode": "image",
       "difficultyMode": "gradual",
       "supportsEra": true,
-      "progressionStyle": "gentle",
+      "progressionStyle": "stepped",
       "deckFile": "decks/logos-marcas/cards.json",
       "targetCards": 40,
       "pilotAllowed": false,
@@ -382,7 +382,7 @@
       "mode": "image",
       "difficultyMode": "gradual",
       "supportsEra": true,
-      "progressionStyle": "gentle",
+      "progressionStyle": "stepped",
       "deckFile": "decks/aplicaciones-digitales/cards.json",
       "targetCards": 40
     },
@@ -392,7 +392,7 @@
       "mode": "image",
       "difficultyMode": "gradual",
       "supportsEra": false,
-      "progressionStyle": "gentle",
+      "progressionStyle": "stepped",
       "deckFile": "decks/bebidas/cards.json"
     },
     {
@@ -410,7 +410,7 @@
       "mode": "image",
       "difficultyMode": "gradual",
       "supportsEra": true,
-      "progressionStyle": "gentle",
+      "progressionStyle": "stepped",
       "deckFile": "decks/personas-influyentes/cards.json",
       "targetCards": 40,
       "pilotAllowed": false,
@@ -422,7 +422,7 @@
       "mode": "image",
       "difficultyMode": "gradual",
       "supportsEra": true,
-      "progressionStyle": "gentle",
+      "progressionStyle": "stepped",
       "deckFile": "decks/juguetes/cards.json"
     },
     {
@@ -431,7 +431,7 @@
       "mode": "image",
       "difficultyMode": "gradual",
       "supportsEra": false,
-      "progressionStyle": "gentle",
+      "progressionStyle": "stepped",
       "deckFile": "decks/partes-items-carro/cards.json",
       "targetCards": 40,
       "pilotAllowed": false,
@@ -443,7 +443,7 @@
       "mode": "text",
       "difficultyMode": "gradual",
       "supportsEra": true,
-      "progressionStyle": "gentle",
+      "progressionStyle": "stepped",
       "deckFile": "decks/frases-peliculas/cards.json",
       "targetCards": 40
     },
@@ -456,7 +456,7 @@
       "deckFile": "decks/versiculos-biblicos/cards.json",
       "pilotAllowed": true,
       "sourceCollection": "versiculos-rvr1960",
-      "progressionStyle": "gentle",
+      "progressionStyle": "stepped",
       "pilotOnly": false,
       "targetCards": 40
     },
@@ -469,7 +469,7 @@
       "deckFile": "decks/versiculos-biblicos-invertidos/cards.json",
       "pilotAllowed": true,
       "sourceCollection": "versiculos-rvr1960",
-      "progressionStyle": "gentle",
+      "progressionStyle": "stepped",
       "pilotOnly": false,
       "targetCards": 40
     },
@@ -479,7 +479,7 @@
       "mode": "text",
       "difficultyMode": "gradual",
       "supportsEra": false,
-      "progressionStyle": "gentle",
+      "progressionStyle": "stepped",
       "deckFile": "decks/refranes-dichos-incompletos/cards.json",
       "targetCards": 40
     },
@@ -489,7 +489,7 @@
       "mode": "text",
       "difficultyMode": "gradual",
       "supportsEra": false,
-      "progressionStyle": "gentle",
+      "progressionStyle": "stepped",
       "pilotAllowed": false,
       "pilotOnly": false,
       "targetCards": 40,
@@ -513,7 +513,7 @@
       "mode": "image",
       "difficultyMode": "gradual",
       "supportsEra": false,
-      "progressionStyle": "gentle",
+      "progressionStyle": "stepped",
       "deckFile": "decks/espacio/cards.json"
     },
     {
@@ -522,7 +522,7 @@
       "mode": "image",
       "difficultyMode": "gradual",
       "supportsEra": false,
-      "progressionStyle": "gentle",
+      "progressionStyle": "stepped",
       "deckFile": "decks/mitologia/cards.json"
     },
     {
@@ -531,7 +531,7 @@
       "mode": "image",
       "difficultyMode": "gradual",
       "supportsEra": false,
-      "progressionStyle": "gentle",
+      "progressionStyle": "stepped",
       "deckFile": "decks/cosas-picar/cards.json"
     },
     {
@@ -540,7 +540,7 @@
       "mode": "image",
       "difficultyMode": "gradual",
       "supportsEra": true,
-      "progressionStyle": "gentle",
+      "progressionStyle": "stepped",
       "deckFile": "decks/series-nickelodeon/cards.json"
     },
     {
@@ -549,7 +549,7 @@
       "mode": "image",
       "difficultyMode": "gradual",
       "supportsEra": true,
-      "progressionStyle": "gentle",
+      "progressionStyle": "stepped",
       "deckFile": "decks/series-cartoon-network/cards.json"
     },
     {
@@ -558,7 +558,7 @@
       "mode": "image",
       "difficultyMode": "gradual",
       "supportsEra": true,
-      "progressionStyle": "gentle",
+      "progressionStyle": "stepped",
       "deckFile": "decks/personajes-simpson/cards.json"
     },
     {
@@ -567,7 +567,7 @@
       "mode": "image",
       "difficultyMode": "gradual",
       "supportsEra": false,
-      "progressionStyle": "gentle",
+      "progressionStyle": "stepped",
       "deckFile": "decks/escuela-aprendizaje/cards.json"
     },
     {
@@ -576,7 +576,7 @@
       "mode": "image",
       "difficultyMode": "gradual",
       "supportsEra": false,
-      "progressionStyle": "gentle",
+      "progressionStyle": "stepped",
       "deckFile": "decks/herramientas-reparaciones/cards.json"
     },
     {
@@ -585,7 +585,7 @@
       "mode": "text",
       "difficultyMode": "gradual",
       "supportsEra": false,
-      "progressionStyle": "gentle",
+      "progressionStyle": "stepped",
       "deckFile": "decks/himnos-coros-estrofa/cards.json"
     },
     {
@@ -594,7 +594,7 @@
       "mode": "image",
       "difficultyMode": "gradual",
       "supportsEra": true,
-      "progressionStyle": "gentle",
+      "progressionStyle": "stepped",
       "pilotAllowed": true,
       "pilotOnly": false,
       "targetCards": 40,

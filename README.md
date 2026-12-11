@@ -20,7 +20,7 @@ El servidor muestra las URLs de la pantalla pública (`/principalscreen`) y del 
 - `npm run validate-content` comprueba IDs, respuestas, fuentes y archivos locales. `npm run generate:math` genera el lote matemático determinista en `content/decks/operaciones-matematicas/cards.json`; para ampliarlo a 80: `npm run generate:math -- --count=80`.
 - `npm run generate:sheet -- personajes-marvel` genera una hoja SVG de miniaturas con respuestas para revisión interna; no la publiques junto al contenido público.
 - El modo **Normal** requiere 40 tarjetas disponibles; los mazos piloto actuales solo se inician desde **Prueba**, claramente marcada en el panel y la pantalla pública. Las categorías no listas muestran su estado y no se pueden iniciar en Normal.
-- Todas las categorías usan dificultad interna gradual, con estilos `gentle` o `stepped`; las etiquetas no aparecen al público.
+- Todas las categorías avanzan por dificultad en orden estricto: primero agotan `easy`, luego `medium` y al final `hard`. Dentro de cada nivel, la tarjeta se elige al azar; las etiquetas no aparecen al público.
 - **Ver mazos** abre una pantalla privada con total/usadas/disponibles, tarjetas y el reinicio individual.
 
 ## Uso de tarjetas y publicación

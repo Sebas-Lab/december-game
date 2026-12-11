@@ -4,7 +4,7 @@ const path = require("node:path");
 const os = require("node:os");
 const { randomBytes, timingSafeEqual } = require("node:crypto");
 const { PUBLIC_DIR, loadContent, resolveVerseCard } = require("./lib/content");
-const { isDeckPlayable } = require("./lib/game-rules");
+const { cardsAtCurrentDifficulty, isDeckPlayable } = require("./lib/game-rules");
 
 const PORT = Number(process.env.PORT) || 3000;
 const PUBLIC_HOST_MODE = process.env.PUBLIC_HOST_MODE === "true";
@@ -105,7 +105,7 @@ function categorySummary(category) {
     name: category.name,
     mode: category.mode,
     difficultyMode: category.difficultyMode,
-    progressionStyle: category.progressionStyle || "gentle",
+    progressionStyle: category.progressionStyle || "stepped",
     supportsEra: Boolean(category.supportsEra),
     scope: category.scope || null,
     targetCards,
@@ -132,29 +132,13 @@ function selectAvailableCard(category) {
   let available = deck.cards.filter((card) => !used.has(card.id));
   if (!available.length) return null;
 
-  if (category.difficultyMode === "gradual") {
-    const levels = ["easy", "medium", "hard"];
-    const levelIndex = new Map(levels.map((level, index) => [level, index]));
-    const usedCount = deck.cards.filter((card) => used.has(card.id)).length;
-    const progressBand = Math.min(levels.length - 1, Math.floor((usedCount / deck.cards.length) * levels.length));
-    let eligible = available.filter((card) => levelIndex.get(card.difficulty) <= progressBand);
-    if (!eligible.length) {
-      const nextLevel = levels.find((level) => available.some((card) => card.difficulty === level));
-      eligible = available.filter((card) => card.difficulty === nextLevel);
-    }
-    if (category.progressionStyle === "stepped") {
-      const nextLevel = levels.find((level) => eligible.some((card) => card.difficulty === level));
-      eligible = eligible.filter((card) => card.difficulty === nextLevel);
-    } else {
-      const weighted = [];
-      for (const candidate of eligible) {
-        const rank = levelIndex.get(candidate.difficulty) ?? levels.length - 1;
-        for (let weight = 0; weight < levels.length - rank; weight++) weighted.push(candidate);
-      }
-      eligible = weighted;
-    }
-    available = eligible;
-  }
+  const usedCount = deck.cards.filter((card) => used.has(card.id)).length;
+  available = cardsAtCurrentDifficulty(available, {
+    totalCards: deck.cards.length,
+    usedCount,
+    difficultyMode: category.difficultyMode,
+    progressionStyle: category.progressionStyle || "stepped",
+  });
 
   const card = available[Math.floor(Math.random() * available.length)];
   used.add(card.id);
