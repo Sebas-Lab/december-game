@@ -27,9 +27,79 @@ test("el entry de Netlify exporta el servidor Node sin abrir otro listener", () 
   assert.match(result.stdout, /Netlify HTTP server export OK/);
 });
 
-test("Netlify Server incluye explícitamente el catálogo raíz requerido para arrancar", () => {
+test("Netlify Server declara includedFiles relativos a su entrypoint sin empaquetar media estática", () => {
   const config = fs.readFileSync(path.join(ROOT, "netlify.toml"), "utf8");
-  assert.match(config, /includedFiles\s*=\s*\[[^\]]*"content\/catalog\.json"/);
+  const entry = fs.readFileSync(path.join(ROOT, "netlify/server/index.mjs"), "utf8");
+  assert.doesNotMatch(config, /includedFiles\s*=/, "el includedFiles del entrypoint no debe ser reemplazado por el bloque [server]");
+  assert.match(entry, /"\.\.\/\.\.\/content\/catalog\.json"/);
+  assert.match(entry, /"\.\.\/\.\.\/content\/\*\*\/\*\.json"/);
+  assert.match(entry, /"\.\.\/\.\.\/sounds\/\*\.mp3"/);
+  assert.doesNotMatch(entry, /public\/media/);
+});
+
+test("el paquete real de Netlify incluye JSON en la raíz esperada, excluye imágenes y arranca", { timeout: 90_000 }, async (t) => {
+  const { zipServer } = await import("@netlify/zip-it-and-ship-it");
+  const directory = fs.mkdtempSync(path.join(os.tmpdir(), "december-netlify-server-package-"));
+  const archiveDirectory = path.join(directory, "archive");
+  const packageRoot = path.join(directory, "extracted");
+  fs.mkdirSync(packageRoot, { recursive: true });
+  t.after(() => fs.rmSync(directory, { recursive: true, force: true }));
+
+  const result = await zipServer(path.join(ROOT, "netlify/server/index.mjs"), archiveDirectory, {
+    basePath: ROOT,
+    config: { size: "small", scale: { min: 0, max: 1 } },
+  });
+  const extraction = spawnSync("tar", ["-xzf", path.basename(result.path), "-C", packageRoot], {
+    cwd: archiveDirectory,
+    encoding: "utf8",
+    timeout: 30_000,
+  });
+  assert.equal(extraction.status, 0, extraction.stderr || extraction.stdout);
+
+  const entryPath = path.join(packageRoot, "netlify/server/index.mjs");
+  assert.ok(fs.existsSync(entryPath), "Netlify entry is at the deployed archive path");
+  assert.ok(fs.existsSync(path.join(packageRoot, "content/catalog.json")), "catalog is at the runtime root");
+  assert.ok(fs.existsSync(path.join(packageRoot, "content/decks/pokemon-4ta-generacion/cards.json")), "deck JSON is included");
+  assert.ok(fs.existsSync(path.join(packageRoot, "sounds/wrong_answer.mp3")), "runtime audio is included");
+  assert.equal(fs.existsSync(path.join(packageRoot, "content/decks/pokemon-4ta-generacion/asset-001.jpg")), false, "card images are not duplicated in the server package");
+  assert.equal(fs.existsSync(path.join(packageRoot, "public/media")), false, "public media remains in static publishing only");
+
+  const startAndProbe = `
+    import assert from "node:assert/strict";
+    import { pathToFileURL } from "node:url";
+    const { default: server } = await import(pathToFileURL(process.env.NETLIFY_SERVER_ENTRY).href);
+    await new Promise((resolve, reject) => server.listen(0, "127.0.0.1", resolve).once("error", reject));
+    const base = "http://127.0.0.1:" + server.address().port;
+    let exitCode = 0;
+    try {
+      const catalogResponse = await fetch(base + "/api/decks");
+      assert.equal(catalogResponse.status, 200);
+      const catalog = await catalogResponse.json();
+      const category = catalog.categories.find((item) => item.id === "pokemon-4ta-generacion");
+      assert.equal(category?.totalCards, 40);
+      assert.equal(category?.normalPlayable, true);
+      const deckResponse = await fetch(base + "/api/host/decks/pokemon-4ta-generacion/cards");
+      assert.equal(deckResponse.status, 200);
+      assert.equal((await deckResponse.json()).cards.length, 40);
+      const audioResponse = await fetch(base + "/sounds/wrong_answer.mp3");
+      assert.equal(audioResponse.status, 200);
+      assert.equal(audioResponse.headers.get("content-type"), "audio/mpeg");
+      console.log("Netlify production server package startup OK");
+    } catch (error) {
+      console.error(error);
+      exitCode = 1;
+    } finally {
+      server.close(() => process.exit(exitCode));
+    }
+  `;
+  const boot = spawnSync(process.execPath, ["--input-type=module", "-e", startAndProbe], {
+    cwd: packageRoot,
+    env: { ...process.env, NETLIFY_SERVER_ENTRY: entryPath },
+    encoding: "utf8",
+    timeout: 30_000,
+  });
+  assert.equal(boot.status, 0, boot.stderr || boot.stdout);
+  assert.match(boot.stdout, /Netlify production server package startup OK/);
 });
 
 test("el despliegue temporal publica el panel y conserva el juego solo en memoria", { timeout: 20_000 }, async (t) => {

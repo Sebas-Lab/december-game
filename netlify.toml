@@ -7,7 +7,6 @@
 
 [server]
   size = "small"
-  includedFiles = ["content/catalog.json", "content/**/*.json", "public/**", "sounds/**"]
 
 [server.scale]
   min = 0

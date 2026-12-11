@@ -12,5 +12,8 @@
     "generate:math": "node scripts/generate-math-deck.js",
     "generate:sheet": "node scripts/generate-contact-sheet.js",
     "validate-content": "node scripts/validate-content.js"
+  },
+  "devDependencies": {
+    "@netlify/zip-it-and-ship-it": "16.8.0"
   }
 }

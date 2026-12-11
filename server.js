@@ -3,7 +3,7 @@ const fs = require("node:fs");
 const path = require("node:path");
 const os = require("node:os");
 const { randomBytes, timingSafeEqual } = require("node:crypto");
-const { PUBLIC_DIR, loadContent, resolveVerseCard } = require("./lib/content");
+const { CONTENT_DIR, PUBLIC_DIR, SOUNDS_DIR, loadContent, resolveVerseCard } = require("./lib/content");
 const { cardsAtCurrentDifficulty, isDeckPlayable } = require("./lib/game-rules");
 
 const PORT = Number(process.env.PORT) || 3000;
@@ -687,13 +687,13 @@ const server = http.createServer(async (req, res) => {
     }
     const publicImagePath = path.resolve(PUBLIC_DIR, "media", ...mediaPath);
     const deckImagePath = mediaPath.length > 1
-      ? path.resolve(__dirname, "content", "decks", ...mediaPath)
+      ? path.resolve(CONTENT_DIR, "decks", ...mediaPath)
       : null;
     serveFile(res, deckImagePath && fs.existsSync(deckImagePath) ? deckImagePath : publicImagePath);
     return;
   }
   if (req.method === "GET" && /^\/sounds\/(?:duel_song|correct_answer|wrong_answer|end_round)\.mp3$/i.test(url.pathname)) {
-    serveFile(res, path.join(__dirname, "sounds", path.basename(url.pathname)));
+    serveFile(res, path.join(SOUNDS_DIR, path.basename(url.pathname)));
     return;
   }
 
