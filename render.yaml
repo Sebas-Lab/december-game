@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: december-game
+    runtime: node
+    buildCommand: "npm run validate-content && npm test"
+    startCommand: "npm start"
+    healthCheckPath: /api/state
+    numInstances: 1
+    envVars:
+      - key: NODE_VERSION
+        value: "24"
+      - key: PUBLIC_HOST_MODE
+        value: "true"
+      - key: PERSIST_DECK_USAGE
+        value: "false"

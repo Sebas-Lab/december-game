@@ -366,17 +366,29 @@ function sendJson(res, status, data) {
 }
 
 function serveFile(res, filename) {
-  fs.readFile(filename, (error, contents) => {
-    if (error) {
+  fs.stat(filename, (error, stats) => {
+    if (error || !stats.isFile()) {
       res.writeHead(404, { "Content-Type": "text/plain; charset=utf-8" });
       res.end("No encontrado");
       return;
     }
+
+    const stream = fs.createReadStream(filename);
+    stream.on("error", (streamError) => {
+      console.error(`[archivo] No se pudo transmitir ${filename}: ${streamError.message}`);
+      if (res.headersSent) {
+        res.destroy(streamError);
+        return;
+      }
+      res.writeHead(404, { "Content-Type": "text/plain; charset=utf-8" });
+      res.end("No encontrado");
+    });
     res.writeHead(200, {
-      "Content-Type": mimeTypes[path.extname(filename)] || "application/octet-stream",
+      "Content-Type": mimeTypes[path.extname(filename).toLowerCase()] || "application/octet-stream",
+      "Content-Length": stats.size,
       "Cache-Control": "no-cache",
     });
-    res.end(contents);
+    stream.pipe(res);
   });
 }
 

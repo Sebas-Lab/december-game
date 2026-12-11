@@ -1,0 +1,143 @@
+const test = require("node:test");
+const assert = require("node:assert/strict");
+const { spawn } = require("node:child_process");
+const fs = require("node:fs");
+const http = require("node:http");
+const os = require("node:os");
+const path = require("node:path");
+
+const ROOT = path.resolve(__dirname, "..");
+const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+
+async function reservePort() {
+  const listener = http.createServer();
+  await new Promise((resolve, reject) => listener.listen(0, "127.0.0.1", resolve).once("error", reject));
+  const { port } = listener.address();
+  await new Promise((resolve, reject) => listener.close((error) => error ? reject(error) : resolve()));
+  return port;
+}
+
+async function startRenderModeServer(t) {
+  const directory = fs.mkdtempSync(path.join(os.tmpdir(), "december-render-test-"));
+  const usagePath = path.join(directory, "deck-usage.json");
+  const port = await reservePort();
+  const baseUrl = `http://127.0.0.1:${port}`;
+  const child = spawn(process.execPath, [path.join(ROOT, "server.js")], {
+    cwd: ROOT,
+    env: {
+      ...process.env,
+      PORT: String(port),
+      PUBLIC_HOST_MODE: "true",
+      PERSIST_DECK_USAGE: "false",
+      DECK_USAGE_FILE: usagePath,
+      NETLIFY_STATIC_MEDIA: "false",
+    },
+    stdio: "ignore",
+  });
+
+  t.after(async () => {
+    if (child.exitCode === null) child.kill();
+    if (child.exitCode === null) {
+      await Promise.race([
+        new Promise((resolve) => child.once("exit", resolve)),
+        sleep(1_000),
+      ]);
+    }
+    fs.rmSync(directory, { recursive: true, force: true });
+  });
+
+  let ready = false;
+  for (let attempt = 0; attempt < 100; attempt++) {
+    if (child.exitCode !== null) throw new Error(`El servidor Render terminó (código ${child.exitCode}).`);
+    try {
+      if ((await fetch(`${baseUrl}/api/state`)).ok) { ready = true; break; }
+    } catch {}
+    await sleep(50);
+  }
+  assert.equal(ready, true, "el servidor arranca en el puerto dinámico asignado y acepta conexiones externas");
+  return { baseUrl, usagePath };
+}
+
+async function consumeStream(response) {
+  const reader = response.body.getReader();
+  let bytes = 0;
+  let prefix = Buffer.alloc(0);
+  while (true) {
+    const { done, value } = await reader.read();
+    if (done) break;
+    bytes += value.byteLength;
+    if (prefix.length < 8) prefix = Buffer.concat([prefix, Buffer.from(value).subarray(0, 8 - prefix.length)]);
+  }
+  return { bytes, prefix };
+}
+
+test("Render: Blueprint configura Node, build reproducible, arranque normal y una sola instancia", () => {
+  const blueprint = fs.readFileSync(path.join(ROOT, "render.yaml"), "utf8");
+  assert.match(blueprint, /^\s*- type: web\s*$/m);
+  assert.match(blueprint, /^\s*runtime: node\s*$/m);
+  assert.match(blueprint, /^\s*buildCommand: "npm run validate-content && npm test"\s*$/m);
+  assert.match(blueprint, /^\s*startCommand: "npm start"\s*$/m);
+  assert.match(blueprint, /^\s*healthCheckPath: \/api\/state\s*$/m);
+  assert.match(blueprint, /^\s*numInstances: 1\s*$/m);
+  assert.match(blueprint, /key: NODE_VERSION\s*\n\s*value: "24"/);
+  assert.match(blueprint, /key: PUBLIC_HOST_MODE\s*\n\s*value: "true"/);
+  assert.match(blueprint, /key: PERSIST_DECK_USAGE\s*\n\s*value: "false"/);
+  assert.doesNotMatch(blueprint, /prepare-netlify-deploy/);
+  assert.match(fs.readFileSync(path.join(ROOT, ".nvmrc"), "utf8").trim(), /^24(?:\.\d+\.\d+)?$/);
+});
+
+test("Render: las rutas, APIs, mazos, medios y audio funcionan con host público y estado en memoria", { timeout: 30_000 }, async (t) => {
+  const { baseUrl, usagePath } = await startRenderModeServer(t);
+
+  for (const route of ["/", "/screen", "/principalscreen"]) {
+    const response = await fetch(`${baseUrl}${route}`);
+    assert.equal(response.status, 200, `${route} conserva el alias de pantalla`);
+    assert.match(await response.text(), /<title>Juego diciembre<\/title>/);
+  }
+
+  const hostPage = await fetch(`${baseUrl}/host`);
+  assert.equal(hostPage.status, 200, "el host es público en esta configuración");
+  assert.match(await hostPage.text(), /<title>Juego diciembre<\/title>/);
+  for (const route of ["/styles.css", "/screen.js", "/host.js", "/admin-card-list.js", "/favicon.png"]) {
+    assert.equal((await fetch(`${baseUrl}${route}`)).status, 200, `${route} se sirve`);
+  }
+
+  const decksResponse = await fetch(`${baseUrl}/api/decks`);
+  assert.equal(decksResponse.status, 200);
+  const decks = await decksResponse.json();
+  assert.ok(decks.categories.length >= 60);
+  assert.equal((await fetch(`${baseUrl}/api/host/state`)).status, 200);
+  assert.equal((await fetch(`${baseUrl}/api/host/decks/animales/cards`)).status, 200);
+
+  const start = await fetch(`${baseUrl}/api/start`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ players: ["Ada", "Rui"], category: "animales", mode: "normal", durationSeconds: 40 }),
+  });
+  assert.equal(start.status, 200, await start.text());
+  const publicState = await fetch(`${baseUrl}/api/state`).then((response) => response.json());
+  const hostState = await fetch(`${baseUrl}/api/host/state`).then((response) => response.json());
+  assert.equal(publicState.status, "playing");
+  assert.equal(publicState.revealedAnswer, null, "la respuesta continúa privada antes de revelarla");
+  assert.ok(hostState.correctAnswer);
+  assert.ok(publicState.image.src.startsWith("/media/animales/"));
+
+  const deckImage = await fetch(`${baseUrl}${publicState.image.src}`);
+  assert.equal(deckImage.status, 200);
+  assert.equal(deckImage.headers.get("content-type"), "image/png");
+  const deckImageStream = await consumeStream(deckImage);
+  const deckImageFile = path.join(ROOT, "content", "decks", "animales", path.posix.basename(publicState.image.src));
+  assert.equal(deckImageStream.bytes, fs.statSync(deckImageFile).size);
+  assert.deepEqual(deckImageStream.prefix, Buffer.from("89504e470d0a1a0a", "hex"));
+
+  const sharedImage = await fetch(`${baseUrl}/media/shared-asset-001.png`);
+  assert.equal(sharedImage.status, 200);
+  assert.equal(sharedImage.headers.get("content-type"), "image/png");
+  assert.equal((await consumeStream(sharedImage)).bytes, fs.statSync(path.join(ROOT, "public", "media", "shared-asset-001.png")).size);
+
+  const sound = await fetch(`${baseUrl}/sounds/wrong_answer.wav`);
+  assert.equal(sound.status, 200);
+  assert.equal(sound.headers.get("content-type"), "audio/wav");
+  assert.ok((await consumeStream(sound)).bytes > 44);
+  assert.equal(fs.existsSync(usagePath), false, "el estado de uso no se escribe en disco");
+});
