@@ -1,0 +1,579 @@
+{
+  "schemaVersion": 1,
+  "id": "marcas-carros",
+  "cards": [
+    {
+      "id": "marcas-carros-001",
+      "type": "image",
+      "image": "/media/marcas-carros/asset-001.png",
+      "alt": "Logotipo de una marca de automóvil, sin revelar su nombre.",
+      "answer": "Toyota",
+      "acceptedAnswers": [],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: toyota.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "marcas-carros-002",
+      "type": "image",
+      "image": "/media/marcas-carros/asset-002.png",
+      "alt": "Logotipo de una marca de automóvil, sin revelar su nombre.",
+      "answer": "Ford",
+      "acceptedAnswers": [],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: ford.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "marcas-carros-003",
+      "type": "image",
+      "image": "/media/marcas-carros/asset-003.png",
+      "alt": "Logotipo de una marca de automóvil, sin revelar su nombre.",
+      "answer": "Honda",
+      "acceptedAnswers": [],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: honda.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "marcas-carros-004",
+      "type": "image",
+      "image": "/media/marcas-carros/asset-004.png",
+      "alt": "Logotipo de una marca de automóvil, sin revelar su nombre.",
+      "answer": "Chevrolet",
+      "acceptedAnswers": [
+        "Chevy"
+      ],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: chevrolet.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "marcas-carros-005",
+      "type": "image",
+      "image": "/media/marcas-carros/asset-005.png",
+      "alt": "Logotipo de una marca de automóvil, sin revelar su nombre.",
+      "answer": "BMW",
+      "acceptedAnswers": [],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: bmw.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "marcas-carros-006",
+      "type": "image",
+      "image": "/media/marcas-carros/asset-006.png",
+      "alt": "Logotipo de una marca de automóvil, sin revelar su nombre.",
+      "answer": "Mercedes-Benz",
+      "acceptedAnswers": [
+        "Mercedes",
+        "Mercedes Benz"
+      ],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: mercedes_benz.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "marcas-carros-007",
+      "type": "image",
+      "image": "/media/marcas-carros/asset-007.png",
+      "alt": "Logotipo de una marca de automóvil, sin revelar su nombre.",
+      "answer": "Audi",
+      "acceptedAnswers": [],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: audi.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "marcas-carros-008",
+      "type": "image",
+      "image": "/media/marcas-carros/asset-008.png",
+      "alt": "Logotipo de una marca de automóvil, sin revelar su nombre.",
+      "answer": "Volkswagen",
+      "acceptedAnswers": [
+        "VW"
+      ],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: volkswagen.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "marcas-carros-009",
+      "type": "image",
+      "image": "/media/marcas-carros/asset-009.png",
+      "alt": "Logotipo de una marca de automóvil, sin revelar su nombre.",
+      "answer": "Nissan",
+      "acceptedAnswers": [],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: nissan.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "marcas-carros-010",
+      "type": "image",
+      "image": "/media/marcas-carros/asset-010.png",
+      "alt": "Logotipo de una marca de automóvil, sin revelar su nombre.",
+      "answer": "Tesla",
+      "acceptedAnswers": [],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: tesla.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "marcas-carros-011",
+      "type": "image",
+      "image": "/media/marcas-carros/asset-011.png",
+      "alt": "Logotipo de una marca de automóvil, sin revelar su nombre.",
+      "answer": "Hyundai",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: hyundai.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "marcas-carros-012",
+      "type": "image",
+      "image": "/media/marcas-carros/asset-012.png",
+      "alt": "Logotipo de una marca de automóvil, sin revelar su nombre.",
+      "answer": "Kia",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: kia.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "marcas-carros-013",
+      "type": "image",
+      "image": "/media/marcas-carros/asset-013.png",
+      "alt": "Logotipo de una marca de automóvil, sin revelar su nombre.",
+      "answer": "Mazda",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: mazda.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "marcas-carros-014",
+      "type": "image",
+      "image": "/media/marcas-carros/asset-014.png",
+      "alt": "Logotipo de una marca de automóvil, sin revelar su nombre.",
+      "answer": "Subaru",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: subaru.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "marcas-carros-015",
+      "type": "image",
+      "image": "/media/marcas-carros/asset-015.png",
+      "alt": "Logotipo de una marca de automóvil, sin revelar su nombre.",
+      "answer": "Volvo",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: volvo.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "marcas-carros-016",
+      "type": "image",
+      "image": "/media/marcas-carros/asset-016.png",
+      "alt": "Logotipo de una marca de automóvil, sin revelar su nombre.",
+      "answer": "Renault",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: renault.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "marcas-carros-017",
+      "type": "image",
+      "image": "/media/marcas-carros/asset-017.png",
+      "alt": "Logotipo de una marca de automóvil, sin revelar su nombre.",
+      "answer": "Peugeot",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: peugeot.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "marcas-carros-018",
+      "type": "image",
+      "image": "/media/marcas-carros/asset-018.png",
+      "alt": "Logotipo de una marca de automóvil, sin revelar su nombre.",
+      "answer": "Dodge",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: dodge.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "marcas-carros-019",
+      "type": "image",
+      "image": "/media/marcas-carros/asset-019.png",
+      "alt": "Logotipo de una marca de automóvil, sin revelar su nombre.",
+      "answer": "Fiat",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: fiat.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "marcas-carros-020",
+      "type": "image",
+      "image": "/media/marcas-carros/asset-020.png",
+      "alt": "Logotipo de una marca de automóvil, sin revelar su nombre.",
+      "answer": "Porsche",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: porsche.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "marcas-carros-021",
+      "type": "image",
+      "image": "/media/marcas-carros/asset-021.png",
+      "alt": "Logotipo de una marca de automóvil, sin revelar su nombre.",
+      "answer": "Ferrari",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: ferrari.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "marcas-carros-022",
+      "type": "image",
+      "image": "/media/marcas-carros/asset-022.png",
+      "alt": "Logotipo de una marca de automóvil, sin revelar su nombre.",
+      "answer": "Lamborghini",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: lamborghini.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "marcas-carros-023",
+      "type": "image",
+      "image": "/media/marcas-carros/asset-023.png",
+      "alt": "Logotipo de una marca de automóvil, sin revelar su nombre.",
+      "answer": "Jaguar",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: jaguar.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "marcas-carros-024",
+      "type": "image",
+      "image": "/media/marcas-carros/asset-024.png",
+      "alt": "Logotipo de una marca de automóvil, sin revelar su nombre.",
+      "answer": "Land Rover",
+      "acceptedAnswers": [
+        "Landrover"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: land_rover.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "marcas-carros-025",
+      "type": "image",
+      "image": "/media/marcas-carros/asset-025.png",
+      "alt": "Logotipo de una marca de automóvil, sin revelar su nombre.",
+      "answer": "MINI",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: mini.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "marcas-carros-026",
+      "type": "image",
+      "image": "/media/marcas-carros/asset-026.png",
+      "alt": "Logotipo de una marca de automóvil, sin revelar su nombre.",
+      "answer": "Mitsubishi",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: mitsubishi.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "marcas-carros-027",
+      "type": "image",
+      "image": "/media/marcas-carros/asset-027.png",
+      "alt": "Logotipo de una marca de automóvil, sin revelar su nombre.",
+      "answer": "Citroën",
+      "acceptedAnswers": [
+        "Citroen"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: citroen.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "marcas-carros-028",
+      "type": "image",
+      "image": "/media/marcas-carros/asset-028.png",
+      "alt": "Logotipo de una marca de automóvil, sin revelar su nombre.",
+      "answer": "Acura",
+      "acceptedAnswers": [],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: acura.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "marcas-carros-029",
+      "type": "image",
+      "image": "/media/marcas-carros/asset-029.png",
+      "alt": "Logotipo de una marca de automóvil, sin revelar su nombre.",
+      "answer": "Alfa Romeo",
+      "acceptedAnswers": [],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: alfa_romeo.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "marcas-carros-030",
+      "type": "image",
+      "image": "/media/marcas-carros/asset-030.png",
+      "alt": "Logotipo de una marca de automóvil, sin revelar su nombre.",
+      "answer": "Aston Martin",
+      "acceptedAnswers": [],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: aston_martin.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "marcas-carros-031",
+      "type": "image",
+      "image": "/media/marcas-carros/asset-031.png",
+      "alt": "Logotipo de una marca de automóvil, sin revelar su nombre.",
+      "answer": "Bentley",
+      "acceptedAnswers": [],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: bentley.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "marcas-carros-032",
+      "type": "image",
+      "image": "/media/marcas-carros/asset-032.png",
+      "alt": "Logotipo de una marca de automóvil, sin revelar su nombre.",
+      "answer": "Bugatti",
+      "acceptedAnswers": [],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: bugatti.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "marcas-carros-033",
+      "type": "image",
+      "image": "/media/marcas-carros/asset-033.png",
+      "alt": "Logotipo de una marca de automóvil, sin revelar su nombre.",
+      "answer": "Cadillac",
+      "acceptedAnswers": [],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: cadillac.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "marcas-carros-034",
+      "type": "image",
+      "image": "/media/marcas-carros/asset-034.png",
+      "alt": "Logotipo de una marca de automóvil, sin revelar su nombre.",
+      "answer": "Chrysler",
+      "acceptedAnswers": [],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: chrysler.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "marcas-carros-035",
+      "type": "image",
+      "image": "/media/marcas-carros/asset-035.png",
+      "alt": "Logotipo de una marca de automóvil, sin revelar su nombre.",
+      "answer": "Infiniti",
+      "acceptedAnswers": [],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: infiniti.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "marcas-carros-036",
+      "type": "image",
+      "image": "/media/marcas-carros/asset-036.png",
+      "alt": "Logotipo de una marca de automóvil, sin revelar su nombre.",
+      "answer": "Lexus",
+      "acceptedAnswers": [],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: lexus.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "marcas-carros-037",
+      "type": "image",
+      "image": "/media/marcas-carros/asset-037.png",
+      "alt": "Logotipo de una marca de automóvil, sin revelar su nombre.",
+      "answer": "Maserati",
+      "acceptedAnswers": [],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: maserati.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "marcas-carros-038",
+      "type": "image",
+      "image": "/media/marcas-carros/asset-038.png",
+      "alt": "Logotipo de una marca de automóvil, sin revelar su nombre.",
+      "answer": "McLaren",
+      "acceptedAnswers": [],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: mclaren.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "marcas-carros-039",
+      "type": "image",
+      "image": "/media/marcas-carros/asset-039.png",
+      "alt": "Logotipo de una marca de automóvil, sin revelar su nombre.",
+      "answer": "Rolls-Royce",
+      "acceptedAnswers": [
+        "Rolls Royce"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: rolls_royce.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "marcas-carros-040",
+      "type": "image",
+      "image": "/media/marcas-carros/asset-040.png",
+      "alt": "Logotipo de una marca de automóvil, sin revelar su nombre.",
+      "answer": "Suzuki",
+      "acceptedAnswers": [],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: suzuki.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "december-game",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=24"
+  },
+  "description": "Base conectada para un juego familiar de identificación de imágenes",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test",
+    "generate:math": "node scripts/generate-math-deck.js",
+    "generate:sheet": "node scripts/generate-contact-sheet.js",
+    "validate-content": "node scripts/validate-content.js"
+  }
+}

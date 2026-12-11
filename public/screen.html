@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#080908" />
+    <title>Juego diciembre</title>
+    <link rel="icon" type="image/png" sizes="128x128" href="/favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body class="screen-body">
+    <main id="waiting-view" class="waiting-view" aria-live="polite">
+      <div class="waiting-pixels-corner" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="waiting-pixel-echo" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+      <svg class="waiting-arcade-grid" viewBox="0 0 1600 180" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+        <defs><linearGradient id="waiting-grid-fade" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#00a873" stop-opacity="0"/><stop offset=".35" stop-color="#00885b" stop-opacity=".35"/><stop offset="1" stop-color="#00b979" stop-opacity=".65"/></linearGradient></defs>
+        <path fill="none" stroke="url(#waiting-grid-fade)" stroke-width="2" vector-effect="non-scaling-stroke" d="M-32 0 -480 180 M72 0 -320 180 M176 0 -160 180 M280 0 0 180 M384 0 160 180 M488 0 320 180 M592 0 480 180 M696 0 640 180 M800 0 800 180 M904 0 960 180 M1008 0 1120 180 M1112 0 1280 180 M1216 0 1440 180 M1320 0 1600 180 M1424 0 1760 180 M1528 0 1920 180 M1632 0 2080 180 M0 28H1600 M0 58H1600 M0 104H1600 M0 164H1600"/>
+      </svg>
+      <h1>Esperando el <span class="waiting-title-emphasis">duelo</span></h1>
+      <p class="waiting-copy">El anfitrión está preparando la partida.</p>
+      <div id="screen-connection" class="connection-status sr-only" role="status">
+        <span class="status-dot"></span><span class="connection-text">Conectando…</span>
+      </div>
+    </main>
+
+    <main id="game-view" class="game-view" hidden>
+      <span id="translation-badge" class="translation-badge" hidden>Reina-Valera 1960</span>
+      <section class="image-stage" aria-label="Pista actual">
+        <div class="image-backdrop" aria-hidden="true">
+          <img id="ambient-image" src="" alt="" />
+        </div>
+        <img id="round-image" class="round-image" src="" alt="Imagen de la ronda" hidden />
+        <p id="text-prompt" class="text-prompt" hidden></p>
+      </section>
+
+      <section class="scoreboard" aria-label="Nombres, tiempos y respuesta">
+        <article id="player-one-card" class="player-card player-card-left">
+          <strong id="player-one-name" class="player-name">—</strong>
+          <div class="timer"><strong id="player-one-time">45</strong><span class="timer-unit">s</span></div>
+        </article>
+
+        <div class="answer-zone" aria-live="polite">
+          <strong id="revealed-answer" class="answer-value">&nbsp;</strong>
+        </div>
+
+        <article id="player-two-card" class="player-card player-card-right">
+          <div class="timer"><strong id="player-two-time">45</strong><span class="timer-unit">s</span></div>
+          <strong id="player-two-name" class="player-name">—</strong>
+        </article>
+      </section>
+    </main>
+
+    <main id="closing-view" class="closing-view" aria-live="polite" hidden>
+      <p>Duelo <span>finalizado</span></p>
+    </main>
+
+    <script src="/screen.js" defer></script>
+  </body>
+</html>

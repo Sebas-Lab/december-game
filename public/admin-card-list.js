@@ -1,0 +1,66 @@
+(function exposeAdminCardList(root, factory) {
+  const api = factory();
+  if (typeof module === "object" && module.exports) module.exports = api;
+  else root.DecemberAdminCardList = api;
+})(typeof globalThis === "object" ? globalThis : this, function createAdminCardListApi() {
+  function reconcileKeyedElements(container, items, { nodesByKey, keyOf, keyFromNode, createNode, updateNode }) {
+    const wantedKeys = new Set();
+    let changed = false;
+
+    items.forEach((item, index) => {
+      const key = String(keyOf(item));
+      wantedKeys.add(key);
+      let node = nodesByKey.get(key);
+      if (!node) {
+        node = createNode(item);
+        nodesByKey.set(key, node);
+        changed = true;
+      }
+      updateNode(node, item);
+      const currentAtIndex = container.children[index] || null;
+      if (currentAtIndex !== node) {
+        container.insertBefore(node, currentAtIndex);
+        changed = true;
+      }
+    });
+
+    for (const node of Array.from(container.children)) {
+      const rawKey = keyFromNode(node);
+      if (rawKey === null || rawKey === undefined) continue;
+      const key = String(rawKey);
+      if (!wantedKeys.has(key)) {
+        container.removeChild(node);
+        nodesByKey.delete(key);
+        changed = true;
+      }
+    }
+
+    return { changed, nodesByKey };
+  }
+
+  function compactTextPreview(value, maxCharacters = 100) {
+    const text = String(value ?? "").trim();
+    const characters = Array.from(text);
+    if (characters.length <= maxCharacters) return text;
+    const prefix = characters.slice(0, maxCharacters).join("");
+    const lastSpace = prefix.lastIndexOf(" ");
+    const excerpt = lastSpace >= maxCharacters * 0.6 ? prefix.slice(0, lastSpace) : prefix;
+    return `${excerpt.trimEnd()}…`;
+  }
+
+  function formatCardDetails(card) {
+    const difficulty = { easy: "Fácil", medium: "Media", hard: "Difícil" }[card.difficulty] || "Sin nivel";
+    const rows = [];
+    if (card.type === "text" && card.prompt) rows.push(["Enunciado", card.prompt]);
+    if (card.answer) rows.push(["Respuesta", card.answer]);
+    if (card.acceptedAnswers?.length) rows.push(["También acepta", card.acceptedAnswers.join(" · ")]);
+    rows.push(["Dificultad", difficulty]);
+    if (card.year !== null && card.year !== undefined) {
+      rows.push(["Año", card.yearContext ? `${card.year} · ${card.yearContext}` : String(card.year)]);
+    }
+    if (card.id) rows.push(["ID", card.id]);
+    return rows;
+  }
+
+  return { reconcileKeyedElements, formatCardDetails, compactTextPreview };
+});

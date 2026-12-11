@@ -1,0 +1,450 @@
+{
+  "schemaVersion": 1,
+  "id": "instrumentos-musicales",
+  "cards": [
+    {
+      "id": "instrumentos-musicales-001",
+      "type": "image",
+      "image": "/media/instrumentos-musicales/asset-001.png",
+      "alt": "Imagen de un instrumento musical",
+      "answer": "Acordeón",
+      "acceptedAnswers": [
+        "Acordeon"
+      ],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: acordeon.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "instrumentos-musicales-002",
+      "type": "image",
+      "image": "/media/instrumentos-musicales/asset-002.png",
+      "alt": "Imagen de un instrumento musical",
+      "answer": "Armónica",
+      "acceptedAnswers": [
+        "Armonica",
+        "Harmónica"
+      ],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: armonica.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "instrumentos-musicales-003",
+      "type": "image",
+      "image": "/media/instrumentos-musicales/asset-003.png",
+      "alt": "Imagen de un instrumento musical",
+      "answer": "Arpa",
+      "difficulty": "medium",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: arpa.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "instrumentos-musicales-004",
+      "type": "image",
+      "image": "/media/instrumentos-musicales/asset-004.png",
+      "alt": "Imagen de un instrumento musical",
+      "answer": "Balalaica",
+      "acceptedAnswers": [
+        "Balalaika"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: balalaica.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "instrumentos-musicales-005",
+      "type": "image",
+      "image": "/media/instrumentos-musicales/asset-005.png",
+      "alt": "Imagen de un instrumento musical",
+      "answer": "Banjo",
+      "difficulty": "medium",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: banjo.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "instrumentos-musicales-006",
+      "type": "image",
+      "image": "/media/instrumentos-musicales/asset-006.png",
+      "alt": "Imagen de un instrumento musical",
+      "answer": "Batería",
+      "acceptedAnswers": [
+        "Bateria",
+        "Batería acústica"
+      ],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: bateria.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "instrumentos-musicales-007",
+      "type": "image",
+      "image": "/media/instrumentos-musicales/asset-007.png",
+      "alt": "Imagen de un instrumento musical",
+      "answer": "Cencerro",
+      "acceptedAnswers": [
+        "Campana",
+        "Cowbell"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: cencerro.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "instrumentos-musicales-008",
+      "type": "image",
+      "image": "/media/instrumentos-musicales/asset-008.png",
+      "alt": "Imagen de un instrumento musical",
+      "answer": "Clarinete",
+      "difficulty": "medium",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: clarinete.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "instrumentos-musicales-009",
+      "type": "image",
+      "image": "/media/instrumentos-musicales/asset-009.png",
+      "alt": "Imagen de un instrumento musical",
+      "answer": "Djembe",
+      "acceptedAnswers": [
+        "Yembé",
+        "Yembé africano"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: djembe.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "instrumentos-musicales-010",
+      "type": "image",
+      "image": "/media/instrumentos-musicales/asset-010.png",
+      "alt": "Imagen de un instrumento musical",
+      "answer": "Gaita",
+      "difficulty": "medium",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: gaita.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "instrumentos-musicales-011",
+      "type": "image",
+      "image": "/media/instrumentos-musicales/asset-011.png",
+      "alt": "Imagen de un instrumento musical",
+      "answer": "Gong",
+      "difficulty": "medium",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: gong.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "instrumentos-musicales-012",
+      "type": "image",
+      "image": "/media/instrumentos-musicales/asset-012.png",
+      "alt": "Imagen de un instrumento musical",
+      "answer": "Guitarra",
+      "difficulty": "easy",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: guitarra.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "instrumentos-musicales-013",
+      "type": "image",
+      "image": "/media/instrumentos-musicales/asset-013.png",
+      "alt": "Imagen de un instrumento musical",
+      "answer": "Lira",
+      "difficulty": "hard",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: lira.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "instrumentos-musicales-014",
+      "type": "image",
+      "image": "/media/instrumentos-musicales/asset-014.png",
+      "alt": "Imagen de un instrumento musical",
+      "answer": "Mandolina",
+      "difficulty": "medium",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: mandolina.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "instrumentos-musicales-015",
+      "type": "image",
+      "image": "/media/instrumentos-musicales/asset-015.png",
+      "alt": "Imagen de un instrumento musical",
+      "answer": "Maracas",
+      "difficulty": "easy",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: maracas.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "instrumentos-musicales-016",
+      "type": "image",
+      "image": "/media/instrumentos-musicales/asset-016.png",
+      "alt": "Imagen de un instrumento musical",
+      "answer": "Marimba",
+      "difficulty": "medium",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: marimba.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "instrumentos-musicales-017",
+      "type": "image",
+      "image": "/media/instrumentos-musicales/asset-017.png",
+      "alt": "Imagen de un instrumento musical",
+      "answer": "Ocarina",
+      "difficulty": "hard",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: ocarina.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "instrumentos-musicales-018",
+      "type": "image",
+      "image": "/media/instrumentos-musicales/asset-018.png",
+      "alt": "Imagen de un instrumento musical",
+      "answer": "Pandereta",
+      "acceptedAnswers": [
+        "Pandero"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: pandereta.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "instrumentos-musicales-019",
+      "type": "image",
+      "image": "/media/instrumentos-musicales/asset-019.png",
+      "alt": "Imagen de un instrumento musical",
+      "answer": "Piano",
+      "difficulty": "easy",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: piano.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "instrumentos-musicales-020",
+      "type": "image",
+      "image": "/media/instrumentos-musicales/asset-020.png",
+      "alt": "Imagen de un instrumento musical",
+      "answer": "Platillo",
+      "acceptedAnswers": [
+        "Platillos",
+        "Címbalo"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: platillo.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "instrumentos-musicales-021",
+      "type": "image",
+      "image": "/media/instrumentos-musicales/asset-021.png",
+      "alt": "Imagen de un instrumento musical",
+      "answer": "Saxofón",
+      "acceptedAnswers": [
+        "Saxofon"
+      ],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: saxofon.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "instrumentos-musicales-022",
+      "type": "image",
+      "image": "/media/instrumentos-musicales/asset-022.png",
+      "alt": "Imagen de un instrumento musical",
+      "answer": "Shamisen",
+      "acceptedAnswers": [
+        "Samisén"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: shamisen.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "instrumentos-musicales-023",
+      "type": "image",
+      "image": "/media/instrumentos-musicales/asset-023.png",
+      "alt": "Imagen de un instrumento musical",
+      "answer": "Steelpan",
+      "acceptedAnswers": [
+        "Tambor metálico de Trinidad"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: steelpan.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "instrumentos-musicales-024",
+      "type": "image",
+      "image": "/media/instrumentos-musicales/asset-024.png",
+      "alt": "Imagen de un instrumento musical",
+      "answer": "Trombón",
+      "acceptedAnswers": [
+        "Trombon"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: trombon.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "instrumentos-musicales-025",
+      "type": "image",
+      "image": "/media/instrumentos-musicales/asset-025.png",
+      "alt": "Imagen de un instrumento musical",
+      "answer": "Trompeta",
+      "difficulty": "easy",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: trompeta.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "instrumentos-musicales-026",
+      "type": "image",
+      "image": "/media/instrumentos-musicales/asset-026.png",
+      "alt": "Imagen de un instrumento musical",
+      "answer": "Tuba",
+      "difficulty": "hard",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: tuba.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "instrumentos-musicales-027",
+      "type": "image",
+      "image": "/media/instrumentos-musicales/asset-027.png",
+      "alt": "Imagen de un instrumento musical",
+      "answer": "Ukelele",
+      "acceptedAnswers": [
+        "Ukulele"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: ukelele.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "instrumentos-musicales-028",
+      "type": "image",
+      "image": "/media/instrumentos-musicales/asset-028.png",
+      "alt": "Imagen de un instrumento musical",
+      "answer": "Violín",
+      "acceptedAnswers": [
+        "Violin"
+      ],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: violin.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "instrumentos-musicales-029",
+      "type": "image",
+      "image": "/media/instrumentos-musicales/asset-029.png",
+      "alt": "Imagen de un instrumento musical",
+      "answer": "Xilófono",
+      "acceptedAnswers": [
+        "Xilofono"
+      ],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: xilofono.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "instrumentos-musicales-030",
+      "type": "image",
+      "image": "/media/instrumentos-musicales/asset-030.png",
+      "alt": "Imagen de un instrumento musical",
+      "answer": "Zampoña",
+      "acceptedAnswers": [
+        "Siku",
+        "Sampoña"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: zampoña.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    }
+  ]
+}

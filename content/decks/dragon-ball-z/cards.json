@@ -1,0 +1,602 @@
+{
+  "schemaVersion": 1,
+  "id": "dragon-ball-z",
+  "cards": [
+    {
+      "id": "dragon-ball-z-001",
+      "type": "image",
+      "image": "/media/dragon-ball-z/asset-001.png",
+      "alt": "Imagen de un personaje, lugar, técnica u objeto del mundo de Dragon Ball Z.",
+      "answer": "Goku",
+      "acceptedAnswers": [],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: goku.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "dragon-ball-z-002",
+      "type": "image",
+      "image": "/media/dragon-ball-z/asset-002.jpg",
+      "alt": "Imagen de un personaje, lugar, técnica u objeto del mundo de Dragon Ball Z.",
+      "answer": "Vegeta",
+      "acceptedAnswers": [],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: vegeta.jpg.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "dragon-ball-z-003",
+      "type": "image",
+      "image": "/media/dragon-ball-z/asset-003.jpg",
+      "alt": "Imagen de un personaje, lugar, técnica u objeto del mundo de Dragon Ball Z.",
+      "answer": "Gohan",
+      "acceptedAnswers": [],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: gohan.jpg.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "dragon-ball-z-004",
+      "type": "image",
+      "image": "/media/dragon-ball-z/asset-004.jpg",
+      "alt": "Imagen de un personaje, lugar, técnica u objeto del mundo de Dragon Ball Z.",
+      "answer": "Piccolo",
+      "acceptedAnswers": [],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: piccolo.jpg.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "dragon-ball-z-005",
+      "type": "image",
+      "image": "/media/dragon-ball-z/asset-005.jpg",
+      "alt": "Imagen de un personaje, lugar, técnica u objeto del mundo de Dragon Ball Z.",
+      "answer": "Krillin",
+      "acceptedAnswers": [
+        "Krilin"
+      ],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: krillin.jpg.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "dragon-ball-z-006",
+      "type": "image",
+      "image": "/media/dragon-ball-z/asset-006.jpg",
+      "alt": "Imagen de un personaje, lugar, técnica u objeto del mundo de Dragon Ball Z.",
+      "answer": "Shenlong",
+      "acceptedAnswers": [
+        "Shenron"
+      ],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: shenlong.jpg.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "dragon-ball-z-007",
+      "type": "image",
+      "image": "/media/dragon-ball-z/asset-007.jpeg",
+      "alt": "Imagen de un personaje, lugar, técnica u objeto del mundo de Dragon Ball Z.",
+      "answer": "Esferas del Dragón",
+      "acceptedAnswers": [
+        "Bolas de Dragón"
+      ],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: esferas_del_dragon.jpeg.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "dragon-ball-z-008",
+      "type": "image",
+      "image": "/media/dragon-ball-z/asset-008.jpg",
+      "alt": "Imagen de un personaje, lugar, técnica u objeto del mundo de Dragon Ball Z.",
+      "answer": "Kamehameha",
+      "acceptedAnswers": [],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: kamehameha.jpg.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "dragon-ball-z-009",
+      "type": "image",
+      "image": "/media/dragon-ball-z/asset-009.jpg",
+      "alt": "Imagen de un personaje, lugar, técnica u objeto del mundo de Dragon Ball Z.",
+      "answer": "Genkidama",
+      "acceptedAnswers": [
+        "Bola Genki"
+      ],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: genkidama.jpg.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "dragon-ball-z-010",
+      "type": "image",
+      "image": "/media/dragon-ball-z/asset-010.png",
+      "alt": "Imagen de un personaje, lugar, técnica u objeto del mundo de Dragon Ball Z.",
+      "answer": "Freezer",
+      "acceptedAnswers": [
+        "Frieza"
+      ],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: frezzer.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "dragon-ball-z-011",
+      "type": "image",
+      "image": "/media/dragon-ball-z/asset-011.png",
+      "alt": "Imagen de un personaje, lugar, técnica u objeto del mundo de Dragon Ball Z.",
+      "answer": "Bardock",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: bardock.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "dragon-ball-z-012",
+      "type": "image",
+      "image": "/media/dragon-ball-z/asset-012.jpg",
+      "alt": "Imagen de un personaje, lugar, técnica u objeto del mundo de Dragon Ball Z.",
+      "answer": "Cell",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: cell.jpg.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "dragon-ball-z-013",
+      "type": "image",
+      "image": "/media/dragon-ball-z/asset-013.jpg",
+      "alt": "Imagen de un personaje, lugar, técnica u objeto del mundo de Dragon Ball Z.",
+      "answer": "Majin Buu",
+      "acceptedAnswers": [
+        "Majin Boo"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: majin_buu.jpg.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "dragon-ball-z-014",
+      "type": "image",
+      "image": "/media/dragon-ball-z/asset-014.png",
+      "alt": "Imagen de un personaje, lugar, técnica u objeto del mundo de Dragon Ball Z.",
+      "answer": "Gotenks",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: gotenks.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "dragon-ball-z-015",
+      "type": "image",
+      "image": "/media/dragon-ball-z/asset-015.jpg",
+      "alt": "Imagen de un personaje, lugar, técnica u objeto del mundo de Dragon Ball Z.",
+      "answer": "Trunks",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: trunks.jpg.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "dragon-ball-z-016",
+      "type": "image",
+      "image": "/media/dragon-ball-z/asset-016.jpg",
+      "alt": "Imagen de un personaje, lugar, técnica u objeto del mundo de Dragon Ball Z.",
+      "answer": "Raditz",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: raditz.jpg.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "dragon-ball-z-017",
+      "type": "image",
+      "image": "/media/dragon-ball-z/asset-017.jpg",
+      "alt": "Imagen de un personaje, lugar, técnica u objeto del mundo de Dragon Ball Z.",
+      "answer": "Zarbon",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: zarbon.jpg.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "dragon-ball-z-018",
+      "type": "image",
+      "image": "/media/dragon-ball-z/asset-018.jpg",
+      "alt": "Imagen de un personaje, lugar, técnica u objeto del mundo de Dragon Ball Z.",
+      "answer": "Capitán Ginyu",
+      "acceptedAnswers": [
+        "Ginyu"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: capitan_gyniu.jpg.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "dragon-ball-z-019",
+      "type": "image",
+      "image": "/media/dragon-ball-z/asset-019.jpg",
+      "alt": "Imagen de un personaje, lugar, técnica u objeto del mundo de Dragon Ball Z.",
+      "answer": "Mr. Satán",
+      "acceptedAnswers": [
+        "Hércules"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: mr_satan.jpg.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "dragon-ball-z-020",
+      "type": "image",
+      "image": "/media/dragon-ball-z/asset-020.jpg",
+      "alt": "Imagen de un personaje, lugar, técnica u objeto del mundo de Dragon Ball Z.",
+      "answer": "Maestro Roshi",
+      "acceptedAnswers": [
+        "Roshi",
+        "Muten Roshi"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: maestro_roshi.jpg.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "dragon-ball-z-021",
+      "type": "image",
+      "image": "/media/dragon-ball-z/asset-021.png",
+      "alt": "Imagen de un personaje, lugar, técnica u objeto del mundo de Dragon Ball Z.",
+      "answer": "Dr. Gero",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: dr_gero.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "dragon-ball-z-022",
+      "type": "image",
+      "image": "/media/dragon-ball-z/asset-022.jpg",
+      "alt": "Imagen de un personaje, lugar, técnica u objeto del mundo de Dragon Ball Z.",
+      "answer": "Cooler",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: cooler.jpg.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "dragon-ball-z-023",
+      "type": "image",
+      "image": "/media/dragon-ball-z/asset-023.jpg",
+      "alt": "Imagen de un personaje, lugar, técnica u objeto del mundo de Dragon Ball Z.",
+      "answer": "Garlic Jr.",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: garlic_jr.jpg.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "dragon-ball-z-024",
+      "type": "image",
+      "image": "/media/dragon-ball-z/asset-024.jpg",
+      "alt": "Imagen de un personaje, lugar, técnica u objeto del mundo de Dragon Ball Z.",
+      "answer": "Burter",
+      "acceptedAnswers": [
+        "Burtor"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: burtor.jpg.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "dragon-ball-z-025",
+      "type": "image",
+      "image": "/media/dragon-ball-z/asset-025.jpg",
+      "alt": "Imagen de un personaje, lugar, técnica u objeto del mundo de Dragon Ball Z.",
+      "answer": "Recoome",
+      "acceptedAnswers": [
+        "Recomee"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: recomee.jpg.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "dragon-ball-z-026",
+      "type": "image",
+      "image": "/media/dragon-ball-z/asset-026.jpg",
+      "alt": "Imagen de un personaje, lugar, técnica u objeto del mundo de Dragon Ball Z.",
+      "answer": "Casa Kame",
+      "acceptedAnswers": [
+        "Kame House"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: kame_house.jpg.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "dragon-ball-z-027",
+      "type": "image",
+      "image": "/media/dragon-ball-z/asset-027.jpeg",
+      "alt": "Imagen de un personaje, lugar, técnica u objeto del mundo de Dragon Ball Z.",
+      "answer": "Radar del Dragón",
+      "acceptedAnswers": [
+        "Radar del Dragon"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: radar_del_dragon.jpeg.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "dragon-ball-z-028",
+      "type": "image",
+      "image": "/media/dragon-ball-z/asset-028.jpg",
+      "alt": "Imagen de un personaje, lugar, técnica u objeto del mundo de Dragon Ball Z.",
+      "answer": "Aretes Potara",
+      "acceptedAnswers": [
+        "Pendientes Potara",
+        "Aretes Pothala"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: aretes_potala.jpg.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "dragon-ball-z-029",
+      "type": "image",
+      "image": "/media/dragon-ball-z/asset-029.png",
+      "alt": "Imagen de un personaje, lugar, técnica u objeto del mundo de Dragon Ball Z.",
+      "answer": "Bojack",
+      "acceptedAnswers": [],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: bojack.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "dragon-ball-z-030",
+      "type": "image",
+      "image": "/media/dragon-ball-z/asset-030.jpg",
+      "alt": "Imagen de un personaje, lugar, técnica u objeto del mundo de Dragon Ball Z.",
+      "answer": "Babidi",
+      "acceptedAnswers": [],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: babidi.jpg.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "dragon-ball-z-031",
+      "type": "image",
+      "image": "/media/dragon-ball-z/asset-031.png",
+      "alt": "Imagen de un personaje, lugar, técnica u objeto del mundo de Dragon Ball Z.",
+      "answer": "Kibito",
+      "acceptedAnswers": [],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: kibito.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "dragon-ball-z-032",
+      "type": "image",
+      "image": "/media/dragon-ball-z/asset-032.png",
+      "alt": "Imagen de un personaje, lugar, técnica u objeto del mundo de Dragon Ball Z.",
+      "answer": "Janemba",
+      "acceptedAnswers": [],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: janemba.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "dragon-ball-z-033",
+      "type": "image",
+      "image": "/media/dragon-ball-z/asset-033.jpg",
+      "alt": "Imagen de un personaje, lugar, técnica u objeto del mundo de Dragon Ball Z.",
+      "answer": "Pui Pui",
+      "acceptedAnswers": [],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: pui_pui.jpg.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "dragon-ball-z-034",
+      "type": "image",
+      "image": "/media/dragon-ball-z/asset-034.jpg",
+      "alt": "Imagen de un personaje, lugar, técnica u objeto del mundo de Dragon Ball Z.",
+      "answer": "Spopovich",
+      "acceptedAnswers": [],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: spopovich.jpg.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "dragon-ball-z-035",
+      "type": "image",
+      "image": "/media/dragon-ball-z/asset-035.jpg",
+      "alt": "Imagen de un personaje, lugar, técnica u objeto del mundo de Dragon Ball Z.",
+      "answer": "Tapion",
+      "acceptedAnswers": [],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: tapion.jpg.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "dragon-ball-z-036",
+      "type": "image",
+      "image": "/media/dragon-ball-z/asset-036.jpg",
+      "alt": "Imagen de un personaje, lugar, técnica u objeto del mundo de Dragon Ball Z.",
+      "answer": "Turles",
+      "acceptedAnswers": [],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: turles.jpg.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "dragon-ball-z-037",
+      "type": "image",
+      "image": "/media/dragon-ball-z/asset-037.jpg",
+      "alt": "Imagen de un personaje, lugar, técnica u objeto del mundo de Dragon Ball Z.",
+      "answer": "Zangya",
+      "acceptedAnswers": [],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: zangya.jpg.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "dragon-ball-z-038",
+      "type": "image",
+      "image": "/media/dragon-ball-z/asset-038.png",
+      "alt": "Imagen de un personaje, lugar, técnica u objeto del mundo de Dragon Ball Z.",
+      "answer": "Semillas del Ermitaño",
+      "acceptedAnswers": [
+        "Semillas senzu",
+        "Senzu"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: semillas_del_hermitaño.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "dragon-ball-z-039",
+      "type": "image",
+      "image": "/media/dragon-ball-z/asset-039.jpeg",
+      "alt": "Imagen de un personaje, lugar, técnica u objeto del mundo de Dragon Ball Z.",
+      "answer": "Habitación del Tiempo",
+      "acceptedAnswers": [
+        "Cámara del Tiempo",
+        "Habitación del Espíritu y el Tiempo"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: habitacion_del_tiempo.jpeg.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "dragon-ball-z-040",
+      "type": "image",
+      "image": "/media/dragon-ball-z/asset-040.jpg",
+      "alt": "Imagen de un personaje, lugar, técnica u objeto del mundo de Dragon Ball Z.",
+      "answer": "Mr. Popo",
+      "acceptedAnswers": [],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: mr_popo.jpg.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    }
+  ]
+}

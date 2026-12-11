@@ -1,0 +1,566 @@
+{
+  "schemaVersion": 1,
+  "id": "pokemon",
+  "cards": [
+    {
+      "id": "pokemon-articuno",
+      "type": "image",
+      "difficulty": "hard",
+      "image": "/media/pokemon/articuno.png",
+      "alt": "Articuno",
+      "answer": "Articuno",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: articuno.png",
+        "author": null,
+        "license": "No indicada"
+      }
+    },
+    {
+      "id": "pokemon-beedrill",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/pokemon/beedrill.png",
+      "alt": "Beedrill",
+      "answer": "Beedrill",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: beedrill.png",
+        "author": null,
+        "license": "No indicada"
+      }
+    },
+    {
+      "id": "pokemon-bellsprout",
+      "type": "image",
+      "difficulty": "easy",
+      "image": "/media/pokemon/bellsprout.png",
+      "alt": "Bellsprout",
+      "answer": "Bellsprout",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: bellsprout.png",
+        "author": null,
+        "license": "No indicada"
+      }
+    },
+    {
+      "id": "pokemon-040",
+      "type": "image",
+      "difficulty": "easy",
+      "image": "/media/pokemon/bulbasaur.png",
+      "alt": "Bulbasaur",
+      "answer": "Bulbasaur",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: bulbasaur.png",
+        "author": null,
+        "license": "No indicada"
+      }
+    },
+    {
+      "id": "pokemon-039",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/pokemon/chansey.png",
+      "alt": "Chansey",
+      "answer": "Chansey",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: chansey.png",
+        "author": null,
+        "license": "No indicada"
+      }
+    },
+    {
+      "id": "pokemon-025",
+      "type": "image",
+      "difficulty": "easy",
+      "image": "/media/pokemon/cubone.png",
+      "alt": "Cubone",
+      "answer": "Cubone",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: cubone.png",
+        "author": null,
+        "license": "No indicada"
+      }
+    },
+    {
+      "id": "pokemon-021",
+      "type": "image",
+      "difficulty": "easy",
+      "image": "/media/pokemon/ditto.png",
+      "alt": "Ditto",
+      "answer": "Ditto",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: ditto.png",
+        "author": null,
+        "license": "No indicada"
+      }
+    },
+    {
+      "id": "pokemon-exeggcute",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/pokemon/exeggcute.png",
+      "alt": "Exeggcute",
+      "answer": "Exeggcute",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: exeggcute.png",
+        "author": null,
+        "license": "No indicada"
+      }
+    },
+    {
+      "id": "pokemon-026",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/pokemon/farfetch%E2%80%99d.png",
+      "alt": "Farfetch'd",
+      "answer": "Farfetch'd",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: farfetch’d.png",
+        "author": null,
+        "license": "No indicada"
+      }
+    },
+    {
+      "id": "pokemon-029",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/pokemon/gastly.png",
+      "alt": "Gastly",
+      "answer": "Gastly",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: gastly.png",
+        "author": null,
+        "license": "No indicada"
+      }
+    },
+    {
+      "id": "pokemon-grimer",
+      "type": "image",
+      "difficulty": "easy",
+      "image": "/media/pokemon/grimer.png",
+      "alt": "Grimer",
+      "answer": "Grimer",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: grimer.png",
+        "author": null,
+        "license": "No indicada"
+      }
+    },
+    {
+      "id": "pokemon-growlithe",
+      "type": "image",
+      "difficulty": "easy",
+      "image": "/media/pokemon/growlithe.png",
+      "alt": "Growlithe",
+      "answer": "Growlithe",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: growlithe.png",
+        "author": null,
+        "license": "No indicada"
+      }
+    },
+    {
+      "id": "pokemon-028",
+      "type": "image",
+      "difficulty": "easy",
+      "image": "/media/pokemon/koffing.png",
+      "alt": "Koffing",
+      "answer": "Koffing",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: koffing.png",
+        "author": null,
+        "license": "No indicada"
+      }
+    },
+    {
+      "id": "pokemon-030",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/pokemon/lickitung.png",
+      "alt": "Lickitung",
+      "answer": "Lickitung",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: lickitung.png",
+        "author": null,
+        "license": "No indicada"
+      }
+    },
+    {
+      "id": "pokemon-031",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/pokemon/magnemite.png",
+      "alt": "Magnemite",
+      "answer": "Magnemite",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: magnemite.png",
+        "author": null,
+        "license": "No indicada"
+      }
+    },
+    {
+      "id": "pokemon-mankey",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/pokemon/mankey.png",
+      "alt": "Mankey",
+      "answer": "Mankey",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: mankey.png",
+        "author": null,
+        "license": "No indicada"
+      }
+    },
+    {
+      "id": "pokemon-024",
+      "type": "image",
+      "difficulty": "hard",
+      "image": "/media/pokemon/moltres.png",
+      "alt": "Moltres",
+      "answer": "Moltres",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: moltres.png",
+        "author": null,
+        "license": "No indicada"
+      }
+    },
+    {
+      "id": "pokemon-muk",
+      "type": "image",
+      "difficulty": "hard",
+      "image": "/media/pokemon/muk.png",
+      "alt": "Muk",
+      "answer": "Muk",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: muk.png",
+        "author": null,
+        "license": "No indicada"
+      }
+    },
+    {
+      "id": "pokemon-nidoran-female",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/pokemon/nidoran_hembra.png",
+      "alt": "Nidoran♀",
+      "answer": "Nidoran♀",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: nidoran_hembra.png",
+        "author": null,
+        "license": "No indicada"
+      }
+    },
+    {
+      "id": "pokemon-nidorina",
+      "type": "image",
+      "difficulty": "hard",
+      "image": "/media/pokemon/nidorina.png",
+      "alt": "Nidorina",
+      "answer": "Nidorina",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: nidorina.png",
+        "author": null,
+        "license": "No indicada"
+      }
+    },
+    {
+      "id": "pokemon-nidorino",
+      "type": "image",
+      "difficulty": "hard",
+      "image": "/media/pokemon/nidorino.png",
+      "alt": "Nidorino",
+      "answer": "Nidorino",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: nidorino.png",
+        "author": null,
+        "license": "No indicada"
+      }
+    },
+    {
+      "id": "pokemon-008",
+      "type": "image",
+      "difficulty": "easy",
+      "image": "/media/pokemon/oddish.png",
+      "alt": "Oddish",
+      "answer": "Oddish",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: oddish.png",
+        "author": null,
+        "license": "No indicada"
+      }
+    },
+    {
+      "id": "pokemon-pidgeotto",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/pokemon/pidgeotto.png",
+      "alt": "Pidgeotto",
+      "answer": "Pidgeotto",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: pidgeotto.png",
+        "author": null,
+        "license": "No indicada"
+      }
+    },
+    {
+      "id": "pokemon-pinsir",
+      "type": "image",
+      "difficulty": "hard",
+      "image": "/media/pokemon/pinsir.png",
+      "alt": "Pinsir",
+      "answer": "Pinsir",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: pinsir.png",
+        "author": null,
+        "license": "No indicada"
+      }
+    },
+    {
+      "id": "pokemon-poliwhirl",
+      "type": "image",
+      "difficulty": "easy",
+      "image": "/media/pokemon/poliwhirl.png",
+      "alt": "Poliwhirl",
+      "answer": "Poliwhirl",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: poliwhirl.png",
+        "author": null,
+        "license": "No indicada"
+      }
+    },
+    {
+      "id": "pokemon-013",
+      "type": "image",
+      "difficulty": "easy",
+      "image": "/media/pokemon/ponyta.png",
+      "alt": "Ponyta",
+      "answer": "Ponyta",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: ponyta.png",
+        "author": null,
+        "license": "No indicada"
+      }
+    },
+    {
+      "id": "pokemon-rattata",
+      "type": "image",
+      "difficulty": "easy",
+      "image": "/media/pokemon/ratata.png",
+      "alt": "Rattata",
+      "answer": "Rattata",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: ratata.png",
+        "author": null,
+        "license": "No indicada"
+      }
+    },
+    {
+      "id": "pokemon-032",
+      "type": "image",
+      "difficulty": "easy",
+      "image": "/media/pokemon/sandshrew.png",
+      "alt": "Sandshrew",
+      "answer": "Sandshrew",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: sandshrew.png",
+        "author": null,
+        "license": "No indicada"
+      }
+    },
+    {
+      "id": "pokemon-scyther",
+      "type": "image",
+      "difficulty": "hard",
+      "image": "/media/pokemon/scyther.png",
+      "alt": "Scyther",
+      "answer": "Scyther",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: scyther.png",
+        "author": null,
+        "license": "No indicada"
+      }
+    },
+    {
+      "id": "pokemon-seadra",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/pokemon/seadra.png",
+      "alt": "Seadra",
+      "answer": "Seadra",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: seadra.png",
+        "author": null,
+        "license": "No indicada"
+      }
+    },
+    {
+      "id": "pokemon-seel",
+      "type": "image",
+      "difficulty": "easy",
+      "image": "/media/pokemon/seel.png",
+      "alt": "Seel",
+      "answer": "Seel",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: seel.png",
+        "author": null,
+        "license": "No indicada"
+      }
+    },
+    {
+      "id": "pokemon-slowpoke",
+      "type": "image",
+      "difficulty": "easy",
+      "image": "/media/pokemon/slowpoke.png",
+      "alt": "Slowpoke",
+      "answer": "Slowpoke",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: slowpoke.png",
+        "author": null,
+        "license": "No indicada"
+      }
+    },
+    {
+      "id": "pokemon-snorlax",
+      "type": "image",
+      "difficulty": "easy",
+      "image": "/media/pokemon/snorlax.png",
+      "alt": "Snorlax",
+      "answer": "Snorlax",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: snorlax.png",
+        "author": null,
+        "license": "No indicada"
+      }
+    },
+    {
+      "id": "pokemon-035",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/pokemon/staryu.png",
+      "alt": "Staryu",
+      "answer": "Staryu",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: staryu.png",
+        "author": null,
+        "license": "No indicada"
+      }
+    },
+    {
+      "id": "pokemon-014",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/pokemon/tentacool.png",
+      "alt": "Tentacool",
+      "answer": "Tentacool",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: tentacool.png",
+        "author": null,
+        "license": "No indicada"
+      }
+    },
+    {
+      "id": "pokemon-tentacruel",
+      "type": "image",
+      "difficulty": "hard",
+      "image": "/media/pokemon/tentacruel.png",
+      "alt": "Tentacruel",
+      "answer": "Tentacruel",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: tentacruel.png",
+        "author": null,
+        "license": "No indicada"
+      }
+    },
+    {
+      "id": "pokemon-038",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/pokemon/vulpix.png",
+      "alt": "Vulpix",
+      "answer": "Vulpix",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: vulpix.png",
+        "author": null,
+        "license": "No indicada"
+      }
+    },
+    {
+      "id": "pokemon-weedle",
+      "type": "image",
+      "difficulty": "easy",
+      "image": "/media/pokemon/weedle.png",
+      "alt": "Weedle",
+      "answer": "Weedle",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: weedle.png",
+        "author": null,
+        "license": "No indicada"
+      }
+    },
+    {
+      "id": "pokemon-weezing",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/pokemon/weezing.png",
+      "alt": "Weezing",
+      "answer": "Weezing",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: weezing.png",
+        "author": null,
+        "license": "No indicada"
+      }
+    },
+    {
+      "id": "pokemon-019",
+      "type": "image",
+      "difficulty": "hard",
+      "image": "/media/pokemon/zapdos.png",
+      "alt": "Zapdos",
+      "answer": "Zapdos",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: zapdos.png",
+        "author": null,
+        "license": "No indicada"
+      }
+    }
+  ]
+}

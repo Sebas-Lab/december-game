@@ -1,0 +1,633 @@
+{
+  "schemaVersion": 1,
+  "id": "frutas",
+  "cards": [
+    {
+      "id": "frutas-001",
+      "type": "image",
+      "image": "/media/frutas/asset-001.png",
+      "alt": "Fotografía de una fruta, sin texto.",
+      "answer": "Manzana",
+      "acceptedAnswers": [],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: manzana.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "frutas-002",
+      "type": "image",
+      "image": "/media/frutas/asset-002.png",
+      "alt": "Fotografía de una fruta, sin texto.",
+      "answer": "Banano",
+      "acceptedAnswers": [
+        "Banana",
+        "Plátano",
+        "Platano",
+        "Guineo"
+      ],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: banano.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "frutas-003",
+      "type": "image",
+      "image": "/media/frutas/asset-003.png",
+      "alt": "Fotografía de una fruta, sin texto.",
+      "answer": "Naranja",
+      "acceptedAnswers": [],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: naranja.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "frutas-004",
+      "type": "image",
+      "image": "/media/frutas/asset-004.png",
+      "alt": "Fotografía de una fruta, sin texto.",
+      "answer": "Uvas",
+      "acceptedAnswers": [
+        "Uva"
+      ],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: uvas.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "frutas-005",
+      "type": "image",
+      "image": "/media/frutas/asset-005.png",
+      "alt": "Fotografía de una fruta, sin texto.",
+      "answer": "Fresa",
+      "acceptedAnswers": [
+        "Frutilla"
+      ],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: fresa.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "frutas-006",
+      "type": "image",
+      "image": "/media/frutas/asset-006.png",
+      "alt": "Fotografía de una fruta, sin texto.",
+      "answer": "Sandía",
+      "acceptedAnswers": [
+        "Sandia",
+        "Patilla",
+        "Melón de agua"
+      ],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: sandia.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "frutas-007",
+      "type": "image",
+      "image": "/media/frutas/asset-007.png",
+      "alt": "Fotografía de una fruta, sin texto.",
+      "answer": "Piña",
+      "acceptedAnswers": [
+        "Pina",
+        "Ananá",
+        "Anana"
+      ],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: piña.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "frutas-008",
+      "type": "image",
+      "image": "/media/frutas/asset-008.png",
+      "alt": "Fotografía de una fruta, sin texto.",
+      "answer": "Limón",
+      "acceptedAnswers": [
+        "Limon"
+      ],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: limon.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "frutas-009",
+      "type": "image",
+      "image": "/media/frutas/asset-009.png",
+      "alt": "Fotografía de una fruta, sin texto.",
+      "answer": "Pera",
+      "acceptedAnswers": [],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: pera.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "frutas-010",
+      "type": "image",
+      "image": "/media/frutas/asset-010.png",
+      "alt": "Fotografía de una fruta, sin texto.",
+      "answer": "Durazno",
+      "acceptedAnswers": [
+        "Melocotón"
+      ],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: durazno.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "frutas-011",
+      "type": "image",
+      "image": "/media/frutas/asset-011.png",
+      "alt": "Fotografía de una fruta, sin texto.",
+      "answer": "Aguacate",
+      "acceptedAnswers": [
+        "Palta"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: aguacate.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "frutas-012",
+      "type": "image",
+      "image": "/media/frutas/asset-012.png",
+      "alt": "Fotografía de una fruta, sin texto.",
+      "answer": "Arándano",
+      "acceptedAnswers": [
+        "Arandano",
+        "Arándanos"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: arandano.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "frutas-013",
+      "type": "image",
+      "image": "/media/frutas/asset-013.png",
+      "alt": "Fotografía de una fruta, sin texto.",
+      "answer": "Cereza",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: cereza.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "frutas-014",
+      "type": "image",
+      "image": "/media/frutas/asset-014.png",
+      "alt": "Fotografía de una fruta, sin texto.",
+      "answer": "Ciruela",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: ciruela.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "frutas-015",
+      "type": "image",
+      "image": "/media/frutas/asset-015.png",
+      "alt": "Fotografía de una fruta, sin texto.",
+      "answer": "Coco",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: coco.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "frutas-016",
+      "type": "image",
+      "image": "/media/frutas/asset-016.png",
+      "alt": "Fotografía de una fruta, sin texto.",
+      "answer": "Frambuesa",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: frambuesa.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "frutas-017",
+      "type": "image",
+      "image": "/media/frutas/asset-017.png",
+      "alt": "Fotografía de una fruta, sin texto.",
+      "answer": "Granada",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: granada.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "frutas-018",
+      "type": "image",
+      "image": "/media/frutas/asset-018.png",
+      "alt": "Fotografía de una fruta, sin texto.",
+      "answer": "Guayaba",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: guayaba.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "frutas-019",
+      "type": "image",
+      "image": "/media/frutas/asset-019.png",
+      "alt": "Fotografía de una fruta, sin texto.",
+      "answer": "Higo",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: higo.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "frutas-020",
+      "type": "image",
+      "image": "/media/frutas/asset-020.png",
+      "alt": "Fotografía de una fruta, sin texto.",
+      "answer": "Kiwi",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: kiwi.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "frutas-021",
+      "type": "image",
+      "image": "/media/frutas/asset-021.png",
+      "alt": "Fotografía de una fruta, sin texto.",
+      "answer": "Mandarina",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: mandarina.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "frutas-022",
+      "type": "image",
+      "image": "/media/frutas/asset-022.png",
+      "alt": "Fotografía de una fruta, sin texto.",
+      "answer": "Mango",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: mango.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "frutas-023",
+      "type": "image",
+      "image": "/media/frutas/asset-023.png",
+      "alt": "Fotografía de una fruta, sin texto.",
+      "answer": "Melón",
+      "acceptedAnswers": [
+        "Melon"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: melon.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "frutas-024",
+      "type": "image",
+      "image": "/media/frutas/asset-024.png",
+      "alt": "Fotografía de una fruta, sin texto.",
+      "answer": "Mora",
+      "acceptedAnswers": [
+        "Zarzamora",
+        "Mora negra"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: mora.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "frutas-025",
+      "type": "image",
+      "image": "/media/frutas/asset-025.png",
+      "alt": "Fotografía de una fruta, sin texto.",
+      "answer": "Nectarina",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: nectarina.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "frutas-026",
+      "type": "image",
+      "image": "/media/frutas/asset-026.png",
+      "alt": "Fotografía de una fruta, sin texto.",
+      "answer": "Papaya",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: papaya.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "frutas-027",
+      "type": "image",
+      "image": "/media/frutas/asset-027.png",
+      "alt": "Fotografía de una fruta, sin texto.",
+      "answer": "Toronja",
+      "acceptedAnswers": [
+        "Pomelo"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: toronja.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "frutas-028",
+      "type": "image",
+      "image": "/media/frutas/asset-028.png",
+      "alt": "Fotografía de una fruta, sin texto.",
+      "answer": "Albaricoque",
+      "acceptedAnswers": [
+        "Damasco",
+        "Chabacano"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: albaricoque.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "frutas-029",
+      "type": "image",
+      "image": "/media/frutas/asset-029.png",
+      "alt": "Fotografía de una fruta, sin texto.",
+      "answer": "Caqui",
+      "acceptedAnswers": [
+        "Kaki",
+        "Persimón"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: caqui.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "frutas-030",
+      "type": "image",
+      "image": "/media/frutas/asset-030.png",
+      "alt": "Fotografía de una fruta, sin texto.",
+      "answer": "Carambola",
+      "acceptedAnswers": [
+        "Fruta estrella"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: carambola.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "frutas-031",
+      "type": "image",
+      "image": "/media/frutas/asset-031.png",
+      "alt": "Fotografía de una fruta, sin texto.",
+      "answer": "Dátil",
+      "acceptedAnswers": [
+        "Datil"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: datil.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "frutas-032",
+      "type": "image",
+      "image": "/media/frutas/asset-032.png",
+      "alt": "Fotografía de una fruta, sin texto.",
+      "answer": "Guanábana",
+      "acceptedAnswers": [
+        "Guanabana",
+        "Graviola"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: guanabana.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "frutas-033",
+      "type": "image",
+      "image": "/media/frutas/asset-033.png",
+      "alt": "Fotografía de una fruta, sin texto.",
+      "answer": "Lichi",
+      "acceptedAnswers": [
+        "Lychee"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: lichi.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "frutas-034",
+      "type": "image",
+      "image": "/media/frutas/asset-034.png",
+      "alt": "Fotografía de una fruta, sin texto.",
+      "answer": "Mamón chino",
+      "acceptedAnswers": [
+        "Mamon chino",
+        "Rambután",
+        "Rambutan"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: mamon_chino.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "frutas-035",
+      "type": "image",
+      "image": "/media/frutas/asset-035.png",
+      "alt": "Fotografía de una fruta, sin texto.",
+      "answer": "Mangostán",
+      "acceptedAnswers": [
+        "Mangostan",
+        "Mangostino"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: mangostan.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "frutas-036",
+      "type": "image",
+      "image": "/media/frutas/asset-036.png",
+      "alt": "Fotografía de una fruta, sin texto.",
+      "answer": "Maracuyá",
+      "acceptedAnswers": [
+        "Maracuya",
+        "Parchita",
+        "Fruta de la pasión"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: maracuya.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "frutas-037",
+      "type": "image",
+      "image": "/media/frutas/asset-037.png",
+      "alt": "Fotografía de una fruta, sin texto.",
+      "answer": "Membrillo",
+      "acceptedAnswers": [],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: membrillo.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "frutas-038",
+      "type": "image",
+      "image": "/media/frutas/asset-038.png",
+      "alt": "Fotografía de una fruta, sin texto.",
+      "answer": "Níspero",
+      "acceptedAnswers": [
+        "Nispero",
+        "Níspero japonés",
+        "Loquat"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: nispero.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "frutas-039",
+      "type": "image",
+      "image": "/media/frutas/asset-039.png",
+      "alt": "Fotografía de una fruta, sin texto.",
+      "answer": "Pitahaya",
+      "acceptedAnswers": [
+        "Pitaya",
+        "Pithaya",
+        "Fruta del dragón"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: pithaya.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "frutas-040",
+      "type": "image",
+      "image": "/media/frutas/asset-040.png",
+      "alt": "Fotografía de una fruta, sin texto.",
+      "answer": "Tamarindo",
+      "acceptedAnswers": [],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: tamarindo.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    }
+  ]
+}

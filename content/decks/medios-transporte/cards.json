@@ -1,0 +1,622 @@
+{
+  "schemaVersion": 1,
+  "id": "medios-transporte",
+  "cards": [
+    {
+      "id": "medios-transporte-001",
+      "type": "image",
+      "image": "/media/medios-transporte/asset-001.png",
+      "alt": "Imagen de un medio de transporte",
+      "answer": "Ascensor",
+      "acceptedAnswers": [
+        "Elevador"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: acensor.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "medios-transporte-002",
+      "type": "image",
+      "image": "/media/medios-transporte/asset-002.png",
+      "alt": "Imagen de un medio de transporte",
+      "answer": "Ala delta",
+      "acceptedAnswers": [
+        "Ala-delta"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: ala_delta.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "medios-transporte-003",
+      "type": "image",
+      "image": "/media/medios-transporte/asset-003.png",
+      "alt": "Imagen de un medio de transporte",
+      "answer": "Avión",
+      "acceptedAnswers": [
+        "Avion"
+      ],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: avion.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "medios-transporte-004",
+      "type": "image",
+      "image": "/media/medios-transporte/asset-004.png",
+      "alt": "Imagen de un medio de transporte",
+      "answer": "Balsa",
+      "acceptedAnswers": [
+        "Balsa de troncos"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: balza.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "medios-transporte-005",
+      "type": "image",
+      "image": "/media/medios-transporte/asset-005.png",
+      "alt": "Imagen de un medio de transporte",
+      "answer": "Bicicleta",
+      "difficulty": "easy",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: bicicleta.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "medios-transporte-006",
+      "type": "image",
+      "image": "/media/medios-transporte/asset-006.png",
+      "alt": "Imagen de un medio de transporte",
+      "answer": "Bobsleigh",
+      "acceptedAnswers": [
+        "Bobsled",
+        "Trineo de bobsleigh"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: bobsleigh.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "medios-transporte-007",
+      "type": "image",
+      "image": "/media/medios-transporte/asset-007.png",
+      "alt": "Imagen de un medio de transporte",
+      "answer": "Buey de tiro",
+      "acceptedAnswers": [
+        "Buey"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: buey.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "medios-transporte-008",
+      "type": "image",
+      "image": "/media/medios-transporte/asset-008.png",
+      "alt": "Imagen de un medio de transporte",
+      "answer": "Autobús",
+      "acceptedAnswers": [
+        "Bus"
+      ],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: bus.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "medios-transporte-009",
+      "type": "image",
+      "image": "/media/medios-transporte/asset-009.png",
+      "alt": "Imagen de un medio de transporte",
+      "answer": "Caballo",
+      "difficulty": "easy",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: caballo.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "medios-transporte-010",
+      "type": "image",
+      "image": "/media/medios-transporte/asset-010.png",
+      "alt": "Imagen de un medio de transporte",
+      "answer": "Camello",
+      "difficulty": "medium",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: camello.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "medios-transporte-011",
+      "type": "image",
+      "image": "/media/medios-transporte/asset-011.png",
+      "alt": "Imagen de un medio de transporte",
+      "answer": "Camión",
+      "acceptedAnswers": [
+        "Camion"
+      ],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: camion.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "medios-transporte-012",
+      "type": "image",
+      "image": "/media/medios-transporte/asset-012.png",
+      "alt": "Imagen de un medio de transporte",
+      "answer": "Canoa",
+      "difficulty": "easy",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: canoa.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "medios-transporte-013",
+      "type": "image",
+      "image": "/media/medios-transporte/asset-013.png",
+      "alt": "Imagen de un medio de transporte",
+      "answer": "Carrito de golf",
+      "acceptedAnswers": [
+        "Carro de golf"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: carrito_de_golf.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "medios-transporte-014",
+      "type": "image",
+      "image": "/media/medios-transporte/asset-014.png",
+      "alt": "Imagen de un medio de transporte",
+      "answer": "Automóvil",
+      "acceptedAnswers": [
+        "Carro",
+        "Auto",
+        "Coche"
+      ],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: carro.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "medios-transporte-015",
+      "type": "image",
+      "image": "/media/medios-transporte/asset-015.png",
+      "alt": "Imagen de un medio de transporte",
+      "answer": "Carroza",
+      "difficulty": "medium",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: carroza.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "medios-transporte-016",
+      "type": "image",
+      "image": "/media/medios-transporte/asset-016.png",
+      "alt": "Imagen de un medio de transporte",
+      "answer": "Cohete",
+      "difficulty": "hard",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: cohete.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "medios-transporte-017",
+      "type": "image",
+      "image": "/media/medios-transporte/asset-017.png",
+      "alt": "Imagen de un medio de transporte",
+      "answer": "Cosechadora",
+      "difficulty": "medium",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: cosechadora.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "medios-transporte-018",
+      "type": "image",
+      "image": "/media/medios-transporte/asset-018.png",
+      "alt": "Imagen de un medio de transporte",
+      "answer": "Cuadraciclo",
+      "acceptedAnswers": [
+        "Cuatrimoto",
+        "ATV"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: cuadraciclo.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "medios-transporte-019",
+      "type": "image",
+      "image": "/media/medios-transporte/asset-019.png",
+      "alt": "Imagen de un medio de transporte",
+      "answer": "Dirigible",
+      "difficulty": "hard",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: dirigible.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "medios-transporte-020",
+      "type": "image",
+      "image": "/media/medios-transporte/asset-020.png",
+      "alt": "Imagen de un medio de transporte",
+      "answer": "Elefante",
+      "acceptedAnswers": [
+        "Elefante de transporte"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: elefante.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "medios-transporte-021",
+      "type": "image",
+      "image": "/media/medios-transporte/asset-021.png",
+      "alt": "Imagen de un medio de transporte",
+      "answer": "Escalera mecánica",
+      "acceptedAnswers": [
+        "Escaleras eléctricas"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: escaleras.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "medios-transporte-022",
+      "type": "image",
+      "image": "/media/medios-transporte/asset-022.png",
+      "alt": "Imagen de un medio de transporte",
+      "answer": "Esquís",
+      "acceptedAnswers": [
+        "Esquíes",
+        "Esquis"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: esquis.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "medios-transporte-023",
+      "type": "image",
+      "image": "/media/medios-transporte/asset-023.png",
+      "alt": "Imagen de un medio de transporte",
+      "answer": "Globo aerostático",
+      "acceptedAnswers": [
+        "Globo"
+      ],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: globo.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "medios-transporte-024",
+      "type": "image",
+      "image": "/media/medios-transporte/asset-024.png",
+      "alt": "Imagen de un medio de transporte",
+      "answer": "Helicóptero",
+      "acceptedAnswers": [
+        "Helicoptero"
+      ],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: helicoptero.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "medios-transporte-025",
+      "type": "image",
+      "image": "/media/medios-transporte/asset-025.png",
+      "alt": "Imagen de un medio de transporte",
+      "answer": "Mochila propulsora",
+      "acceptedAnswers": [
+        "Jetpack",
+        "Mochila a reacción"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: jetpack.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "medios-transporte-026",
+      "type": "image",
+      "image": "/media/medios-transporte/asset-026.png",
+      "alt": "Imagen de un medio de transporte",
+      "answer": "Lancha",
+      "difficulty": "easy",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: lancha.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "medios-transporte-027",
+      "type": "image",
+      "image": "/media/medios-transporte/asset-027.png",
+      "alt": "Imagen de un medio de transporte",
+      "answer": "Monociclo",
+      "difficulty": "medium",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: monociclo.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "medios-transporte-028",
+      "type": "image",
+      "image": "/media/medios-transporte/asset-028.png",
+      "alt": "Imagen de un medio de transporte",
+      "answer": "Moto acuática",
+      "acceptedAnswers": [
+        "Moto de agua",
+        "Jet ski"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: moto_de_agua.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "medios-transporte-029",
+      "type": "image",
+      "image": "/media/medios-transporte/asset-029.png",
+      "alt": "Imagen de un medio de transporte",
+      "answer": "Motocicleta",
+      "acceptedAnswers": [
+        "Moto"
+      ],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: motocicleta.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "medios-transporte-030",
+      "type": "image",
+      "image": "/media/medios-transporte/asset-030.png",
+      "alt": "Imagen de un medio de transporte",
+      "answer": "Palanquín",
+      "acceptedAnswers": [
+        "Palanquin"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: palanquin.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "medios-transporte-031",
+      "type": "image",
+      "image": "/media/medios-transporte/asset-031.png",
+      "alt": "Imagen de un medio de transporte",
+      "answer": "Paracaídas",
+      "acceptedAnswers": [
+        "Paracaidas"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: paracaidas.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "medios-transporte-032",
+      "type": "image",
+      "image": "/media/medios-transporte/asset-032.png",
+      "alt": "Imagen de un medio de transporte",
+      "answer": "Patines",
+      "acceptedAnswers": [
+        "Patines de ruedas",
+        "Patines en línea"
+      ],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: patines.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "medios-transporte-033",
+      "type": "image",
+      "image": "/media/medios-transporte/asset-033.png",
+      "alt": "Imagen de un medio de transporte",
+      "answer": "Patineta",
+      "acceptedAnswers": [
+        "Monopatín",
+        "Skateboard"
+      ],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: patineta.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "medios-transporte-034",
+      "type": "image",
+      "image": "/media/medios-transporte/asset-034.png",
+      "alt": "Imagen de un medio de transporte",
+      "answer": "Trineo de perros",
+      "acceptedAnswers": [
+        "Trineo tirado por perros",
+        "Trineo"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: perros.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "medios-transporte-035",
+      "type": "image",
+      "image": "/media/medios-transporte/asset-035.png",
+      "alt": "Imagen de un medio de transporte",
+      "answer": "Portaaviones",
+      "acceptedAnswers": [
+        "Porta-aviones"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: porta_aviones.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "medios-transporte-036",
+      "type": "image",
+      "image": "/media/medios-transporte/asset-036.png",
+      "alt": "Imagen de un medio de transporte",
+      "answer": "Satélite artificial",
+      "acceptedAnswers": [
+        "Satélite"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: satelite.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "medios-transporte-037",
+      "type": "image",
+      "image": "/media/medios-transporte/asset-037.png",
+      "alt": "Imagen de un medio de transporte",
+      "answer": "Submarino",
+      "difficulty": "medium",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: submarino.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "medios-transporte-038",
+      "type": "image",
+      "image": "/media/medios-transporte/asset-038.png",
+      "alt": "Imagen de un medio de transporte",
+      "answer": "Teleférico",
+      "acceptedAnswers": [
+        "Teleférico"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: teleferico.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "medios-transporte-039",
+      "type": "image",
+      "image": "/media/medios-transporte/asset-039.png",
+      "alt": "Imagen de un medio de transporte",
+      "answer": "Tren",
+      "difficulty": "easy",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: tren.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "medios-transporte-040",
+      "type": "image",
+      "image": "/media/medios-transporte/asset-040.png",
+      "alt": "Imagen de un medio de transporte",
+      "answer": "Tuk-tuk",
+      "acceptedAnswers": [
+        "Tuktuk",
+        "Mototaxi",
+        "Rickshaw"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: tuk_tuk.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    }
+  ]
+}

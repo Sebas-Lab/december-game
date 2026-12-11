@@ -1,0 +1,526 @@
+{
+  "schemaVersion": 1,
+  "id": "aplicaciones-digitales",
+  "cards": [
+    {
+      "id": "aplicaciones-digitales-001",
+      "type": "image",
+      "image": "/media/aplicaciones-digitales/asset-001.png",
+      "alt": "Símbolo de una aplicación digital",
+      "answer": "WhatsApp",
+      "difficulty": "easy",
+      "source": {
+        "origin": "Simple Icons 16.40.0 (SVG): https://github.com/simple-icons/simple-icons/blob/16.40.0/icons/whatsapp.svg; procedencia de la marca: https://about.meta.com/brand/resources/whatsapp/whatsapp-brand",
+        "author": "Simple Icons contributors; marca de su titular",
+        "license": "Vector de Simple Icons bajo CC0 1.0 Universal (https://github.com/simple-icons/simple-icons/blob/16.40.0/LICENSE.md). Los nombres y marcas siguen perteneciendo a sus titulares."
+      }
+    },
+    {
+      "id": "aplicaciones-digitales-002",
+      "type": "image",
+      "image": "/media/aplicaciones-digitales/asset-002.png",
+      "alt": "Símbolo de una aplicación digital",
+      "answer": "Facebook",
+      "difficulty": "easy",
+      "source": {
+        "origin": "Simple Icons 16.40.0 (SVG): https://github.com/simple-icons/simple-icons/blob/16.40.0/icons/facebook.svg; procedencia de la marca: https://about.meta.com/brand/resources/facebook/logo",
+        "author": "Simple Icons contributors; marca de su titular",
+        "license": "Vector de Simple Icons bajo CC0 1.0 Universal (https://github.com/simple-icons/simple-icons/blob/16.40.0/LICENSE.md). Los nombres y marcas siguen perteneciendo a sus titulares."
+      }
+    },
+    {
+      "id": "aplicaciones-digitales-003",
+      "type": "image",
+      "image": "/media/aplicaciones-digitales/asset-003.png",
+      "alt": "Símbolo de una aplicación digital",
+      "answer": "Instagram",
+      "difficulty": "easy",
+      "source": {
+        "origin": "Simple Icons 16.40.0 (SVG): https://github.com/simple-icons/simple-icons/blob/16.40.0/icons/instagram.svg; procedencia de la marca: https://about.meta.com/brand/resources/instagram",
+        "author": "Simple Icons contributors; marca de su titular",
+        "license": "Vector de Simple Icons bajo CC0 1.0 Universal (https://github.com/simple-icons/simple-icons/blob/16.40.0/LICENSE.md). Los nombres y marcas siguen perteneciendo a sus titulares."
+      }
+    },
+    {
+      "id": "aplicaciones-digitales-004",
+      "type": "image",
+      "image": "/media/aplicaciones-digitales/asset-004.png",
+      "alt": "Símbolo de una aplicación digital",
+      "answer": "TikTok",
+      "difficulty": "easy",
+      "source": {
+        "origin": "Simple Icons 16.40.0 (SVG): https://github.com/simple-icons/simple-icons/blob/16.40.0/icons/tiktok.svg; procedencia de la marca: https://tiktok.com",
+        "author": "Simple Icons contributors; marca de su titular",
+        "license": "Vector de Simple Icons bajo CC0 1.0 Universal (https://github.com/simple-icons/simple-icons/blob/16.40.0/LICENSE.md). Los nombres y marcas siguen perteneciendo a sus titulares."
+      }
+    },
+    {
+      "id": "aplicaciones-digitales-005",
+      "type": "image",
+      "image": "/media/aplicaciones-digitales/asset-005.png",
+      "alt": "Símbolo de una aplicación digital",
+      "answer": "YouTube",
+      "difficulty": "easy",
+      "source": {
+        "origin": "Simple Icons 16.40.0 (SVG): https://github.com/simple-icons/simple-icons/blob/16.40.0/icons/youtube.svg; procedencia de la marca: https://www.youtube.com/howyoutubeworks/resources/brand-resources/#logos-icons-and-colors",
+        "author": "Simple Icons contributors; marca de su titular",
+        "license": "Vector de Simple Icons bajo CC0 1.0 Universal (https://github.com/simple-icons/simple-icons/blob/16.40.0/LICENSE.md). Los nombres y marcas siguen perteneciendo a sus titulares."
+      }
+    },
+    {
+      "id": "aplicaciones-digitales-006",
+      "type": "image",
+      "image": "/media/aplicaciones-digitales/asset-006.png",
+      "alt": "Símbolo de una aplicación digital",
+      "answer": "Google Maps",
+      "difficulty": "easy",
+      "source": {
+        "origin": "Icono de la ficha oficial en Google Play: https://play.google.com/store/apps/details?id=com.google.android.apps.maps&hl=en&gl=US",
+        "author": "Google LLC",
+        "license": "Icono propietario/trademark del editor; Google Play no declara una licencia abierta ni concede aquí permiso de reutilización. Recurso reproducido para identificar la aplicación."
+      }
+    },
+    {
+      "id": "aplicaciones-digitales-007",
+      "type": "image",
+      "image": "/media/aplicaciones-digitales/asset-007.png",
+      "alt": "Símbolo de una aplicación digital",
+      "answer": "Gmail",
+      "difficulty": "easy",
+      "source": {
+        "origin": "Icono de la ficha oficial en Google Play: https://play.google.com/store/apps/details?id=com.google.android.gm&hl=en&gl=US",
+        "author": "Google LLC",
+        "license": "Icono propietario/trademark del editor; Google Play no declara una licencia abierta ni concede aquí permiso de reutilización. Recurso reproducido para identificar la aplicación."
+      }
+    },
+    {
+      "id": "aplicaciones-digitales-008",
+      "type": "image",
+      "image": "/media/aplicaciones-digitales/asset-008.png",
+      "alt": "Símbolo de una aplicación digital",
+      "answer": "Spotify",
+      "difficulty": "easy",
+      "source": {
+        "origin": "Simple Icons 16.40.0 (SVG): https://github.com/simple-icons/simple-icons/blob/16.40.0/icons/spotify.svg; procedencia de la marca: https://developer.spotify.com/documentation/general/design-and-branding/#using-our-logo",
+        "author": "Simple Icons contributors; marca de su titular",
+        "license": "Vector de Simple Icons bajo CC0 1.0 Universal (https://github.com/simple-icons/simple-icons/blob/16.40.0/LICENSE.md). Los nombres y marcas siguen perteneciendo a sus titulares."
+      }
+    },
+    {
+      "id": "aplicaciones-digitales-009",
+      "type": "image",
+      "image": "/media/aplicaciones-digitales/asset-009.png",
+      "alt": "Símbolo de una aplicación digital",
+      "answer": "Netflix",
+      "difficulty": "easy",
+      "source": {
+        "origin": "Simple Icons 16.40.0 (SVG): https://github.com/simple-icons/simple-icons/blob/16.40.0/icons/netflix.svg; procedencia de la marca: https://brand.netflix.com/en/assets/logos",
+        "author": "Simple Icons contributors; marca de su titular",
+        "license": "Vector de Simple Icons bajo CC0 1.0 Universal (https://github.com/simple-icons/simple-icons/blob/16.40.0/LICENSE.md). Los nombres y marcas siguen perteneciendo a sus titulares."
+      }
+    },
+    {
+      "id": "aplicaciones-digitales-010",
+      "type": "image",
+      "image": "/media/aplicaciones-digitales/asset-010.png",
+      "alt": "Símbolo de una aplicación digital",
+      "answer": "X",
+      "difficulty": "easy",
+      "source": {
+        "origin": "Simple Icons 16.40.0 (SVG): https://github.com/simple-icons/simple-icons/blob/16.40.0/icons/x.svg; procedencia de la marca: https://x.com",
+        "author": "Simple Icons contributors; marca de su titular",
+        "license": "Vector de Simple Icons bajo CC0 1.0 Universal (https://github.com/simple-icons/simple-icons/blob/16.40.0/LICENSE.md). Los nombres y marcas siguen perteneciendo a sus titulares."
+      }
+    },
+    {
+      "id": "aplicaciones-digitales-011",
+      "type": "image",
+      "image": "/media/aplicaciones-digitales/asset-011.png",
+      "alt": "Símbolo de una aplicación digital",
+      "answer": "Snapchat",
+      "difficulty": "easy",
+      "source": {
+        "origin": "Icono de la ficha oficial en Google Play: https://play.google.com/store/apps/details?id=com.snapchat.android&hl=en&gl=US",
+        "author": "Snap Inc.",
+        "license": "Icono propietario/trademark del editor; Google Play no declara una licencia abierta ni concede aquí permiso de reutilización. Recurso reproducido para identificar la aplicación."
+      }
+    },
+    {
+      "id": "aplicaciones-digitales-012",
+      "type": "image",
+      "image": "/media/aplicaciones-digitales/asset-012.png",
+      "alt": "Símbolo de una aplicación digital",
+      "answer": "Telegram",
+      "difficulty": "easy",
+      "source": {
+        "origin": "Simple Icons 16.40.0 (SVG): https://github.com/simple-icons/simple-icons/blob/16.40.0/icons/telegram.svg; procedencia de la marca: https://telegram.org/tour/screenshots",
+        "author": "Simple Icons contributors; marca de su titular",
+        "license": "Vector de Simple Icons bajo CC0 1.0 Universal (https://github.com/simple-icons/simple-icons/blob/16.40.0/LICENSE.md). Los nombres y marcas siguen perteneciendo a sus titulares."
+      }
+    },
+    {
+      "id": "aplicaciones-digitales-013",
+      "type": "image",
+      "image": "/media/aplicaciones-digitales/asset-013.png",
+      "alt": "Símbolo de una aplicación digital",
+      "answer": "Discord",
+      "difficulty": "easy",
+      "source": {
+        "origin": "Simple Icons 16.40.0 (SVG): https://github.com/simple-icons/simple-icons/blob/16.40.0/icons/discord.svg; procedencia de la marca: https://discord.com/branding",
+        "author": "Simple Icons contributors; marca de su titular",
+        "license": "Vector de Simple Icons bajo CC0 1.0 Universal (https://github.com/simple-icons/simple-icons/blob/16.40.0/LICENSE.md). Los nombres y marcas siguen perteneciendo a sus titulares."
+      }
+    },
+    {
+      "id": "aplicaciones-digitales-014",
+      "type": "image",
+      "image": "/media/aplicaciones-digitales/asset-014.png",
+      "alt": "Símbolo de una aplicación digital",
+      "answer": "Reddit",
+      "difficulty": "easy",
+      "source": {
+        "origin": "Simple Icons 16.40.0 (SVG): https://github.com/simple-icons/simple-icons/blob/16.40.0/icons/reddit.svg; procedencia de la marca: https://www.redditinc.com/brand",
+        "author": "Simple Icons contributors; marca de su titular",
+        "license": "Vector de Simple Icons bajo CC0 1.0 Universal (https://github.com/simple-icons/simple-icons/blob/16.40.0/LICENSE.md). Los nombres y marcas siguen perteneciendo a sus titulares."
+      }
+    },
+    {
+      "id": "aplicaciones-digitales-015",
+      "type": "image",
+      "image": "/media/aplicaciones-digitales/asset-015.png",
+      "alt": "Símbolo de una aplicación digital",
+      "answer": "Pinterest",
+      "difficulty": "easy",
+      "source": {
+        "origin": "Simple Icons 16.40.0 (SVG): https://github.com/simple-icons/simple-icons/blob/16.40.0/icons/pinterest.svg; procedencia de la marca: https://business.pinterest.com/en/brand-guidelines",
+        "author": "Simple Icons contributors; marca de su titular",
+        "license": "Vector de Simple Icons bajo CC0 1.0 Universal (https://github.com/simple-icons/simple-icons/blob/16.40.0/LICENSE.md). Los nombres y marcas siguen perteneciendo a sus titulares."
+      }
+    },
+    {
+      "id": "aplicaciones-digitales-016",
+      "type": "image",
+      "image": "/media/aplicaciones-digitales/asset-016.png",
+      "alt": "Símbolo de una aplicación digital",
+      "answer": "Twitch",
+      "difficulty": "easy",
+      "source": {
+        "origin": "Simple Icons 16.40.0 (SVG): https://github.com/simple-icons/simple-icons/blob/16.40.0/icons/twitch.svg; procedencia de la marca: https://brand.twitch.tv",
+        "author": "Simple Icons contributors; marca de su titular",
+        "license": "Vector de Simple Icons bajo CC0 1.0 Universal (https://github.com/simple-icons/simple-icons/blob/16.40.0/LICENSE.md). Los nombres y marcas siguen perteneciendo a sus titulares."
+      }
+    },
+    {
+      "id": "aplicaciones-digitales-017",
+      "type": "image",
+      "image": "/media/aplicaciones-digitales/asset-017.png",
+      "alt": "Símbolo de una aplicación digital",
+      "answer": "LinkedIn",
+      "difficulty": "medium",
+      "source": {
+        "origin": "Icono de la ficha oficial en Google Play: https://play.google.com/store/apps/details?id=com.linkedin.android&hl=en&gl=US",
+        "author": "LinkedIn",
+        "license": "Icono propietario/trademark del editor; Google Play no declara una licencia abierta ni concede aquí permiso de reutilización. Recurso reproducido para identificar la aplicación."
+      }
+    },
+    {
+      "id": "aplicaciones-digitales-018",
+      "type": "image",
+      "image": "/media/aplicaciones-digitales/asset-018.png",
+      "alt": "Símbolo de una aplicación digital",
+      "answer": "Google Authenticator",
+      "difficulty": "medium",
+      "source": {
+        "origin": "Simple Icons 16.40.0 (SVG): https://github.com/simple-icons/simple-icons/blob/16.40.0/icons/googleauthenticator.svg; procedencia de la marca: https://commons.wikimedia.org/wiki/File:Google_Authenticator_(April_2023).svg",
+        "author": "Simple Icons contributors; marca de su titular",
+        "license": "Vector de Simple Icons bajo CC0 1.0 Universal (https://github.com/simple-icons/simple-icons/blob/16.40.0/LICENSE.md). Los nombres y marcas siguen perteneciendo a sus titulares."
+      }
+    },
+    {
+      "id": "aplicaciones-digitales-019",
+      "type": "image",
+      "image": "/media/aplicaciones-digitales/asset-019.png",
+      "alt": "Símbolo de una aplicación digital",
+      "answer": "Google Drive",
+      "difficulty": "medium",
+      "source": {
+        "origin": "Icono de la ficha oficial en Google Play: https://play.google.com/store/apps/details?id=com.google.android.apps.docs&hl=en&gl=US",
+        "author": "Google LLC",
+        "license": "Icono propietario/trademark del editor; Google Play no declara una licencia abierta ni concede aquí permiso de reutilización. Recurso reproducido para identificar la aplicación."
+      }
+    },
+    {
+      "id": "aplicaciones-digitales-020",
+      "type": "image",
+      "image": "/media/aplicaciones-digitales/asset-020.png",
+      "alt": "Símbolo de una aplicación digital",
+      "answer": "Messenger",
+      "difficulty": "medium",
+      "source": {
+        "origin": "Simple Icons 16.40.0 (SVG): https://github.com/simple-icons/simple-icons/blob/16.40.0/icons/messenger.svg; procedencia de la marca: https://about.meta.com/brand/resources/facebook/messenger-icon",
+        "author": "Simple Icons contributors; marca de su titular",
+        "license": "Vector de Simple Icons bajo CC0 1.0 Universal (https://github.com/simple-icons/simple-icons/blob/16.40.0/LICENSE.md). Los nombres y marcas siguen perteneciendo a sus titulares."
+      }
+    },
+    {
+      "id": "aplicaciones-digitales-021",
+      "type": "image",
+      "image": "/media/aplicaciones-digitales/asset-021.png",
+      "alt": "Símbolo de una aplicación digital",
+      "answer": "Threads",
+      "difficulty": "medium",
+      "source": {
+        "origin": "Simple Icons 16.40.0 (SVG): https://github.com/simple-icons/simple-icons/blob/16.40.0/icons/threads.svg; procedencia de la marca: https://www.meta.com/brand/resources/instagram/threads",
+        "author": "Simple Icons contributors; marca de su titular",
+        "license": "Vector de Simple Icons bajo CC0 1.0 Universal (https://github.com/simple-icons/simple-icons/blob/16.40.0/LICENSE.md). Los nombres y marcas siguen perteneciendo a sus titulares."
+      }
+    },
+    {
+      "id": "aplicaciones-digitales-022",
+      "type": "image",
+      "image": "/media/aplicaciones-digitales/asset-022.png",
+      "alt": "Símbolo de una aplicación digital",
+      "answer": "CapCut",
+      "difficulty": "medium",
+      "source": {
+        "origin": "Icono de la ficha oficial en Google Play: https://play.google.com/store/apps/details?id=com.lemon.lvoverseas&hl=en&gl=US",
+        "author": "Bytedance Pte. Ltd.",
+        "license": "Icono propietario/trademark del editor; Google Play no declara una licencia abierta ni concede aquí permiso de reutilización. Recurso reproducido para identificar la aplicación."
+      }
+    },
+    {
+      "id": "aplicaciones-digitales-023",
+      "type": "image",
+      "image": "/media/aplicaciones-digitales/asset-023.png",
+      "alt": "Símbolo de una aplicación digital",
+      "answer": "Shazam",
+      "difficulty": "medium",
+      "source": {
+        "origin": "Simple Icons 16.40.0 (SVG): https://github.com/simple-icons/simple-icons/blob/16.40.0/icons/shazam.svg; procedencia de la marca: https://shazam.com",
+        "author": "Simple Icons contributors; marca de su titular",
+        "license": "Vector de Simple Icons bajo CC0 1.0 Universal (https://github.com/simple-icons/simple-icons/blob/16.40.0/LICENSE.md). Los nombres y marcas siguen perteneciendo a sus titulares."
+      }
+    },
+    {
+      "id": "aplicaciones-digitales-024",
+      "type": "image",
+      "image": "/media/aplicaciones-digitales/asset-024.png",
+      "alt": "Símbolo de una aplicación digital",
+      "answer": "Duolingo",
+      "difficulty": "medium",
+      "source": {
+        "origin": "Simple Icons 16.40.0 (SVG): https://github.com/simple-icons/simple-icons/blob/16.40.0/icons/duolingo.svg; procedencia de la marca: https://design.duolingo.com",
+        "author": "Simple Icons contributors; marca de su titular",
+        "license": "Vector de Simple Icons bajo CC0 1.0 Universal (https://github.com/simple-icons/simple-icons/blob/16.40.0/LICENSE.md). Los nombres y marcas siguen perteneciendo a sus titulares."
+      }
+    },
+    {
+      "id": "aplicaciones-digitales-025",
+      "type": "image",
+      "image": "/media/aplicaciones-digitales/asset-025.png",
+      "alt": "Símbolo de una aplicación digital",
+      "answer": "Signal",
+      "difficulty": "medium",
+      "source": {
+        "origin": "Simple Icons 16.40.0 (SVG): https://github.com/simple-icons/simple-icons/blob/16.40.0/icons/signal.svg; procedencia de la marca: https://signal.org/brand",
+        "author": "Simple Icons contributors; marca de su titular",
+        "license": "Vector de Simple Icons bajo CC0 1.0 Universal (https://github.com/simple-icons/simple-icons/blob/16.40.0/LICENSE.md). Los nombres y marcas siguen perteneciendo a sus titulares."
+      }
+    },
+    {
+      "id": "aplicaciones-digitales-026",
+      "type": "image",
+      "image": "/media/aplicaciones-digitales/asset-026.png",
+      "alt": "Símbolo de una aplicación digital",
+      "answer": "Cash App",
+      "difficulty": "medium",
+      "source": {
+        "origin": "Simple Icons 16.40.0 (SVG): https://github.com/simple-icons/simple-icons/blob/16.40.0/icons/cashapp.svg; procedencia de la marca: https://cash.app/press",
+        "author": "Simple Icons contributors; marca de su titular",
+        "license": "Vector de Simple Icons bajo CC0 1.0 Universal (https://github.com/simple-icons/simple-icons/blob/16.40.0/LICENSE.md). Los nombres y marcas siguen perteneciendo a sus titulares."
+      }
+    },
+    {
+      "id": "aplicaciones-digitales-027",
+      "type": "image",
+      "image": "/media/aplicaciones-digitales/asset-027.png",
+      "alt": "Símbolo de una aplicación digital",
+      "answer": "DoorDash",
+      "difficulty": "medium",
+      "source": {
+        "origin": "Simple Icons 16.40.0 (SVG): https://github.com/simple-icons/simple-icons/blob/16.40.0/icons/doordash.svg; procedencia de la marca: https://www.doordash.com/about/",
+        "author": "Simple Icons contributors; marca de su titular",
+        "license": "Vector de Simple Icons bajo CC0 1.0 Universal (https://github.com/simple-icons/simple-icons/blob/16.40.0/LICENSE.md). Los nombres y marcas siguen perteneciendo a sus titulares."
+      }
+    },
+    {
+      "id": "aplicaciones-digitales-028",
+      "type": "image",
+      "image": "/media/aplicaciones-digitales/asset-028.png",
+      "alt": "Símbolo de una aplicación digital",
+      "answer": "Google Photos",
+      "difficulty": "medium",
+      "source": {
+        "origin": "Icono de la ficha oficial en Google Play: https://play.google.com/store/apps/details?id=com.google.android.apps.photos&hl=en&gl=US",
+        "author": "Google LLC",
+        "license": "Icono propietario/trademark del editor; Google Play no declara una licencia abierta ni concede aquí permiso de reutilización. Recurso reproducido para identificar la aplicación."
+      }
+    },
+    {
+      "id": "aplicaciones-digitales-029",
+      "type": "image",
+      "image": "/media/aplicaciones-digitales/asset-029.png",
+      "alt": "Símbolo de una aplicación digital",
+      "answer": "Dropbox",
+      "difficulty": "medium",
+      "source": {
+        "origin": "Simple Icons 16.40.0 (SVG): https://github.com/simple-icons/simple-icons/blob/16.40.0/icons/dropbox.svg; procedencia de la marca: https://www.dropbox.com/branding",
+        "author": "Simple Icons contributors; marca de su titular",
+        "license": "Vector de Simple Icons bajo CC0 1.0 Universal (https://github.com/simple-icons/simple-icons/blob/16.40.0/LICENSE.md). Los nombres y marcas siguen perteneciendo a sus titulares."
+      }
+    },
+    {
+      "id": "aplicaciones-digitales-030",
+      "type": "image",
+      "image": "/media/aplicaciones-digitales/asset-030.png",
+      "alt": "Símbolo de una aplicación digital",
+      "answer": "Microsoft Teams",
+      "difficulty": "medium",
+      "source": {
+        "origin": "Icono de la ficha oficial en Google Play: https://play.google.com/store/apps/details?id=com.microsoft.teams&hl=en&gl=US",
+        "author": "Microsoft Corporation",
+        "license": "Icono propietario/trademark del editor; Google Play no declara una licencia abierta ni concede aquí permiso de reutilización. Recurso reproducido para identificar la aplicación."
+      }
+    },
+    {
+      "id": "aplicaciones-digitales-031",
+      "type": "image",
+      "image": "/media/aplicaciones-digitales/asset-031.png",
+      "alt": "Símbolo de una aplicación digital",
+      "answer": "Google Meet",
+      "difficulty": "medium",
+      "source": {
+        "origin": "Icono de la ficha oficial en Google Play: https://play.google.com/store/apps/details?id=com.google.android.apps.tachyon&hl=en&gl=US",
+        "author": "Google LLC",
+        "license": "Icono propietario/trademark del editor; Google Play no declara una licencia abierta ni concede aquí permiso de reutilización. Recurso reproducido para identificar la aplicación."
+      }
+    },
+    {
+      "id": "aplicaciones-digitales-032",
+      "type": "image",
+      "image": "/media/aplicaciones-digitales/asset-032.png",
+      "alt": "Símbolo de una aplicación digital",
+      "answer": "Waze",
+      "difficulty": "medium",
+      "source": {
+        "origin": "Simple Icons 16.40.0 (SVG): https://github.com/simple-icons/simple-icons/blob/16.40.0/icons/waze.svg; procedencia de la marca: https://www.waze.com",
+        "author": "Simple Icons contributors; marca de su titular",
+        "license": "Vector de Simple Icons bajo CC0 1.0 Universal (https://github.com/simple-icons/simple-icons/blob/16.40.0/LICENSE.md). Los nombres y marcas siguen perteneciendo a sus titulares."
+      }
+    },
+    {
+      "id": "aplicaciones-digitales-033",
+      "type": "image",
+      "image": "/media/aplicaciones-digitales/asset-033.png",
+      "alt": "Símbolo de una aplicación digital",
+      "answer": "SoundCloud",
+      "difficulty": "hard",
+      "source": {
+        "origin": "Simple Icons 16.40.0 (SVG): https://github.com/simple-icons/simple-icons/blob/16.40.0/icons/soundcloud.svg; procedencia de la marca: https://press.soundcloud.com",
+        "author": "Simple Icons contributors; marca de su titular",
+        "license": "Vector de Simple Icons bajo CC0 1.0 Universal (https://github.com/simple-icons/simple-icons/blob/16.40.0/LICENSE.md). Los nombres y marcas siguen perteneciendo a sus titulares."
+      }
+    },
+    {
+      "id": "aplicaciones-digitales-034",
+      "type": "image",
+      "image": "/media/aplicaciones-digitales/asset-034.png",
+      "alt": "Símbolo de una aplicación digital",
+      "answer": "Steam",
+      "difficulty": "hard",
+      "source": {
+        "origin": "Simple Icons 16.40.0 (SVG): https://github.com/simple-icons/simple-icons/blob/16.40.0/icons/steam.svg; procedencia de la marca: https://partner.steamgames.com/doc/marketing/branding",
+        "author": "Simple Icons contributors; marca de su titular",
+        "license": "Vector de Simple Icons bajo CC0 1.0 Universal (https://github.com/simple-icons/simple-icons/blob/16.40.0/LICENSE.md). Los nombres y marcas siguen perteneciendo a sus titulares."
+      }
+    },
+    {
+      "id": "aplicaciones-digitales-035",
+      "type": "image",
+      "image": "/media/aplicaciones-digitales/asset-035.png",
+      "alt": "Símbolo de una aplicación digital",
+      "answer": "Roblox",
+      "difficulty": "hard",
+      "source": {
+        "origin": "Simple Icons 16.40.0 (SVG): https://github.com/simple-icons/simple-icons/blob/16.40.0/icons/roblox.svg; procedencia de la marca: https://www.roblox.com",
+        "author": "Simple Icons contributors; marca de su titular",
+        "license": "Vector de Simple Icons bajo CC0 1.0 Universal (https://github.com/simple-icons/simple-icons/blob/16.40.0/LICENSE.md). Los nombres y marcas siguen perteneciendo a sus titulares."
+      }
+    },
+    {
+      "id": "aplicaciones-digitales-036",
+      "type": "image",
+      "image": "/media/aplicaciones-digitales/asset-036.png",
+      "alt": "Símbolo de una aplicación digital",
+      "answer": "PlayStation App",
+      "difficulty": "hard",
+      "source": {
+        "origin": "Simple Icons 16.40.0 (SVG): https://github.com/simple-icons/simple-icons/blob/16.40.0/icons/playstation.svg; procedencia de la marca: https://www.playstation.com/en-us/",
+        "author": "Simple Icons contributors; marca de su titular",
+        "license": "Vector de Simple Icons bajo CC0 1.0 Universal (https://github.com/simple-icons/simple-icons/blob/16.40.0/LICENSE.md). Los nombres y marcas siguen perteneciendo a sus titulares."
+      }
+    },
+    {
+      "id": "aplicaciones-digitales-037",
+      "type": "image",
+      "image": "/media/aplicaciones-digitales/asset-037.png",
+      "alt": "Símbolo de una aplicación digital",
+      "answer": "Amazon Shopping",
+      "difficulty": "hard",
+      "source": {
+        "origin": "Icono de la ficha oficial en Google Play: https://play.google.com/store/apps/details?id=com.amazon.mShop.android.shopping&hl=en&gl=US",
+        "author": "Amazon Mobile LLC",
+        "license": "Icono propietario/trademark del editor; Google Play no declara una licencia abierta ni concede aquí permiso de reutilización. Recurso reproducido para identificar la aplicación."
+      }
+    },
+    {
+      "id": "aplicaciones-digitales-038",
+      "type": "image",
+      "image": "/media/aplicaciones-digitales/asset-038.png",
+      "alt": "Símbolo de una aplicación digital",
+      "answer": "Apple Music",
+      "difficulty": "hard",
+      "source": {
+        "origin": "Simple Icons 16.40.0 (SVG): https://github.com/simple-icons/simple-icons/blob/16.40.0/icons/applemusic.svg; procedencia de la marca: https://www.apple.com/itunes/marketing-on-music/identity-guidelines.html#apple-music-icon",
+        "author": "Simple Icons contributors; marca de su titular",
+        "license": "Vector de Simple Icons bajo CC0 1.0 Universal (https://github.com/simple-icons/simple-icons/blob/16.40.0/LICENSE.md). Los nombres y marcas siguen perteneciendo a sus titulares."
+      }
+    },
+    {
+      "id": "aplicaciones-digitales-039",
+      "type": "image",
+      "image": "/media/aplicaciones-digitales/asset-039.png",
+      "alt": "Símbolo de una aplicación digital",
+      "answer": "Microsoft Outlook",
+      "difficulty": "hard",
+      "source": {
+        "origin": "Icono de la ficha oficial en Google Play: https://play.google.com/store/apps/details?id=com.microsoft.office.outlook&hl=en&gl=US",
+        "author": "Microsoft Corporation",
+        "license": "Icono propietario/trademark del editor; Google Play no declara una licencia abierta ni concede aquí permiso de reutilización. Recurso reproducido para identificar la aplicación."
+      }
+    },
+    {
+      "id": "aplicaciones-digitales-040",
+      "type": "image",
+      "image": "/media/aplicaciones-digitales/asset-040.png",
+      "alt": "Símbolo de una aplicación digital",
+      "answer": "Notion",
+      "difficulty": "hard",
+      "source": {
+        "origin": "Simple Icons 16.40.0 (SVG): https://github.com/simple-icons/simple-icons/blob/16.40.0/icons/notion.svg; procedencia de la marca: https://www.notion.so",
+        "author": "Simple Icons contributors; marca de su titular",
+        "license": "Vector de Simple Icons bajo CC0 1.0 Universal (https://github.com/simple-icons/simple-icons/blob/16.40.0/LICENSE.md). Los nombres y marcas siguen perteneciendo a sus titulares."
+      }
+    }
+  ]
+}

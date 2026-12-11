@@ -1,0 +1,13 @@
+{
+  "notice": "Contenido temporal para probar el ciclo del duelo; no es un catálogo definitivo.",
+  "questions": [
+    { "id": "demo-01", "image": "/images/item-01.svg", "answer": "Manzana" },
+    { "id": "demo-02", "image": "/images/item-02.svg", "answer": "Velero" },
+    { "id": "demo-03", "image": "/images/item-03.svg", "answer": "Guitarra" },
+    { "id": "demo-04", "image": "/images/item-04.svg", "answer": "Paraguas" },
+    { "id": "demo-05", "image": "/images/item-05.jpg", "answer": "Capitán América" },
+    { "id": "demo-06", "image": "/images/item-06.jpg", "answer": "Hawkeye" },
+    { "id": "demo-07", "image": "/images/item-07.jpeg", "answer": "Iron Man" },
+    { "id": "demo-08", "image": "/images/item-08.jpg", "answer": "Star-Lord" }
+  ]
+}

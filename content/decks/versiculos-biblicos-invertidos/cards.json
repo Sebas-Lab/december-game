@@ -1,0 +1,288 @@
+{
+  "schemaVersion": 1,
+  "id": "versiculos-biblicos-invertidos",
+  "version": 2,
+  "generator": null,
+  "cards": [
+    {
+      "id": "versiculos-biblicos-invertidos-provided-001",
+      "type": "text",
+      "difficulty": "easy",
+      "sourceId": "rvr1960-genesis-12-2",
+      "direction": "reference-to-text"
+    },
+    {
+      "id": "versiculos-biblicos-invertidos-provided-002",
+      "type": "text",
+      "difficulty": "easy",
+      "sourceId": "rvr1960-deuteronomio-31-6",
+      "direction": "reference-to-text"
+    },
+    {
+      "id": "versiculos-biblicos-invertidos-provided-003",
+      "type": "text",
+      "difficulty": "easy",
+      "sourceId": "rvr1960-2-cronicas-7-14",
+      "direction": "reference-to-text"
+    },
+    {
+      "id": "versiculos-biblicos-invertidos-provided-004",
+      "type": "text",
+      "difficulty": "easy",
+      "sourceId": "rvr1960-salmos-34-8",
+      "direction": "reference-to-text"
+    },
+    {
+      "id": "versiculos-biblicos-invertidos-provided-005",
+      "type": "text",
+      "difficulty": "easy",
+      "sourceId": "rvr1960-salmos-91-1",
+      "direction": "reference-to-text"
+    },
+    {
+      "id": "versiculos-biblicos-invertidos-provided-006",
+      "type": "text",
+      "difficulty": "easy",
+      "sourceId": "rvr1960-salmos-100-4",
+      "direction": "reference-to-text"
+    },
+    {
+      "id": "versiculos-biblicos-invertidos-provided-007",
+      "type": "text",
+      "difficulty": "easy",
+      "sourceId": "rvr1960-proverbios-4-23",
+      "direction": "reference-to-text"
+    },
+    {
+      "id": "versiculos-biblicos-invertidos-provided-008",
+      "type": "text",
+      "difficulty": "easy",
+      "sourceId": "rvr1960-proverbios-18-10",
+      "direction": "reference-to-text"
+    },
+    {
+      "id": "versiculos-biblicos-invertidos-provided-009",
+      "type": "text",
+      "difficulty": "easy",
+      "sourceId": "rvr1960-isaias-41-10",
+      "direction": "reference-to-text"
+    },
+    {
+      "id": "versiculos-biblicos-invertidos-provided-010",
+      "type": "text",
+      "difficulty": "easy",
+      "sourceId": "rvr1960-isaias-43-2",
+      "direction": "reference-to-text"
+    },
+    {
+      "id": "versiculos-biblicos-invertidos-provided-011",
+      "type": "text",
+      "difficulty": "easy",
+      "sourceId": "rvr1960-miqueas-6-8",
+      "direction": "reference-to-text"
+    },
+    {
+      "id": "versiculos-biblicos-invertidos-provided-012",
+      "type": "text",
+      "difficulty": "easy",
+      "sourceId": "rvr1960-mateo-5-16",
+      "direction": "reference-to-text"
+    },
+    {
+      "id": "versiculos-biblicos-invertidos-provided-013",
+      "type": "text",
+      "difficulty": "easy",
+      "sourceId": "rvr1960-mateo-6-34",
+      "direction": "reference-to-text"
+    },
+    {
+      "id": "versiculos-biblicos-invertidos-provided-014",
+      "type": "text",
+      "difficulty": "easy",
+      "sourceId": "rvr1960-mateo-22-37",
+      "direction": "reference-to-text"
+    },
+    {
+      "id": "versiculos-biblicos-invertidos-provided-015",
+      "type": "text",
+      "difficulty": "medium",
+      "sourceId": "rvr1960-marcos-12-30",
+      "direction": "reference-to-text"
+    },
+    {
+      "id": "versiculos-biblicos-invertidos-provided-016",
+      "type": "text",
+      "difficulty": "medium",
+      "sourceId": "rvr1960-lucas-6-31",
+      "direction": "reference-to-text"
+    },
+    {
+      "id": "versiculos-biblicos-invertidos-provided-017",
+      "type": "text",
+      "difficulty": "medium",
+      "sourceId": "rvr1960-lucas-12-7",
+      "direction": "reference-to-text"
+    },
+    {
+      "id": "versiculos-biblicos-invertidos-provided-018",
+      "type": "text",
+      "difficulty": "medium",
+      "sourceId": "rvr1960-juan-1-1",
+      "direction": "reference-to-text"
+    },
+    {
+      "id": "versiculos-biblicos-invertidos-provided-019",
+      "type": "text",
+      "difficulty": "medium",
+      "sourceId": "rvr1960-juan-15-5",
+      "direction": "reference-to-text"
+    },
+    {
+      "id": "versiculos-biblicos-invertidos-provided-020",
+      "type": "text",
+      "difficulty": "medium",
+      "sourceId": "rvr1960-juan-16-33",
+      "direction": "reference-to-text"
+    },
+    {
+      "id": "versiculos-biblicos-invertidos-provided-021",
+      "type": "text",
+      "difficulty": "medium",
+      "sourceId": "rvr1960-romanos-3-23",
+      "direction": "reference-to-text"
+    },
+    {
+      "id": "versiculos-biblicos-invertidos-provided-022",
+      "type": "text",
+      "difficulty": "medium",
+      "sourceId": "rvr1960-romanos-6-23",
+      "direction": "reference-to-text"
+    },
+    {
+      "id": "versiculos-biblicos-invertidos-provided-023",
+      "type": "text",
+      "difficulty": "medium",
+      "sourceId": "rvr1960-romanos-8-1",
+      "direction": "reference-to-text"
+    },
+    {
+      "id": "versiculos-biblicos-invertidos-provided-024",
+      "type": "text",
+      "difficulty": "medium",
+      "sourceId": "rvr1960-romanos-12-12",
+      "direction": "reference-to-text"
+    },
+    {
+      "id": "versiculos-biblicos-invertidos-provided-025",
+      "type": "text",
+      "difficulty": "medium",
+      "sourceId": "rvr1960-romanos-15-13",
+      "direction": "reference-to-text"
+    },
+    {
+      "id": "versiculos-biblicos-invertidos-provided-026",
+      "type": "text",
+      "difficulty": "medium",
+      "sourceId": "rvr1960-1-corintios-10-13",
+      "direction": "reference-to-text"
+    },
+    {
+      "id": "versiculos-biblicos-invertidos-provided-027",
+      "type": "text",
+      "difficulty": "medium",
+      "sourceId": "rvr1960-1-corintios-16-14",
+      "direction": "reference-to-text"
+    },
+    {
+      "id": "versiculos-biblicos-invertidos-provided-028",
+      "type": "text",
+      "difficulty": "hard",
+      "sourceId": "rvr1960-2-corintios-5-7",
+      "direction": "reference-to-text"
+    },
+    {
+      "id": "versiculos-biblicos-invertidos-provided-029",
+      "type": "text",
+      "difficulty": "hard",
+      "sourceId": "rvr1960-2-corintios-12-9",
+      "direction": "reference-to-text"
+    },
+    {
+      "id": "versiculos-biblicos-invertidos-provided-030",
+      "type": "text",
+      "difficulty": "hard",
+      "sourceId": "rvr1960-galatas-6-9",
+      "direction": "reference-to-text"
+    },
+    {
+      "id": "versiculos-biblicos-invertidos-provided-031",
+      "type": "text",
+      "difficulty": "hard",
+      "sourceId": "rvr1960-efesios-4-32",
+      "direction": "reference-to-text"
+    },
+    {
+      "id": "versiculos-biblicos-invertidos-provided-032",
+      "type": "text",
+      "difficulty": "hard",
+      "sourceId": "rvr1960-filipenses-4-6",
+      "direction": "reference-to-text"
+    },
+    {
+      "id": "versiculos-biblicos-invertidos-provided-033",
+      "type": "text",
+      "difficulty": "hard",
+      "sourceId": "rvr1960-colosenses-3-23",
+      "direction": "reference-to-text"
+    },
+    {
+      "id": "versiculos-biblicos-invertidos-provided-034",
+      "type": "text",
+      "difficulty": "hard",
+      "sourceId": "rvr1960-2-tesalonicenses-3-3",
+      "direction": "reference-to-text"
+    },
+    {
+      "id": "versiculos-biblicos-invertidos-provided-035",
+      "type": "text",
+      "difficulty": "hard",
+      "sourceId": "rvr1960-hebreos-4-12",
+      "direction": "reference-to-text"
+    },
+    {
+      "id": "versiculos-biblicos-invertidos-provided-036",
+      "type": "text",
+      "difficulty": "hard",
+      "sourceId": "rvr1960-hebreos-12-2",
+      "direction": "reference-to-text"
+    },
+    {
+      "id": "versiculos-biblicos-invertidos-provided-037",
+      "type": "text",
+      "difficulty": "hard",
+      "sourceId": "rvr1960-santiago-1-17",
+      "direction": "reference-to-text"
+    },
+    {
+      "id": "versiculos-biblicos-invertidos-provided-038",
+      "type": "text",
+      "difficulty": "hard",
+      "sourceId": "rvr1960-1-pedro-2-9",
+      "direction": "reference-to-text"
+    },
+    {
+      "id": "versiculos-biblicos-invertidos-provided-039",
+      "type": "text",
+      "difficulty": "hard",
+      "sourceId": "rvr1960-1-juan-1-9",
+      "direction": "reference-to-text"
+    },
+    {
+      "id": "versiculos-biblicos-invertidos-provided-040",
+      "type": "text",
+      "difficulty": "hard",
+      "sourceId": "rvr1960-apocalipsis-21-4",
+      "direction": "reference-to-text"
+    }
+  ]
+}

@@ -1,0 +1,617 @@
+{
+  "schemaVersion": 1,
+  "targetCards": 80,
+  "categories": [
+    {
+      "id": "personajes-marvel",
+      "name": "Personajes de Marvel",
+      "mode": "image",
+      "difficultyMode": "gradual",
+      "supportsEra": true,
+      "deckFile": "decks/personajes-marvel/cards.json",
+      "pilotAllowed": false,
+      "progressionStyle": "gentle",
+      "pilotOnly": false,
+      "targetCards": 40
+    },
+    {
+      "id": "personajes-dc",
+      "name": "Personajes de DC",
+      "mode": "image",
+      "difficultyMode": "gradual",
+      "supportsEra": true,
+      "progressionStyle": "gentle",
+      "deckFile": "decks/personajes-dc/cards.json"
+    },
+    {
+      "id": "personajes-harry-potter",
+      "name": "Mundo de Harry Potter",
+      "mode": "image",
+      "difficultyMode": "gradual",
+      "supportsEra": true,
+      "progressionStyle": "gentle",
+      "deckFile": "decks/personajes-harry-potter/cards.json",
+      "targetCards": 40,
+      "pilotAllowed": false,
+      "pilotOnly": false
+    },
+    {
+      "id": "personajes-star-wars",
+      "name": "Personajes de Star Wars",
+      "mode": "image",
+      "difficultyMode": "gradual",
+      "supportsEra": true,
+      "progressionStyle": "gentle",
+      "deckFile": "decks/personajes-star-wars/cards.json"
+    },
+    {
+      "id": "personajes-disney",
+      "name": "Personajes de Disney",
+      "mode": "image",
+      "difficultyMode": "gradual",
+      "supportsEra": true,
+      "progressionStyle": "gentle",
+      "deckFile": "decks/personajes-disney/cards.json"
+    },
+    {
+      "id": "personajes-pixar",
+      "name": "Personajes de Pixar",
+      "mode": "image",
+      "difficultyMode": "gradual",
+      "supportsEra": true,
+      "progressionStyle": "gentle",
+      "deckFile": "decks/personajes-pixar/cards.json"
+    },
+    {
+      "id": "personajes-dreamworks",
+      "name": "Personajes de DreamWorks",
+      "mode": "image",
+      "difficultyMode": "gradual",
+      "supportsEra": true,
+      "progressionStyle": "gentle",
+      "deckFile": "decks/personajes-dreamworks/cards.json"
+    },
+    {
+      "id": "titulos-animes",
+      "name": "Títulos de animes",
+      "mode": "image",
+      "difficultyMode": "gradual",
+      "supportsEra": true,
+      "progressionStyle": "gentle",
+      "deckFile": "decks/titulos-animes/cards.json"
+    },
+    {
+      "id": "dragon-ball-z",
+      "name": "Mundo de Dragon Ball",
+      "mode": "image",
+      "difficultyMode": "gradual",
+      "supportsEra": true,
+      "scope": "Incluye personajes, lugares, técnicas y objetos de Dragon Ball Z; excluye Dragon Ball Super.",
+      "progressionStyle": "gentle",
+      "deckFile": "decks/dragon-ball-z/cards.json",
+      "targetCards": 40,
+      "pilotAllowed": false,
+      "pilotOnly": false
+    },
+    {
+      "id": "series",
+      "name": "Series",
+      "mode": "image",
+      "difficultyMode": "gradual",
+      "supportsEra": true,
+      "progressionStyle": "gentle",
+      "deckFile": "decks/series/cards.json"
+    },
+    {
+      "id": "peliculas",
+      "name": "Películas",
+      "mode": "image",
+      "difficultyMode": "gradual",
+      "supportsEra": true,
+      "progressionStyle": "gentle",
+      "deckFile": "decks/peliculas/cards.json"
+    },
+    {
+      "id": "videojuegos",
+      "name": "Videojuegos",
+      "mode": "image",
+      "difficultyMode": "gradual",
+      "supportsEra": true,
+      "progressionStyle": "stepped",
+      "deckFile": "decks/videojuegos/cards.json"
+    },
+    {
+      "id": "items-videojuegos",
+      "name": "Ítems de videojuegos",
+      "mode": "image",
+      "difficultyMode": "gradual",
+      "supportsEra": true,
+      "progressionStyle": "stepped",
+      "deckFile": "decks/items-videojuegos/cards.json"
+    },
+    {
+      "id": "artistas-musicales",
+      "name": "Artistas musicales",
+      "mode": "image",
+      "difficultyMode": "gradual",
+      "supportsEra": true,
+      "progressionStyle": "gentle",
+      "deckFile": "decks/artistas-musicales/cards.json"
+    },
+    {
+      "id": "futbolistas",
+      "name": "Futbolistas",
+      "mode": "image",
+      "difficultyMode": "gradual",
+      "supportsEra": true,
+      "progressionStyle": "gentle",
+      "deckFile": "decks/futbolistas/cards.json"
+    },
+    {
+      "id": "marcas-carros",
+      "name": "Marcas de carros",
+      "mode": "image",
+      "difficultyMode": "gradual",
+      "supportsEra": true,
+      "progressionStyle": "gentle",
+      "deckFile": "decks/marcas-carros/cards.json",
+      "targetCards": 40
+    },
+    {
+      "id": "dispositivos-tecnologicos",
+      "name": "Dispositivos tecnológicos",
+      "mode": "image",
+      "difficultyMode": "gradual",
+      "supportsEra": true,
+      "progressionStyle": "gentle",
+      "deckFile": "decks/dispositivos-tecnologicos/cards.json",
+      "targetCards": 40
+    },
+    {
+      "id": "comidas",
+      "name": "Comidas",
+      "mode": "image",
+      "difficultyMode": "gradual",
+      "supportsEra": false,
+      "progressionStyle": "gentle",
+      "deckFile": "decks/comidas/cards.json",
+      "targetCards": 40
+    },
+    {
+      "id": "empresas-cadenas-comida",
+      "name": "Empresas y cadenas de comida",
+      "mode": "image",
+      "difficultyMode": "gradual",
+      "supportsEra": true,
+      "progressionStyle": "gentle",
+      "deckFile": "decks/empresas-cadenas-comida/cards.json"
+    },
+    {
+      "id": "verduras-vegetales",
+      "name": "Verduras y vegetales",
+      "mode": "image",
+      "difficultyMode": "gradual",
+      "supportsEra": false,
+      "progressionStyle": "gentle",
+      "deckFile": "decks/verduras-vegetales/cards.json",
+      "targetCards": 40,
+      "pilotAllowed": false,
+      "pilotOnly": false
+    },
+    {
+      "id": "frutas",
+      "name": "Frutas",
+      "mode": "image",
+      "difficultyMode": "gradual",
+      "supportsEra": false,
+      "progressionStyle": "gentle",
+      "targetCards": 40,
+      "deckFile": "decks/frutas/cards.json"
+    },
+    {
+      "id": "objetos-hogar",
+      "name": "Objetos del hogar",
+      "mode": "image",
+      "difficultyMode": "gradual",
+      "supportsEra": false,
+      "progressionStyle": "gentle",
+      "deckFile": "decks/objetos-hogar/cards.json",
+      "targetCards": 40
+    },
+    {
+      "id": "juegos-mesa",
+      "name": "Juegos de mesa",
+      "mode": "image",
+      "difficultyMode": "gradual",
+      "supportsEra": true,
+      "progressionStyle": "gentle",
+      "deckFile": "decks/juegos-mesa/cards.json"
+    },
+    {
+      "id": "animales",
+      "name": "Animales",
+      "mode": "image",
+      "difficultyMode": "gradual",
+      "supportsEra": false,
+      "progressionStyle": "gentle",
+      "deckFile": "decks/animales/cards.json",
+      "targetCards": 40,
+      "pilotAllowed": false,
+      "pilotOnly": false
+    },
+    {
+      "id": "banderas",
+      "name": "Banderas",
+      "mode": "image",
+      "difficultyMode": "gradual",
+      "supportsEra": false,
+      "progressionStyle": "gentle",
+      "pilotAllowed": false,
+      "pilotOnly": false,
+      "targetCards": 40,
+      "deckFile": "decks/banderas/cards.json"
+    },
+    {
+      "id": "monumentos-lugares-emblematicos",
+      "name": "Monumentos y lugares emblemáticos",
+      "mode": "image",
+      "difficultyMode": "gradual",
+      "supportsEra": true,
+      "progressionStyle": "gentle",
+      "deckFile": "decks/monumentos-lugares-emblematicos/cards.json"
+    },
+    {
+      "id": "electrodomesticos",
+      "name": "Electrodomésticos",
+      "mode": "image",
+      "difficultyMode": "gradual",
+      "supportsEra": true,
+      "progressionStyle": "gentle",
+      "deckFile": "decks/electrodomesticos/cards.json",
+      "targetCards": 40
+    },
+    {
+      "id": "personajes-senor-anillos",
+      "name": "Personajes del Señor de los Anillos",
+      "mode": "image",
+      "difficultyMode": "gradual",
+      "supportsEra": true,
+      "progressionStyle": "gentle",
+      "deckFile": "decks/personajes-senor-anillos/cards.json"
+    },
+    {
+      "id": "personajes-caricaturas-clasicas",
+      "name": "Personajes de caricaturas clásicas",
+      "mode": "image",
+      "difficultyMode": "gradual",
+      "supportsEra": true,
+      "progressionStyle": "gentle",
+      "deckFile": "decks/personajes-caricaturas-clasicas/cards.json"
+    },
+    {
+      "id": "actores-actrices",
+      "name": "Actores y actrices",
+      "mode": "image",
+      "difficultyMode": "gradual",
+      "supportsEra": true,
+      "progressionStyle": "gentle",
+      "deckFile": "decks/actores-actrices/cards.json"
+    },
+    {
+      "id": "objetos-iconicos-peliculas-series",
+      "name": "Objetos icónicos de películas y series",
+      "mode": "image",
+      "difficultyMode": "gradual",
+      "supportsEra": true,
+      "progressionStyle": "gentle",
+      "deckFile": "decks/objetos-iconicos-peliculas-series/cards.json"
+    },
+    {
+      "id": "personajes-videojuegos",
+      "name": "Personajes de videojuegos",
+      "mode": "image",
+      "difficultyMode": "gradual",
+      "supportsEra": true,
+      "progressionStyle": "stepped",
+      "pilotAllowed": false,
+      "pilotOnly": false,
+      "targetCards": 40,
+      "deckFile": "decks/personajes-videojuegos/cards.json"
+    },
+    {
+      "id": "consolas",
+      "name": "Consolas",
+      "mode": "image",
+      "difficultyMode": "gradual",
+      "supportsEra": true,
+      "progressionStyle": "gentle",
+      "deckFile": "decks/consolas/cards.json",
+      "targetCards": 40,
+      "pilotAllowed": false,
+      "pilotOnly": false
+    },
+    {
+      "id": "instrumentos-musicales",
+      "name": "Instrumentos musicales",
+      "mode": "image",
+      "difficultyMode": "gradual",
+      "supportsEra": false,
+      "progressionStyle": "gentle",
+      "deckFile": "decks/instrumentos-musicales/cards.json",
+      "targetCards": 30,
+      "minimumNormalCards": 30,
+      "pilotAllowed": false,
+      "pilotOnly": false
+    },
+    {
+      "id": "logos-bandas-grupos",
+      "name": "Logos de bandas y grupos musicales",
+      "mode": "image",
+      "difficultyMode": "gradual",
+      "supportsEra": true,
+      "progressionStyle": "gentle",
+      "deckFile": "decks/logos-bandas-grupos/cards.json"
+    },
+    {
+      "id": "medios-transporte",
+      "name": "Medios de transporte",
+      "mode": "image",
+      "difficultyMode": "gradual",
+      "supportsEra": true,
+      "progressionStyle": "gentle",
+      "deckFile": "decks/medios-transporte/cards.json",
+      "targetCards": 40,
+      "pilotAllowed": false,
+      "pilotOnly": false
+    },
+    {
+      "id": "logos-marcas",
+      "name": "Logos de marcas",
+      "mode": "image",
+      "difficultyMode": "gradual",
+      "supportsEra": true,
+      "progressionStyle": "gentle",
+      "deckFile": "decks/logos-marcas/cards.json",
+      "targetCards": 40,
+      "pilotAllowed": false,
+      "pilotOnly": false
+    },
+    {
+      "id": "aplicaciones-digitales",
+      "name": "Aplicaciones digitales",
+      "mode": "image",
+      "difficultyMode": "gradual",
+      "supportsEra": true,
+      "progressionStyle": "gentle",
+      "deckFile": "decks/aplicaciones-digitales/cards.json",
+      "targetCards": 40
+    },
+    {
+      "id": "bebidas",
+      "name": "Bebidas",
+      "mode": "image",
+      "difficultyMode": "gradual",
+      "supportsEra": false,
+      "progressionStyle": "gentle",
+      "deckFile": "decks/bebidas/cards.json"
+    },
+    {
+      "id": "personajes-peliculas",
+      "name": "Personajes de películas",
+      "mode": "image",
+      "difficultyMode": "gradual",
+      "supportsEra": true,
+      "progressionStyle": "stepped",
+      "deckFile": "decks/personajes-peliculas/cards.json"
+    },
+    {
+      "id": "personas-influyentes",
+      "name": "Personas influyentes",
+      "mode": "image",
+      "difficultyMode": "gradual",
+      "supportsEra": true,
+      "progressionStyle": "gentle",
+      "deckFile": "decks/personas-influyentes/cards.json",
+      "targetCards": 40,
+      "pilotAllowed": false,
+      "pilotOnly": false
+    },
+    {
+      "id": "juguetes",
+      "name": "Juguetes",
+      "mode": "image",
+      "difficultyMode": "gradual",
+      "supportsEra": true,
+      "progressionStyle": "gentle",
+      "deckFile": "decks/juguetes/cards.json"
+    },
+    {
+      "id": "partes-items-carro",
+      "name": "Partes e ítems de un carro",
+      "mode": "image",
+      "difficultyMode": "gradual",
+      "supportsEra": false,
+      "progressionStyle": "gentle",
+      "deckFile": "decks/partes-items-carro/cards.json",
+      "targetCards": 40,
+      "pilotAllowed": false,
+      "pilotOnly": false
+    },
+    {
+      "id": "frases-peliculas",
+      "name": "Frases de películas",
+      "mode": "text",
+      "difficultyMode": "gradual",
+      "supportsEra": true,
+      "progressionStyle": "gentle",
+      "deckFile": "decks/frases-peliculas/cards.json",
+      "targetCards": 40
+    },
+    {
+      "id": "versiculos-biblicos",
+      "name": "Versículos bíblicos",
+      "mode": "text",
+      "difficultyMode": "gradual",
+      "supportsEra": false,
+      "deckFile": "decks/versiculos-biblicos/cards.json",
+      "pilotAllowed": true,
+      "sourceCollection": "versiculos-rvr1960",
+      "progressionStyle": "gentle",
+      "pilotOnly": false,
+      "targetCards": 40
+    },
+    {
+      "id": "versiculos-biblicos-invertidos",
+      "name": "Versículos bíblicos invertidos",
+      "mode": "text",
+      "difficultyMode": "gradual",
+      "supportsEra": false,
+      "deckFile": "decks/versiculos-biblicos-invertidos/cards.json",
+      "pilotAllowed": true,
+      "sourceCollection": "versiculos-rvr1960",
+      "progressionStyle": "gentle",
+      "pilotOnly": false,
+      "targetCards": 40
+    },
+    {
+      "id": "refranes-dichos-incompletos",
+      "name": "Dichos populares incompletos",
+      "mode": "text",
+      "difficultyMode": "gradual",
+      "supportsEra": false,
+      "progressionStyle": "gentle",
+      "deckFile": "decks/refranes-dichos-incompletos/cards.json",
+      "targetCards": 40
+    },
+    {
+      "id": "numeros-romanos",
+      "name": "Números romanos",
+      "mode": "text",
+      "difficultyMode": "gradual",
+      "supportsEra": false,
+      "progressionStyle": "gentle",
+      "pilotAllowed": false,
+      "pilotOnly": false,
+      "targetCards": 40,
+      "deckFile": "decks/numeros-romanos/cards.json"
+    },
+    {
+      "id": "operaciones-matematicas",
+      "name": "Operaciones matemáticas",
+      "mode": "text",
+      "difficultyMode": "gradual",
+      "supportsEra": false,
+      "deckFile": "decks/operaciones-matematicas/cards.json",
+      "pilotAllowed": false,
+      "progressionStyle": "stepped",
+      "pilotOnly": false,
+      "targetCards": 40
+    },
+    {
+      "id": "espacio",
+      "name": "Espacio",
+      "mode": "image",
+      "difficultyMode": "gradual",
+      "supportsEra": false,
+      "progressionStyle": "gentle",
+      "deckFile": "decks/espacio/cards.json"
+    },
+    {
+      "id": "mitologia",
+      "name": "Mitología",
+      "mode": "image",
+      "difficultyMode": "gradual",
+      "supportsEra": false,
+      "progressionStyle": "gentle",
+      "deckFile": "decks/mitologia/cards.json"
+    },
+    {
+      "id": "cosas-picar",
+      "name": "Cosas para picar",
+      "mode": "image",
+      "difficultyMode": "gradual",
+      "supportsEra": false,
+      "progressionStyle": "gentle",
+      "deckFile": "decks/cosas-picar/cards.json"
+    },
+    {
+      "id": "series-nickelodeon",
+      "name": "Series de Nickelodeon",
+      "mode": "image",
+      "difficultyMode": "gradual",
+      "supportsEra": true,
+      "progressionStyle": "gentle",
+      "deckFile": "decks/series-nickelodeon/cards.json"
+    },
+    {
+      "id": "series-cartoon-network",
+      "name": "Series de Cartoon Network",
+      "mode": "image",
+      "difficultyMode": "gradual",
+      "supportsEra": true,
+      "progressionStyle": "gentle",
+      "deckFile": "decks/series-cartoon-network/cards.json"
+    },
+    {
+      "id": "personajes-simpson",
+      "name": "Personajes de Los Simpson",
+      "mode": "image",
+      "difficultyMode": "gradual",
+      "supportsEra": true,
+      "progressionStyle": "gentle",
+      "deckFile": "decks/personajes-simpson/cards.json"
+    },
+    {
+      "id": "escuela-aprendizaje",
+      "name": "Escuela y aprendizaje",
+      "mode": "image",
+      "difficultyMode": "gradual",
+      "supportsEra": false,
+      "progressionStyle": "gentle",
+      "deckFile": "decks/escuela-aprendizaje/cards.json"
+    },
+    {
+      "id": "herramientas-reparaciones",
+      "name": "Herramientas y reparaciones",
+      "mode": "image",
+      "difficultyMode": "gradual",
+      "supportsEra": false,
+      "progressionStyle": "gentle",
+      "deckFile": "decks/herramientas-reparaciones/cards.json"
+    },
+    {
+      "id": "himnos-coros-estrofa",
+      "name": "Himnos y coros por estrofa",
+      "mode": "text",
+      "difficultyMode": "gradual",
+      "supportsEra": false,
+      "progressionStyle": "gentle",
+      "deckFile": "decks/himnos-coros-estrofa/cards.json"
+    },
+    {
+      "id": "pokemon",
+      "name": "Pokémon",
+      "mode": "image",
+      "difficultyMode": "gradual",
+      "supportsEra": true,
+      "progressionStyle": "gentle",
+      "pilotAllowed": true,
+      "pilotOnly": false,
+      "targetCards": 40,
+      "deckFile": "decks/pokemon/cards.json"
+    },
+    {
+      "id": "palabras-incompletas",
+      "name": "Palabras incompletas",
+      "mode": "text",
+      "difficultyMode": "gradual",
+      "supportsEra": false,
+      "progressionStyle": "stepped",
+      "deckFile": "decks/palabras-incompletas/cards.json",
+      "targetCards": 40,
+      "pilotOnly": false,
+      "pilotAllowed": true
+    }
+  ],
+  "minimumNormalCards": 40
+}

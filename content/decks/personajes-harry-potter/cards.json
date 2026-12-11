@@ -1,0 +1,631 @@
+{
+  "schemaVersion": 1,
+  "id": "personajes-harry-potter",
+  "cards": [
+    {
+      "id": "personajes-harry-potter-001",
+      "type": "image",
+      "image": "/media/personajes-harry-potter/asset-001.jpg",
+      "alt": "Imagen de un personaje, lugar o elemento del mundo de Harry Potter.",
+      "answer": "Harry Potter",
+      "acceptedAnswers": [],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: harry.jpg.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "personajes-harry-potter-002",
+      "type": "image",
+      "image": "/media/personajes-harry-potter/asset-002.jpg",
+      "alt": "Imagen de un personaje, lugar o elemento del mundo de Harry Potter.",
+      "answer": "Ron Weasley",
+      "acceptedAnswers": [],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: ron.jpg.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "personajes-harry-potter-003",
+      "type": "image",
+      "image": "/media/personajes-harry-potter/asset-003.jpg",
+      "alt": "Imagen de un personaje, lugar o elemento del mundo de Harry Potter.",
+      "answer": "Hermione Granger",
+      "acceptedAnswers": [
+        "Hermione"
+      ],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: germayoni.jpg.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "personajes-harry-potter-004",
+      "type": "image",
+      "image": "/media/personajes-harry-potter/asset-004.jpg",
+      "alt": "Imagen de un personaje, lugar o elemento del mundo de Harry Potter.",
+      "answer": "Albus Dumbledore",
+      "acceptedAnswers": [
+        "Dumbledore"
+      ],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: dumbledore.jpg.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "personajes-harry-potter-005",
+      "type": "image",
+      "image": "/media/personajes-harry-potter/asset-005.jpg",
+      "alt": "Imagen de un personaje, lugar o elemento del mundo de Harry Potter.",
+      "answer": "Rubeus Hagrid",
+      "acceptedAnswers": [
+        "Hagrid"
+      ],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: hagrid.jpg.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "personajes-harry-potter-006",
+      "type": "image",
+      "image": "/media/personajes-harry-potter/asset-006.jpg",
+      "alt": "Imagen de un personaje, lugar o elemento del mundo de Harry Potter.",
+      "answer": "Lord Voldemort",
+      "acceptedAnswers": [
+        "Voldemort",
+        "Tom Riddle"
+      ],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: voldemort.jpg.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "personajes-harry-potter-007",
+      "type": "image",
+      "image": "/media/personajes-harry-potter/asset-007.jpg",
+      "alt": "Imagen de un personaje, lugar o elemento del mundo de Harry Potter.",
+      "answer": "Severus Snape",
+      "acceptedAnswers": [
+        "Snape"
+      ],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: snape.jpg.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "personajes-harry-potter-008",
+      "type": "image",
+      "image": "/media/personajes-harry-potter/asset-008.jpg",
+      "alt": "Imagen de un personaje, lugar o elemento del mundo de Harry Potter.",
+      "answer": "Dobby",
+      "acceptedAnswers": [],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: dobby.jpg.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "personajes-harry-potter-009",
+      "type": "image",
+      "image": "/media/personajes-harry-potter/asset-009.jpg",
+      "alt": "Imagen de un personaje, lugar o elemento del mundo de Harry Potter.",
+      "answer": "Hedwig",
+      "acceptedAnswers": [],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: hedwig.jpg.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "personajes-harry-potter-010",
+      "type": "image",
+      "image": "/media/personajes-harry-potter/asset-010.jpg",
+      "alt": "Imagen de un personaje, lugar o elemento del mundo de Harry Potter.",
+      "answer": "Draco Malfoy",
+      "acceptedAnswers": [
+        "Draco"
+      ],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: draco.jpg.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "personajes-harry-potter-011",
+      "type": "image",
+      "image": "/media/personajes-harry-potter/asset-011.jpg",
+      "alt": "Imagen de un personaje, lugar o elemento del mundo de Harry Potter.",
+      "answer": "Bellatrix Lestrange",
+      "acceptedAnswers": [
+        "Bellatrix"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: bellatrix_strange.jpg.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "personajes-harry-potter-012",
+      "type": "image",
+      "image": "/media/personajes-harry-potter/asset-012.jpg",
+      "alt": "Imagen de un personaje, lugar o elemento del mundo de Harry Potter.",
+      "answer": "Sirius Black",
+      "acceptedAnswers": [
+        "Sirius"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: sirius.jpg.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "personajes-harry-potter-013",
+      "type": "image",
+      "image": "/media/personajes-harry-potter/asset-013.jpg",
+      "alt": "Imagen de un personaje, lugar o elemento del mundo de Harry Potter.",
+      "answer": "Luna Lovegood",
+      "acceptedAnswers": [
+        "Luna"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: luna.jpg.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "personajes-harry-potter-014",
+      "type": "image",
+      "image": "/media/personajes-harry-potter/asset-014.jpg",
+      "alt": "Imagen de un personaje, lugar o elemento del mundo de Harry Potter.",
+      "answer": "Neville Longbottom",
+      "acceptedAnswers": [
+        "Neville"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: neville.jpg.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "personajes-harry-potter-015",
+      "type": "image",
+      "image": "/media/personajes-harry-potter/asset-015.jpg",
+      "alt": "Imagen de un personaje, lugar o elemento del mundo de Harry Potter.",
+      "answer": "Ginny Weasley",
+      "acceptedAnswers": [
+        "Ginny"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: ginny.jpg.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "personajes-harry-potter-016",
+      "type": "image",
+      "image": "/media/personajes-harry-potter/asset-016.jpg",
+      "alt": "Imagen de un personaje, lugar o elemento del mundo de Harry Potter.",
+      "answer": "Minerva McGonagall",
+      "acceptedAnswers": [
+        "McGonagall"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: mcgonagall.jpg.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "personajes-harry-potter-017",
+      "type": "image",
+      "image": "/media/personajes-harry-potter/asset-017.jpg",
+      "alt": "Imagen de un personaje, lugar o elemento del mundo de Harry Potter.",
+      "answer": "Cedric Diggory",
+      "acceptedAnswers": [
+        "Cedric"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: cedric_diggory.jpg.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "personajes-harry-potter-018",
+      "type": "image",
+      "image": "/media/personajes-harry-potter/asset-018.jpg",
+      "alt": "Imagen de un personaje, lugar o elemento del mundo de Harry Potter.",
+      "answer": "Buckbeak",
+      "acceptedAnswers": [
+        "Bicuerno",
+        "Hipogrifo"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: buckbeak.jpg.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "personajes-harry-potter-019",
+      "type": "image",
+      "image": "/media/personajes-harry-potter/asset-019.jpg",
+      "alt": "Imagen de un personaje, lugar o elemento del mundo de Harry Potter.",
+      "answer": "Dementor",
+      "acceptedAnswers": [
+        "Dementores"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: dementor.jpg.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "personajes-harry-potter-020",
+      "type": "image",
+      "image": "/media/personajes-harry-potter/asset-020.jpg",
+      "alt": "Imagen de un personaje, lugar o elemento del mundo de Harry Potter.",
+      "answer": "Basilisco",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: basilisco.jpg.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "personajes-harry-potter-021",
+      "type": "image",
+      "image": "/media/personajes-harry-potter/asset-021.jpeg",
+      "alt": "Imagen de un personaje, lugar o elemento del mundo de Harry Potter.",
+      "answer": "Snitch dorada",
+      "acceptedAnswers": [
+        "Snitch"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: snitch_dorada.jpeg.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "personajes-harry-potter-022",
+      "type": "image",
+      "image": "/media/personajes-harry-potter/asset-022.png",
+      "alt": "Imagen de un personaje, lugar o elemento del mundo de Harry Potter.",
+      "answer": "Sombrero seleccionador",
+      "acceptedAnswers": [
+        "Sombrero de Gryffindor"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: sombrero_seleccionador.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "personajes-harry-potter-023",
+      "type": "image",
+      "image": "/media/personajes-harry-potter/asset-023.jpg",
+      "alt": "Imagen de un personaje, lugar o elemento del mundo de Harry Potter.",
+      "answer": "Expreso de Hogwarts",
+      "acceptedAnswers": [
+        "Hogwarts Express"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: expreso_hogwarts.jpg.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "personajes-harry-potter-024",
+      "type": "image",
+      "image": "/media/personajes-harry-potter/asset-024.jpg",
+      "alt": "Imagen de un personaje, lugar o elemento del mundo de Harry Potter.",
+      "answer": "Callejón Diagon",
+      "acceptedAnswers": [
+        "Diagon Alley"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: callejon_diagon.jpg.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "personajes-harry-potter-025",
+      "type": "image",
+      "image": "/media/personajes-harry-potter/asset-025.jpg",
+      "alt": "Imagen de un personaje, lugar o elemento del mundo de Harry Potter.",
+      "answer": "Mapa del Merodeador",
+      "acceptedAnswers": [
+        "Mapa merodeador"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: mapa_merodeador.jpg.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "personajes-harry-potter-026",
+      "type": "image",
+      "image": "/media/personajes-harry-potter/asset-026.jpg",
+      "alt": "Imagen de un personaje, lugar o elemento del mundo de Harry Potter.",
+      "answer": "Nimbus 2000",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: nimbus_2000.jpg.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "personajes-harry-potter-027",
+      "type": "image",
+      "image": "/media/personajes-harry-potter/asset-027.jpg",
+      "alt": "Imagen de un personaje, lugar o elemento del mundo de Harry Potter.",
+      "answer": "Espada de Gryffindor",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: espada_grifyndor.jpg.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "personajes-harry-potter-028",
+      "type": "image",
+      "image": "/media/personajes-harry-potter/asset-028.jpg",
+      "alt": "Imagen de un personaje, lugar o elemento del mundo de Harry Potter.",
+      "answer": "Aragog",
+      "acceptedAnswers": [],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: aragog.jpg.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "personajes-harry-potter-029",
+      "type": "image",
+      "image": "/media/personajes-harry-potter/asset-029.jpg",
+      "alt": "Imagen de un personaje, lugar o elemento del mundo de Harry Potter.",
+      "answer": "Azkaban",
+      "acceptedAnswers": [
+        "Prisión de Azkaban"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: azkaban.jpg.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "personajes-harry-potter-030",
+      "type": "image",
+      "image": "/media/personajes-harry-potter/asset-030.jpg",
+      "alt": "Imagen de un personaje, lugar o elemento del mundo de Harry Potter.",
+      "answer": "Bosque Prohibido",
+      "acceptedAnswers": [],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: bosque_prohibido.jpg.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "personajes-harry-potter-031",
+      "type": "image",
+      "image": "/media/personajes-harry-potter/asset-031.jpg",
+      "alt": "Imagen de un personaje, lugar o elemento del mundo de Harry Potter.",
+      "answer": "Copa de los Tres Magos",
+      "acceptedAnswers": [
+        "Copa de los tres magos",
+        "Copa de fuego"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: copa_3_magos.jpg.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "personajes-harry-potter-032",
+      "type": "image",
+      "image": "/media/personajes-harry-potter/asset-032.jpeg",
+      "alt": "Imagen de un personaje, lugar o elemento del mundo de Harry Potter.",
+      "answer": "Dolores Umbridge",
+      "acceptedAnswers": [
+        "Umbridge"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: dolores.jpeg.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "personajes-harry-potter-033",
+      "type": "image",
+      "image": "/media/personajes-harry-potter/asset-033.jpeg",
+      "alt": "Imagen de un personaje, lugar o elemento del mundo de Harry Potter.",
+      "answer": "Dudley Dursley",
+      "acceptedAnswers": [
+        "Dudley"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: dudley.jpeg.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "personajes-harry-potter-034",
+      "type": "image",
+      "image": "/media/personajes-harry-potter/asset-034.jpg",
+      "alt": "Imagen de un personaje, lugar o elemento del mundo de Harry Potter.",
+      "answer": "Gilderoy Lockhart",
+      "acceptedAnswers": [
+        "Lockhart"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: gilderoy_lockhart.jpg.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "personajes-harry-potter-035",
+      "type": "image",
+      "image": "/media/personajes-harry-potter/asset-035.jpg",
+      "alt": "Imagen de un personaje, lugar o elemento del mundo de Harry Potter.",
+      "answer": "Lucius Malfoy",
+      "acceptedAnswers": [
+        "Lucius"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: lucius.jpg.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "personajes-harry-potter-036",
+      "type": "image",
+      "image": "/media/personajes-harry-potter/asset-036.jpg",
+      "alt": "Imagen de un personaje, lugar o elemento del mundo de Harry Potter.",
+      "answer": "Peter Pettigrew",
+      "acceptedAnswers": [
+        "Colagusano"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: peter_petigrew.jpg.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "personajes-harry-potter-037",
+      "type": "image",
+      "image": "/media/personajes-harry-potter/asset-037.jpg",
+      "alt": "Imagen de un personaje, lugar o elemento del mundo de Harry Potter.",
+      "answer": "Cho Chang",
+      "acceptedAnswers": [],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: cho.jpg.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "personajes-harry-potter-038",
+      "type": "image",
+      "image": "/media/personajes-harry-potter/asset-038.png",
+      "alt": "Imagen de un personaje, lugar o elemento del mundo de Harry Potter.",
+      "answer": "Giratiempo",
+      "acceptedAnswers": [
+        "Volteador del tiempo",
+        "Time-Turner"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: giratiempo.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "personajes-harry-potter-039",
+      "type": "image",
+      "image": "/media/personajes-harry-potter/asset-039.jpg",
+      "alt": "Imagen de un personaje, lugar o elemento del mundo de Harry Potter.",
+      "answer": "Thestral",
+      "acceptedAnswers": [
+        "Thestrals"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: thestral.jpg.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "personajes-harry-potter-040",
+      "type": "image",
+      "image": "/media/personajes-harry-potter/asset-040.jpg",
+      "alt": "Imagen de un personaje, lugar o elemento del mundo de Harry Potter.",
+      "answer": "Varita de Saúco",
+      "acceptedAnswers": [
+        "Varita de sauco",
+        "Elder Wand"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: varita_sauco.jpg.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    }
+  ]
+}

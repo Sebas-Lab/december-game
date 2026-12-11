@@ -1,0 +1,326 @@
+{
+  "schemaVersion": 1,
+  "id": "refranes-dichos-incompletos",
+  "cards": [
+    {
+      "id": "refranes-dichos-incompletos-001",
+      "type": "text",
+      "prompt": "A caballo regalado…",
+      "answer": "No se le mira el diente",
+      "acceptedAnswers": [],
+      "difficulty": "easy"
+    },
+    {
+      "id": "refranes-dichos-incompletos-002",
+      "type": "text",
+      "prompt": "Más vale pájaro en mano…",
+      "answer": "Que ciento volando",
+      "acceptedAnswers": [],
+      "difficulty": "easy"
+    },
+    {
+      "id": "refranes-dichos-incompletos-003",
+      "type": "text",
+      "prompt": "Al mal tiempo…",
+      "answer": "Buena cara",
+      "acceptedAnswers": [],
+      "difficulty": "easy"
+    },
+    {
+      "id": "refranes-dichos-incompletos-004",
+      "type": "text",
+      "prompt": "No hay mal…",
+      "answer": "Que por bien no venga",
+      "acceptedAnswers": [],
+      "difficulty": "easy"
+    },
+    {
+      "id": "refranes-dichos-incompletos-005",
+      "type": "text",
+      "prompt": "Ojo por ojo…",
+      "answer": "Diente por diente",
+      "acceptedAnswers": [],
+      "difficulty": "easy"
+    },
+    {
+      "id": "refranes-dichos-incompletos-006",
+      "type": "text",
+      "prompt": "Dime con quién andas…",
+      "answer": "Y te diré quién eres",
+      "acceptedAnswers": [],
+      "difficulty": "easy"
+    },
+    {
+      "id": "refranes-dichos-incompletos-007",
+      "type": "text",
+      "prompt": "En boca cerrada…",
+      "answer": "No entran moscas",
+      "acceptedAnswers": [],
+      "difficulty": "easy"
+    },
+    {
+      "id": "refranes-dichos-incompletos-008",
+      "type": "text",
+      "prompt": "Camarón que se duerme…",
+      "answer": "Se lo lleva la corriente",
+      "acceptedAnswers": [],
+      "difficulty": "easy"
+    },
+    {
+      "id": "refranes-dichos-incompletos-009",
+      "type": "text",
+      "prompt": "El que mucho abarca…",
+      "answer": "Poco aprieta",
+      "acceptedAnswers": [],
+      "difficulty": "easy"
+    },
+    {
+      "id": "refranes-dichos-incompletos-010",
+      "type": "text",
+      "prompt": "Al que madruga…",
+      "answer": "Dios le ayuda",
+      "acceptedAnswers": [],
+      "difficulty": "easy"
+    },
+    {
+      "id": "refranes-dichos-incompletos-011",
+      "type": "text",
+      "prompt": "Perro que ladra…",
+      "answer": "No muerde",
+      "acceptedAnswers": [],
+      "difficulty": "medium"
+    },
+    {
+      "id": "refranes-dichos-incompletos-012",
+      "type": "text",
+      "prompt": "De tal palo…",
+      "answer": "Tal astilla",
+      "acceptedAnswers": [],
+      "difficulty": "medium"
+    },
+    {
+      "id": "refranes-dichos-incompletos-013",
+      "type": "text",
+      "prompt": "No dejes para mañana…",
+      "answer": "Lo que puedes hacer hoy",
+      "acceptedAnswers": [],
+      "difficulty": "medium"
+    },
+    {
+      "id": "refranes-dichos-incompletos-014",
+      "type": "text",
+      "prompt": "Más vale tarde…",
+      "answer": "Que nunca",
+      "acceptedAnswers": [],
+      "difficulty": "medium"
+    },
+    {
+      "id": "refranes-dichos-incompletos-015",
+      "type": "text",
+      "prompt": "Cuando el río suena…",
+      "answer": "Piedras trae",
+      "acceptedAnswers": [],
+      "difficulty": "medium"
+    },
+    {
+      "id": "refranes-dichos-incompletos-016",
+      "type": "text",
+      "prompt": "Cría cuervos…",
+      "answer": "Y te sacarán los ojos",
+      "acceptedAnswers": [],
+      "difficulty": "medium"
+    },
+    {
+      "id": "refranes-dichos-incompletos-017",
+      "type": "text",
+      "prompt": "Aunque la mona se vista de seda…",
+      "answer": "Mona se queda",
+      "acceptedAnswers": [],
+      "difficulty": "medium"
+    },
+    {
+      "id": "refranes-dichos-incompletos-018",
+      "type": "text",
+      "prompt": "El hábito…",
+      "answer": "No hace al monje",
+      "acceptedAnswers": [],
+      "difficulty": "medium"
+    },
+    {
+      "id": "refranes-dichos-incompletos-019",
+      "type": "text",
+      "prompt": "En casa de herrero…",
+      "answer": "Cuchillo de palo",
+      "acceptedAnswers": [],
+      "difficulty": "medium"
+    },
+    {
+      "id": "refranes-dichos-incompletos-020",
+      "type": "text",
+      "prompt": "A falta de pan…",
+      "answer": "Buenas son tortas",
+      "acceptedAnswers": [],
+      "difficulty": "medium"
+    },
+    {
+      "id": "refranes-dichos-incompletos-021",
+      "type": "text",
+      "prompt": "Zapatero…",
+      "answer": "A tus zapatos",
+      "acceptedAnswers": [],
+      "difficulty": "medium"
+    },
+    {
+      "id": "refranes-dichos-incompletos-022",
+      "type": "text",
+      "prompt": "Del dicho al hecho…",
+      "answer": "Hay mucho trecho",
+      "acceptedAnswers": [],
+      "difficulty": "medium"
+    },
+    {
+      "id": "refranes-dichos-incompletos-023",
+      "type": "text",
+      "prompt": "Quien siembra vientos…",
+      "answer": "Cosecha tempestades",
+      "acceptedAnswers": [],
+      "difficulty": "medium"
+    },
+    {
+      "id": "refranes-dichos-incompletos-024",
+      "type": "text",
+      "prompt": "No todo lo que brilla…",
+      "answer": "Es oro",
+      "acceptedAnswers": [],
+      "difficulty": "medium"
+    },
+    {
+      "id": "refranes-dichos-incompletos-025",
+      "type": "text",
+      "prompt": "Más sabe el diablo por viejo…",
+      "answer": "Que por diablo",
+      "acceptedAnswers": [],
+      "difficulty": "medium"
+    },
+    {
+      "id": "refranes-dichos-incompletos-026",
+      "type": "text",
+      "prompt": "El que ríe último…",
+      "answer": "Ríe mejor",
+      "acceptedAnswers": [],
+      "difficulty": "medium"
+    },
+    {
+      "id": "refranes-dichos-incompletos-027",
+      "type": "text",
+      "prompt": "A buen entendedor…",
+      "answer": "Pocas palabras bastan",
+      "acceptedAnswers": [],
+      "difficulty": "medium"
+    },
+    {
+      "id": "refranes-dichos-incompletos-028",
+      "type": "text",
+      "prompt": "Agua que no has de beber…",
+      "answer": "Déjala correr",
+      "acceptedAnswers": [],
+      "difficulty": "hard"
+    },
+    {
+      "id": "refranes-dichos-incompletos-029",
+      "type": "text",
+      "prompt": "Barriga llena…",
+      "answer": "Corazón contento",
+      "acceptedAnswers": [],
+      "difficulty": "hard"
+    },
+    {
+      "id": "refranes-dichos-incompletos-030",
+      "type": "text",
+      "prompt": "Árbol que nace torcido…",
+      "answer": "Jamás su tronco endereza",
+      "acceptedAnswers": [],
+      "difficulty": "hard"
+    },
+    {
+      "id": "refranes-dichos-incompletos-031",
+      "type": "text",
+      "prompt": "A palabras necias…",
+      "answer": "Oídos sordos",
+      "acceptedAnswers": [],
+      "difficulty": "hard"
+    },
+    {
+      "id": "refranes-dichos-incompletos-032",
+      "type": "text",
+      "prompt": "De noche todos los gatos…",
+      "answer": "Son pardos",
+      "acceptedAnswers": [],
+      "difficulty": "hard"
+    },
+    {
+      "id": "refranes-dichos-incompletos-033",
+      "type": "text",
+      "prompt": "Haz bien…",
+      "answer": "Y no mires a quién",
+      "acceptedAnswers": [],
+      "difficulty": "hard"
+    },
+    {
+      "id": "refranes-dichos-incompletos-034",
+      "type": "text",
+      "prompt": "No hay peor ciego…",
+      "answer": "Que el que no quiere ver",
+      "acceptedAnswers": [],
+      "difficulty": "hard"
+    },
+    {
+      "id": "refranes-dichos-incompletos-035",
+      "type": "text",
+      "prompt": "El pez por la boca…",
+      "answer": "Muere",
+      "acceptedAnswers": [],
+      "difficulty": "hard"
+    },
+    {
+      "id": "refranes-dichos-incompletos-036",
+      "type": "text",
+      "prompt": "Más vale prevenir…",
+      "answer": "Que lamentar",
+      "acceptedAnswers": [],
+      "difficulty": "hard"
+    },
+    {
+      "id": "refranes-dichos-incompletos-037",
+      "type": "text",
+      "prompt": "A grandes males…",
+      "answer": "Grandes remedios",
+      "acceptedAnswers": [],
+      "difficulty": "hard"
+    },
+    {
+      "id": "refranes-dichos-incompletos-038",
+      "type": "text",
+      "prompt": "No hay peor lucha…",
+      "answer": "Que la que no se hace",
+      "acceptedAnswers": [],
+      "difficulty": "hard"
+    },
+    {
+      "id": "refranes-dichos-incompletos-039",
+      "type": "text",
+      "prompt": "Una golondrina…",
+      "answer": "No hace verano",
+      "acceptedAnswers": [],
+      "difficulty": "hard"
+    },
+    {
+      "id": "refranes-dichos-incompletos-040",
+      "type": "text",
+      "prompt": "Dios los cría…",
+      "answer": "Y ellos se juntan",
+      "acceptedAnswers": [],
+      "difficulty": "hard"
+    }
+  ]
+}

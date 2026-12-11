@@ -1,0 +1,594 @@
+{
+  "schemaVersion": 1,
+  "id": "animales",
+  "cards": [
+    {
+      "id": "animales-001",
+      "type": "image",
+      "image": "/media/animales/asset-001.png",
+      "alt": "Fotografía de un animal, sin texto.",
+      "answer": "Caballo",
+      "acceptedAnswers": [],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: caballo.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "animales-002",
+      "type": "image",
+      "image": "/media/animales/asset-002.png",
+      "alt": "Fotografía de un animal, sin texto.",
+      "answer": "Cerdo",
+      "acceptedAnswers": [],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: cerdo.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "animales-003",
+      "type": "image",
+      "image": "/media/animales/asset-003.png",
+      "alt": "Fotografía de un animal, sin texto.",
+      "answer": "Conejo",
+      "acceptedAnswers": [],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: conejo.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "animales-004",
+      "type": "image",
+      "image": "/media/animales/asset-004.png",
+      "alt": "Fotografía de un animal, sin texto.",
+      "answer": "Delfín",
+      "acceptedAnswers": [
+        "Delfin"
+      ],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: delfin.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "animales-005",
+      "type": "image",
+      "image": "/media/animales/asset-005.png",
+      "alt": "Fotografía de un animal, sin texto.",
+      "answer": "Elefante",
+      "acceptedAnswers": [],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: elefante.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "animales-006",
+      "type": "image",
+      "image": "/media/animales/asset-006.png",
+      "alt": "Fotografía de un animal, sin texto.",
+      "answer": "Gato",
+      "acceptedAnswers": [],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: gato.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "animales-007",
+      "type": "image",
+      "image": "/media/animales/asset-007.png",
+      "alt": "Fotografía de un animal, sin texto.",
+      "answer": "León",
+      "acceptedAnswers": [
+        "Leon"
+      ],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: leon.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "animales-008",
+      "type": "image",
+      "image": "/media/animales/asset-008.png",
+      "alt": "Fotografía de un animal, sin texto.",
+      "answer": "Oso",
+      "acceptedAnswers": [],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: oso.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "animales-009",
+      "type": "image",
+      "image": "/media/animales/asset-009.png",
+      "alt": "Fotografía de un animal, sin texto.",
+      "answer": "Perro",
+      "acceptedAnswers": [],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: perro.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "animales-010",
+      "type": "image",
+      "image": "/media/animales/asset-010.png",
+      "alt": "Fotografía de un animal, sin texto.",
+      "answer": "Vaca",
+      "acceptedAnswers": [],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: vaca.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "animales-011",
+      "type": "image",
+      "image": "/media/animales/asset-011.png",
+      "alt": "Fotografía de un animal, sin texto.",
+      "answer": "Águila",
+      "acceptedAnswers": [
+        "Aguila"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: aguila.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "animales-012",
+      "type": "image",
+      "image": "/media/animales/asset-012.png",
+      "alt": "Fotografía de un animal, sin texto.",
+      "answer": "Búho",
+      "acceptedAnswers": [
+        "Buho"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: buho.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "animales-013",
+      "type": "image",
+      "image": "/media/animales/asset-013.png",
+      "alt": "Fotografía de un animal, sin texto.",
+      "answer": "Canguro",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: canguro.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "animales-014",
+      "type": "image",
+      "image": "/media/animales/asset-014.png",
+      "alt": "Fotografía de un animal, sin texto.",
+      "answer": "Cebra",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: cebra.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "animales-015",
+      "type": "image",
+      "image": "/media/animales/asset-015.png",
+      "alt": "Fotografía de un animal, sin texto.",
+      "answer": "Cocodrilo",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: cocodrilo.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "animales-016",
+      "type": "image",
+      "image": "/media/animales/asset-016.png",
+      "alt": "Fotografía de un animal, sin texto.",
+      "answer": "Flamenco",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: flamenco.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "animales-017",
+      "type": "image",
+      "image": "/media/animales/asset-017.png",
+      "alt": "Fotografía de un animal, sin texto.",
+      "answer": "Gallina",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: gallina.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "animales-018",
+      "type": "image",
+      "image": "/media/animales/asset-018.png",
+      "alt": "Fotografía de un animal, sin texto.",
+      "answer": "Jirafa",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: jirafa.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "animales-019",
+      "type": "image",
+      "image": "/media/animales/asset-019.png",
+      "alt": "Fotografía de un animal, sin texto.",
+      "answer": "Koala",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: koala.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "animales-020",
+      "type": "image",
+      "image": "/media/animales/asset-020.png",
+      "alt": "Fotografía de un animal, sin texto.",
+      "answer": "Lobo",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: lobo.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "animales-021",
+      "type": "image",
+      "image": "/media/animales/asset-021.png",
+      "alt": "Fotografía de un animal, sin texto.",
+      "answer": "Loro",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: loro.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "animales-022",
+      "type": "image",
+      "image": "/media/animales/asset-022.png",
+      "alt": "Fotografía de un animal, sin texto.",
+      "answer": "Mono",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: mono.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "animales-023",
+      "type": "image",
+      "image": "/media/animales/asset-023.png",
+      "alt": "Fotografía de un animal, sin texto.",
+      "answer": "Panda",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: panda.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "animales-024",
+      "type": "image",
+      "image": "/media/animales/asset-024.png",
+      "alt": "Fotografía de un animal, sin texto.",
+      "answer": "Pingüino",
+      "acceptedAnswers": [
+        "Pinguino"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: pinguino.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "animales-025",
+      "type": "image",
+      "image": "/media/animales/asset-025.png",
+      "alt": "Fotografía de un animal, sin texto.",
+      "answer": "Rana",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: rana.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "animales-026",
+      "type": "image",
+      "image": "/media/animales/asset-026.png",
+      "alt": "Fotografía de un animal, sin texto.",
+      "answer": "Tortuga",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: tortuga.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "animales-027",
+      "type": "image",
+      "image": "/media/animales/asset-027.png",
+      "alt": "Fotografía de un animal, sin texto.",
+      "answer": "Zorro",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: zorro.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "animales-028",
+      "type": "image",
+      "image": "/media/animales/asset-028.png",
+      "alt": "Fotografía de un animal, sin texto.",
+      "answer": "Ajolote",
+      "acceptedAnswers": [
+        "Axolote",
+        "Axolotl"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: ajolote.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "animales-029",
+      "type": "image",
+      "image": "/media/animales/asset-029.png",
+      "alt": "Fotografía de un animal, sin texto.",
+      "answer": "Capibara",
+      "acceptedAnswers": [
+        "Carpincho",
+        "Capybara"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: capibara.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "animales-030",
+      "type": "image",
+      "image": "/media/animales/asset-030.png",
+      "alt": "Fotografía de un animal, sin texto.",
+      "answer": "Lémur",
+      "acceptedAnswers": [
+        "Lemur"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: lemur.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "animales-031",
+      "type": "image",
+      "image": "/media/animales/asset-031.png",
+      "alt": "Fotografía de un animal, sin texto.",
+      "answer": "Ornitorrinco",
+      "acceptedAnswers": [
+        "Platipo",
+        "Platypus"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: ornitorinco.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "animales-032",
+      "type": "image",
+      "image": "/media/animales/asset-032.png",
+      "alt": "Fotografía de un animal, sin texto.",
+      "answer": "Oveja",
+      "acceptedAnswers": [],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: oveja.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "animales-033",
+      "type": "image",
+      "image": "/media/animales/asset-033.png",
+      "alt": "Fotografía de un animal, sin texto.",
+      "answer": "Pavo real",
+      "acceptedAnswers": [
+        "Pavo real macho",
+        "Pavo real común"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: pavo_real.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "animales-034",
+      "type": "image",
+      "image": "/media/animales/asset-034.png",
+      "alt": "Fotografía de un animal, sin texto.",
+      "answer": "Perezoso",
+      "acceptedAnswers": [],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: perezoso.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "animales-035",
+      "type": "image",
+      "image": "/media/animales/asset-035.png",
+      "alt": "Fotografía de un animal, sin texto.",
+      "answer": "Pulpo",
+      "acceptedAnswers": [],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: pulpo.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "animales-036",
+      "type": "image",
+      "image": "/media/animales/asset-036.png",
+      "alt": "Fotografía de un animal, sin texto.",
+      "answer": "Rinoceronte",
+      "acceptedAnswers": [],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: rinoceronte.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "animales-037",
+      "type": "image",
+      "image": "/media/animales/asset-037.png",
+      "alt": "Fotografía de un animal, sin texto.",
+      "answer": "Serpiente",
+      "acceptedAnswers": [],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: serpiente.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "animales-038",
+      "type": "image",
+      "image": "/media/animales/asset-038.png",
+      "alt": "Fotografía de un animal, sin texto.",
+      "answer": "Suricata",
+      "acceptedAnswers": [
+        "Suricato"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: suricata.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "animales-039",
+      "type": "image",
+      "image": "/media/animales/asset-039.png",
+      "alt": "Fotografía de un animal, sin texto.",
+      "answer": "Tiburón",
+      "acceptedAnswers": [
+        "Tiburon"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: tiburon.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "animales-040",
+      "type": "image",
+      "image": "/media/animales/asset-040.png",
+      "alt": "Fotografía de un animal, sin texto.",
+      "answer": "Tigre",
+      "acceptedAnswers": [],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: tigre.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    }
+  ]
+}

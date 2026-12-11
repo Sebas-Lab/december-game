@@ -1,0 +1,632 @@
+{
+  "schemaVersion": 1,
+  "id": "verduras-vegetales",
+  "cards": [
+    {
+      "id": "verduras-vegetales-001",
+      "type": "image",
+      "image": "/media/verduras-vegetales/asset-001.png",
+      "alt": "Fotografía de una verdura o vegetal, sin texto.",
+      "answer": "Ajo",
+      "acceptedAnswers": [
+        "Ajos"
+      ],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: ajos.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "verduras-vegetales-002",
+      "type": "image",
+      "image": "/media/verduras-vegetales/asset-002.png",
+      "alt": "Fotografía de una verdura o vegetal, sin texto.",
+      "answer": "Brócoli",
+      "acceptedAnswers": [
+        "Brocoli"
+      ],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: brocoli.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "verduras-vegetales-003",
+      "type": "image",
+      "image": "/media/verduras-vegetales/asset-003.png",
+      "alt": "Fotografía de una verdura o vegetal, sin texto.",
+      "answer": "Cebolla",
+      "acceptedAnswers": [],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: cebolla.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "verduras-vegetales-004",
+      "type": "image",
+      "image": "/media/verduras-vegetales/asset-004.png",
+      "alt": "Fotografía de una verdura o vegetal, sin texto.",
+      "answer": "Espinaca",
+      "acceptedAnswers": [
+        "Espinacas"
+      ],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: espinacas.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "verduras-vegetales-005",
+      "type": "image",
+      "image": "/media/verduras-vegetales/asset-005.png",
+      "alt": "Fotografía de una verdura o vegetal, sin texto.",
+      "answer": "Lechuga",
+      "acceptedAnswers": [],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: lechuga.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "verduras-vegetales-006",
+      "type": "image",
+      "image": "/media/verduras-vegetales/asset-006.png",
+      "alt": "Fotografía de una verdura o vegetal, sin texto.",
+      "answer": "Maíz",
+      "acceptedAnswers": [
+        "Maiz",
+        "Choclo",
+        "Elote"
+      ],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: maiz.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "verduras-vegetales-007",
+      "type": "image",
+      "image": "/media/verduras-vegetales/asset-007.png",
+      "alt": "Fotografía de una verdura o vegetal, sin texto.",
+      "answer": "Papa",
+      "acceptedAnswers": [
+        "Patata",
+        "Papas"
+      ],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: papas.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "verduras-vegetales-008",
+      "type": "image",
+      "image": "/media/verduras-vegetales/asset-008.png",
+      "alt": "Fotografía de una verdura o vegetal, sin texto.",
+      "answer": "Tomate",
+      "acceptedAnswers": [
+        "Jitomate",
+        "Tomates"
+      ],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: tomates.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "verduras-vegetales-009",
+      "type": "image",
+      "image": "/media/verduras-vegetales/asset-009.png",
+      "alt": "Fotografía de una verdura o vegetal, sin texto.",
+      "answer": "Zanahoria",
+      "acceptedAnswers": [],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: zanahoria.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "verduras-vegetales-010",
+      "type": "image",
+      "image": "/media/shared-asset-001.png",
+      "alt": "Fotografía de una verdura o vegetal, sin texto.",
+      "answer": "Aguacate",
+      "acceptedAnswers": [
+        "Palta"
+      ],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Copia de una imagen aportada por el usuario desde content/decks/frutas/asset-011.png (archivo original: aguacate.png).",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "verduras-vegetales-011",
+      "type": "image",
+      "image": "/media/verduras-vegetales/asset-011.png",
+      "alt": "Fotografía de una verdura o vegetal, sin texto.",
+      "answer": "Acelga",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: acelga.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "verduras-vegetales-012",
+      "type": "image",
+      "image": "/media/verduras-vegetales/asset-012.png",
+      "alt": "Fotografía de una verdura o vegetal, sin texto.",
+      "answer": "Apio",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: apio.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "verduras-vegetales-013",
+      "type": "image",
+      "image": "/media/verduras-vegetales/asset-013.png",
+      "alt": "Fotografía de una verdura o vegetal, sin texto.",
+      "answer": "Berenjena",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: berenjena.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "verduras-vegetales-014",
+      "type": "image",
+      "image": "/media/verduras-vegetales/asset-014.png",
+      "alt": "Fotografía de una verdura o vegetal, sin texto.",
+      "answer": "Calabacín",
+      "acceptedAnswers": [
+        "Calabacin",
+        "Zucchini"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: calabacin.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "verduras-vegetales-015",
+      "type": "image",
+      "image": "/media/verduras-vegetales/asset-015.png",
+      "alt": "Fotografía de una verdura o vegetal, sin texto.",
+      "answer": "Calabaza",
+      "acceptedAnswers": [
+        "Zapallo"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: calabaza.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "verduras-vegetales-016",
+      "type": "image",
+      "image": "/media/verduras-vegetales/asset-016.png",
+      "alt": "Fotografía de una verdura o vegetal, sin texto.",
+      "answer": "Camote",
+      "acceptedAnswers": [
+        "Batata",
+        "Boniato"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: camote.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "verduras-vegetales-017",
+      "type": "image",
+      "image": "/media/verduras-vegetales/asset-017.png",
+      "alt": "Fotografía de una verdura o vegetal, sin texto.",
+      "answer": "Cebollín",
+      "acceptedAnswers": [
+        "Cebollino"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: cebollin.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "verduras-vegetales-018",
+      "type": "image",
+      "image": "/media/verduras-vegetales/asset-018.png",
+      "alt": "Fotografía de una verdura o vegetal, sin texto.",
+      "answer": "Chayote",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: chayote.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "verduras-vegetales-019",
+      "type": "image",
+      "image": "/media/verduras-vegetales/asset-019.png",
+      "alt": "Fotografía de una verdura o vegetal, sin texto.",
+      "answer": "Cilantro",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: cilantro.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "verduras-vegetales-020",
+      "type": "image",
+      "image": "/media/verduras-vegetales/asset-020.png",
+      "alt": "Fotografía de una verdura o vegetal, sin texto.",
+      "answer": "Col rizada",
+      "acceptedAnswers": [
+        "Kale",
+        "Col"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: col.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "verduras-vegetales-021",
+      "type": "image",
+      "image": "/media/verduras-vegetales/asset-021.png",
+      "alt": "Fotografía de una verdura o vegetal, sin texto.",
+      "answer": "Coles de Bruselas",
+      "acceptedAnswers": [
+        "Coles de Bruselas"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: coles.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "verduras-vegetales-022",
+      "type": "image",
+      "image": "/media/verduras-vegetales/asset-022.png",
+      "alt": "Fotografía de una verdura o vegetal, sin texto.",
+      "answer": "Coliflor",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: coliflor.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "verduras-vegetales-023",
+      "type": "image",
+      "image": "/media/verduras-vegetales/asset-023.png",
+      "alt": "Fotografía de una verdura o vegetal, sin texto.",
+      "answer": "Espárragos",
+      "acceptedAnswers": [
+        "Esparragos"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: esparragos.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "verduras-vegetales-024",
+      "type": "image",
+      "image": "/media/verduras-vegetales/asset-024.png",
+      "alt": "Fotografía de una verdura o vegetal, sin texto.",
+      "answer": "Guisantes",
+      "acceptedAnswers": [
+        "Arvejas",
+        "Chícharos"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: guisantes.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "verduras-vegetales-025",
+      "type": "image",
+      "image": "/media/verduras-vegetales/asset-025.png",
+      "alt": "Fotografía de una verdura o vegetal, sin texto.",
+      "answer": "Hongos",
+      "acceptedAnswers": [
+        "Setas",
+        "Champiñones"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: hongos.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "verduras-vegetales-026",
+      "type": "image",
+      "image": "/media/verduras-vegetales/asset-026.png",
+      "alt": "Fotografía de una verdura o vegetal, sin texto.",
+      "answer": "Jalapeño",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: jalapeño.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "verduras-vegetales-027",
+      "type": "image",
+      "image": "/media/verduras-vegetales/asset-027.png",
+      "alt": "Fotografía de una verdura o vegetal, sin texto.",
+      "answer": "Pepino",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: pepino.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "verduras-vegetales-028",
+      "type": "image",
+      "image": "/media/verduras-vegetales/asset-028.png",
+      "alt": "Fotografía de una verdura o vegetal, sin texto.",
+      "answer": "Alcachofa",
+      "acceptedAnswers": [],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: alcachofa.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "verduras-vegetales-029",
+      "type": "image",
+      "image": "/media/verduras-vegetales/asset-029.png",
+      "alt": "Fotografía de una verdura o vegetal, sin texto.",
+      "answer": "Jengibre",
+      "acceptedAnswers": [],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: jengibre.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "verduras-vegetales-030",
+      "type": "image",
+      "image": "/media/verduras-vegetales/asset-030.png",
+      "alt": "Fotografía de una verdura o vegetal, sin texto.",
+      "answer": "Jícama",
+      "acceptedAnswers": [
+        "Jicama"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: jicama.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "verduras-vegetales-031",
+      "type": "image",
+      "image": "/media/verduras-vegetales/asset-031.png",
+      "alt": "Fotografía de una verdura o vegetal, sin texto.",
+      "answer": "Nabo",
+      "acceptedAnswers": [
+        "Nabos"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: nabos.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "verduras-vegetales-032",
+      "type": "image",
+      "image": "/media/verduras-vegetales/asset-032.png",
+      "alt": "Fotografía de una verdura o vegetal, sin texto.",
+      "answer": "Palmito",
+      "acceptedAnswers": [
+        "Palmitos",
+        "Palmito de palmera"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: palmito.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "verduras-vegetales-033",
+      "type": "image",
+      "image": "/media/verduras-vegetales/asset-033.png",
+      "alt": "Fotografía de una verdura o vegetal, sin texto.",
+      "answer": "Perejil",
+      "acceptedAnswers": [],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: perejil.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "verduras-vegetales-034",
+      "type": "image",
+      "image": "/media/verduras-vegetales/asset-034.png",
+      "alt": "Fotografía de una verdura o vegetal, sin texto.",
+      "answer": "Pimiento morrón",
+      "acceptedAnswers": [
+        "Pimiento",
+        "Chile dulce",
+        "Pimentón"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: pimiento.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "verduras-vegetales-035",
+      "type": "image",
+      "image": "/media/verduras-vegetales/asset-035.png",
+      "alt": "Fotografía de una verdura o vegetal, sin texto.",
+      "answer": "Puerro",
+      "acceptedAnswers": [
+        "Poro"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: puerro.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "verduras-vegetales-036",
+      "type": "image",
+      "image": "/media/verduras-vegetales/asset-036.png",
+      "alt": "Fotografía de una verdura o vegetal, sin texto.",
+      "answer": "Quimbombó",
+      "acceptedAnswers": [
+        "Quimbombo",
+        "Okra"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: quimbombo.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "verduras-vegetales-037",
+      "type": "image",
+      "image": "/media/verduras-vegetales/asset-037.png",
+      "alt": "Fotografía de una verdura o vegetal, sin texto.",
+      "answer": "Rábano",
+      "acceptedAnswers": [
+        "Rabano"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: rabano.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "verduras-vegetales-038",
+      "type": "image",
+      "image": "/media/verduras-vegetales/asset-038.png",
+      "alt": "Fotografía de una verdura o vegetal, sin texto.",
+      "answer": "Remolacha",
+      "acceptedAnswers": [
+        "Betabel",
+        "Betarraga"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: remolacha.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "verduras-vegetales-039",
+      "type": "image",
+      "image": "/media/verduras-vegetales/asset-039.png",
+      "alt": "Fotografía de una verdura o vegetal, sin texto.",
+      "answer": "Repollo",
+      "acceptedAnswers": [
+        "Col"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: repollo.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "verduras-vegetales-040",
+      "type": "image",
+      "image": "/media/verduras-vegetales/asset-040.png",
+      "alt": "Fotografía de una verdura o vegetal, sin texto.",
+      "answer": "Yuca",
+      "acceptedAnswers": [
+        "Mandioca"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: yuca.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    }
+  ]
+}

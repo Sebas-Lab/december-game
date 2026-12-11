@@ -1,0 +1,288 @@
+{
+  "schemaVersion": 1,
+  "id": "operaciones-matematicas",
+  "version": 3,
+  "generator": null,
+  "cards": [
+    {
+      "id": "operaciones-matematicas-provided-001",
+      "type": "text",
+      "prompt": "2 + 2",
+      "answer": "4",
+      "difficulty": "easy"
+    },
+    {
+      "id": "operaciones-matematicas-provided-002",
+      "type": "text",
+      "prompt": "5 + 3",
+      "answer": "8",
+      "difficulty": "easy"
+    },
+    {
+      "id": "operaciones-matematicas-provided-003",
+      "type": "text",
+      "prompt": "9 − 4",
+      "answer": "5",
+      "difficulty": "easy"
+    },
+    {
+      "id": "operaciones-matematicas-provided-004",
+      "type": "text",
+      "prompt": "7 + 6",
+      "answer": "13",
+      "difficulty": "easy"
+    },
+    {
+      "id": "operaciones-matematicas-provided-005",
+      "type": "text",
+      "prompt": "12 − 5",
+      "answer": "7",
+      "difficulty": "easy"
+    },
+    {
+      "id": "operaciones-matematicas-provided-006",
+      "type": "text",
+      "prompt": "3 × 4",
+      "answer": "12",
+      "difficulty": "easy"
+    },
+    {
+      "id": "operaciones-matematicas-provided-007",
+      "type": "text",
+      "prompt": "5 × 5",
+      "answer": "25",
+      "difficulty": "easy"
+    },
+    {
+      "id": "operaciones-matematicas-provided-008",
+      "type": "text",
+      "prompt": "10 + 8",
+      "answer": "18",
+      "difficulty": "easy"
+    },
+    {
+      "id": "operaciones-matematicas-provided-009",
+      "type": "text",
+      "prompt": "15 − 7",
+      "answer": "8",
+      "difficulty": "easy"
+    },
+    {
+      "id": "operaciones-matematicas-provided-010",
+      "type": "text",
+      "prompt": "6 × 3",
+      "answer": "18",
+      "difficulty": "easy"
+    },
+    {
+      "id": "operaciones-matematicas-provided-011",
+      "type": "text",
+      "prompt": "20 − 9",
+      "answer": "11",
+      "difficulty": "easy"
+    },
+    {
+      "id": "operaciones-matematicas-provided-012",
+      "type": "text",
+      "prompt": "14 + 5",
+      "answer": "19",
+      "difficulty": "easy"
+    },
+    {
+      "id": "operaciones-matematicas-provided-013",
+      "type": "text",
+      "prompt": "2 × 8",
+      "answer": "16",
+      "difficulty": "easy"
+    },
+    {
+      "id": "operaciones-matematicas-provided-014",
+      "type": "text",
+      "prompt": "30 − 12",
+      "answer": "18",
+      "difficulty": "easy"
+    },
+    {
+      "id": "operaciones-matematicas-provided-015",
+      "type": "text",
+      "prompt": "25 + 25",
+      "answer": "50",
+      "difficulty": "medium"
+    },
+    {
+      "id": "operaciones-matematicas-provided-016",
+      "type": "text",
+      "prompt": "48 − 19",
+      "answer": "29",
+      "difficulty": "medium"
+    },
+    {
+      "id": "operaciones-matematicas-provided-017",
+      "type": "text",
+      "prompt": "12 × 4",
+      "answer": "48",
+      "difficulty": "medium"
+    },
+    {
+      "id": "operaciones-matematicas-provided-018",
+      "type": "text",
+      "prompt": "36 + 27",
+      "answer": "63",
+      "difficulty": "medium"
+    },
+    {
+      "id": "operaciones-matematicas-provided-019",
+      "type": "text",
+      "prompt": "80 − 35",
+      "answer": "45",
+      "difficulty": "medium"
+    },
+    {
+      "id": "operaciones-matematicas-provided-020",
+      "type": "text",
+      "prompt": "15 × 6",
+      "answer": "90",
+      "difficulty": "medium"
+    },
+    {
+      "id": "operaciones-matematicas-provided-021",
+      "type": "text",
+      "prompt": "125 + 75",
+      "answer": "200",
+      "difficulty": "medium"
+    },
+    {
+      "id": "operaciones-matematicas-provided-022",
+      "type": "text",
+      "prompt": "144 − 58",
+      "answer": "86",
+      "difficulty": "medium"
+    },
+    {
+      "id": "operaciones-matematicas-provided-023",
+      "type": "text",
+      "prompt": "9 × 8",
+      "answer": "72",
+      "difficulty": "medium"
+    },
+    {
+      "id": "operaciones-matematicas-provided-024",
+      "type": "text",
+      "prompt": "67 + 38",
+      "answer": "105",
+      "difficulty": "medium"
+    },
+    {
+      "id": "operaciones-matematicas-provided-025",
+      "type": "text",
+      "prompt": "100 − 47",
+      "answer": "53",
+      "difficulty": "medium"
+    },
+    {
+      "id": "operaciones-matematicas-provided-026",
+      "type": "text",
+      "prompt": "11 × 11",
+      "answer": "121",
+      "difficulty": "medium"
+    },
+    {
+      "id": "operaciones-matematicas-provided-027",
+      "type": "text",
+      "prompt": "250 − 125",
+      "answer": "125",
+      "difficulty": "medium"
+    },
+    {
+      "id": "operaciones-matematicas-provided-028",
+      "type": "text",
+      "prompt": "225 + 234",
+      "answer": "459",
+      "difficulty": "hard"
+    },
+    {
+      "id": "operaciones-matematicas-provided-029",
+      "type": "text",
+      "prompt": "780 − 345",
+      "answer": "435",
+      "difficulty": "hard"
+    },
+    {
+      "id": "operaciones-matematicas-provided-030",
+      "type": "text",
+      "prompt": "368 + 457",
+      "answer": "825",
+      "difficulty": "hard"
+    },
+    {
+      "id": "operaciones-matematicas-provided-031",
+      "type": "text",
+      "prompt": "902 − 478",
+      "answer": "424",
+      "difficulty": "hard"
+    },
+    {
+      "id": "operaciones-matematicas-provided-032",
+      "type": "text",
+      "prompt": "615 + 289",
+      "answer": "904",
+      "difficulty": "hard"
+    },
+    {
+      "id": "operaciones-matematicas-provided-033",
+      "type": "text",
+      "prompt": "1000 − 367",
+      "answer": "633",
+      "difficulty": "hard"
+    },
+    {
+      "id": "operaciones-matematicas-provided-034",
+      "type": "text",
+      "prompt": "746 + 185",
+      "answer": "931",
+      "difficulty": "hard"
+    },
+    {
+      "id": "operaciones-matematicas-provided-035",
+      "type": "text",
+      "prompt": "1200 − 685",
+      "answer": "515",
+      "difficulty": "hard"
+    },
+    {
+      "id": "operaciones-matematicas-provided-036",
+      "type": "text",
+      "prompt": "539 + 376",
+      "answer": "915",
+      "difficulty": "hard"
+    },
+    {
+      "id": "operaciones-matematicas-provided-037",
+      "type": "text",
+      "prompt": "1500 − 725",
+      "answer": "775",
+      "difficulty": "hard"
+    },
+    {
+      "id": "operaciones-matematicas-provided-038",
+      "type": "text",
+      "prompt": "888 + 777",
+      "answer": "1665",
+      "difficulty": "hard"
+    },
+    {
+      "id": "operaciones-matematicas-provided-039",
+      "type": "text",
+      "prompt": "2000 − 1234",
+      "answer": "766",
+      "difficulty": "hard"
+    },
+    {
+      "id": "operaciones-matematicas-provided-040",
+      "type": "text",
+      "prompt": "947 + 586",
+      "answer": "1533",
+      "difficulty": "hard"
+    }
+  ]
+}

@@ -1,0 +1,600 @@
+{
+  "schemaVersion": 1,
+  "id": "personas-influyentes",
+  "cards": [
+    {
+      "id": "personas-influyentes-001",
+      "type": "image",
+      "image": "/media/personas-influyentes/asset-001.png",
+      "alt": "Retrato de una persona influyente.",
+      "answer": "Barack Obama",
+      "acceptedAnswers": [],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: barack_obama.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "personas-influyentes-002",
+      "type": "image",
+      "image": "/media/personas-influyentes/asset-002.png",
+      "alt": "Retrato de una persona influyente.",
+      "answer": "Bill Gates",
+      "acceptedAnswers": [],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: bill_gates.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "personas-influyentes-003",
+      "type": "image",
+      "image": "/media/personas-influyentes/asset-003.png",
+      "alt": "Retrato de una persona influyente.",
+      "answer": "Cristiano Ronaldo",
+      "acceptedAnswers": [
+        "CR7"
+      ],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: cristiano_ronaldo.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "personas-influyentes-004",
+      "type": "image",
+      "image": "/media/personas-influyentes/asset-004.png",
+      "alt": "Retrato de una persona influyente.",
+      "answer": "Donald Trump",
+      "acceptedAnswers": [],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: donald_trump.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "personas-influyentes-005",
+      "type": "image",
+      "image": "/media/personas-influyentes/asset-005.png",
+      "alt": "Retrato de una persona influyente.",
+      "answer": "Dwayne Johnson",
+      "acceptedAnswers": [
+        "The Rock"
+      ],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: dwayne_johnson.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "personas-influyentes-006",
+      "type": "image",
+      "image": "/media/personas-influyentes/asset-006.png",
+      "alt": "Retrato de una persona influyente.",
+      "answer": "Elon Musk",
+      "acceptedAnswers": [],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: elon_musk.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "personas-influyentes-007",
+      "type": "image",
+      "image": "/media/personas-influyentes/asset-007.png",
+      "alt": "Retrato de una persona influyente.",
+      "answer": "Lionel Messi",
+      "acceptedAnswers": [
+        "Leo Messi"
+      ],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: leone_messi.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "personas-influyentes-008",
+      "type": "image",
+      "image": "/media/personas-influyentes/asset-008.png",
+      "alt": "Retrato de una persona influyente.",
+      "answer": "Michael Jordan",
+      "acceptedAnswers": [],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: michael_jordan.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "personas-influyentes-009",
+      "type": "image",
+      "image": "/media/personas-influyentes/asset-009.png",
+      "alt": "Retrato de una persona influyente.",
+      "answer": "Steve Jobs",
+      "acceptedAnswers": [],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: steve_jobs.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "personas-influyentes-010",
+      "type": "image",
+      "image": "/media/personas-influyentes/asset-010.png",
+      "alt": "Retrato de una persona influyente.",
+      "answer": "Albert Einstein",
+      "acceptedAnswers": [],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: albert_einstein.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "personas-influyentes-011",
+      "type": "image",
+      "image": "/media/personas-influyentes/asset-011.png",
+      "alt": "Retrato de una persona influyente.",
+      "answer": "Ana Frank",
+      "acceptedAnswers": [
+        "Anne Frank"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: anne_frank.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "personas-influyentes-012",
+      "type": "image",
+      "image": "/media/personas-influyentes/asset-012.png",
+      "alt": "Retrato de una persona influyente.",
+      "answer": "Charles Darwin",
+      "acceptedAnswers": [
+        "Darwin"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: charles_darwin.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "personas-influyentes-013",
+      "type": "image",
+      "image": "/media/personas-influyentes/asset-013.png",
+      "alt": "Retrato de una persona influyente.",
+      "answer": "Galileo Galilei",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: galileo_galilei.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "personas-influyentes-014",
+      "type": "image",
+      "image": "/media/personas-influyentes/asset-014.png",
+      "alt": "Retrato de una persona influyente.",
+      "answer": "Isaac Newton",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: isaac_newton.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "personas-influyentes-015",
+      "type": "image",
+      "image": "/media/personas-influyentes/asset-015.png",
+      "alt": "Retrato de una persona influyente.",
+      "answer": "Jackie Chan",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: jackie_chan.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "personas-influyentes-016",
+      "type": "image",
+      "image": "/media/personas-influyentes/asset-016.png",
+      "alt": "Retrato de una persona influyente.",
+      "answer": "Jeff Bezos",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: jeff_bezos.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "personas-influyentes-017",
+      "type": "image",
+      "image": "/media/personas-influyentes/asset-017.png",
+      "alt": "Retrato de una persona influyente.",
+      "answer": "J. K. Rowling",
+      "acceptedAnswers": [
+        "JK Rowling",
+        "Joanne Rowling"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: jk_rowling.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "personas-influyentes-018",
+      "type": "image",
+      "image": "/media/personas-influyentes/asset-018.png",
+      "alt": "Retrato de una persona influyente.",
+      "answer": "Leonardo da Vinci",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: leonardo_da_vinci.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "personas-influyentes-019",
+      "type": "image",
+      "image": "/media/personas-influyentes/asset-019.png",
+      "alt": "Retrato de una persona influyente.",
+      "answer": "Malala Yousafzai",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: malala_yousafzai.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "personas-influyentes-020",
+      "type": "image",
+      "image": "/media/personas-influyentes/asset-020.png",
+      "alt": "Retrato de una persona influyente.",
+      "answer": "Nelson Mandela",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: mandela.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "personas-influyentes-021",
+      "type": "image",
+      "image": "/media/personas-influyentes/asset-021.png",
+      "alt": "Retrato de una persona influyente.",
+      "answer": "Mark Zuckerberg",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: mark_zuckerberg.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "personas-influyentes-022",
+      "type": "image",
+      "image": "/media/personas-influyentes/asset-022.png",
+      "alt": "Retrato de una persona influyente.",
+      "answer": "Muhammad Ali",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: muhammad_ali.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "personas-influyentes-023",
+      "type": "image",
+      "image": "/media/personas-influyentes/asset-023.png",
+      "alt": "Retrato de una persona influyente.",
+      "answer": "Oprah Winfrey",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: oprah_winfrey.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "personas-influyentes-024",
+      "type": "image",
+      "image": "/media/personas-influyentes/asset-024.png",
+      "alt": "Retrato de una persona influyente.",
+      "answer": "Pelé",
+      "acceptedAnswers": [
+        "Edson Arantes do Nascimento"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: pele.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "personas-influyentes-025",
+      "type": "image",
+      "image": "/media/personas-influyentes/asset-025.png",
+      "alt": "Retrato de una persona influyente.",
+      "answer": "Diana, princesa de Gales",
+      "acceptedAnswers": [
+        "Lady Di",
+        "Princesa Diana",
+        "Diana de Gales"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: princesa_diana.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "personas-influyentes-026",
+      "type": "image",
+      "image": "/media/personas-influyentes/asset-026.png",
+      "alt": "Retrato de una persona influyente.",
+      "answer": "Isabel II",
+      "acceptedAnswers": [
+        "Reina Isabel II",
+        "Queen Elizabeth II"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: reina_isabel.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "personas-influyentes-027",
+      "type": "image",
+      "image": "/media/personas-influyentes/asset-027.png",
+      "alt": "Retrato de una persona influyente.",
+      "answer": "Walt Disney",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: walt_disney.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "personas-influyentes-028",
+      "type": "image",
+      "image": "/media/personas-influyentes/asset-028.png",
+      "alt": "Retrato de una persona influyente.",
+      "answer": "Alexander Graham Bell",
+      "acceptedAnswers": [],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: alexander_graham_bell.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "personas-influyentes-029",
+      "type": "image",
+      "image": "/media/personas-influyentes/asset-029.png",
+      "alt": "Retrato de una persona influyente.",
+      "answer": "Amelia Earhart",
+      "acceptedAnswers": [],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: amelia-earhart.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "personas-influyentes-030",
+      "type": "image",
+      "image": "/media/personas-influyentes/asset-030.png",
+      "alt": "Retrato de una persona influyente.",
+      "answer": "Marie Curie",
+      "acceptedAnswers": [],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: curie.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "personas-influyentes-031",
+      "type": "image",
+      "image": "/media/personas-influyentes/asset-031.png",
+      "alt": "Retrato de una persona influyente.",
+      "answer": "Madre Teresa",
+      "acceptedAnswers": [
+        "Teresa de Calcuta"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: madre_teresa.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "personas-influyentes-032",
+      "type": "image",
+      "image": "/media/personas-influyentes/asset-032.png",
+      "alt": "Retrato de una persona influyente.",
+      "answer": "Mahatma Gandhi",
+      "acceptedAnswers": [
+        "Gandhi"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: mahatma_gandhi.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "personas-influyentes-033",
+      "type": "image",
+      "image": "/media/personas-influyentes/asset-033.png",
+      "alt": "Retrato de una persona influyente.",
+      "answer": "Martin Luther King Jr.",
+      "acceptedAnswers": [
+        "Martin Luther King",
+        "MLK"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: martin_luther_king_jr.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "personas-influyentes-034",
+      "type": "image",
+      "image": "/media/personas-influyentes/asset-034.png",
+      "alt": "Retrato de una persona influyente.",
+      "answer": "MrBeast",
+      "acceptedAnswers": [
+        "Mr Beast",
+        "Jimmy Donaldson"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: mr_beast.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "personas-influyentes-035",
+      "type": "image",
+      "image": "/media/personas-influyentes/asset-035.png",
+      "alt": "Retrato de una persona influyente.",
+      "answer": "Charlie Chaplin",
+      "acceptedAnswers": [
+        "Charles Chaplin"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: nikola_tesla.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "personas-influyentes-036",
+      "type": "image",
+      "image": "/media/personas-influyentes/asset-036.png",
+      "alt": "Retrato de una persona influyente.",
+      "answer": "Rosa Parks",
+      "acceptedAnswers": [],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: rosa_parks.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "personas-influyentes-037",
+      "type": "image",
+      "image": "/media/personas-influyentes/asset-037.png",
+      "alt": "Retrato de una persona influyente.",
+      "answer": "Serena Williams",
+      "acceptedAnswers": [],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: serena_williams.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "personas-influyentes-038",
+      "type": "image",
+      "image": "/media/personas-influyentes/asset-038.png",
+      "alt": "Retrato de una persona influyente.",
+      "answer": "Stephen Hawking",
+      "acceptedAnswers": [],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: stephen_hawking.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "personas-influyentes-039",
+      "type": "image",
+      "image": "/media/personas-influyentes/asset-039.png",
+      "alt": "Retrato de una persona influyente.",
+      "answer": "Thomas Edison",
+      "acceptedAnswers": [],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: thomas_edison.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "personas-influyentes-040",
+      "type": "image",
+      "image": "/media/personas-influyentes/asset-040.png",
+      "alt": "Retrato de una persona influyente.",
+      "answer": "Usain Bolt",
+      "acceptedAnswers": [],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: usain_bolt.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    }
+  ]
+}

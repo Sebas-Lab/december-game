@@ -1,0 +1,656 @@
+{
+  "schemaVersion": 1,
+  "id": "versiculos-rvr1960",
+  "translation": "Reina-Valera 1960",
+  "publisher": "Sociedades Bíblicas en América Latina",
+  "copyrightNotice": "Texto bíblico: Reina-Valera 1960 ® © Sociedades Bíblicas en América Latina, 1960.",
+  "useConditions": {
+    "reportedLimit": "Hasta 500 versículos bajo ciertas condiciones, según la pauta proporcionada por el equipo.",
+    "publicReleaseReview": "Pendiente: verificar las condiciones oficiales vigentes antes de publicar una versión accesible públicamente."
+  },
+  "verses": [
+    {
+      "id": "rvr1960-salmos-23-1",
+      "reference": "Salmos 23:1",
+      "acceptedReferences": [
+        "Salmo 23:1"
+      ],
+      "text": "Jehová es mi pastor; nada me faltará.",
+      "author": null,
+      "source": "Reina-Valera 1960",
+      "licenseStatus": "Derechos reservados; condiciones de uso público pendientes de revisión."
+    },
+    {
+      "id": "rvr1960-juan-3-16",
+      "reference": "Juan 3:16",
+      "text": "Porque de tal manera amó Dios al mundo, que ha dado a su Hijo unigénito, para que todo aquel que en él cree, no se pierda, mas tenga vida eterna.",
+      "author": null,
+      "source": "Reina-Valera 1960",
+      "licenseStatus": "Derechos reservados; condiciones de uso público pendientes de revisión."
+    },
+    {
+      "id": "rvr1960-filipenses-4-13",
+      "reference": "Filipenses 4:13",
+      "text": "Todo lo puedo en Cristo que me fortalece.",
+      "author": null,
+      "source": "Reina-Valera 1960",
+      "licenseStatus": "Derechos reservados; condiciones de uso público pendientes de revisión."
+    },
+    {
+      "id": "rvr1960-romanos-8-28",
+      "reference": "Romanos 8:28",
+      "text": "Y sabemos que a los que aman a Dios, todas las cosas les ayudan a bien, esto es, a los que conforme a su propósito son llamados.",
+      "author": null,
+      "source": "Reina-Valera 1960",
+      "licenseStatus": "Derechos reservados; condiciones de uso público pendientes de revisión."
+    },
+    {
+      "id": "rvr1960-proverbios-3-5",
+      "reference": "Proverbios 3:5",
+      "text": "Fíate de Jehová de todo tu corazón, y no te apoyes en tu propia prudencia.",
+      "author": null,
+      "source": "Reina-Valera 1960",
+      "licenseStatus": "Derechos reservados; condiciones de uso público pendientes de revisión."
+    },
+    {
+      "id": "rvr1960-mateo-5-9",
+      "reference": "Mateo 5:9",
+      "text": "Bienaventurados los pacificadores, porque ellos serán llamados hijos de Dios.",
+      "author": null,
+      "source": "Reina-Valera 1960",
+      "licenseStatus": "Derechos reservados; condiciones de uso público pendientes de revisión."
+    },
+    {
+      "id": "rvr1960-genesis-1-1",
+      "reference": "Génesis 1:1",
+      "text": "En el principio creó Dios los cielos y la tierra.",
+      "author": null,
+      "source": "Reina-Valera 1960",
+      "licenseStatus": "Derechos reservados; condiciones de uso público pendientes de revisión."
+    },
+    {
+      "id": "rvr1960-salmos-119-105",
+      "reference": "Salmos 119:105",
+      "text": "Lámpara es a mis pies tu palabra, y lumbrera a mi camino.",
+      "author": null,
+      "source": "Reina-Valera 1960",
+      "licenseStatus": "Derechos reservados; condiciones de uso público pendientes de revisión."
+    },
+    {
+      "id": "rvr1960-mateo-6-33",
+      "reference": "Mateo 6:33",
+      "text": "Mas buscad primeramente el reino de Dios y su justicia, y todas estas cosas os serán añadidas.",
+      "author": null,
+      "source": "Reina-Valera 1960",
+      "licenseStatus": "Derechos reservados; condiciones de uso público pendientes de revisión."
+    },
+    {
+      "id": "rvr1960-jeremias-29-11",
+      "reference": "Jeremías 29:11",
+      "text": "Porque yo sé los pensamientos que tengo acerca de vosotros, dice Jehová, pensamientos de paz, y no de mal, para daros el fin que esperáis.",
+      "author": null,
+      "source": "Reina-Valera 1960",
+      "licenseStatus": "Derechos reservados; condiciones de uso público pendientes de revisión."
+    },
+    {
+      "id": "rvr1960-juan-14-6",
+      "reference": "Juan 14:6",
+      "text": "Jesús le dijo: Yo soy el camino, y la verdad, y la vida; nadie viene al Padre, sino por mí.",
+      "author": null,
+      "source": "Reina-Valera 1960",
+      "licenseStatus": "Derechos reservados; condiciones de uso público pendientes de revisión."
+    },
+    {
+      "id": "rvr1960-romanos-12-2",
+      "reference": "Romanos 12:2",
+      "text": "No os conforméis a este siglo, sino transformaos por medio de la renovación de vuestro entendimiento, para que comprobéis cuál sea la buena voluntad de Dios, agradable y perfecta.",
+      "author": null,
+      "source": "Reina-Valera 1960",
+      "licenseStatus": "Derechos reservados; condiciones de uso público pendientes de revisión."
+    },
+    {
+      "id": "rvr1960-1-corintios-13-4",
+      "reference": "1 Corintios 13:4",
+      "text": "El amor es sufrido, es benigno; el amor no tiene envidia, el amor no es jactancioso, no se envanece;",
+      "author": null,
+      "source": "Reina-Valera 1960",
+      "licenseStatus": "Derechos reservados; condiciones de uso público pendientes de revisión."
+    },
+    {
+      "id": "rvr1960-mateo-7-7",
+      "reference": "Mateo 7:7",
+      "text": "Pedid, y se os dará; buscad, y hallaréis; llamad, y se os abrirá.",
+      "author": null,
+      "source": "Reina-Valera 1960",
+      "licenseStatus": "Derechos reservados; condiciones de uso público pendientes de revisión."
+    },
+    {
+      "id": "rvr1960-salmos-46-1",
+      "reference": "Salmos 46:1",
+      "text": "Dios es nuestro amparo y fortaleza, nuestro pronto auxilio en las tribulaciones.",
+      "author": null,
+      "source": "Reina-Valera 1960",
+      "licenseStatus": "Derechos reservados; condiciones de uso público pendientes de revisión."
+    },
+    {
+      "id": "rvr1960-isaias-40-31",
+      "reference": "Isaías 40:31",
+      "text": "Pero los que esperan a Jehová tendrán nuevas fuerzas; levantarán alas como las águilas; correrán, y no se cansarán; caminarán, y no se fatigarán.",
+      "author": null,
+      "source": "Reina-Valera 1960",
+      "licenseStatus": "Derechos reservados; condiciones de uso público pendientes de revisión."
+    },
+    {
+      "id": "rvr1960-josue-1-9",
+      "reference": "Josué 1:9",
+      "text": "Mira que te mando que te esfuerces y seas valiente; no temas ni desmayes, porque Jehová tu Dios estará contigo en dondequiera que vayas.",
+      "author": null,
+      "source": "Reina-Valera 1960",
+      "licenseStatus": "Derechos reservados; condiciones de uso público pendientes de revisión."
+    },
+    {
+      "id": "rvr1960-salmos-27-1",
+      "reference": "Salmos 27:1",
+      "text": "Jehová es mi luz y mi salvación; ¿de quién temeré? Jehová es la fortaleza de mi vida; ¿de quién he de atemorizarme?",
+      "author": null,
+      "source": "Reina-Valera 1960",
+      "licenseStatus": "Derechos reservados; condiciones de uso público pendientes de revisión."
+    },
+    {
+      "id": "rvr1960-mateo-11-28",
+      "reference": "Mateo 11:28",
+      "text": "Venid a mí todos los que estáis trabajados y cargados, y yo os haré descansar.",
+      "author": null,
+      "source": "Reina-Valera 1960",
+      "licenseStatus": "Derechos reservados; condiciones de uso público pendientes de revisión."
+    },
+    {
+      "id": "rvr1960-juan-10-10",
+      "reference": "Juan 10:10",
+      "text": "El ladrón no viene sino para hurtar y matar y destruir; yo he venido para que tengan vida, y para que la tengan en abundancia.",
+      "author": null,
+      "source": "Reina-Valera 1960",
+      "licenseStatus": "Derechos reservados; condiciones de uso público pendientes de revisión."
+    },
+    {
+      "id": "rvr1960-romanos-5-8",
+      "reference": "Romanos 5:8",
+      "text": "Mas Dios muestra su amor para con nosotros, en que siendo aún pecadores, Cristo murió por nosotros.",
+      "author": null,
+      "source": "Reina-Valera 1960",
+      "licenseStatus": "Derechos reservados; condiciones de uso público pendientes de revisión."
+    },
+    {
+      "id": "rvr1960-efesios-2-8",
+      "reference": "Efesios 2:8",
+      "text": "Porque por gracia sois salvos por medio de la fe; y esto no de vosotros, pues es don de Dios;",
+      "author": null,
+      "source": "Reina-Valera 1960",
+      "licenseStatus": "Derechos reservados; condiciones de uso público pendientes de revisión."
+    },
+    {
+      "id": "rvr1960-galatas-5-22",
+      "reference": "Gálatas 5:22",
+      "text": "Mas el fruto del Espíritu es amor, gozo, paz, paciencia, benignidad, bondad, fe,",
+      "author": null,
+      "source": "Reina-Valera 1960",
+      "licenseStatus": "Derechos reservados; condiciones de uso público pendientes de revisión."
+    },
+    {
+      "id": "rvr1960-proverbios-1-7",
+      "reference": "Proverbios 1:7",
+      "text": "El principio de la sabiduría es el temor de Jehová; los insensatos desprecian la sabiduría y la enseñanza.",
+      "author": null,
+      "source": "Reina-Valera 1960",
+      "licenseStatus": "Derechos reservados; condiciones de uso público pendientes de revisión."
+    },
+    {
+      "id": "rvr1960-mateo-28-19",
+      "reference": "Mateo 28:19",
+      "text": "Por tanto, id, y haced discípulos a todas las naciones, bautizándolos en el nombre del Padre, y del Hijo, y del Espíritu Santo;",
+      "author": null,
+      "source": "Reina-Valera 1960",
+      "licenseStatus": "Derechos reservados; condiciones de uso público pendientes de revisión."
+    },
+    {
+      "id": "rvr1960-salmos-37-4",
+      "reference": "Salmos 37:4",
+      "text": "Deléitate asimismo en Jehová, y él te concederá las peticiones de tu corazón.",
+      "author": null,
+      "source": "Reina-Valera 1960",
+      "licenseStatus": "Derechos reservados; condiciones de uso público pendientes de revisión."
+    },
+    {
+      "id": "rvr1960-1-pedro-5-7",
+      "reference": "1 Pedro 5:7",
+      "text": "Echando toda vuestra ansiedad sobre él, porque él tiene cuidado de vosotros.",
+      "author": null,
+      "source": "Reina-Valera 1960",
+      "licenseStatus": "Derechos reservados; condiciones de uso público pendientes de revisión."
+    },
+    {
+      "id": "rvr1960-hebreos-11-1",
+      "reference": "Hebreos 11:1",
+      "text": "Es, pues, la fe la certeza de lo que se espera, la convicción de lo que no se ve.",
+      "author": null,
+      "source": "Reina-Valera 1960",
+      "licenseStatus": "Derechos reservados; condiciones de uso público pendientes de revisión."
+    },
+    {
+      "id": "rvr1960-santiago-1-5",
+      "reference": "Santiago 1:5",
+      "text": "Y si alguno de vosotros tiene falta de sabiduría, pídala a Dios, el cual da a todos abundantemente y sin reproche, y le será dada.",
+      "author": null,
+      "source": "Reina-Valera 1960",
+      "licenseStatus": "Derechos reservados; condiciones de uso público pendientes de revisión."
+    },
+    {
+      "id": "rvr1960-juan-8-32",
+      "reference": "Juan 8:32",
+      "text": "Y conoceréis la verdad, y la verdad os hará libres.",
+      "author": null,
+      "source": "Reina-Valera 1960",
+      "licenseStatus": "Derechos reservados; condiciones de uso público pendientes de revisión."
+    },
+    {
+      "id": "rvr1960-2-timoteo-1-7",
+      "reference": "2 Timoteo 1:7",
+      "text": "Porque no nos ha dado Dios espíritu de cobardía, sino de poder, de amor y de dominio propio.",
+      "author": null,
+      "source": "Reina-Valera 1960",
+      "licenseStatus": "Derechos reservados; condiciones de uso público pendientes de revisión."
+    },
+    {
+      "id": "rvr1960-salmos-121-2",
+      "reference": "Salmos 121:2",
+      "text": "Mi socorro viene de Jehová, que hizo los cielos y la tierra.",
+      "author": null,
+      "source": "Reina-Valera 1960",
+      "licenseStatus": "Derechos reservados; condiciones de uso público pendientes de revisión."
+    },
+    {
+      "id": "rvr1960-mateo-5-14",
+      "reference": "Mateo 5:14",
+      "text": "Vosotros sois la luz del mundo; una ciudad asentada sobre un monte no se puede esconder.",
+      "author": null,
+      "source": "Reina-Valera 1960",
+      "licenseStatus": "Derechos reservados; condiciones de uso público pendientes de revisión."
+    },
+    {
+      "id": "rvr1960-juan-11-25",
+      "reference": "Juan 11:25",
+      "text": "Le dijo Jesús: Yo soy la resurrección y la vida; el que cree en mí, aunque esté muerto, vivirá.",
+      "author": null,
+      "source": "Reina-Valera 1960",
+      "licenseStatus": "Derechos reservados; condiciones de uso público pendientes de revisión."
+    },
+    {
+      "id": "rvr1960-romanos-10-9",
+      "reference": "Romanos 10:9",
+      "text": "Que si confesares con tu boca que Jesús es el Señor, y creyeres en tu corazón que Dios le levantó de los muertos, serás salvo.",
+      "author": null,
+      "source": "Reina-Valera 1960",
+      "licenseStatus": "Derechos reservados; condiciones de uso público pendientes de revisión."
+    },
+    {
+      "id": "rvr1960-exodo-20-12",
+      "reference": "Éxodo 20:12",
+      "text": "Honra a tu padre y a tu madre, para que tus días se alarguen en la tierra que Jehová tu Dios te da.",
+      "author": null,
+      "source": "Reina-Valera 1960",
+      "licenseStatus": "Derechos reservados; condiciones de uso público pendientes de revisión."
+    },
+    {
+      "id": "rvr1960-efesios-6-1",
+      "reference": "Efesios 6:1",
+      "text": "Hijos, obedeced en el Señor a vuestros padres, porque esto es justo.",
+      "author": null,
+      "source": "Reina-Valera 1960",
+      "licenseStatus": "Derechos reservados; condiciones de uso público pendientes de revisión."
+    },
+    {
+      "id": "rvr1960-1-juan-4-8",
+      "reference": "1 Juan 4:8",
+      "text": "El que no ama, no ha conocido a Dios; porque Dios es amor.",
+      "author": null,
+      "source": "Reina-Valera 1960",
+      "licenseStatus": "Derechos reservados; condiciones de uso público pendientes de revisión."
+    },
+    {
+      "id": "rvr1960-proverbios-16-3",
+      "reference": "Proverbios 16:3",
+      "text": "Encomienda a Jehová tus obras, y tus pensamientos serán afirmados.",
+      "author": null,
+      "source": "Reina-Valera 1960",
+      "licenseStatus": "Derechos reservados; condiciones de uso público pendientes de revisión."
+    },
+    {
+      "id": "rvr1960-apocalipsis-3-20",
+      "reference": "Apocalipsis 3:20",
+      "text": "He aquí, yo estoy a la puerta y llamo; si alguno oye mi voz y abre la puerta, entraré a él, y cenaré con él, y él conmigo.",
+      "author": null,
+      "source": "Reina-Valera 1960",
+      "licenseStatus": "Derechos reservados; condiciones de uso público pendientes de revisión."
+    },
+    {
+      "id": "rvr1960-genesis-12-2",
+      "reference": "Génesis 12:2",
+      "text": "Y haré de ti una nación grande, y te bendeciré, y engrandeceré tu nombre, y serás bendición.",
+      "author": null,
+      "source": "Reina-Valera 1960",
+      "licenseStatus": "Derechos reservados; condiciones de uso público pendientes de revisión."
+    },
+    {
+      "id": "rvr1960-deuteronomio-31-6",
+      "reference": "Deuteronomio 31:6",
+      "text": "Esforzaos y cobrad ánimo; no temáis, ni tengáis miedo de ellos, porque Jehová tu Dios es el que va contigo; no te dejará, ni te desamparará.",
+      "author": null,
+      "source": "Reina-Valera 1960",
+      "licenseStatus": "Derechos reservados; condiciones de uso público pendientes de revisión."
+    },
+    {
+      "id": "rvr1960-2-cronicas-7-14",
+      "reference": "2 Crónicas 7:14",
+      "text": "Si se humillare mi pueblo, sobre el cual mi nombre es invocado, y oraren, y buscaren mi rostro, y se convirtieren de sus malos caminos; entonces yo oiré desde los cielos, y perdonaré sus pecados, y sanaré su tierra.",
+      "author": null,
+      "source": "Reina-Valera 1960",
+      "licenseStatus": "Derechos reservados; condiciones de uso público pendientes de revisión."
+    },
+    {
+      "id": "rvr1960-salmos-34-8",
+      "reference": "Salmos 34:8",
+      "text": "Gustad, y ved que es bueno Jehová; dichoso el hombre que confía en él.",
+      "author": null,
+      "source": "Reina-Valera 1960",
+      "licenseStatus": "Derechos reservados; condiciones de uso público pendientes de revisión."
+    },
+    {
+      "id": "rvr1960-salmos-91-1",
+      "reference": "Salmos 91:1",
+      "text": "El que habita al abrigo del Altísimo morará bajo la sombra del Omnipotente.",
+      "author": null,
+      "source": "Reina-Valera 1960",
+      "licenseStatus": "Derechos reservados; condiciones de uso público pendientes de revisión."
+    },
+    {
+      "id": "rvr1960-salmos-100-4",
+      "reference": "Salmos 100:4",
+      "text": "Entrad por sus puertas con acción de gracias, por sus atrios con alabanza; alabadle, bendecid su nombre.",
+      "author": null,
+      "source": "Reina-Valera 1960",
+      "licenseStatus": "Derechos reservados; condiciones de uso público pendientes de revisión."
+    },
+    {
+      "id": "rvr1960-proverbios-4-23",
+      "reference": "Proverbios 4:23",
+      "text": "Sobre toda cosa guardada, guarda tu corazón; porque de él mana la vida.",
+      "author": null,
+      "source": "Reina-Valera 1960",
+      "licenseStatus": "Derechos reservados; condiciones de uso público pendientes de revisión."
+    },
+    {
+      "id": "rvr1960-proverbios-18-10",
+      "reference": "Proverbios 18:10",
+      "text": "Torre fuerte es el nombre de Jehová; a él correrá el justo, y será levantado.",
+      "author": null,
+      "source": "Reina-Valera 1960",
+      "licenseStatus": "Derechos reservados; condiciones de uso público pendientes de revisión."
+    },
+    {
+      "id": "rvr1960-isaias-41-10",
+      "reference": "Isaías 41:10",
+      "text": "No temas, porque yo estoy contigo; no desmayes, porque yo soy tu Dios que te esfuerzo; siempre te ayudaré, siempre te sustentaré con la diestra de mi justicia.",
+      "author": null,
+      "source": "Reina-Valera 1960",
+      "licenseStatus": "Derechos reservados; condiciones de uso público pendientes de revisión."
+    },
+    {
+      "id": "rvr1960-isaias-43-2",
+      "reference": "Isaías 43:2",
+      "text": "Cuando pases por las aguas, yo estaré contigo; y si por los ríos, no te anegarán. Cuando pases por el fuego, no te quemarás, ni la llama arderá en ti.",
+      "author": null,
+      "source": "Reina-Valera 1960",
+      "licenseStatus": "Derechos reservados; condiciones de uso público pendientes de revisión."
+    },
+    {
+      "id": "rvr1960-miqueas-6-8",
+      "reference": "Miqueas 6:8",
+      "text": "Oh hombre, él te ha declarado lo que es bueno, y qué pide Jehová de ti: solamente hacer justicia, y amar misericordia, y humillarte ante tu Dios.",
+      "author": null,
+      "source": "Reina-Valera 1960",
+      "licenseStatus": "Derechos reservados; condiciones de uso público pendientes de revisión."
+    },
+    {
+      "id": "rvr1960-mateo-5-16",
+      "reference": "Mateo 5:16",
+      "text": "Así alumbre vuestra luz delante de los hombres, para que vean vuestras buenas obras, y glorifiquen a vuestro Padre que está en los cielos.",
+      "author": null,
+      "source": "Reina-Valera 1960",
+      "licenseStatus": "Derechos reservados; condiciones de uso público pendientes de revisión."
+    },
+    {
+      "id": "rvr1960-mateo-6-34",
+      "reference": "Mateo 6:34",
+      "text": "Así que, no os afanéis por el día de mañana, porque el día de mañana traerá su afán. Basta a cada día su propio mal.",
+      "author": null,
+      "source": "Reina-Valera 1960",
+      "licenseStatus": "Derechos reservados; condiciones de uso público pendientes de revisión."
+    },
+    {
+      "id": "rvr1960-mateo-22-37",
+      "reference": "Mateo 22:37",
+      "text": "Jesús le dijo: Amarás al Señor tu Dios con todo tu corazón, y con toda tu alma, y con toda tu mente.",
+      "author": null,
+      "source": "Reina-Valera 1960",
+      "licenseStatus": "Derechos reservados; condiciones de uso público pendientes de revisión."
+    },
+    {
+      "id": "rvr1960-marcos-12-30",
+      "reference": "Marcos 12:30",
+      "text": "Y amarás al Señor tu Dios con todo tu corazón, y con toda tu alma, y con toda tu mente y con todas tus fuerzas. Este es el principal mandamiento.",
+      "author": null,
+      "source": "Reina-Valera 1960",
+      "licenseStatus": "Derechos reservados; condiciones de uso público pendientes de revisión."
+    },
+    {
+      "id": "rvr1960-lucas-6-31",
+      "reference": "Lucas 6:31",
+      "text": "Y como queréis que hagan los hombres con vosotros, así también haced vosotros con ellos.",
+      "author": null,
+      "source": "Reina-Valera 1960",
+      "licenseStatus": "Derechos reservados; condiciones de uso público pendientes de revisión."
+    },
+    {
+      "id": "rvr1960-lucas-12-7",
+      "reference": "Lucas 12:7",
+      "text": "Pues aun los cabellos de vuestra cabeza están todos contados. No temáis, pues; más valéis vosotros que muchos pajarillos.",
+      "author": null,
+      "source": "Reina-Valera 1960",
+      "licenseStatus": "Derechos reservados; condiciones de uso público pendientes de revisión."
+    },
+    {
+      "id": "rvr1960-juan-1-1",
+      "reference": "Juan 1:1",
+      "text": "En el principio era el Verbo, y el Verbo era con Dios, y el Verbo era Dios.",
+      "author": null,
+      "source": "Reina-Valera 1960",
+      "licenseStatus": "Derechos reservados; condiciones de uso público pendientes de revisión."
+    },
+    {
+      "id": "rvr1960-juan-15-5",
+      "reference": "Juan 15:5",
+      "text": "Yo soy la vid, vosotros los pámpanos; el que permanece en mí, y yo en él, éste lleva mucho fruto; porque separados de mí nada podéis hacer.",
+      "author": null,
+      "source": "Reina-Valera 1960",
+      "licenseStatus": "Derechos reservados; condiciones de uso público pendientes de revisión."
+    },
+    {
+      "id": "rvr1960-juan-16-33",
+      "reference": "Juan 16:33",
+      "text": "Estas cosas os he hablado para que en mí tengáis paz. En el mundo tendréis aflicción; pero confiad, yo he vencido al mundo.",
+      "author": null,
+      "source": "Reina-Valera 1960",
+      "licenseStatus": "Derechos reservados; condiciones de uso público pendientes de revisión."
+    },
+    {
+      "id": "rvr1960-romanos-3-23",
+      "reference": "Romanos 3:23",
+      "text": "Por cuanto todos pecaron, y están destituidos de la gloria de Dios,",
+      "author": null,
+      "source": "Reina-Valera 1960",
+      "licenseStatus": "Derechos reservados; condiciones de uso público pendientes de revisión."
+    },
+    {
+      "id": "rvr1960-romanos-6-23",
+      "reference": "Romanos 6:23",
+      "text": "Porque la paga del pecado es muerte, mas la dádiva de Dios es vida eterna en Cristo Jesús Señor nuestro.",
+      "author": null,
+      "source": "Reina-Valera 1960",
+      "licenseStatus": "Derechos reservados; condiciones de uso público pendientes de revisión."
+    },
+    {
+      "id": "rvr1960-romanos-8-1",
+      "reference": "Romanos 8:1",
+      "text": "Ahora, pues, ninguna condenación hay para los que están en Cristo Jesús, los que no andan conforme a la carne, sino conforme al Espíritu.",
+      "author": null,
+      "source": "Reina-Valera 1960",
+      "licenseStatus": "Derechos reservados; condiciones de uso público pendientes de revisión."
+    },
+    {
+      "id": "rvr1960-romanos-12-12",
+      "reference": "Romanos 12:12",
+      "text": "Gozosos en la esperanza; sufridos en la tribulación; constantes en la oración;",
+      "author": null,
+      "source": "Reina-Valera 1960",
+      "licenseStatus": "Derechos reservados; condiciones de uso público pendientes de revisión."
+    },
+    {
+      "id": "rvr1960-romanos-15-13",
+      "reference": "Romanos 15:13",
+      "text": "Y el Dios de esperanza os llene de todo gozo y paz en el creer, para que abundéis en esperanza por el poder del Espíritu Santo.",
+      "author": null,
+      "source": "Reina-Valera 1960",
+      "licenseStatus": "Derechos reservados; condiciones de uso público pendientes de revisión."
+    },
+    {
+      "id": "rvr1960-1-corintios-10-13",
+      "reference": "1 Corintios 10:13",
+      "text": "No os ha sobrevenido ninguna tentación que no sea humana; pero fiel es Dios, que no os dejará ser tentados más de lo que podéis resistir, sino que dará también juntamente con la tentación la salida, para que podáis soportar.",
+      "author": null,
+      "source": "Reina-Valera 1960",
+      "licenseStatus": "Derechos reservados; condiciones de uso público pendientes de revisión."
+    },
+    {
+      "id": "rvr1960-1-corintios-16-14",
+      "reference": "1 Corintios 16:14",
+      "text": "Todas vuestras cosas sean hechas con amor.",
+      "author": null,
+      "source": "Reina-Valera 1960",
+      "licenseStatus": "Derechos reservados; condiciones de uso público pendientes de revisión."
+    },
+    {
+      "id": "rvr1960-2-corintios-5-7",
+      "reference": "2 Corintios 5:7",
+      "text": "(porque por fe andamos, no por vista);",
+      "author": null,
+      "source": "Reina-Valera 1960",
+      "licenseStatus": "Derechos reservados; condiciones de uso público pendientes de revisión."
+    },
+    {
+      "id": "rvr1960-2-corintios-12-9",
+      "reference": "2 Corintios 12:9",
+      "text": "Y me ha dicho: Bástate mi gracia; porque mi poder se perfecciona en la debilidad. Por tanto, de buena gana me gloriaré más bien en mis debilidades, para que repose sobre mí el poder de Cristo.",
+      "author": null,
+      "source": "Reina-Valera 1960",
+      "licenseStatus": "Derechos reservados; condiciones de uso público pendientes de revisión."
+    },
+    {
+      "id": "rvr1960-galatas-6-9",
+      "reference": "Gálatas 6:9",
+      "text": "No nos cansemos, pues, de hacer bien; porque a su tiempo segaremos, si no desmayamos.",
+      "author": null,
+      "source": "Reina-Valera 1960",
+      "licenseStatus": "Derechos reservados; condiciones de uso público pendientes de revisión."
+    },
+    {
+      "id": "rvr1960-efesios-4-32",
+      "reference": "Efesios 4:32",
+      "text": "Antes sed benignos unos con otros, misericordiosos, perdonándoos unos a otros, como Dios también os perdonó a vosotros en Cristo.",
+      "author": null,
+      "source": "Reina-Valera 1960",
+      "licenseStatus": "Derechos reservados; condiciones de uso público pendientes de revisión."
+    },
+    {
+      "id": "rvr1960-filipenses-4-6",
+      "reference": "Filipenses 4:6",
+      "text": "Por nada estéis afanosos, sino sean conocidas vuestras peticiones delante de Dios en toda oración y ruego, con acción de gracias.",
+      "author": null,
+      "source": "Reina-Valera 1960",
+      "licenseStatus": "Derechos reservados; condiciones de uso público pendientes de revisión."
+    },
+    {
+      "id": "rvr1960-colosenses-3-23",
+      "reference": "Colosenses 3:23",
+      "text": "Y todo lo que hagáis, hacedlo de corazón, como para el Señor y no para los hombres;",
+      "author": null,
+      "source": "Reina-Valera 1960",
+      "licenseStatus": "Derechos reservados; condiciones de uso público pendientes de revisión."
+    },
+    {
+      "id": "rvr1960-2-tesalonicenses-3-3",
+      "reference": "2 Tesalonicenses 3:3",
+      "text": "Pero fiel es el Señor, que os afirmará y guardará del mal.",
+      "author": null,
+      "source": "Reina-Valera 1960",
+      "licenseStatus": "Derechos reservados; condiciones de uso público pendientes de revisión."
+    },
+    {
+      "id": "rvr1960-hebreos-4-12",
+      "reference": "Hebreos 4:12",
+      "text": "Porque la palabra de Dios es viva y eficaz, y más cortante que toda espada de dos filos; y penetra hasta partir el alma y el espíritu, las coyunturas y los tuétanos, y discierne los pensamientos y las intenciones del corazón.",
+      "author": null,
+      "source": "Reina-Valera 1960",
+      "licenseStatus": "Derechos reservados; condiciones de uso público pendientes de revisión."
+    },
+    {
+      "id": "rvr1960-hebreos-12-2",
+      "reference": "Hebreos 12:2",
+      "text": "Puestos los ojos en Jesús, el autor y consumador de la fe, el cual por el gozo puesto delante de él sufrió la cruz, menospreciando el oprobio, y se sentó a la diestra del trono de Dios.",
+      "author": null,
+      "source": "Reina-Valera 1960",
+      "licenseStatus": "Derechos reservados; condiciones de uso público pendientes de revisión."
+    },
+    {
+      "id": "rvr1960-santiago-1-17",
+      "reference": "Santiago 1:17",
+      "text": "Toda buena dádiva y todo don perfecto desciende de lo alto, del Padre de las luces, en el cual no hay mudanza, ni sombra de variación.",
+      "author": null,
+      "source": "Reina-Valera 1960",
+      "licenseStatus": "Derechos reservados; condiciones de uso público pendientes de revisión."
+    },
+    {
+      "id": "rvr1960-1-pedro-2-9",
+      "reference": "1 Pedro 2:9",
+      "text": "Mas vosotros sois linaje escogido, real sacerdocio, nación santa, pueblo adquirido por Dios, para que anunciéis las virtudes de aquel que os llamó de las tinieblas a su luz admirable;",
+      "author": null,
+      "source": "Reina-Valera 1960",
+      "licenseStatus": "Derechos reservados; condiciones de uso público pendientes de revisión."
+    },
+    {
+      "id": "rvr1960-1-juan-1-9",
+      "reference": "1 Juan 1:9",
+      "text": "Si confesamos nuestros pecados, él es fiel y justo para perdonar nuestros pecados, y limpiarnos de toda maldad.",
+      "author": null,
+      "source": "Reina-Valera 1960",
+      "licenseStatus": "Derechos reservados; condiciones de uso público pendientes de revisión."
+    },
+    {
+      "id": "rvr1960-apocalipsis-21-4",
+      "reference": "Apocalipsis 21:4",
+      "text": "Enjugará Dios toda lágrima de los ojos de ellos; y ya no habrá muerte, ni habrá más llanto, ni clamor, ni dolor; porque las primeras cosas pasaron.",
+      "author": null,
+      "source": "Reina-Valera 1960",
+      "licenseStatus": "Derechos reservados; condiciones de uso público pendientes de revisión."
+    }
+  ]
+}

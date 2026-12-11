@@ -1,0 +1,14 @@
+[build]
+  command = "npm run validate-content && npm test && node scripts/prepare-netlify-deploy.js"
+  publish = "dist/netlify"
+
+[build.environment]
+  NODE_VERSION = "24"
+
+[server]
+  size = "small"
+  includedFiles = ["content/**/*.json", "public/**", "sounds/**"]
+
+[server.scale]
+  min = 0
+  max = 1

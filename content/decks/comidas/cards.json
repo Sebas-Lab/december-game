@@ -1,0 +1,621 @@
+{
+  "schemaVersion": 1,
+  "id": "comidas",
+  "cards": [
+    {
+      "id": "comidas-001",
+      "type": "image",
+      "image": "/media/comidas/asset-001.png",
+      "alt": "Fotografía de una comida, sin texto.",
+      "answer": "Pizza",
+      "acceptedAnswers": [],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: pizza.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "comidas-002",
+      "type": "image",
+      "image": "/media/comidas/asset-002.png",
+      "alt": "Fotografía de una comida, sin texto.",
+      "answer": "Tacos",
+      "acceptedAnswers": [
+        "Taco"
+      ],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: tacos.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "comidas-003",
+      "type": "image",
+      "image": "/media/comidas/asset-003.png",
+      "alt": "Fotografía de una comida, sin texto.",
+      "answer": "Hamburguesa",
+      "acceptedAnswers": [
+        "Hamburguesas"
+      ],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: hamburguesa.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "comidas-004",
+      "type": "image",
+      "image": "/media/comidas/asset-004.png",
+      "alt": "Fotografía de una comida, sin texto.",
+      "answer": "Pasta",
+      "acceptedAnswers": [],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: pasta.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "comidas-005",
+      "type": "image",
+      "image": "/media/comidas/asset-005.png",
+      "alt": "Fotografía de una comida, sin texto.",
+      "answer": "Sándwich",
+      "acceptedAnswers": [
+        "Sandwich",
+        "Emparedado"
+      ],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: sandwich.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "comidas-006",
+      "type": "image",
+      "image": "/media/comidas/asset-006.png",
+      "alt": "Fotografía de una comida, sin texto.",
+      "answer": "Pollo frito",
+      "acceptedAnswers": [],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: pollo_frito.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "comidas-007",
+      "type": "image",
+      "image": "/media/comidas/asset-007.png",
+      "alt": "Fotografía de una comida, sin texto.",
+      "answer": "Sushi",
+      "acceptedAnswers": [],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: sushi.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "comidas-008",
+      "type": "image",
+      "image": "/media/comidas/asset-008.png",
+      "alt": "Fotografía de una comida, sin texto.",
+      "answer": "Hot dog",
+      "acceptedAnswers": [
+        "Hot-dog",
+        "Perro caliente"
+      ],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: hot_dog.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "comidas-009",
+      "type": "image",
+      "image": "/media/comidas/asset-009.png",
+      "alt": "Fotografía de una comida, sin texto.",
+      "answer": "Papas fritas",
+      "acceptedAnswers": [
+        "Patatas fritas"
+      ],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: papas_fritas.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "comidas-010",
+      "type": "image",
+      "image": "/media/comidas/asset-010.png",
+      "alt": "Fotografía de una comida, sin texto.",
+      "answer": "Chocolate",
+      "acceptedAnswers": [],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: chocolate.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "comidas-011",
+      "type": "image",
+      "image": "/media/comidas/asset-011.png",
+      "alt": "Fotografía de una comida, sin texto.",
+      "answer": "Arepa",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: arepa.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "comidas-012",
+      "type": "image",
+      "image": "/media/comidas/asset-012.png",
+      "alt": "Fotografía de una comida, sin texto.",
+      "answer": "Arroz con frijoles",
+      "acceptedAnswers": [
+        "Arroz y frijoles"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: arroz_con_frijoles.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "comidas-013",
+      "type": "image",
+      "image": "/media/comidas/asset-013.png",
+      "alt": "Fotografía de una comida, sin texto.",
+      "answer": "Bistec",
+      "acceptedAnswers": [
+        "Bife",
+        "Filete"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: bistec.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "comidas-014",
+      "type": "image",
+      "image": "/media/comidas/asset-014.png",
+      "alt": "Fotografía de una comida, sin texto.",
+      "answer": "Burrito",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: burrito.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "comidas-015",
+      "type": "image",
+      "image": "/media/comidas/asset-015.png",
+      "alt": "Fotografía de una comida, sin texto.",
+      "answer": "Ceviche",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: ceviche.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "comidas-016",
+      "type": "image",
+      "image": "/media/comidas/asset-016.png",
+      "alt": "Fotografía de una comida, sin texto.",
+      "answer": "Churros",
+      "acceptedAnswers": [
+        "Churro"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: churros.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "comidas-017",
+      "type": "image",
+      "image": "/media/comidas/asset-017.png",
+      "alt": "Fotografía de una comida, sin texto.",
+      "answer": "Costilla",
+      "acceptedAnswers": [
+        "Costillas"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: costilla.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "comidas-018",
+      "type": "image",
+      "image": "/media/comidas/asset-018.png",
+      "alt": "Fotografía de una comida, sin texto.",
+      "answer": "Croissant",
+      "acceptedAnswers": [
+        "Cruasán"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: croissant.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "comidas-019",
+      "type": "image",
+      "image": "/media/comidas/asset-019.png",
+      "alt": "Fotografía de una comida, sin texto.",
+      "answer": "Dona",
+      "acceptedAnswers": [
+        "Donut",
+        "Rosquilla"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: dona.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "comidas-020",
+      "type": "image",
+      "image": "/media/comidas/asset-020.png",
+      "alt": "Fotografía de una comida, sin texto.",
+      "answer": "Empanadas",
+      "acceptedAnswers": [
+        "Empanada"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: empanadas.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "comidas-021",
+      "type": "image",
+      "image": "/media/comidas/asset-021.png",
+      "alt": "Fotografía de una comida, sin texto.",
+      "answer": "Ensalada",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: ensalada.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "comidas-022",
+      "type": "image",
+      "image": "/media/comidas/asset-022.png",
+      "alt": "Fotografía de una comida, sin texto.",
+      "answer": "Helado",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: helado.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "comidas-023",
+      "type": "image",
+      "image": "/media/comidas/asset-023.png",
+      "alt": "Fotografía de una comida, sin texto.",
+      "answer": "Nachos",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: nachos.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "comidas-024",
+      "type": "image",
+      "image": "/media/comidas/asset-024.png",
+      "alt": "Fotografía de una comida, sin texto.",
+      "answer": "Paella",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: paella.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "comidas-025",
+      "type": "image",
+      "image": "/media/comidas/asset-025.png",
+      "alt": "Fotografía de una comida, sin texto.",
+      "answer": "Panqueques",
+      "acceptedAnswers": [
+        "Hotcakes",
+        "Tortitas"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: panqueques.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "comidas-026",
+      "type": "image",
+      "image": "/media/comidas/asset-026.png",
+      "alt": "Fotografía de una comida, sin texto.",
+      "answer": "Quesadilla",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: quesadilla.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "comidas-027",
+      "type": "image",
+      "image": "/media/comidas/asset-027.png",
+      "alt": "Fotografía de una comida, sin texto.",
+      "answer": "Tamales",
+      "acceptedAnswers": [
+        "Tamal"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: tamales.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "comidas-028",
+      "type": "image",
+      "image": "/media/comidas/asset-028.png",
+      "alt": "Fotografía de una comida, sin texto.",
+      "answer": "Dumplings",
+      "acceptedAnswers": [
+        "Empanadillas chinas"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: dumplings.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "comidas-029",
+      "type": "image",
+      "image": "/media/comidas/asset-029.png",
+      "alt": "Fotografía de una comida, sin texto.",
+      "answer": "Falafel",
+      "acceptedAnswers": [],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: falafel.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "comidas-030",
+      "type": "image",
+      "image": "/media/comidas/asset-030.png",
+      "alt": "Fotografía de una comida, sin texto.",
+      "answer": "Lasaña",
+      "acceptedAnswers": [
+        "Lasana",
+        "Lasaña italiana"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: lasaña.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "comidas-031",
+      "type": "image",
+      "image": "/media/comidas/asset-031.png",
+      "alt": "Fotografía de una comida, sin texto.",
+      "answer": "Macarons",
+      "acceptedAnswers": [
+        "Macarrones franceses"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: macarons.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "comidas-032",
+      "type": "image",
+      "image": "/media/comidas/asset-032.png",
+      "alt": "Fotografía de una comida, sin texto.",
+      "answer": "Palomitas",
+      "acceptedAnswers": [
+        "Popcorn",
+        "Pochoclo"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: palomitas.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "comidas-033",
+      "type": "image",
+      "image": "/media/comidas/asset-033.png",
+      "alt": "Fotografía de una comida, sin texto.",
+      "answer": "Pastel",
+      "acceptedAnswers": [
+        "Torta"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: pastel.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "comidas-034",
+      "type": "image",
+      "image": "/media/comidas/asset-034.png",
+      "alt": "Fotografía de una comida, sin texto.",
+      "answer": "Pincho",
+      "acceptedAnswers": [
+        "Brocheta",
+        "Pincho moruno"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: pincho.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "comidas-035",
+      "type": "image",
+      "image": "/media/comidas/asset-035.png",
+      "alt": "Fotografía de una comida, sin texto.",
+      "answer": "Pollo en salsa",
+      "acceptedAnswers": [],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: pollo_en_salsa.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "comidas-036",
+      "type": "image",
+      "image": "/media/comidas/asset-036.png",
+      "alt": "Fotografía de una comida, sin texto.",
+      "answer": "Ramen",
+      "acceptedAnswers": [],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: ramen.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "comidas-037",
+      "type": "image",
+      "image": "/media/comidas/asset-037.png",
+      "alt": "Fotografía de una comida, sin texto.",
+      "answer": "Rollitos primavera",
+      "acceptedAnswers": [
+        "Rollitos de primavera"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: rollitos_primavera.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "comidas-038",
+      "type": "image",
+      "image": "/media/comidas/asset-038.png",
+      "alt": "Fotografía de una comida, sin texto.",
+      "answer": "Sopa",
+      "acceptedAnswers": [],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: sopa.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "comidas-039",
+      "type": "image",
+      "image": "/media/comidas/asset-039.png",
+      "alt": "Fotografía de una comida, sin texto.",
+      "answer": "Tiramisú",
+      "acceptedAnswers": [
+        "Tiramisu"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: tiramisu.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "comidas-040",
+      "type": "image",
+      "image": "/media/comidas/asset-040.png",
+      "alt": "Fotografía de una comida, sin texto.",
+      "answer": "Wafles",
+      "acceptedAnswers": [
+        "Waffles",
+        "Gofres"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: wafles.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    }
+  ]
+}

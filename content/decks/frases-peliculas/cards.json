@@ -1,0 +1,326 @@
+{
+  "schemaVersion": 1,
+  "id": "frases-peliculas",
+  "cards": [
+    {
+      "id": "frases-peliculas-001",
+      "type": "text",
+      "prompt": "No, yo soy tu padre",
+      "answer": "Star Wars: Episodio V — El Imperio contraataca",
+      "acceptedAnswers": [],
+      "difficulty": "easy"
+    },
+    {
+      "id": "frases-peliculas-002",
+      "type": "text",
+      "prompt": "Hasta la vista, baby",
+      "answer": "Terminator 2: El juicio final",
+      "acceptedAnswers": [],
+      "difficulty": "easy"
+    },
+    {
+      "id": "frases-peliculas-003",
+      "type": "text",
+      "prompt": "Ohana significa familia",
+      "answer": "Lilo & Stitch",
+      "acceptedAnswers": [],
+      "difficulty": "easy"
+    },
+    {
+      "id": "frases-peliculas-004",
+      "type": "text",
+      "prompt": "Han pasado 84 años",
+      "answer": "Titanic",
+      "acceptedAnswers": [],
+      "difficulty": "easy"
+    },
+    {
+      "id": "frases-peliculas-005",
+      "type": "text",
+      "prompt": "Los ogros son como las cebollas",
+      "answer": "Shrek",
+      "acceptedAnswers": [],
+      "difficulty": "easy"
+    },
+    {
+      "id": "frases-peliculas-006",
+      "type": "text",
+      "prompt": "Cualquiera puede cocinar",
+      "answer": "Ratatouille",
+      "acceptedAnswers": [],
+      "difficulty": "easy"
+    },
+    {
+      "id": "frases-peliculas-007",
+      "type": "text",
+      "prompt": "¡Hay una serpiente en mi bota!",
+      "answer": "Toy Story",
+      "acceptedAnswers": [],
+      "difficulty": "easy"
+    },
+    {
+      "id": "frases-peliculas-008",
+      "type": "text",
+      "prompt": "No se trata de lo fuerte que golpeas, sino de la fuerza con la que puedes recibir un golpe y seguir avanzando",
+      "answer": "Rocky",
+      "acceptedAnswers": [],
+      "difficulty": "easy"
+    },
+    {
+      "id": "frases-peliculas-009",
+      "type": "text",
+      "prompt": "Hakuna Matata",
+      "answer": "El rey león",
+      "acceptedAnswers": [],
+      "difficulty": "easy"
+    },
+    {
+      "id": "frases-peliculas-010",
+      "type": "text",
+      "prompt": "¿Carreteras? Adonde vamos no necesitamos carreteras",
+      "answer": "Volver al futuro",
+      "acceptedAnswers": [],
+      "difficulty": "easy"
+    },
+    {
+      "id": "frases-peliculas-011",
+      "type": "text",
+      "prompt": "No hay cuchara",
+      "answer": "Matrix",
+      "acceptedAnswers": [],
+      "difficulty": "medium"
+    },
+    {
+      "id": "frases-peliculas-012",
+      "type": "text",
+      "prompt": "Nadaremos, nadaremos",
+      "answer": "Buscando a Nemo",
+      "acceptedAnswers": [],
+      "difficulty": "medium"
+    },
+    {
+      "id": "frases-peliculas-013",
+      "type": "text",
+      "prompt": "Volveré",
+      "answer": "Terminator",
+      "acceptedAnswers": [],
+      "difficulty": "medium"
+    },
+    {
+      "id": "frases-peliculas-014",
+      "type": "text",
+      "prompt": "Algunas personas valen la pena derretirse por ellas",
+      "answer": "Frozen",
+      "acceptedAnswers": [],
+      "difficulty": "medium"
+    },
+    {
+      "id": "frases-peliculas-015",
+      "type": "text",
+      "prompt": "La vida se abre camino",
+      "answer": "Jurassic Park",
+      "acceptedAnswers": [],
+      "difficulty": "medium"
+    },
+    {
+      "id": "frases-peliculas-016",
+      "type": "text",
+      "prompt": "El pasado puede doler, pero puedes aprender de él",
+      "answer": "El rey león",
+      "acceptedAnswers": [],
+      "difficulty": "medium"
+    },
+    {
+      "id": "frases-peliculas-017",
+      "type": "text",
+      "prompt": "¿Por qué tan serio?",
+      "answer": "Batman: El caballero de la noche",
+      "acceptedAnswers": [],
+      "difficulty": "medium"
+    },
+    {
+      "id": "frases-peliculas-018",
+      "type": "text",
+      "prompt": "Tenemos un Hulk",
+      "answer": "Los Vengadores",
+      "acceptedAnswers": [],
+      "difficulty": "medium"
+    },
+    {
+      "id": "frases-peliculas-019",
+      "type": "text",
+      "prompt": "Yo soy Iron Man",
+      "answer": "Iron Man",
+      "acceptedAnswers": [],
+      "difficulty": "medium"
+    },
+    {
+      "id": "frases-peliculas-020",
+      "type": "text",
+      "prompt": "Un gran poder conlleva una gran responsabilidad",
+      "answer": "Spider-Man",
+      "acceptedAnswers": [],
+      "difficulty": "medium"
+    },
+    {
+      "id": "frases-peliculas-021",
+      "type": "text",
+      "prompt": "Sigue nadando",
+      "answer": "Buscando a Nemo",
+      "acceptedAnswers": [],
+      "difficulty": "medium"
+    },
+    {
+      "id": "frases-peliculas-022",
+      "type": "text",
+      "prompt": "Juro solemnemente que mis intenciones no son buenas",
+      "answer": "Harry Potter y el prisionero de Azkaban",
+      "acceptedAnswers": [],
+      "difficulty": "medium"
+    },
+    {
+      "id": "frases-peliculas-023",
+      "type": "text",
+      "prompt": "Travesura realizada",
+      "answer": "Harry Potter y el prisionero de Azkaban",
+      "acceptedAnswers": [],
+      "difficulty": "medium"
+    },
+    {
+      "id": "frases-peliculas-024",
+      "type": "text",
+      "prompt": "Hoy celebramos nuestro Día de la Independencia",
+      "answer": "Día de la Independencia",
+      "acceptedAnswers": [],
+      "difficulty": "medium"
+    },
+    {
+      "id": "frases-peliculas-025",
+      "type": "text",
+      "prompt": "¡Eres un mago, Harry!",
+      "answer": "Harry Potter y la piedra filosofal",
+      "acceptedAnswers": [],
+      "difficulty": "medium"
+    },
+    {
+      "id": "frases-peliculas-026",
+      "type": "text",
+      "prompt": "Mejor afuera que adentro",
+      "answer": "Shrek",
+      "acceptedAnswers": [],
+      "difficulty": "medium"
+    },
+    {
+      "id": "frases-peliculas-027",
+      "type": "text",
+      "prompt": "Que la Fuerza te acompañe",
+      "answer": "Star Wars",
+      "acceptedAnswers": [],
+      "difficulty": "medium"
+    },
+    {
+      "id": "frases-peliculas-028",
+      "type": "text",
+      "prompt": "Soy el capitán Jack Sparrow",
+      "answer": "Piratas del Caribe: La maldición del Perla Negra",
+      "acceptedAnswers": [],
+      "difficulty": "hard"
+    },
+    {
+      "id": "frases-peliculas-029",
+      "type": "text",
+      "prompt": "¡No puedes pasar!",
+      "answer": "El señor de los anillos: La comunidad del anillo",
+      "acceptedAnswers": [],
+      "difficulty": "hard"
+    },
+    {
+      "id": "frases-peliculas-030",
+      "type": "text",
+      "prompt": "¡Yo soy Groot!",
+      "answer": "Guardianes de la Galaxia",
+      "acceptedAnswers": [],
+      "difficulty": "hard"
+    },
+    {
+      "id": "frases-peliculas-031",
+      "type": "text",
+      "prompt": "Las decisiones difíciles requieren voluntades fuertes",
+      "answer": "Avengers: Infinity War",
+      "acceptedAnswers": [],
+      "difficulty": "hard"
+    },
+    {
+      "id": "frases-peliculas-032",
+      "type": "text",
+      "prompt": "Al infinito y más allá",
+      "answer": "Toy Story",
+      "acceptedAnswers": [],
+      "difficulty": "hard"
+    },
+    {
+      "id": "frases-peliculas-033",
+      "type": "text",
+      "prompt": "¡Sin capa!",
+      "answer": "Los increíbles",
+      "acceptedAnswers": [],
+      "difficulty": "hard"
+    },
+    {
+      "id": "frases-peliculas-034",
+      "type": "text",
+      "prompt": "Que la suerte esté siempre de vuestra parte",
+      "answer": "Los juegos del hambre",
+      "acceptedAnswers": [],
+      "difficulty": "hard"
+    },
+    {
+      "id": "frases-peliculas-035",
+      "type": "text",
+      "prompt": "Paz interior",
+      "answer": "Kung Fu Panda 2",
+      "acceptedAnswers": [],
+      "difficulty": "hard"
+    },
+    {
+      "id": "frases-peliculas-036",
+      "type": "text",
+      "prompt": "¡Mamma mia!",
+      "answer": "Super Mario Bros.: La película",
+      "acceptedAnswers": [],
+      "difficulty": "hard"
+    },
+    {
+      "id": "frases-peliculas-037",
+      "type": "text",
+      "prompt": "Dar cera, pulir cera",
+      "answer": "Karate Kid",
+      "acceptedAnswers": [],
+      "difficulty": "hard"
+    },
+    {
+      "id": "frases-peliculas-038",
+      "type": "text",
+      "prompt": "Mi tesoro",
+      "answer": "El señor de los anillos",
+      "acceptedAnswers": [],
+      "difficulty": "hard"
+    },
+    {
+      "id": "frases-peliculas-039",
+      "type": "text",
+      "prompt": "Recuerda quién eres",
+      "answer": "El rey león",
+      "acceptedAnswers": [],
+      "difficulty": "hard"
+    },
+    {
+      "id": "frases-peliculas-040",
+      "type": "text",
+      "prompt": "Houston, tenemos un problema",
+      "answer": "Apolo 13",
+      "acceptedAnswers": [],
+      "difficulty": "hard"
+    }
+  ]
+}

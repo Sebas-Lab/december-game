@@ -1,0 +1,288 @@
+{
+  "schemaVersion": 1,
+  "id": "versiculos-biblicos",
+  "version": 2,
+  "generator": null,
+  "cards": [
+    {
+      "id": "versiculos-biblicos-001",
+      "type": "text",
+      "difficulty": "easy",
+      "sourceId": "rvr1960-juan-3-16",
+      "direction": "text-to-reference"
+    },
+    {
+      "id": "versiculos-biblicos-002",
+      "type": "text",
+      "difficulty": "easy",
+      "sourceId": "rvr1960-salmos-23-1",
+      "direction": "text-to-reference"
+    },
+    {
+      "id": "versiculos-biblicos-003",
+      "type": "text",
+      "difficulty": "easy",
+      "sourceId": "rvr1960-filipenses-4-13",
+      "direction": "text-to-reference"
+    },
+    {
+      "id": "versiculos-biblicos-004",
+      "type": "text",
+      "difficulty": "easy",
+      "sourceId": "rvr1960-romanos-8-28",
+      "direction": "text-to-reference"
+    },
+    {
+      "id": "versiculos-biblicos-005",
+      "type": "text",
+      "difficulty": "easy",
+      "sourceId": "rvr1960-proverbios-3-5",
+      "direction": "text-to-reference"
+    },
+    {
+      "id": "versiculos-biblicos-006",
+      "type": "text",
+      "difficulty": "easy",
+      "sourceId": "rvr1960-mateo-5-9",
+      "direction": "text-to-reference"
+    },
+    {
+      "id": "versiculos-biblicos-007",
+      "type": "text",
+      "difficulty": "easy",
+      "sourceId": "rvr1960-genesis-1-1",
+      "direction": "text-to-reference"
+    },
+    {
+      "id": "versiculos-biblicos-008",
+      "type": "text",
+      "difficulty": "easy",
+      "sourceId": "rvr1960-salmos-119-105",
+      "direction": "text-to-reference"
+    },
+    {
+      "id": "versiculos-biblicos-009",
+      "type": "text",
+      "difficulty": "easy",
+      "sourceId": "rvr1960-mateo-6-33",
+      "direction": "text-to-reference"
+    },
+    {
+      "id": "versiculos-biblicos-010",
+      "type": "text",
+      "difficulty": "easy",
+      "sourceId": "rvr1960-jeremias-29-11",
+      "direction": "text-to-reference"
+    },
+    {
+      "id": "versiculos-biblicos-011",
+      "type": "text",
+      "difficulty": "easy",
+      "sourceId": "rvr1960-juan-14-6",
+      "direction": "text-to-reference"
+    },
+    {
+      "id": "versiculos-biblicos-012",
+      "type": "text",
+      "difficulty": "easy",
+      "sourceId": "rvr1960-romanos-12-2",
+      "direction": "text-to-reference"
+    },
+    {
+      "id": "versiculos-biblicos-013",
+      "type": "text",
+      "difficulty": "easy",
+      "sourceId": "rvr1960-1-corintios-13-4",
+      "direction": "text-to-reference"
+    },
+    {
+      "id": "versiculos-biblicos-014",
+      "type": "text",
+      "difficulty": "easy",
+      "sourceId": "rvr1960-mateo-7-7",
+      "direction": "text-to-reference"
+    },
+    {
+      "id": "versiculos-biblicos-015",
+      "type": "text",
+      "difficulty": "medium",
+      "sourceId": "rvr1960-salmos-46-1",
+      "direction": "text-to-reference"
+    },
+    {
+      "id": "versiculos-biblicos-016",
+      "type": "text",
+      "difficulty": "medium",
+      "sourceId": "rvr1960-isaias-40-31",
+      "direction": "text-to-reference"
+    },
+    {
+      "id": "versiculos-biblicos-017",
+      "type": "text",
+      "difficulty": "medium",
+      "sourceId": "rvr1960-josue-1-9",
+      "direction": "text-to-reference"
+    },
+    {
+      "id": "versiculos-biblicos-018",
+      "type": "text",
+      "difficulty": "medium",
+      "sourceId": "rvr1960-salmos-27-1",
+      "direction": "text-to-reference"
+    },
+    {
+      "id": "versiculos-biblicos-019",
+      "type": "text",
+      "difficulty": "medium",
+      "sourceId": "rvr1960-mateo-11-28",
+      "direction": "text-to-reference"
+    },
+    {
+      "id": "versiculos-biblicos-020",
+      "type": "text",
+      "difficulty": "medium",
+      "sourceId": "rvr1960-juan-10-10",
+      "direction": "text-to-reference"
+    },
+    {
+      "id": "versiculos-biblicos-021",
+      "type": "text",
+      "difficulty": "medium",
+      "sourceId": "rvr1960-romanos-5-8",
+      "direction": "text-to-reference"
+    },
+    {
+      "id": "versiculos-biblicos-022",
+      "type": "text",
+      "difficulty": "medium",
+      "sourceId": "rvr1960-efesios-2-8",
+      "direction": "text-to-reference"
+    },
+    {
+      "id": "versiculos-biblicos-023",
+      "type": "text",
+      "difficulty": "medium",
+      "sourceId": "rvr1960-galatas-5-22",
+      "direction": "text-to-reference"
+    },
+    {
+      "id": "versiculos-biblicos-024",
+      "type": "text",
+      "difficulty": "medium",
+      "sourceId": "rvr1960-proverbios-1-7",
+      "direction": "text-to-reference"
+    },
+    {
+      "id": "versiculos-biblicos-025",
+      "type": "text",
+      "difficulty": "medium",
+      "sourceId": "rvr1960-mateo-28-19",
+      "direction": "text-to-reference"
+    },
+    {
+      "id": "versiculos-biblicos-026",
+      "type": "text",
+      "difficulty": "medium",
+      "sourceId": "rvr1960-salmos-37-4",
+      "direction": "text-to-reference"
+    },
+    {
+      "id": "versiculos-biblicos-027",
+      "type": "text",
+      "difficulty": "medium",
+      "sourceId": "rvr1960-1-pedro-5-7",
+      "direction": "text-to-reference"
+    },
+    {
+      "id": "versiculos-biblicos-028",
+      "type": "text",
+      "difficulty": "hard",
+      "sourceId": "rvr1960-hebreos-11-1",
+      "direction": "text-to-reference"
+    },
+    {
+      "id": "versiculos-biblicos-029",
+      "type": "text",
+      "difficulty": "hard",
+      "sourceId": "rvr1960-santiago-1-5",
+      "direction": "text-to-reference"
+    },
+    {
+      "id": "versiculos-biblicos-030",
+      "type": "text",
+      "difficulty": "hard",
+      "sourceId": "rvr1960-juan-8-32",
+      "direction": "text-to-reference"
+    },
+    {
+      "id": "versiculos-biblicos-031",
+      "type": "text",
+      "difficulty": "hard",
+      "sourceId": "rvr1960-2-timoteo-1-7",
+      "direction": "text-to-reference"
+    },
+    {
+      "id": "versiculos-biblicos-032",
+      "type": "text",
+      "difficulty": "hard",
+      "sourceId": "rvr1960-salmos-121-2",
+      "direction": "text-to-reference"
+    },
+    {
+      "id": "versiculos-biblicos-033",
+      "type": "text",
+      "difficulty": "hard",
+      "sourceId": "rvr1960-mateo-5-14",
+      "direction": "text-to-reference"
+    },
+    {
+      "id": "versiculos-biblicos-034",
+      "type": "text",
+      "difficulty": "hard",
+      "sourceId": "rvr1960-juan-11-25",
+      "direction": "text-to-reference"
+    },
+    {
+      "id": "versiculos-biblicos-035",
+      "type": "text",
+      "difficulty": "hard",
+      "sourceId": "rvr1960-romanos-10-9",
+      "direction": "text-to-reference"
+    },
+    {
+      "id": "versiculos-biblicos-036",
+      "type": "text",
+      "difficulty": "hard",
+      "sourceId": "rvr1960-exodo-20-12",
+      "direction": "text-to-reference"
+    },
+    {
+      "id": "versiculos-biblicos-037",
+      "type": "text",
+      "difficulty": "hard",
+      "sourceId": "rvr1960-efesios-6-1",
+      "direction": "text-to-reference"
+    },
+    {
+      "id": "versiculos-biblicos-038",
+      "type": "text",
+      "difficulty": "hard",
+      "sourceId": "rvr1960-1-juan-4-8",
+      "direction": "text-to-reference"
+    },
+    {
+      "id": "versiculos-biblicos-039",
+      "type": "text",
+      "difficulty": "hard",
+      "sourceId": "rvr1960-proverbios-16-3",
+      "direction": "text-to-reference"
+    },
+    {
+      "id": "versiculos-biblicos-040",
+      "type": "text",
+      "difficulty": "hard",
+      "sourceId": "rvr1960-apocalipsis-3-20",
+      "direction": "text-to-reference"
+    }
+  ]
+}

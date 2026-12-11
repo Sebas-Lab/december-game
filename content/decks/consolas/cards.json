@@ -1,0 +1,616 @@
+{
+  "schemaVersion": 1,
+  "id": "consolas",
+  "cards": [
+    {
+      "id": "consolas-001",
+      "type": "image",
+      "image": "/media/consolas/asset-001.png",
+      "alt": "Fotografía de una consola o sistema de videojuegos, sin texto.",
+      "answer": "Nintendo Switch",
+      "acceptedAnswers": [],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: nintendo_switch.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "consolas-002",
+      "type": "image",
+      "image": "/media/consolas/asset-002.png",
+      "alt": "Fotografía de una consola o sistema de videojuegos, sin texto.",
+      "answer": "PlayStation 2",
+      "acceptedAnswers": [
+        "PS2"
+      ],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: play_2.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "consolas-003",
+      "type": "image",
+      "image": "/media/consolas/asset-003.png",
+      "alt": "Fotografía de una consola o sistema de videojuegos, sin texto.",
+      "answer": "PlayStation 3",
+      "acceptedAnswers": [
+        "PS3"
+      ],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: play_3.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "consolas-004",
+      "type": "image",
+      "image": "/media/consolas/asset-004.png",
+      "alt": "Fotografía de una consola o sistema de videojuegos, sin texto.",
+      "answer": "PlayStation 4",
+      "acceptedAnswers": [
+        "PS4"
+      ],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: play_4.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "consolas-005",
+      "type": "image",
+      "image": "/media/consolas/asset-005.png",
+      "alt": "Fotografía de una consola o sistema de videojuegos, sin texto.",
+      "answer": "PlayStation 5",
+      "acceptedAnswers": [
+        "PS5"
+      ],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: play_5.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "consolas-006",
+      "type": "image",
+      "image": "/media/consolas/asset-006.png",
+      "alt": "Fotografía de una consola o sistema de videojuegos, sin texto.",
+      "answer": "Xbox One",
+      "acceptedAnswers": [],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: 14-Xbox-One.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "consolas-007",
+      "type": "image",
+      "image": "/media/consolas/asset-007.png",
+      "alt": "Fotografía de una consola o sistema de videojuegos, sin texto.",
+      "answer": "Xbox 360",
+      "acceptedAnswers": [],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: xbox_360.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "consolas-008",
+      "type": "image",
+      "image": "/media/consolas/asset-008.png",
+      "alt": "Fotografía de una consola o sistema de videojuegos, sin texto.",
+      "answer": "Nintendo Wii",
+      "acceptedAnswers": [
+        "Wii"
+      ],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: wii.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "consolas-009",
+      "type": "image",
+      "image": "/media/consolas/asset-009.png",
+      "alt": "Fotografía de una consola o sistema de videojuegos, sin texto.",
+      "answer": "Super Nintendo",
+      "acceptedAnswers": [
+        "SNES",
+        "Super Nintendo Entertainment System"
+      ],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: snes.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "consolas-010",
+      "type": "image",
+      "image": "/media/consolas/asset-010.png",
+      "alt": "Fotografía de una consola o sistema de videojuegos, sin texto.",
+      "answer": "Nintendo 64",
+      "acceptedAnswers": [
+        "N64"
+      ],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: nintendo_64.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "consolas-011",
+      "type": "image",
+      "image": "/media/consolas/asset-011.png",
+      "alt": "Fotografía de una consola o sistema de videojuegos, sin texto.",
+      "answer": "Nintendo DS",
+      "acceptedAnswers": [
+        "DS"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: 11-Nintendo-DS.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "consolas-012",
+      "type": "image",
+      "image": "/media/consolas/asset-012.png",
+      "alt": "Fotografía de una consola o sistema de videojuegos, sin texto.",
+      "answer": "Nintendo 3DS",
+      "acceptedAnswers": [
+        "3DS"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: 19-Nintendo-3DS.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "consolas-013",
+      "type": "image",
+      "image": "/media/consolas/asset-013.png",
+      "alt": "Fotografía de una consola o sistema de videojuegos, sin texto.",
+      "answer": "Game Boy",
+      "acceptedAnswers": [
+        "Game Boy original"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: gameboy.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "consolas-014",
+      "type": "image",
+      "image": "/media/consolas/asset-014.png",
+      "alt": "Fotografía de una consola o sistema de videojuegos, sin texto.",
+      "answer": "Game Boy Color",
+      "acceptedAnswers": [
+        "GBC"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: 25-Game-Boy-Color.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "consolas-015",
+      "type": "image",
+      "image": "/media/consolas/asset-015.png",
+      "alt": "Fotografía de una consola o sistema de videojuegos, sin texto.",
+      "answer": "Game Boy Advance SP",
+      "acceptedAnswers": [
+        "GBA SP"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: 18-Game-Boy-Advance-SP.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "consolas-016",
+      "type": "image",
+      "image": "/media/consolas/asset-016.png",
+      "alt": "Fotografía de una consola o sistema de videojuegos, sin texto.",
+      "answer": "PlayStation",
+      "acceptedAnswers": [
+        "PS1",
+        "PlayStation 1"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: play_1.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "consolas-017",
+      "type": "image",
+      "image": "/media/consolas/asset-017.png",
+      "alt": "Fotografía de una consola o sistema de videojuegos, sin texto.",
+      "answer": "PlayStation Portable",
+      "acceptedAnswers": [
+        "PSP"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: psp.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "consolas-018",
+      "type": "image",
+      "image": "/media/consolas/asset-018.png",
+      "alt": "Fotografía de una consola o sistema de videojuegos, sin texto.",
+      "answer": "PlayStation Vita",
+      "acceptedAnswers": [
+        "PS Vita"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: 15-PlayStation-Vita.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "consolas-019",
+      "type": "image",
+      "image": "/media/consolas/asset-019.png",
+      "alt": "Fotografía de una consola o sistema de videojuegos, sin texto.",
+      "answer": "Xbox",
+      "acceptedAnswers": [
+        "Xbox original"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: xbox.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "consolas-020",
+      "type": "image",
+      "image": "/media/consolas/asset-020.png",
+      "alt": "Fotografía de una consola o sistema de videojuegos, sin texto.",
+      "answer": "Xbox Series S",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: xbox_s.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "consolas-021",
+      "type": "image",
+      "image": "/media/consolas/asset-021.png",
+      "alt": "Fotografía de una consola o sistema de videojuegos, sin texto.",
+      "answer": "Xbox Series X",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: xbox_x.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "consolas-022",
+      "type": "image",
+      "image": "/media/consolas/asset-022.png",
+      "alt": "Fotografía de una consola o sistema de videojuegos, sin texto.",
+      "answer": "Nintendo GameCube",
+      "acceptedAnswers": [
+        "GameCube"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: gamecube.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "consolas-023",
+      "type": "image",
+      "image": "/media/consolas/asset-023.png",
+      "alt": "Fotografía de una consola o sistema de videojuegos, sin texto.",
+      "answer": "Sega Genesis",
+      "acceptedAnswers": [
+        "Mega Drive"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: 17-Sega-Genesis-Mega-Drive.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "consolas-024",
+      "type": "image",
+      "image": "/media/consolas/asset-024.png",
+      "alt": "Fotografía de una consola o sistema de videojuegos, sin texto.",
+      "answer": "Sega Dreamcast",
+      "acceptedAnswers": [
+        "Dreamcast"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: sega_dreamcast.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "consolas-025",
+      "type": "image",
+      "image": "/media/consolas/asset-025.png",
+      "alt": "Fotografía de una consola o sistema de videojuegos, sin texto.",
+      "answer": "Nintendo Entertainment System",
+      "acceptedAnswers": [
+        "NES"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: nes.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "consolas-026",
+      "type": "image",
+      "image": "/media/consolas/asset-026.png",
+      "alt": "Fotografía de una consola o sistema de videojuegos, sin texto.",
+      "answer": "Wii U",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: 24-Wii-U.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "consolas-027",
+      "type": "image",
+      "image": "/media/consolas/asset-027.png",
+      "alt": "Fotografía de una consola o sistema de videojuegos, sin texto.",
+      "answer": "Sega Saturn",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: 27-Sega-Saturn.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "consolas-028",
+      "type": "image",
+      "image": "/media/consolas/asset-028.png",
+      "alt": "Fotografía de una consola o sistema de videojuegos, sin texto.",
+      "answer": "Atari 2600",
+      "acceptedAnswers": [],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: atari_2600.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "consolas-029",
+      "type": "image",
+      "image": "/media/consolas/asset-029.png",
+      "alt": "Fotografía de una consola o sistema de videojuegos, sin texto.",
+      "answer": "Intellivision",
+      "acceptedAnswers": [],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: intellivision.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "consolas-030",
+      "type": "image",
+      "image": "/media/consolas/asset-030.png",
+      "alt": "Fotografía de una consola o sistema de videojuegos, sin texto.",
+      "answer": "Virtual Boy",
+      "acceptedAnswers": [
+        "Nintendo Virtual Boy"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: nintendo_virtual_boy.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "consolas-031",
+      "type": "image",
+      "image": "/media/consolas/asset-031.png",
+      "alt": "Fotografía de una consola o sistema de videojuegos, sin texto.",
+      "answer": "Sega Master System",
+      "acceptedAnswers": [],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: 29-Sega-Master-System.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "consolas-032",
+      "type": "image",
+      "image": "/media/consolas/asset-032.png",
+      "alt": "Fotografía de una consola o sistema de videojuegos, sin texto.",
+      "answer": "Atari Jaguar",
+      "acceptedAnswers": [],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: 31-Atari-Jaguar.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "consolas-033",
+      "type": "image",
+      "image": "/media/consolas/asset-033.png",
+      "alt": "Fotografía de una consola o sistema de videojuegos, sin texto.",
+      "answer": "Atari Lynx",
+      "acceptedAnswers": [],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: 32-Atari-Lynx.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "consolas-034",
+      "type": "image",
+      "image": "/media/consolas/asset-034.png",
+      "alt": "Fotografía de una consola o sistema de videojuegos, sin texto.",
+      "answer": "Neo Geo AES",
+      "acceptedAnswers": [],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: 33-Neo-Geo-AES.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "consolas-035",
+      "type": "image",
+      "image": "/media/consolas/asset-035.png",
+      "alt": "Fotografía de una consola o sistema de videojuegos, sin texto.",
+      "answer": "Neo Geo Pocket Color",
+      "acceptedAnswers": [],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: 34-Neo-Geo-Pocket-Color.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "consolas-036",
+      "type": "image",
+      "image": "/media/consolas/asset-036.png",
+      "alt": "Fotografía de una consola o sistema de videojuegos, sin texto.",
+      "answer": "Atari 5200",
+      "acceptedAnswers": [],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: 36-Atari-5200.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "consolas-037",
+      "type": "image",
+      "image": "/media/consolas/asset-037.png",
+      "alt": "Fotografía de una consola o sistema de videojuegos, sin texto.",
+      "answer": "TurboGrafx-16",
+      "acceptedAnswers": [
+        "PC Engine"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: 37-TurboGrafx-16-PC-Engine.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "consolas-038",
+      "type": "image",
+      "image": "/media/consolas/asset-038.png",
+      "alt": "Fotografía de una consola o sistema de videojuegos, sin texto.",
+      "answer": "ColecoVision",
+      "acceptedAnswers": [],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: 38-ColecoVision.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "consolas-039",
+      "type": "image",
+      "image": "/media/consolas/asset-039.png",
+      "alt": "Fotografía de una consola o sistema de videojuegos, sin texto.",
+      "answer": "3DO Interactive Multiplayer",
+      "acceptedAnswers": [
+        "3DO"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: 40-3DO-Interactive-Multiplayer.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "consolas-040",
+      "type": "image",
+      "image": "/media/consolas/asset-040.png",
+      "alt": "Fotografía de una consola o sistema de videojuegos, sin texto.",
+      "answer": "Sega Game Gear",
+      "acceptedAnswers": [
+        "Game Gear"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: segame_game_gear.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    }
+  ]
+}

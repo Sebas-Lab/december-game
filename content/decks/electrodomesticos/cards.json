@@ -1,0 +1,613 @@
+{
+  "schemaVersion": 1,
+  "id": "electrodomesticos",
+  "cards": [
+    {
+      "id": "electrodomesticos-001",
+      "type": "image",
+      "image": "/media/electrodomesticos/asset-001.png",
+      "alt": "Fotografía de un electrodoméstico, sin texto.",
+      "answer": "Aire acondicionado",
+      "acceptedAnswers": [],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: aire_acondicionado.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "electrodomesticos-002",
+      "type": "image",
+      "image": "/media/electrodomesticos/asset-002.png",
+      "alt": "Fotografía de un electrodoméstico, sin texto.",
+      "answer": "Aspiradora",
+      "acceptedAnswers": [],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: aspiradora.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "electrodomesticos-003",
+      "type": "image",
+      "image": "/media/electrodomesticos/asset-003.png",
+      "alt": "Fotografía de un electrodoméstico, sin texto.",
+      "answer": "Batidora de pedestal",
+      "acceptedAnswers": [
+        "Batidora"
+      ],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: batidora.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "electrodomesticos-004",
+      "type": "image",
+      "image": "/media/electrodomesticos/asset-004.png",
+      "alt": "Fotografía de un electrodoméstico, sin texto.",
+      "answer": "Cafetera",
+      "acceptedAnswers": [],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: cafetera.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "electrodomesticos-005",
+      "type": "image",
+      "image": "/media/electrodomesticos/asset-005.png",
+      "alt": "Fotografía de un electrodoméstico, sin texto.",
+      "answer": "Cocina",
+      "acceptedAnswers": [
+        "Estufa"
+      ],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: cocina.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "electrodomesticos-006",
+      "type": "image",
+      "image": "/media/electrodomesticos/asset-006.png",
+      "alt": "Fotografía de un electrodoméstico, sin texto.",
+      "answer": "Lavadora",
+      "acceptedAnswers": [],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: lavadora.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "electrodomesticos-007",
+      "type": "image",
+      "image": "/media/electrodomesticos/asset-007.png",
+      "alt": "Fotografía de un electrodoméstico, sin texto.",
+      "answer": "Licuadora",
+      "acceptedAnswers": [],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: licuadora.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "electrodomesticos-008",
+      "type": "image",
+      "image": "/media/electrodomesticos/asset-008.png",
+      "alt": "Fotografía de un electrodoméstico, sin texto.",
+      "answer": "Microondas",
+      "acceptedAnswers": [
+        "Horno microondas"
+      ],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: microondas.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "electrodomesticos-009",
+      "type": "image",
+      "image": "/media/electrodomesticos/asset-009.png",
+      "alt": "Fotografía de un electrodoméstico, sin texto.",
+      "answer": "Refrigeradora",
+      "acceptedAnswers": [
+        "Refrigerador",
+        "Nevera"
+      ],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: refigeradora.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "electrodomesticos-010",
+      "type": "image",
+      "image": "/media/electrodomesticos/asset-010.png",
+      "alt": "Fotografía de un electrodoméstico, sin texto.",
+      "answer": "Tostadora",
+      "acceptedAnswers": [],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: tostadora.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "electrodomesticos-011",
+      "type": "image",
+      "image": "/media/electrodomesticos/asset-011.png",
+      "alt": "Fotografía de un electrodoméstico, sin texto.",
+      "answer": "Batidora de mano",
+      "acceptedAnswers": [
+        "Batidora manual"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: batidora_de_mano.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "electrodomesticos-012",
+      "type": "image",
+      "image": "/media/electrodomesticos/asset-012.png",
+      "alt": "Fotografía de un electrodoméstico, sin texto.",
+      "answer": "Cafetera de cápsulas",
+      "acceptedAnswers": [
+        "Cafetera de capsulas"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: cafetera_de_capsulas.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "electrodomesticos-013",
+      "type": "image",
+      "image": "/media/electrodomesticos/asset-013.png",
+      "alt": "Fotografía de un electrodoméstico, sin texto.",
+      "answer": "Cepillo de dientes eléctrico",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: cepillo_de_dientes.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "electrodomesticos-014",
+      "type": "image",
+      "image": "/media/electrodomesticos/asset-014.png",
+      "alt": "Fotografía de un electrodoméstico, sin texto.",
+      "answer": "Dispensador de agua",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: dispensador_de_agua.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "electrodomesticos-015",
+      "type": "image",
+      "image": "/media/electrodomesticos/asset-015.png",
+      "alt": "Fotografía de un electrodoméstico, sin texto.",
+      "answer": "Extractor de jugos",
+      "acceptedAnswers": [
+        "Extractor de zumos"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: extractor_de_jugos.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "electrodomesticos-016",
+      "type": "image",
+      "image": "/media/electrodomesticos/asset-016.png",
+      "alt": "Fotografía de un electrodoméstico, sin texto.",
+      "answer": "Freidora de aire",
+      "acceptedAnswers": [
+        "Air fryer"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: freidora_de_aire.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "electrodomesticos-017",
+      "type": "image",
+      "image": "/media/electrodomesticos/asset-017.png",
+      "alt": "Fotografía de un electrodoméstico, sin texto.",
+      "answer": "Horno",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: horno.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "electrodomesticos-018",
+      "type": "image",
+      "image": "/media/electrodomesticos/asset-018.png",
+      "alt": "Fotografía de un electrodoméstico, sin texto.",
+      "answer": "Olla arrocera",
+      "acceptedAnswers": [
+        "Arrocera"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: olla_arrocera.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "electrodomesticos-019",
+      "type": "image",
+      "image": "/media/electrodomesticos/asset-019.png",
+      "alt": "Fotografía de un electrodoméstico, sin texto.",
+      "answer": "Olla de presión",
+      "acceptedAnswers": [
+        "Olla a presión"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: olla_de_presion.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "electrodomesticos-020",
+      "type": "image",
+      "image": "/media/electrodomesticos/asset-020.png",
+      "alt": "Fotografía de un electrodoméstico, sin texto.",
+      "answer": "Plancha",
+      "acceptedAnswers": [
+        "Plancha para ropa"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: plancha.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "electrodomesticos-021",
+      "type": "image",
+      "image": "/media/electrodomesticos/asset-021.png",
+      "alt": "Fotografía de un electrodoméstico, sin texto.",
+      "answer": "Plancha para el pelo",
+      "acceptedAnswers": [
+        "Alisadora"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: plancha_para_pelo.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "electrodomesticos-022",
+      "type": "image",
+      "image": "/media/electrodomesticos/asset-022.png",
+      "alt": "Fotografía de un electrodoméstico, sin texto.",
+      "answer": "Sandwichera",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: sandwichera.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "electrodomesticos-023",
+      "type": "image",
+      "image": "/media/electrodomesticos/asset-023.png",
+      "alt": "Fotografía de un electrodoméstico, sin texto.",
+      "answer": "Secadora de pelo",
+      "acceptedAnswers": [
+        "Secador de cabello"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: secadora_de_pelo.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "electrodomesticos-024",
+      "type": "image",
+      "image": "/media/electrodomesticos/asset-024.png",
+      "alt": "Fotografía de un electrodoméstico, sin texto.",
+      "answer": "Secadora de ropa",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: secadora_de_ropa.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "electrodomesticos-025",
+      "type": "image",
+      "image": "/media/electrodomesticos/asset-025.png",
+      "alt": "Fotografía de un electrodoméstico, sin texto.",
+      "answer": "Tetera eléctrica",
+      "acceptedAnswers": [
+        "Hervidor eléctrico"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: tetera.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "electrodomesticos-026",
+      "type": "image",
+      "image": "/media/electrodomesticos/asset-026.png",
+      "alt": "Fotografía de un electrodoméstico, sin texto.",
+      "answer": "Ventilador",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: ventilador.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "electrodomesticos-027",
+      "type": "image",
+      "image": "/media/electrodomesticos/asset-027.png",
+      "alt": "Fotografía de un electrodoméstico, sin texto.",
+      "answer": "Waflera",
+      "acceptedAnswers": [
+        "Gofrera"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: waflera.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "electrodomesticos-028",
+      "type": "image",
+      "image": "/media/electrodomesticos/asset-028.png",
+      "alt": "Fotografía de un electrodoméstico, sin texto.",
+      "answer": "Afeitadora eléctrica",
+      "acceptedAnswers": [
+        "Rasuradora"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: afeitadora.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "electrodomesticos-029",
+      "type": "image",
+      "image": "/media/electrodomesticos/asset-029.png",
+      "alt": "Fotografía de un electrodoméstico, sin texto.",
+      "answer": "Aspiradora robot",
+      "acceptedAnswers": [
+        "Robot aspirador"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: aspiradora_robot.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "electrodomesticos-030",
+      "type": "image",
+      "image": "/media/electrodomesticos/asset-030.png",
+      "alt": "Fotografía de un electrodoméstico, sin texto.",
+      "answer": "Calefactor",
+      "acceptedAnswers": [
+        "Calentador eléctrico"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: calefactor.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "electrodomesticos-031",
+      "type": "image",
+      "image": "/media/electrodomesticos/asset-031.png",
+      "alt": "Fotografía de un electrodoméstico, sin texto.",
+      "answer": "Humidificador",
+      "acceptedAnswers": [],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: humificador.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "electrodomesticos-032",
+      "type": "image",
+      "image": "/media/electrodomesticos/asset-032.png",
+      "alt": "Fotografía de un electrodoméstico, sin texto.",
+      "answer": "Máquina de coser",
+      "acceptedAnswers": [],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: maquina_de_cocer.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "electrodomesticos-033",
+      "type": "image",
+      "image": "/media/electrodomesticos/asset-033.png",
+      "alt": "Fotografía de un electrodoméstico, sin texto.",
+      "answer": "Máquina de hielo",
+      "acceptedAnswers": [],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: maquina_de_hielo.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "electrodomesticos-034",
+      "type": "image",
+      "image": "/media/electrodomesticos/asset-034.png",
+      "alt": "Fotografía de un electrodoméstico, sin texto.",
+      "answer": "Máquina de palomitas",
+      "acceptedAnswers": [
+        "Palomitera"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: maquina_de_palomitas.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "electrodomesticos-035",
+      "type": "image",
+      "image": "/media/electrodomesticos/asset-035.png",
+      "alt": "Fotografía de un electrodoméstico, sin texto.",
+      "answer": "Máquina para hacer helados",
+      "acceptedAnswers": [
+        "Máquina de helados"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: maquina_para_helados.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "electrodomesticos-036",
+      "type": "image",
+      "image": "/media/electrodomesticos/asset-036.png",
+      "alt": "Fotografía de un electrodoméstico, sin texto.",
+      "answer": "Olla de cocción lenta",
+      "acceptedAnswers": [
+        "Slow cooker"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: olla_coccion_lenta.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "electrodomesticos-037",
+      "type": "image",
+      "image": "/media/electrodomesticos/asset-037.png",
+      "alt": "Fotografía de un electrodoméstico, sin texto.",
+      "answer": "Parrilla eléctrica",
+      "acceptedAnswers": [
+        "Grill"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: parrilla.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "electrodomesticos-038",
+      "type": "image",
+      "image": "/media/electrodomesticos/asset-038.png",
+      "alt": "Fotografía de un electrodoméstico, sin texto.",
+      "answer": "Procesador de alimentos",
+      "acceptedAnswers": [],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: procesador_de_alimentos.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "electrodomesticos-039",
+      "type": "image",
+      "image": "/media/electrodomesticos/asset-039.png",
+      "alt": "Fotografía de un electrodoméstico, sin texto.",
+      "answer": "Purificador de agua",
+      "acceptedAnswers": [],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: purificador_de_agua.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "electrodomesticos-040",
+      "type": "image",
+      "image": "/media/electrodomesticos/asset-040.png",
+      "alt": "Fotografía de un electrodoméstico, sin texto.",
+      "answer": "Vaporizador de ropa",
+      "acceptedAnswers": [
+        "Plancha de vapor vertical"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: vaporizador_de_ropa.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    }
+  ]
+}

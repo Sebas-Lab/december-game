@@ -1,0 +1,547 @@
+{
+  "schemaVersion": 1,
+  "id": "logos-marcas",
+  "cards": [
+    {
+      "id": "logos-marcas-001",
+      "type": "image",
+      "image": "/media/logos-marcas/asset-001.png",
+      "alt": "Símbolo de una marca",
+      "answer": "Adidas",
+      "difficulty": "easy",
+      "source": {
+        "origin": "Simple Icons 16.40.0 vector: https://github.com/simple-icons/simple-icons/blob/16.40.0/icons/adidas.svg; brand reference: https://www.adidas.com",
+        "author": "Simple Icons contributors; titular de la marca",
+        "license": "CC0 1.0 Universal para el vector (https://github.com/simple-icons/simple-icons/blob/16.40.0/LICENSE.md); las marcas y sus derechos siguen perteneciendo a sus titulares."
+      }
+    },
+    {
+      "id": "logos-marcas-002",
+      "type": "image",
+      "image": "/media/logos-marcas/asset-002.png",
+      "alt": "Símbolo de una marca",
+      "answer": "Puma",
+      "difficulty": "easy",
+      "source": {
+        "origin": "Simple Icons 16.40.0 vector: https://github.com/simple-icons/simple-icons/blob/16.40.0/icons/puma.svg; brand reference: https://us.puma.com",
+        "author": "Simple Icons contributors; titular de la marca",
+        "license": "CC0 1.0 Universal para el vector (https://github.com/simple-icons/simple-icons/blob/16.40.0/LICENSE.md); las marcas y sus derechos siguen perteneciendo a sus titulares."
+      }
+    },
+    {
+      "id": "logos-marcas-003",
+      "type": "image",
+      "image": "/media/logos-marcas/asset-003.png",
+      "alt": "Símbolo de una marca",
+      "answer": "Nike",
+      "difficulty": "easy",
+      "source": {
+        "origin": "Simple Icons 16.40.0 vector: https://github.com/simple-icons/simple-icons/blob/16.40.0/icons/nike.svg; brand reference: https://www.nike.com",
+        "author": "Simple Icons contributors; titular de la marca",
+        "license": "CC0 1.0 Universal para el vector (https://github.com/simple-icons/simple-icons/blob/16.40.0/LICENSE.md); las marcas y sus derechos siguen perteneciendo a sus titulares."
+      }
+    },
+    {
+      "id": "logos-marcas-004",
+      "type": "image",
+      "image": "/media/logos-marcas/asset-004.png",
+      "alt": "Símbolo de una marca",
+      "answer": "Apple",
+      "difficulty": "easy",
+      "source": {
+        "origin": "Simple Icons 16.40.0 vector: https://github.com/simple-icons/simple-icons/blob/16.40.0/icons/apple.svg; brand reference: https://www.apple.com",
+        "author": "Simple Icons contributors; titular de la marca",
+        "license": "CC0 1.0 Universal para el vector (https://github.com/simple-icons/simple-icons/blob/16.40.0/LICENSE.md); las marcas y sus derechos siguen perteneciendo a sus titulares."
+      }
+    },
+    {
+      "id": "logos-marcas-005",
+      "type": "image",
+      "image": "/media/logos-marcas/asset-005.png",
+      "alt": "Símbolo de una marca",
+      "answer": "McDonald's",
+      "difficulty": "easy",
+      "source": {
+        "origin": "Simple Icons 16.40.0 vector: https://github.com/simple-icons/simple-icons/blob/16.40.0/icons/mcdonalds.svg; brand reference: https://www.mcdonalds.com/gb/en-gb/newsroom.html",
+        "author": "Simple Icons contributors; titular de la marca",
+        "license": "CC0 1.0 Universal para el vector (https://github.com/simple-icons/simple-icons/blob/16.40.0/LICENSE.md); las marcas y sus derechos siguen perteneciendo a sus titulares."
+      }
+    },
+    {
+      "id": "logos-marcas-007",
+      "type": "image",
+      "image": "/media/logos-marcas/asset-007.png",
+      "alt": "Símbolo de una marca",
+      "answer": "Pepsi",
+      "difficulty": "easy",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: pepsi.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "logos-marcas-008",
+      "type": "image",
+      "image": "/media/logos-marcas/asset-008.png",
+      "alt": "Símbolo de una marca",
+      "answer": "Starbucks",
+      "difficulty": "easy",
+      "source": {
+        "origin": "Simple Icons 16.40.0 vector: https://github.com/simple-icons/simple-icons/blob/16.40.0/icons/starbucks.svg; brand reference: https://starbucks.com",
+        "author": "Simple Icons contributors; titular de la marca",
+        "license": "CC0 1.0 Universal para el vector (https://github.com/simple-icons/simple-icons/blob/16.40.0/LICENSE.md); las marcas y sus derechos siguen perteneciendo a sus titulares."
+      }
+    },
+    {
+      "id": "logos-marcas-009",
+      "type": "image",
+      "image": "/media/logos-marcas/asset-009.png",
+      "alt": "Símbolo de una marca",
+      "answer": "KFC",
+      "difficulty": "easy",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: kfc.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "logos-marcas-010",
+      "type": "image",
+      "image": "/media/logos-marcas/asset-010.png",
+      "alt": "Símbolo de una marca",
+      "answer": "Taco Bell",
+      "difficulty": "easy",
+      "source": {
+        "origin": "Simple Icons 16.40.0 vector: https://github.com/simple-icons/simple-icons/blob/16.40.0/icons/tacobell.svg; brand reference: https://www.tacobell.com",
+        "author": "Simple Icons contributors; titular de la marca",
+        "license": "CC0 1.0 Universal para el vector (https://github.com/simple-icons/simple-icons/blob/16.40.0/LICENSE.md); las marcas y sus derechos siguen perteneciendo a sus titulares."
+      }
+    },
+    {
+      "id": "logos-marcas-011",
+      "type": "image",
+      "image": "/media/logos-marcas/asset-011.png",
+      "alt": "Símbolo de una marca",
+      "answer": "Domino's",
+      "difficulty": "easy",
+      "source": {
+        "origin": "https://commons.wikimedia.org/wiki/File:Domino%27s_2025_(symbol).svg",
+        "author": "Domino's Pizza Inc.",
+        "license": "Dominio público según Wikimedia Commons; la marca sigue registrada."
+      }
+    },
+    {
+      "id": "logos-marcas-012",
+      "type": "image",
+      "image": "/media/logos-marcas/asset-012.png",
+      "alt": "Símbolo de una marca",
+      "answer": "Red Bull",
+      "difficulty": "easy",
+      "source": {
+        "origin": "Simple Icons 16.40.0 vector: https://github.com/simple-icons/simple-icons/blob/16.40.0/icons/redbull.svg; brand reference: https://www.redbull.com",
+        "author": "Simple Icons contributors; titular de la marca",
+        "license": "CC0 1.0 Universal para el vector (https://github.com/simple-icons/simple-icons/blob/16.40.0/LICENSE.md); las marcas y sus derechos siguen perteneciendo a sus titulares."
+      }
+    },
+    {
+      "id": "logos-marcas-014",
+      "type": "image",
+      "image": "/media/logos-marcas/asset-014.png",
+      "alt": "Símbolo de una marca",
+      "answer": "Rolex",
+      "difficulty": "easy",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: rolex.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "logos-marcas-016",
+      "type": "image",
+      "image": "/media/logos-marcas/asset-016.png",
+      "alt": "Símbolo de una marca",
+      "answer": "NBC",
+      "difficulty": "medium",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: nbc.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "logos-marcas-017",
+      "type": "image",
+      "image": "/media/logos-marcas/asset-017.png",
+      "alt": "Símbolo de una marca",
+      "answer": "Microsoft",
+      "difficulty": "medium",
+      "source": {
+        "origin": "Redibujo vectorial de la ventana Microsoft; referencia de marca: https://www.microsoft.com",
+        "author": "Redibujo original; Microsoft Corporation es titular de la marca",
+        "license": "El redibujo es propio; el emblema es una marca registrada y no se declara licencia abierta para la marca."
+      }
+    },
+    {
+      "id": "logos-marcas-018",
+      "type": "image",
+      "image": "/media/logos-marcas/asset-018.png",
+      "alt": "Símbolo de una marca",
+      "answer": "Android",
+      "difficulty": "medium",
+      "source": {
+        "origin": "Simple Icons 16.40.0 vector: https://github.com/simple-icons/simple-icons/blob/16.40.0/icons/android.svg; brand reference: https://partnermarketinghub.withgoogle.com/brands/android/visual-identity/visual-identity/logo-lock-ups",
+        "author": "Simple Icons contributors; titular de la marca",
+        "license": "CC0 1.0 Universal para el vector (https://github.com/simple-icons/simple-icons/blob/16.40.0/LICENSE.md); las marcas y sus derechos siguen perteneciendo a sus titulares."
+      }
+    },
+    {
+      "id": "logos-marcas-019",
+      "type": "image",
+      "image": "/media/logos-marcas/asset-019.png",
+      "alt": "Símbolo de una marca",
+      "answer": "Mastercard",
+      "difficulty": "medium",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: mastercard.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "logos-marcas-021",
+      "type": "image",
+      "image": "/media/logos-marcas/asset-021.png",
+      "alt": "Símbolo de una marca",
+      "answer": "Walmart",
+      "difficulty": "medium",
+      "source": {
+        "origin": "https://commons.wikimedia.org/wiki/File:Walmart_Spark_(2007).svg",
+        "author": "Walmart",
+        "license": "Dominio público según Wikimedia Commons; marca registrada."
+      }
+    },
+    {
+      "id": "logos-marcas-024",
+      "type": "image",
+      "image": "/media/logos-marcas/asset-024.png",
+      "alt": "Símbolo de una marca",
+      "answer": "Airbnb",
+      "difficulty": "medium",
+      "source": {
+        "origin": "Simple Icons 16.40.0 vector: https://github.com/simple-icons/simple-icons/blob/16.40.0/icons/airbnb.svg; brand reference: https://www.airbnb.com",
+        "author": "Simple Icons contributors; titular de la marca",
+        "license": "CC0 1.0 Universal para el vector (https://github.com/simple-icons/simple-icons/blob/16.40.0/LICENSE.md); las marcas y sus derechos siguen perteneciendo a sus titulares."
+      }
+    },
+    {
+      "id": "logos-marcas-032",
+      "type": "image",
+      "image": "/media/logos-marcas/asset-032.png",
+      "alt": "Símbolo de una marca",
+      "answer": "Pringles",
+      "difficulty": "hard",
+      "source": {
+        "origin": "https://www.pringles.com/content/dam/scoengage/pringles/old_images/logo-pringles-v3.svg",
+        "author": "Pringles / Kellanova",
+        "license": "Logo propietario; el sitio no declara una licencia abierta. Se recortó la mascota sin el nombre."
+      }
+    },
+    {
+      "id": "logos-marcas-033",
+      "type": "image",
+      "image": "/media/logos-marcas/asset-033.png",
+      "alt": "Símbolo de una marca",
+      "answer": "M&M's",
+      "difficulty": "hard",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: m&m.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "logos-marcas-035",
+      "type": "image",
+      "image": "/media/logos-marcas/asset-035.png",
+      "alt": "Símbolo de una marca",
+      "answer": "Quaker Oats",
+      "difficulty": "hard",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: quaker.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "logos-marcas-037",
+      "type": "image",
+      "image": "/media/logos-marcas/asset-037.png",
+      "alt": "Símbolo de una marca",
+      "answer": "Disney",
+      "difficulty": "hard",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: disney.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "logos-marcas-038",
+      "type": "image",
+      "image": "/media/logos-marcas/asset-038.png",
+      "alt": "Símbolo de una marca",
+      "answer": "Pixar",
+      "difficulty": "hard",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: pixar.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "logos-marcas-039",
+      "type": "image",
+      "image": "/media/logos-marcas/asset-039.png",
+      "alt": "Símbolo de una marca",
+      "answer": "Paramount",
+      "difficulty": "hard",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: paramount.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "logos-marcas-040",
+      "type": "image",
+      "image": "/media/logos-marcas/asset-040.png",
+      "alt": "Símbolo de una marca",
+      "answer": "DreamWorks",
+      "difficulty": "hard",
+      "source": {
+        "origin": "https://en.wikipedia.org/wiki/File:DreamWorks_Animation_SKG_logo_with_fishing_boy.svg",
+        "author": "DreamWorks Animation",
+        "license": "Logo propietario, indicado como fair use en Wikipedia; marca registrada. Se recortó el niño pescando sobre la luna, sin el nombre."
+      }
+    },
+    {
+      "id": "logos-marcas-041",
+      "type": "image",
+      "image": "/media/logos-marcas/asset-041.png",
+      "alt": "Símbolo de una marca",
+      "answer": "Crocs",
+      "difficulty": "easy",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: crocs.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "logos-marcas-042",
+      "type": "image",
+      "image": "/media/logos-marcas/asset-042.png",
+      "alt": "Símbolo de una marca",
+      "answer": "Pizza Hut",
+      "difficulty": "easy",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: pizza_hut.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "logos-marcas-043",
+      "type": "image",
+      "image": "/media/logos-marcas/asset-043.png",
+      "alt": "Símbolo de una marca",
+      "answer": "Subway",
+      "difficulty": "easy",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: subway.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "logos-marcas-044",
+      "type": "image",
+      "image": "/media/logos-marcas/asset-044.png",
+      "alt": "Símbolo de una marca",
+      "answer": "BAC",
+      "acceptedAnswers": [
+        "BAC Credomatic"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: bac.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "logos-marcas-045",
+      "type": "image",
+      "image": "/media/logos-marcas/asset-045.png",
+      "alt": "Símbolo de una marca",
+      "answer": "Claro",
+      "difficulty": "medium",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: claro.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "logos-marcas-046",
+      "type": "image",
+      "image": "/media/logos-marcas/asset-046.png",
+      "alt": "Símbolo de una marca",
+      "answer": "Dos Pinos",
+      "difficulty": "medium",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: dos_pinos.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "logos-marcas-047",
+      "type": "image",
+      "image": "/media/logos-marcas/asset-047.png",
+      "alt": "Símbolo de una marca",
+      "answer": "Heineken",
+      "difficulty": "medium",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: heineken.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "logos-marcas-048",
+      "type": "image",
+      "image": "/media/logos-marcas/asset-048.png",
+      "alt": "Símbolo de una marca",
+      "answer": "Popeyes",
+      "difficulty": "medium",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: popeyes.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "logos-marcas-049",
+      "type": "image",
+      "image": "/media/logos-marcas/asset-049.png",
+      "alt": "Símbolo de una marca",
+      "answer": "Warner Bros.",
+      "acceptedAnswers": [
+        "Warner Brothers",
+        "Warner Bros"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: warner_bros.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "logos-marcas-050",
+      "type": "image",
+      "image": "/media/logos-marcas/asset-050.png",
+      "alt": "Símbolo de una marca",
+      "answer": "Auto Mercado",
+      "acceptedAnswers": [
+        "Automercado"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: automercado.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "logos-marcas-051",
+      "type": "image",
+      "image": "/media/logos-marcas/asset-051.png",
+      "alt": "Símbolo de una marca",
+      "answer": "Banco Nacional",
+      "acceptedAnswers": [
+        "BN",
+        "Banco Nacional de Costa Rica"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: bn.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "logos-marcas-052",
+      "type": "image",
+      "image": "/media/logos-marcas/asset-052.png",
+      "alt": "Símbolo de una marca",
+      "answer": "Chili's",
+      "acceptedAnswers": [
+        "Chilis",
+        "Chili’s"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: chillis.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "logos-marcas-053",
+      "type": "image",
+      "image": "/media/logos-marcas/asset-053.png",
+      "alt": "Símbolo de una marca",
+      "answer": "Extreme Tech",
+      "difficulty": "hard",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: extreme_tech.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "logos-marcas-054",
+      "type": "image",
+      "image": "/media/logos-marcas/asset-054.png",
+      "alt": "Símbolo de una marca",
+      "answer": "Imperial",
+      "difficulty": "hard",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: imperial.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "logos-marcas-055",
+      "type": "image",
+      "image": "/media/logos-marcas/asset-055.png",
+      "alt": "Símbolo de una marca",
+      "answer": "PriceSmart",
+      "acceptedAnswers": [
+        "Price Smart"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Archivo proporcionado por el usuario: pricemart.png. No se indicó URL de origen.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
+      }
+    }
+  ]
+}

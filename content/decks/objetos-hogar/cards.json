@@ -1,0 +1,611 @@
+{
+  "schemaVersion": 1,
+  "id": "objetos-hogar",
+  "cards": [
+    {
+      "id": "objetos-hogar-001",
+      "type": "image",
+      "image": "/media/objetos-hogar/asset-001.png",
+      "alt": "Fotografía de un objeto del hogar, sin texto.",
+      "answer": "Reloj de pared",
+      "acceptedAnswers": [],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: 16-reloj-de-pared-1920x1080.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "objetos-hogar-002",
+      "type": "image",
+      "image": "/media/objetos-hogar/asset-002.png",
+      "alt": "Fotografía de un objeto del hogar, sin texto.",
+      "answer": "Cama",
+      "acceptedAnswers": [],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: cama.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "objetos-hogar-003",
+      "type": "image",
+      "image": "/media/objetos-hogar/asset-003.png",
+      "alt": "Fotografía de un objeto del hogar, sin texto.",
+      "answer": "Mesa",
+      "acceptedAnswers": [],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: mesa.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "objetos-hogar-004",
+      "type": "image",
+      "image": "/media/objetos-hogar/asset-004.png",
+      "alt": "Fotografía de un objeto del hogar, sin texto.",
+      "answer": "Silla",
+      "acceptedAnswers": [],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: silla.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "objetos-hogar-005",
+      "type": "image",
+      "image": "/media/objetos-hogar/asset-005.png",
+      "alt": "Fotografía de un objeto del hogar, sin texto.",
+      "answer": "Sillón",
+      "acceptedAnswers": [
+        "Sofa",
+        "Sofá"
+      ],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: sillon.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "objetos-hogar-006",
+      "type": "image",
+      "image": "/media/objetos-hogar/asset-006.png",
+      "alt": "Fotografía de un objeto del hogar, sin texto.",
+      "answer": "Televisor",
+      "acceptedAnswers": [
+        "Televisión",
+        "TV"
+      ],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: television.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "objetos-hogar-007",
+      "type": "image",
+      "image": "/media/objetos-hogar/asset-007.png",
+      "alt": "Fotografía de un objeto del hogar, sin texto.",
+      "answer": "Taza",
+      "acceptedAnswers": [],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: taza.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "objetos-hogar-008",
+      "type": "image",
+      "image": "/media/objetos-hogar/asset-008.png",
+      "alt": "Fotografía de un objeto del hogar, sin texto.",
+      "answer": "Vaso",
+      "acceptedAnswers": [],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: vaso.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "objetos-hogar-009",
+      "type": "image",
+      "image": "/media/objetos-hogar/asset-009.png",
+      "alt": "Fotografía de un objeto del hogar, sin texto.",
+      "answer": "Plato",
+      "acceptedAnswers": [],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: plato.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "objetos-hogar-010",
+      "type": "image",
+      "image": "/media/objetos-hogar/asset-010.png",
+      "alt": "Fotografía de un objeto del hogar, sin texto.",
+      "answer": "Tenedor",
+      "acceptedAnswers": [],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: tenedor.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "objetos-hogar-011",
+      "type": "image",
+      "image": "/media/objetos-hogar/asset-011.png",
+      "alt": "Fotografía de un objeto del hogar, sin texto.",
+      "answer": "Alfombra",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: alfombra.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "objetos-hogar-012",
+      "type": "image",
+      "image": "/media/objetos-hogar/asset-012.png",
+      "alt": "Fotografía de un objeto del hogar, sin texto.",
+      "answer": "Almohada",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: almohada.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "objetos-hogar-013",
+      "type": "image",
+      "image": "/media/objetos-hogar/asset-013.png",
+      "alt": "Fotografía de un objeto del hogar, sin texto.",
+      "answer": "Armario",
+      "acceptedAnswers": [
+        "Ropero"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: armario.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "objetos-hogar-014",
+      "type": "image",
+      "image": "/media/objetos-hogar/asset-014.png",
+      "alt": "Fotografía de un objeto del hogar, sin texto.",
+      "answer": "Basurero",
+      "acceptedAnswers": [
+        "Cesto de basura"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: basurero.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "objetos-hogar-015",
+      "type": "image",
+      "image": "/media/objetos-hogar/asset-015.png",
+      "alt": "Fotografía de un objeto del hogar, sin texto.",
+      "answer": "Canasta de ropa",
+      "acceptedAnswers": [
+        "Cesto para ropa"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: canasta_de_ropa.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "objetos-hogar-016",
+      "type": "image",
+      "image": "/media/objetos-hogar/asset-016.png",
+      "alt": "Fotografía de un objeto del hogar, sin texto.",
+      "answer": "Cojín",
+      "acceptedAnswers": [
+        "Cojin"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: cojin.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "objetos-hogar-017",
+      "type": "image",
+      "image": "/media/objetos-hogar/asset-017.png",
+      "alt": "Fotografía de un objeto del hogar, sin texto.",
+      "answer": "Colcha",
+      "acceptedAnswers": [
+        "Cubrecama"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: colcha.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "objetos-hogar-018",
+      "type": "image",
+      "image": "/media/objetos-hogar/asset-018.png",
+      "alt": "Fotografía de un objeto del hogar, sin texto.",
+      "answer": "Cómoda",
+      "acceptedAnswers": [
+        "Cajonera"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: comoda.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "objetos-hogar-019",
+      "type": "image",
+      "image": "/media/objetos-hogar/asset-019.png",
+      "alt": "Fotografía de un objeto del hogar, sin texto.",
+      "answer": "Cortinas",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: cortinas.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "objetos-hogar-020",
+      "type": "image",
+      "image": "/media/objetos-hogar/asset-020.png",
+      "alt": "Fotografía de un objeto del hogar, sin texto.",
+      "answer": "Escritorio",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: escritorio.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "objetos-hogar-021",
+      "type": "image",
+      "image": "/media/objetos-hogar/asset-021.png",
+      "alt": "Fotografía de un objeto del hogar, sin texto.",
+      "answer": "Espejo",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: espejo.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "objetos-hogar-022",
+      "type": "image",
+      "image": "/media/objetos-hogar/asset-022.png",
+      "alt": "Fotografía de un objeto del hogar, sin texto.",
+      "answer": "Estantería",
+      "acceptedAnswers": [
+        "Librero"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: estanteria.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "objetos-hogar-023",
+      "type": "image",
+      "image": "/media/objetos-hogar/asset-023.png",
+      "alt": "Fotografía de un objeto del hogar, sin texto.",
+      "answer": "Jarrón",
+      "acceptedAnswers": [
+        "Florero"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: jarron.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "objetos-hogar-024",
+      "type": "image",
+      "image": "/media/objetos-hogar/asset-024.png",
+      "alt": "Fotografía de un objeto del hogar, sin texto.",
+      "answer": "Lámpara",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: lampara.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "objetos-hogar-025",
+      "type": "image",
+      "image": "/media/objetos-hogar/asset-025.png",
+      "alt": "Fotografía de un objeto del hogar, sin texto.",
+      "answer": "Mesa de noche",
+      "acceptedAnswers": [
+        "Mesita de noche"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: mesa_de_noche.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "objetos-hogar-026",
+      "type": "image",
+      "image": "/media/objetos-hogar/asset-026.png",
+      "alt": "Fotografía de un objeto del hogar, sin texto.",
+      "answer": "Tazón",
+      "acceptedAnswers": [
+        "Cuenco"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: tazon.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "objetos-hogar-027",
+      "type": "image",
+      "image": "/media/objetos-hogar/asset-027.png",
+      "alt": "Fotografía de un objeto del hogar, sin texto.",
+      "answer": "Cuchillo",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: cuchillo.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "objetos-hogar-028",
+      "type": "image",
+      "image": "/media/objetos-hogar/asset-028.png",
+      "alt": "Fotografía de un objeto del hogar, sin texto.",
+      "answer": "Banco",
+      "acceptedAnswers": [
+        "Banca"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: banco.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "objetos-hogar-029",
+      "type": "image",
+      "image": "/media/objetos-hogar/asset-029.png",
+      "alt": "Fotografía de un objeto del hogar, sin texto.",
+      "answer": "Banquito",
+      "acceptedAnswers": [
+        "Taburete"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: banquito.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "objetos-hogar-030",
+      "type": "image",
+      "image": "/media/objetos-hogar/asset-030.png",
+      "alt": "Fotografía de un objeto del hogar, sin texto.",
+      "answer": "Cubeta",
+      "acceptedAnswers": [
+        "Balde"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: cubeta.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "objetos-hogar-031",
+      "type": "image",
+      "image": "/media/objetos-hogar/asset-031.png",
+      "alt": "Fotografía de un objeto del hogar, sin texto.",
+      "answer": "Cuchara",
+      "acceptedAnswers": [],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: cuchara.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "objetos-hogar-032",
+      "type": "image",
+      "image": "/media/objetos-hogar/asset-032.png",
+      "alt": "Fotografía de un objeto del hogar, sin texto.",
+      "answer": "Escoba",
+      "acceptedAnswers": [],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: escoba.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "objetos-hogar-033",
+      "type": "image",
+      "image": "/media/objetos-hogar/asset-033.png",
+      "alt": "Fotografía de un objeto del hogar, sin texto.",
+      "answer": "Felpudo",
+      "acceptedAnswers": [
+        "Tapete de entrada"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: felpudin.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "objetos-hogar-034",
+      "type": "image",
+      "image": "/media/objetos-hogar/asset-034.png",
+      "alt": "Fotografía de un objeto del hogar, sin texto.",
+      "answer": "Marco de fotos",
+      "acceptedAnswers": [
+        "Portarretrato"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: marco.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "objetos-hogar-035",
+      "type": "image",
+      "image": "/media/objetos-hogar/asset-035.png",
+      "alt": "Fotografía de un objeto del hogar, sin texto.",
+      "answer": "Recogedor",
+      "acceptedAnswers": [
+        "Pala recogedora",
+        "Pala"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: pala.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "objetos-hogar-036",
+      "type": "image",
+      "image": "/media/objetos-hogar/asset-036.png",
+      "alt": "Fotografía de un objeto del hogar, sin texto.",
+      "answer": "Paragüero",
+      "acceptedAnswers": [
+        "Porta paraguas"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: paraguero.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "objetos-hogar-037",
+      "type": "image",
+      "image": "/media/objetos-hogar/asset-037.png",
+      "alt": "Fotografía de un objeto del hogar, sin texto.",
+      "answer": "Percha",
+      "acceptedAnswers": [
+        "Gancho de ropa"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: percha.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "objetos-hogar-038",
+      "type": "image",
+      "image": "/media/objetos-hogar/asset-038.png",
+      "alt": "Fotografía de un objeto del hogar, sin texto.",
+      "answer": "Tabla de cortar",
+      "acceptedAnswers": [],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: tabla_de_cortar.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "objetos-hogar-039",
+      "type": "image",
+      "image": "/media/objetos-hogar/asset-039.png",
+      "alt": "Fotografía de un objeto del hogar, sin texto.",
+      "answer": "Tabla de planchar",
+      "acceptedAnswers": [],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: tabla_de_planchar.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "objetos-hogar-040",
+      "type": "image",
+      "image": "/media/objetos-hogar/asset-040.png",
+      "alt": "Fotografía de un objeto del hogar, sin texto.",
+      "answer": "Trapeador",
+      "acceptedAnswers": [
+        "Mopa"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: trapeador.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    }
+  ]
+}

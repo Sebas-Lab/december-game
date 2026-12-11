@@ -1,0 +1,627 @@
+{
+  "schemaVersion": 1,
+  "id": "partes-items-carro",
+  "cards": [
+    {
+      "id": "partes-items-carro-001",
+      "type": "image",
+      "image": "/media/partes-items-carro/asset-001.png",
+      "alt": "Fotografía de una parte o accesorio de un automóvil.",
+      "answer": "Asiento",
+      "acceptedAnswers": [
+        "Asiento de carro"
+      ],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: asiento.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "partes-items-carro-002",
+      "type": "image",
+      "image": "/media/partes-items-carro/asset-002.png",
+      "alt": "Fotografía de una parte o accesorio de un automóvil.",
+      "answer": "Batería",
+      "acceptedAnswers": [
+        "Batería de carro"
+      ],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: bateria.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "partes-items-carro-003",
+      "type": "image",
+      "image": "/media/partes-items-carro/asset-003.png",
+      "alt": "Fotografía de una parte o accesorio de un automóvil.",
+      "answer": "Cajuela",
+      "acceptedAnswers": [
+        "Maletero",
+        "Baúl"
+      ],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: cajuela.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "partes-items-carro-004",
+      "type": "image",
+      "image": "/media/partes-items-carro/asset-004.png",
+      "alt": "Fotografía de una parte o accesorio de un automóvil.",
+      "answer": "Capó",
+      "acceptedAnswers": [
+        "Cofre"
+      ],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: capo.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "partes-items-carro-005",
+      "type": "image",
+      "image": "/media/partes-items-carro/asset-005.png",
+      "alt": "Fotografía de una parte o accesorio de un automóvil.",
+      "answer": "Cinturón de seguridad",
+      "acceptedAnswers": [
+        "Cinturón"
+      ],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: cinturon.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "partes-items-carro-006",
+      "type": "image",
+      "image": "/media/partes-items-carro/asset-006.png",
+      "alt": "Fotografía de una parte o accesorio de un automóvil.",
+      "answer": "Claxon",
+      "acceptedAnswers": [
+        "Bocina"
+      ],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: claxon.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "partes-items-carro-007",
+      "type": "image",
+      "image": "/media/partes-items-carro/asset-007.png",
+      "alt": "Fotografía de una parte o accesorio de un automóvil.",
+      "answer": "Faro delantero",
+      "acceptedAnswers": [
+        "Faro"
+      ],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: faro_delantero.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "partes-items-carro-008",
+      "type": "image",
+      "image": "/media/partes-items-carro/asset-008.png",
+      "alt": "Fotografía de una parte o accesorio de un automóvil.",
+      "answer": "Llanta",
+      "acceptedAnswers": [
+        "Neumático"
+      ],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: llanta.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "partes-items-carro-009",
+      "type": "image",
+      "image": "/media/partes-items-carro/asset-009.png",
+      "alt": "Fotografía de una parte o accesorio de un automóvil.",
+      "answer": "Motor",
+      "acceptedAnswers": [],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: motor.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "partes-items-carro-010",
+      "type": "image",
+      "image": "/media/partes-items-carro/asset-010.png",
+      "alt": "Fotografía de una parte o accesorio de un automóvil.",
+      "answer": "Volante",
+      "acceptedAnswers": [],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: volante.PNG.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "partes-items-carro-011",
+      "type": "image",
+      "image": "/media/partes-items-carro/asset-011.png",
+      "alt": "Fotografía de una parte o accesorio de un automóvil.",
+      "answer": "Airbag",
+      "acceptedAnswers": [
+        "Bolsa de aire"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: airbag.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "partes-items-carro-012",
+      "type": "image",
+      "image": "/media/partes-items-carro/asset-012.png",
+      "alt": "Fotografía de una parte o accesorio de un automóvil.",
+      "answer": "Alternador",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: alternador.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "partes-items-carro-013",
+      "type": "image",
+      "image": "/media/partes-items-carro/asset-013.png",
+      "alt": "Fotografía de una parte o accesorio de un automóvil.",
+      "answer": "Amortiguador",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: amortiguador.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "partes-items-carro-014",
+      "type": "image",
+      "image": "/media/partes-items-carro/asset-014.png",
+      "alt": "Fotografía de una parte o accesorio de un automóvil.",
+      "answer": "Bujía",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: bujia.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "partes-items-carro-015",
+      "type": "image",
+      "image": "/media/partes-items-carro/asset-015.png",
+      "alt": "Fotografía de una parte o accesorio de un automóvil.",
+      "answer": "Cables de arranque",
+      "acceptedAnswers": [
+        "Cables pasa corriente"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: cables_arranque.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "partes-items-carro-016",
+      "type": "image",
+      "image": "/media/partes-items-carro/asset-016.png",
+      "alt": "Fotografía de una parte o accesorio de un automóvil.",
+      "answer": "Caja de cambios",
+      "acceptedAnswers": [
+        "Transmisión"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: caja_cambios.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "partes-items-carro-017",
+      "type": "image",
+      "image": "/media/partes-items-carro/asset-017.png",
+      "alt": "Fotografía de una parte o accesorio de un automóvil.",
+      "answer": "Correa de distribución",
+      "acceptedAnswers": [
+        "Correa dentada"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: correa_dentada.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "partes-items-carro-018",
+      "type": "image",
+      "image": "/media/partes-items-carro/asset-018.png",
+      "alt": "Fotografía de una parte o accesorio de un automóvil.",
+      "answer": "Cuadro de instrumentos",
+      "acceptedAnswers": [
+        "Tablero de instrumentos",
+        "Panel de instrumentos"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: cuadro_informativo.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "partes-items-carro-019",
+      "type": "image",
+      "image": "/media/partes-items-carro/asset-019.png",
+      "alt": "Fotografía de una parte o accesorio de un automóvil.",
+      "answer": "Depósito de combustible",
+      "acceptedAnswers": [
+        "Tanque de gasolina"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: deposito_combustible.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "partes-items-carro-020",
+      "type": "image",
+      "image": "/media/partes-items-carro/asset-020.png",
+      "alt": "Fotografía de una parte o accesorio de un automóvil.",
+      "answer": "Depósito del limpiaparabrisas",
+      "acceptedAnswers": [
+        "Depósito de líquido limpiaparabrisas"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: deposito_limpiaparabrisas.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "partes-items-carro-021",
+      "type": "image",
+      "image": "/media/partes-items-carro/asset-021.png",
+      "alt": "Fotografía de una parte o accesorio de un automóvil.",
+      "answer": "Disco de freno",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: disco_freno.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "partes-items-carro-022",
+      "type": "image",
+      "image": "/media/partes-items-carro/asset-022.png",
+      "alt": "Fotografía de una parte o accesorio de un automóvil.",
+      "answer": "Escobillas limpiaparabrisas",
+      "acceptedAnswers": [
+        "Plumillas",
+        "Limpiaparabrisas"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: escobillas.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "partes-items-carro-023",
+      "type": "image",
+      "image": "/media/partes-items-carro/asset-023.png",
+      "alt": "Fotografía de una parte o accesorio de un automóvil.",
+      "answer": "Faro trasero",
+      "acceptedAnswers": [
+        "Luz trasera"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: faro_traseo.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "partes-items-carro-024",
+      "type": "image",
+      "image": "/media/partes-items-carro/asset-024.png",
+      "alt": "Fotografía de una parte o accesorio de un automóvil.",
+      "answer": "Filtro de aceite",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: filtro_aceite.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "partes-items-carro-025",
+      "type": "image",
+      "image": "/media/partes-items-carro/asset-025.png",
+      "alt": "Fotografía de una parte o accesorio de un automóvil.",
+      "answer": "Filtro de aire",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: filtro_aire.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "partes-items-carro-026",
+      "type": "image",
+      "image": "/media/partes-items-carro/asset-026.png",
+      "alt": "Fotografía de una parte o accesorio de un automóvil.",
+      "answer": "Freno de mano",
+      "acceptedAnswers": [
+        "Freno de estacionamiento"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: freno_mano.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "partes-items-carro-027",
+      "type": "image",
+      "image": "/media/partes-items-carro/asset-027.png",
+      "alt": "Fotografía de una parte o accesorio de un automóvil.",
+      "answer": "Parabrisas",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: parabrisas.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "partes-items-carro-028",
+      "type": "image",
+      "image": "/media/partes-items-carro/asset-028.png",
+      "alt": "Fotografía de una parte o accesorio de un automóvil.",
+      "answer": "Gato hidráulico",
+      "acceptedAnswers": [
+        "Gato"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: gato_hidraulico.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "partes-items-carro-029",
+      "type": "image",
+      "image": "/media/partes-items-carro/asset-029.png",
+      "alt": "Fotografía de una parte o accesorio de un automóvil.",
+      "answer": "Llave del carro",
+      "acceptedAnswers": [
+        "Llaves del carro",
+        "Llave de automóvil"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: llaves.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "partes-items-carro-030",
+      "type": "image",
+      "image": "/media/partes-items-carro/asset-030.png",
+      "alt": "Fotografía de una parte o accesorio de un automóvil.",
+      "answer": "Llave de rueda",
+      "acceptedAnswers": [
+        "Llave para ruedas",
+        "Llave de tuercas"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: llave_rueda.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "partes-items-carro-031",
+      "type": "image",
+      "image": "/media/partes-items-carro/asset-031.png",
+      "alt": "Fotografía de una parte o accesorio de un automóvil.",
+      "answer": "Palanca de cambios",
+      "acceptedAnswers": [],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: palanca_cambios.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "partes-items-carro-032",
+      "type": "image",
+      "image": "/media/partes-items-carro/asset-032.png",
+      "alt": "Fotografía de una parte o accesorio de un automóvil.",
+      "answer": "Parachoques delantero",
+      "acceptedAnswers": [
+        "Defensa delantera"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: parachoques_delantero.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "partes-items-carro-033",
+      "type": "image",
+      "image": "/media/partes-items-carro/asset-033.png",
+      "alt": "Fotografía de una parte o accesorio de un automóvil.",
+      "answer": "Pedales",
+      "acceptedAnswers": [],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: pedales.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "partes-items-carro-034",
+      "type": "image",
+      "image": "/media/partes-items-carro/asset-034.png",
+      "alt": "Fotografía de una parte o accesorio de un automóvil.",
+      "answer": "Placa de matrícula",
+      "acceptedAnswers": [
+        "Matrícula",
+        "Placa"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: placa.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "partes-items-carro-035",
+      "type": "image",
+      "image": "/media/partes-items-carro/asset-035.png",
+      "alt": "Fotografía de una parte o accesorio de un automóvil.",
+      "answer": "Puerta",
+      "acceptedAnswers": [],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: puerta.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "partes-items-carro-036",
+      "type": "image",
+      "image": "/media/partes-items-carro/asset-036.png",
+      "alt": "Fotografía de una parte o accesorio de un automóvil.",
+      "answer": "Radiador",
+      "acceptedAnswers": [],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: radiador.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "partes-items-carro-037",
+      "type": "image",
+      "image": "/media/partes-items-carro/asset-037.png",
+      "alt": "Fotografía de una parte o accesorio de un automóvil.",
+      "answer": "Radio del carro",
+      "acceptedAnswers": [
+        "Estéreo"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: radio.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "partes-items-carro-038",
+      "type": "image",
+      "image": "/media/partes-items-carro/asset-038.png",
+      "alt": "Fotografía de una parte o accesorio de un automóvil.",
+      "answer": "Retrovisor lateral",
+      "acceptedAnswers": [
+        "Espejo retrovisor lateral"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: retorvisor_lateral.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "partes-items-carro-039",
+      "type": "image",
+      "image": "/media/partes-items-carro/asset-039.png",
+      "alt": "Fotografía de una parte o accesorio de un automóvil.",
+      "answer": "Silla infantil",
+      "acceptedAnswers": [
+        "Asiento infantil",
+        "Silla para bebé"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: silla_infantil.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "partes-items-carro-040",
+      "type": "image",
+      "image": "/media/partes-items-carro/asset-040.png",
+      "alt": "Fotografía de una parte o accesorio de un automóvil.",
+      "answer": "Tubo de escape",
+      "acceptedAnswers": [
+        "Escape"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: tubo_escape.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    }
+  ]
+}

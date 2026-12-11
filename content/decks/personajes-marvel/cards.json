@@ -1,0 +1,632 @@
+{
+  "schemaVersion": 1,
+  "id": "personajes-marvel",
+  "version": 2,
+  "generator": null,
+  "cards": [
+    {
+      "id": "personajes-marvel-001",
+      "type": "image",
+      "difficulty": "easy",
+      "image": "/media/personajes-marvel/asset-001.png",
+      "alt": "Ilustración de un personaje de Marvel",
+      "answer": "Capitán América",
+      "acceptedAnswers": [
+        "Steve Rogers",
+        "Captain America"
+      ],
+      "source": {
+        "origin": "Imagen local suministrada para el lote Marvel",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-marvel-002",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/personajes-marvel/asset-002.png",
+      "alt": "Ilustración de un personaje de Marvel",
+      "answer": "Hawkeye",
+      "acceptedAnswers": [
+        "Clint Barton"
+      ],
+      "source": {
+        "origin": "Imagen local suministrada para el lote Marvel",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-marvel-003",
+      "type": "image",
+      "difficulty": "easy",
+      "image": "/media/personajes-marvel/asset-003.png",
+      "alt": "Ilustración de un personaje de Marvel",
+      "answer": "Iron Man",
+      "acceptedAnswers": [
+        "Tony Stark"
+      ],
+      "source": {
+        "origin": "Imagen local suministrada para el lote Marvel",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-marvel-004",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/personajes-marvel/asset-004.png",
+      "alt": "Ilustración de un personaje de Marvel",
+      "answer": "Star-Lord",
+      "acceptedAnswers": [
+        "Peter Quill"
+      ],
+      "source": {
+        "origin": "Imagen local suministrada para el lote Marvel",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-marvel-005",
+      "type": "image",
+      "difficulty": "easy",
+      "image": "/media/personajes-marvel/asset-005.png",
+      "alt": "Ilustración de un personaje de Marvel",
+      "answer": "Thanos",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local suministrada para el lote Marvel",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-marvel-006",
+      "type": "image",
+      "difficulty": "easy",
+      "image": "/media/personajes-marvel/asset-006.png",
+      "alt": "Ilustración de un personaje de Marvel",
+      "answer": "Spider-Man",
+      "acceptedAnswers": [
+        "Peter Parker"
+      ],
+      "source": {
+        "origin": "Imagen local suministrada para el lote Marvel",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-marvel-007",
+      "type": "image",
+      "difficulty": "easy",
+      "image": "/media/personajes-marvel/asset-007.png",
+      "alt": "Ilustración de un personaje de Marvel",
+      "answer": "Thor",
+      "acceptedAnswers": [
+        "Thor Odinson"
+      ],
+      "source": {
+        "origin": "Imagen local suministrada para el lote Marvel",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-marvel-008",
+      "type": "image",
+      "difficulty": "easy",
+      "image": "/media/personajes-marvel/asset-008.png",
+      "alt": "Ilustración de un personaje de Marvel",
+      "answer": "Hulk",
+      "acceptedAnswers": [
+        "Bruce Banner"
+      ],
+      "source": {
+        "origin": "Imagen local suministrada para el lote Marvel",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-marvel-009",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/personajes-marvel/asset-009.png",
+      "alt": "Ilustración de un personaje de Marvel",
+      "answer": "Black Panther",
+      "acceptedAnswers": [
+        "T’Challa"
+      ],
+      "source": {
+        "origin": "Imagen local suministrada para el lote Marvel",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-marvel-010",
+      "type": "image",
+      "difficulty": "easy",
+      "image": "/media/personajes-marvel/asset-010.png",
+      "alt": "Ilustración de un personaje de Marvel",
+      "answer": "Wolverine",
+      "acceptedAnswers": [
+        "Logan"
+      ],
+      "source": {
+        "origin": "Imagen local suministrada para el lote Marvel",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-marvel-011",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/personajes-marvel/asset-011.png",
+      "alt": "Ilustración de un personaje de Marvel",
+      "answer": "Deadpool",
+      "acceptedAnswers": [
+        "Wade Wilson"
+      ],
+      "source": {
+        "origin": "Imagen local suministrada para el lote Marvel",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-marvel-012",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/personajes-marvel/asset-012.png",
+      "alt": "Ilustración de un personaje de Marvel",
+      "answer": "Loki",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local suministrada para el lote Marvel",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-marvel-013",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/personajes-marvel/asset-013.png",
+      "alt": "Ilustración de un personaje de Marvel",
+      "answer": "Doctor Strange",
+      "acceptedAnswers": [
+        "Stephen Strange"
+      ],
+      "source": {
+        "origin": "Imagen local suministrada para el lote Marvel",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-marvel-014",
+      "type": "image",
+      "difficulty": "easy",
+      "image": "/media/personajes-marvel/asset-014.png",
+      "alt": "Ilustración de un personaje de Marvel",
+      "answer": "Black Widow",
+      "acceptedAnswers": [
+        "Natasha Romanoff"
+      ],
+      "source": {
+        "origin": "Imagen local suministrada para el lote Marvel",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-marvel-015",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/personajes-marvel/asset-015.png",
+      "alt": "Ilustración de un personaje de Marvel",
+      "answer": "Scarlet Witch",
+      "acceptedAnswers": [
+        "Wanda Maximoff"
+      ],
+      "source": {
+        "origin": "Imagen local suministrada para el lote Marvel",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-marvel-016",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/personajes-marvel/asset-016.png",
+      "alt": "Ilustración de un personaje de Marvel",
+      "answer": "Ant-Man",
+      "acceptedAnswers": [
+        "Scott Lang"
+      ],
+      "source": {
+        "origin": "Imagen local suministrada para el lote Marvel",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-marvel-017",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/personajes-marvel/asset-017.png",
+      "alt": "Ilustración de un personaje de Marvel",
+      "answer": "Vision",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local suministrada para el lote Marvel",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-marvel-018",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/personajes-marvel/asset-018.png",
+      "alt": "Ilustración de un personaje de Marvel",
+      "answer": "Captain Marvel",
+      "acceptedAnswers": [
+        "Carol Danvers"
+      ],
+      "source": {
+        "origin": "Imagen local suministrada para el lote Marvel",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-marvel-019",
+      "type": "image",
+      "difficulty": "easy",
+      "image": "/media/personajes-marvel/asset-019.png",
+      "alt": "Ilustración de un personaje de Marvel",
+      "answer": "Groot",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local suministrada para el lote Marvel",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-marvel-020",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/personajes-marvel/asset-020.png",
+      "alt": "Ilustración de un personaje de Marvel",
+      "answer": "Rocket Raccoon",
+      "acceptedAnswers": [
+        "Rocket"
+      ],
+      "source": {
+        "origin": "Imagen local suministrada para el lote Marvel",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-marvel-021",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/personajes-marvel/asset-021.png",
+      "alt": "Ilustración de un personaje de Marvel",
+      "answer": "Daredevil",
+      "acceptedAnswers": [
+        "Matt Murdock"
+      ],
+      "source": {
+        "origin": "Imagen local suministrada para el lote Marvel",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-marvel-022",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/personajes-marvel/asset-022.png",
+      "alt": "Ilustración de un personaje de Marvel",
+      "answer": "Venom",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local suministrada para el lote Marvel",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-marvel-023",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/personajes-marvel/asset-023.png",
+      "alt": "Ilustración de un personaje de Marvel",
+      "answer": "Nick Fury",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local suministrada para el lote Marvel",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-marvel-024",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/personajes-marvel/asset-024.png",
+      "alt": "Ilustración de un personaje de Marvel",
+      "answer": "Falcon",
+      "acceptedAnswers": [
+        "Sam Wilson"
+      ],
+      "source": {
+        "origin": "Imagen local suministrada para el lote Marvel",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-marvel-025",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/personajes-marvel/asset-025.png",
+      "alt": "Ilustración de un personaje de Marvel",
+      "answer": "Winter Soldier",
+      "acceptedAnswers": [
+        "Bucky Barnes"
+      ],
+      "source": {
+        "origin": "Imagen local suministrada para el lote Marvel",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-marvel-026",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/personajes-marvel/asset-026.png",
+      "alt": "Ilustración de un personaje de Marvel",
+      "answer": "War Machine",
+      "acceptedAnswers": [
+        "Rhodey",
+        "James Rhodes"
+      ],
+      "source": {
+        "origin": "Imagen local suministrada para el lote Marvel",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-marvel-027",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/personajes-marvel/asset-027.png",
+      "alt": "Ilustración de un personaje de Marvel",
+      "answer": "Ultron",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local suministrada para el lote Marvel",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-marvel-028",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/personajes-marvel/asset-028.png",
+      "alt": "Ilustración de un personaje de Marvel",
+      "answer": "Green Goblin",
+      "acceptedAnswers": [
+        "Norman Osborn"
+      ],
+      "source": {
+        "origin": "Imagen local suministrada para el lote Marvel",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-marvel-029",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/personajes-marvel/asset-029.png",
+      "alt": "Ilustración de un personaje de Marvel",
+      "answer": "Doctor Octopus",
+      "acceptedAnswers": [
+        "Otto Octavius",
+        "Doc Ock"
+      ],
+      "source": {
+        "origin": "Imagen local suministrada para el lote Marvel",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-marvel-030",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/personajes-marvel/asset-030.png",
+      "alt": "Ilustración de un personaje de Marvel",
+      "answer": "Magneto",
+      "acceptedAnswers": [
+        "Erik Lehnsherr"
+      ],
+      "source": {
+        "origin": "Imagen local suministrada para el lote Marvel",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-marvel-031",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/personajes-marvel/asset-031.png",
+      "alt": "Ilustración de un personaje de Marvel",
+      "answer": "Professor X",
+      "acceptedAnswers": [
+        "Charles Xavier"
+      ],
+      "source": {
+        "origin": "Imagen local suministrada para el lote Marvel",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-marvel-032",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/personajes-marvel/asset-032.png",
+      "alt": "Ilustración de un personaje de Marvel",
+      "answer": "Storm",
+      "acceptedAnswers": [
+        "Ororo Munroe"
+      ],
+      "source": {
+        "origin": "Imagen local suministrada para el lote Marvel",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-marvel-033",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/personajes-marvel/asset-033.png",
+      "alt": "Ilustración de un personaje de Marvel",
+      "answer": "Cyclops",
+      "acceptedAnswers": [
+        "Scott Summers"
+      ],
+      "source": {
+        "origin": "Imagen local suministrada para el lote Marvel",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-marvel-034",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/personajes-marvel/asset-034.png",
+      "alt": "Ilustración de un personaje de Marvel",
+      "answer": "Reed Richards",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local suministrada para el lote Marvel",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-marvel-035",
+      "type": "image",
+      "difficulty": "hard",
+      "image": "/media/personajes-marvel/asset-035.png",
+      "alt": "Ilustración de un personaje de Marvel",
+      "answer": "Beast",
+      "acceptedAnswers": [
+        "Hank McCoy"
+      ],
+      "source": {
+        "origin": "Imagen local suministrada para el lote Marvel",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-marvel-036",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/personajes-marvel/asset-036.png",
+      "alt": "Ilustración de un personaje de Marvel",
+      "answer": "Doctor Doom",
+      "acceptedAnswers": [
+        "Victor von Doom"
+      ],
+      "source": {
+        "origin": "Imagen local suministrada para el lote Marvel",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-marvel-037",
+      "type": "image",
+      "difficulty": "hard",
+      "image": "/media/personajes-marvel/asset-037.png",
+      "alt": "Ilustración de un personaje de Marvel",
+      "answer": "Ghost Rider",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local suministrada para el lote Marvel",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-marvel-038",
+      "type": "image",
+      "difficulty": "hard",
+      "image": "/media/personajes-marvel/asset-038.png",
+      "alt": "Ilustración de un personaje de Marvel",
+      "answer": "Silver Surfer",
+      "acceptedAnswers": [
+        "Norrin Radd"
+      ],
+      "source": {
+        "origin": "Imagen local suministrada para el lote Marvel",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-marvel-039",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/personajes-marvel/asset-039.png",
+      "alt": "Ilustración de un personaje de Marvel",
+      "answer": "Invisible Woman",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local suministrada para el lote Marvel",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-marvel-040",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/personajes-marvel/asset-040.png",
+      "alt": "Ilustración de un personaje de Marvel",
+      "answer": "Human Torch",
+      "acceptedAnswers": [
+        "Johnny Storm",
+        "Antorcha Humana"
+      ],
+      "source": {
+        "origin": "Imagen local suministrada para el lote Marvel",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    }
+  ]
+}

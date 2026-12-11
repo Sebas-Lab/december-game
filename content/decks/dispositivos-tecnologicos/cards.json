@@ -1,0 +1,648 @@
+{
+  "schemaVersion": 1,
+  "id": "dispositivos-tecnologicos",
+  "cards": [
+    {
+      "id": "dispositivos-tecnologicos-001",
+      "type": "image",
+      "image": "/media/dispositivos-tecnologicos/asset-001.png",
+      "alt": "Fotografía de un dispositivo tecnológico, sin texto.",
+      "answer": "Altavoz inteligente",
+      "acceptedAnswers": [
+        "Alexa",
+        "Amazon Echo"
+      ],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: alexa.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "dispositivos-tecnologicos-002",
+      "type": "image",
+      "image": "/media/dispositivos-tecnologicos/asset-002.png",
+      "alt": "Fotografía de un dispositivo tecnológico, sin texto.",
+      "answer": "Audífonos inalámbricos",
+      "acceptedAnswers": [
+        "Auriculares inalámbricos",
+        "Earbuds"
+      ],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: audifonos.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "dispositivos-tecnologicos-003",
+      "type": "image",
+      "image": "/media/dispositivos-tecnologicos/asset-003.png",
+      "alt": "Fotografía de un dispositivo tecnológico, sin texto.",
+      "answer": "Cámara",
+      "acceptedAnswers": [
+        "Camara"
+      ],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: camara.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "dispositivos-tecnologicos-004",
+      "type": "image",
+      "image": "/media/dispositivos-tecnologicos/asset-004.png",
+      "alt": "Fotografía de un dispositivo tecnológico, sin texto.",
+      "answer": "Calculadora",
+      "acceptedAnswers": [],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: calculadora.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "dispositivos-tecnologicos-005",
+      "type": "image",
+      "image": "/media/dispositivos-tecnologicos/asset-005.png",
+      "alt": "Fotografía de un dispositivo tecnológico, sin texto.",
+      "answer": "Control de videojuegos",
+      "acceptedAnswers": [
+        "Control de consola",
+        "Gamepad"
+      ],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: control.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "dispositivos-tecnologicos-006",
+      "type": "image",
+      "image": "/media/dispositivos-tecnologicos/asset-006.png",
+      "alt": "Fotografía de un dispositivo tecnológico, sin texto.",
+      "answer": "Control remoto",
+      "acceptedAnswers": [
+        "Mando a distancia"
+      ],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: control_remoto.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "dispositivos-tecnologicos-007",
+      "type": "image",
+      "image": "/media/dispositivos-tecnologicos/asset-007.png",
+      "alt": "Fotografía de un dispositivo tecnológico, sin texto.",
+      "answer": "Computadora portátil",
+      "acceptedAnswers": [
+        "Laptop",
+        "Portátil"
+      ],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: laptop.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "dispositivos-tecnologicos-008",
+      "type": "image",
+      "image": "/media/dispositivos-tecnologicos/asset-008.png",
+      "alt": "Fotografía de un dispositivo tecnológico, sin texto.",
+      "answer": "Monitor",
+      "acceptedAnswers": [],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: monitor.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "dispositivos-tecnologicos-009",
+      "type": "image",
+      "image": "/media/dispositivos-tecnologicos/asset-009.png",
+      "alt": "Fotografía de un dispositivo tecnológico, sin texto.",
+      "answer": "Ratón de computadora",
+      "acceptedAnswers": [
+        "Mouse"
+      ],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: mouse.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "dispositivos-tecnologicos-010",
+      "type": "image",
+      "image": "/media/dispositivos-tecnologicos/asset-010.png",
+      "alt": "Fotografía de un dispositivo tecnológico, sin texto.",
+      "answer": "Teléfono inteligente",
+      "acceptedAnswers": [
+        "Celular",
+        "Móvil",
+        "Smartphone"
+      ],
+      "difficulty": "easy",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: telefono.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "dispositivos-tecnologicos-011",
+      "type": "image",
+      "image": "/media/dispositivos-tecnologicos/asset-011.png",
+      "alt": "Fotografía de un dispositivo tecnológico, sin texto.",
+      "answer": "Antena parabólica",
+      "acceptedAnswers": [
+        "Antena satelital"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: antena_parabolica.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "dispositivos-tecnologicos-012",
+      "type": "image",
+      "image": "/media/dispositivos-tecnologicos/asset-012.png",
+      "alt": "Fotografía de un dispositivo tecnológico, sin texto.",
+      "answer": "Batería portátil",
+      "acceptedAnswers": [
+        "Power bank",
+        "Batería externa"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: batera_portatil.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "dispositivos-tecnologicos-013",
+      "type": "image",
+      "image": "/media/dispositivos-tecnologicos/asset-013.png",
+      "alt": "Fotografía de un dispositivo tecnológico, sin texto.",
+      "answer": "Bombillo inteligente",
+      "acceptedAnswers": [
+        "Bombillo",
+        "Foco inteligente"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: bombillo.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "dispositivos-tecnologicos-014",
+      "type": "image",
+      "image": "/media/dispositivos-tecnologicos/asset-014.png",
+      "alt": "Fotografía de un dispositivo tecnológico, sin texto.",
+      "answer": "Cable HDMI",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: cable_hdmi.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "dispositivos-tecnologicos-015",
+      "type": "image",
+      "image": "/media/dispositivos-tecnologicos/asset-015.png",
+      "alt": "Fotografía de un dispositivo tecnológico, sin texto.",
+      "answer": "Disco duro externo",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: disco_duro.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "dispositivos-tecnologicos-016",
+      "type": "image",
+      "image": "/media/dispositivos-tecnologicos/asset-016.png",
+      "alt": "Fotografía de un dispositivo tecnológico, sin texto.",
+      "answer": "Diadema con micrófono",
+      "acceptedAnswers": [
+        "Headset",
+        "Audífonos con micrófono"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: headset.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "dispositivos-tecnologicos-017",
+      "type": "image",
+      "image": "/media/dispositivos-tecnologicos/asset-017.png",
+      "alt": "Fotografía de un dispositivo tecnológico, sin texto.",
+      "answer": "Impresora",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: impresora.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "dispositivos-tecnologicos-018",
+      "type": "image",
+      "image": "/media/dispositivos-tecnologicos/asset-018.png",
+      "alt": "Fotografía de un dispositivo tecnológico, sin texto.",
+      "answer": "Módem",
+      "acceptedAnswers": [
+        "Modem",
+        "Router"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: modem.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "dispositivos-tecnologicos-019",
+      "type": "image",
+      "image": "/media/dispositivos-tecnologicos/asset-019.png",
+      "alt": "Fotografía de un dispositivo tecnológico, sin texto.",
+      "answer": "Reproductor MP3",
+      "acceptedAnswers": [
+        "MP3"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: mp3.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "dispositivos-tecnologicos-020",
+      "type": "image",
+      "image": "/media/dispositivos-tecnologicos/asset-020.png",
+      "alt": "Fotografía de un dispositivo tecnológico, sin texto.",
+      "answer": "Patinete eléctrico",
+      "acceptedAnswers": [
+        "Scooter eléctrico",
+        "Patín eléctrico"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: patin_electrico.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "dispositivos-tecnologicos-021",
+      "type": "image",
+      "image": "/media/dispositivos-tecnologicos/asset-021.png",
+      "alt": "Fotografía de un dispositivo tecnológico, sin texto.",
+      "answer": "Consola PlayStation",
+      "acceptedAnswers": [
+        "PlayStation",
+        "PS5"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: playstation.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "dispositivos-tecnologicos-022",
+      "type": "image",
+      "image": "/media/dispositivos-tecnologicos/asset-022.png",
+      "alt": "Fotografía de un dispositivo tecnológico, sin texto.",
+      "answer": "Proyector",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: proyector.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "dispositivos-tecnologicos-023",
+      "type": "image",
+      "image": "/media/dispositivos-tecnologicos/asset-023.png",
+      "alt": "Fotografía de un dispositivo tecnológico, sin texto.",
+      "answer": "Reloj inteligente",
+      "acceptedAnswers": [
+        "Smartwatch"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: reloj.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "dispositivos-tecnologicos-024",
+      "type": "image",
+      "image": "/media/dispositivos-tecnologicos/asset-024.png",
+      "alt": "Fotografía de un dispositivo tecnológico, sin texto.",
+      "answer": "Tableta",
+      "acceptedAnswers": [
+        "Tablet"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: tablet.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "dispositivos-tecnologicos-025",
+      "type": "image",
+      "image": "/media/dispositivos-tecnologicos/asset-025.png",
+      "alt": "Fotografía de un dispositivo tecnológico, sin texto.",
+      "answer": "Teclado",
+      "acceptedAnswers": [],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: teclado.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "dispositivos-tecnologicos-026",
+      "type": "image",
+      "image": "/media/dispositivos-tecnologicos/asset-026.png",
+      "alt": "Fotografía de un dispositivo tecnológico, sin texto.",
+      "answer": "Memoria USB",
+      "acceptedAnswers": [
+        "USB",
+        "Pendrive"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: usb.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "dispositivos-tecnologicos-027",
+      "type": "image",
+      "image": "/media/dispositivos-tecnologicos/asset-027.png",
+      "alt": "Fotografía de un dispositivo tecnológico, sin texto.",
+      "answer": "Walkie-talkie",
+      "acceptedAnswers": [
+        "Radio portátil"
+      ],
+      "difficulty": "medium",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: walkie_talkie.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "dispositivos-tecnologicos-028",
+      "type": "image",
+      "image": "/media/dispositivos-tecnologicos/asset-028.png",
+      "alt": "Fotografía de un dispositivo tecnológico, sin texto.",
+      "answer": "UPS",
+      "acceptedAnswers": [
+        "Batería UPS",
+        "No-break",
+        "Sistema de alimentación ininterrumpida"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: bateria_ups.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "dispositivos-tecnologicos-029",
+      "type": "image",
+      "image": "/media/dispositivos-tecnologicos/asset-029.png",
+      "alt": "Fotografía de un dispositivo tecnológico, sin texto.",
+      "answer": "Carro eléctrico",
+      "acceptedAnswers": [
+        "Vehículo eléctrico"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: carro_electrico.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "dispositivos-tecnologicos-030",
+      "type": "image",
+      "image": "/media/dispositivos-tecnologicos/asset-030.png",
+      "alt": "Fotografía de un dispositivo tecnológico, sin texto.",
+      "answer": "Datáfono",
+      "acceptedAnswers": [
+        "Terminal de pago",
+        "POS"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: datafono.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "dispositivos-tecnologicos-031",
+      "type": "image",
+      "image": "/media/dispositivos-tecnologicos/asset-031.png",
+      "alt": "Fotografía de un dispositivo tecnológico, sin texto.",
+      "answer": "Dron",
+      "acceptedAnswers": [
+        "Drone"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: dron.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "dispositivos-tecnologicos-032",
+      "type": "image",
+      "image": "/media/dispositivos-tecnologicos/asset-032.png",
+      "alt": "Fotografía de un dispositivo tecnológico, sin texto.",
+      "answer": "Impresora 3D",
+      "acceptedAnswers": [],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: impresora_3d.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "dispositivos-tecnologicos-033",
+      "type": "image",
+      "image": "/media/dispositivos-tecnologicos/asset-033.png",
+      "alt": "Fotografía de un dispositivo tecnológico, sin texto.",
+      "answer": "Lector de códigos",
+      "acceptedAnswers": [
+        "Lector de códigos de barras"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: lector_de_codigos.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "dispositivos-tecnologicos-034",
+      "type": "image",
+      "image": "/media/dispositivos-tecnologicos/asset-034.png",
+      "alt": "Fotografía de un dispositivo tecnológico, sin texto.",
+      "answer": "Lector de tarjetas de memoria",
+      "acceptedAnswers": [
+        "Lector de tarjetas"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: lector_de_tarjetas_de_memoria.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "dispositivos-tecnologicos-035",
+      "type": "image",
+      "image": "/media/dispositivos-tecnologicos/asset-035.png",
+      "alt": "Fotografía de un dispositivo tecnológico, sin texto.",
+      "answer": "Micrófono",
+      "acceptedAnswers": [
+        "Microfono"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: microfono.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "dispositivos-tecnologicos-036",
+      "type": "image",
+      "image": "/media/dispositivos-tecnologicos/asset-036.png",
+      "alt": "Fotografía de un dispositivo tecnológico, sin texto.",
+      "answer": "Rastreador GPS",
+      "acceptedAnswers": [
+        "Localizador GPS",
+        "GPS tracker"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: rastreador_gps.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "dispositivos-tecnologicos-037",
+      "type": "image",
+      "image": "/media/dispositivos-tecnologicos/asset-037.png",
+      "alt": "Fotografía de un dispositivo tecnológico, sin texto.",
+      "answer": "Regleta eléctrica",
+      "acceptedAnswers": [
+        "Multicontacto",
+        "Extensión eléctrica"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: regla_electrica.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "dispositivos-tecnologicos-038",
+      "type": "image",
+      "image": "/media/dispositivos-tecnologicos/asset-038.png",
+      "alt": "Fotografía de un dispositivo tecnológico, sin texto.",
+      "answer": "Robot",
+      "acceptedAnswers": [],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: robot.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "dispositivos-tecnologicos-039",
+      "type": "image",
+      "image": "/media/dispositivos-tecnologicos/asset-039.png",
+      "alt": "Fotografía de un dispositivo tecnológico, sin texto.",
+      "answer": "Vaporizador electrónico",
+      "acceptedAnswers": [
+        "Vape",
+        "Cigarrillo electrónico"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: vape.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    },
+    {
+      "id": "dispositivos-tecnologicos-040",
+      "type": "image",
+      "image": "/media/dispositivos-tecnologicos/asset-040.png",
+      "alt": "Fotografía de un dispositivo tecnológico, sin texto.",
+      "answer": "Visor de realidad virtual",
+      "acceptedAnswers": [
+        "Gafas VR",
+        "Casco de realidad virtual"
+      ],
+      "difficulty": "hard",
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; archivo original: visor_de_vr.png.",
+        "author": "No indicado",
+        "license": "Imagen proporcionada por el usuario; autor, fuente original y licencia no verificados. Confirmar derechos antes de redistribuir."
+      }
+    }
+  ]
+}

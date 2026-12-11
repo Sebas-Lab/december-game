@@ -1,0 +1,288 @@
+{
+  "schemaVersion": 1,
+  "id": "palabras-incompletas",
+  "cards": [
+    {
+      "id": "palabras-incompletas-001",
+      "type": "text",
+      "prompt": "C_sa",
+      "answer": "Casa",
+      "difficulty": "easy"
+    },
+    {
+      "id": "palabras-incompletas-002",
+      "type": "text",
+      "prompt": "Pe_ro",
+      "answer": "Perro",
+      "difficulty": "easy"
+    },
+    {
+      "id": "palabras-incompletas-003",
+      "type": "text",
+      "prompt": "G_to",
+      "answer": "Gato",
+      "difficulty": "easy"
+    },
+    {
+      "id": "palabras-incompletas-004",
+      "type": "text",
+      "prompt": "M_sa",
+      "answer": "Mesa",
+      "difficulty": "easy"
+    },
+    {
+      "id": "palabras-incompletas-005",
+      "type": "text",
+      "prompt": "Ho_a",
+      "answer": "Hola",
+      "difficulty": "easy"
+    },
+    {
+      "id": "palabras-incompletas-006",
+      "type": "text",
+      "prompt": "Li_ro",
+      "answer": "Libro",
+      "difficulty": "easy"
+    },
+    {
+      "id": "palabras-incompletas-007",
+      "type": "text",
+      "prompt": "A_ua",
+      "answer": "Agua",
+      "difficulty": "easy"
+    },
+    {
+      "id": "palabras-incompletas-008",
+      "type": "text",
+      "prompt": "Ár_ol",
+      "answer": "Árbol",
+      "difficulty": "easy"
+    },
+    {
+      "id": "palabras-incompletas-009",
+      "type": "text",
+      "prompt": "Pe_ota",
+      "answer": "Pelota",
+      "difficulty": "easy"
+    },
+    {
+      "id": "palabras-incompletas-010",
+      "type": "text",
+      "prompt": "Lla_e",
+      "answer": "Llave",
+      "difficulty": "easy"
+    },
+    {
+      "id": "palabras-incompletas-011",
+      "type": "text",
+      "prompt": "Ve_tana",
+      "answer": "Ventana",
+      "difficulty": "easy"
+    },
+    {
+      "id": "palabras-incompletas-012",
+      "type": "text",
+      "prompt": "Za_ato",
+      "answer": "Zapato",
+      "difficulty": "easy"
+    },
+    {
+      "id": "palabras-incompletas-013",
+      "type": "text",
+      "prompt": "Escu_la",
+      "answer": "Escuela",
+      "difficulty": "easy"
+    },
+    {
+      "id": "palabras-incompletas-014",
+      "type": "text",
+      "prompt": "P_anet_",
+      "answer": "Planeta",
+      "difficulty": "medium"
+    },
+    {
+      "id": "palabras-incompletas-015",
+      "type": "text",
+      "prompt": "Biblio_ec_",
+      "answer": "Biblioteca",
+      "difficulty": "medium"
+    },
+    {
+      "id": "palabras-incompletas-016",
+      "type": "text",
+      "prompt": "Semá_or_",
+      "answer": "Semáforo",
+      "difficulty": "medium"
+    },
+    {
+      "id": "palabras-incompletas-017",
+      "type": "text",
+      "prompt": "El_fant_",
+      "answer": "Elefante",
+      "difficulty": "medium"
+    },
+    {
+      "id": "palabras-incompletas-018",
+      "type": "text",
+      "prompt": "Mont_ñ_",
+      "answer": "Montaña",
+      "difficulty": "medium"
+    },
+    {
+      "id": "palabras-incompletas-019",
+      "type": "text",
+      "prompt": "P_ra_uas",
+      "answer": "Paraguas",
+      "difficulty": "medium"
+    },
+    {
+      "id": "palabras-incompletas-020",
+      "type": "text",
+      "prompt": "A_en_ura",
+      "answer": "Aventura",
+      "difficulty": "medium"
+    },
+    {
+      "id": "palabras-incompletas-021",
+      "type": "text",
+      "prompt": "C_co_rilo",
+      "answer": "Cocodrilo",
+      "difficulty": "medium"
+    },
+    {
+      "id": "palabras-incompletas-022",
+      "type": "text",
+      "prompt": "Murci_l_go",
+      "answer": "Murciélago",
+      "difficulty": "medium"
+    },
+    {
+      "id": "palabras-incompletas-023",
+      "type": "text",
+      "prompt": "T_lesc_pio",
+      "answer": "Telescopio",
+      "difficulty": "medium"
+    },
+    {
+      "id": "palabras-incompletas-024",
+      "type": "text",
+      "prompt": "Esq_elet_",
+      "answer": "Esqueleto",
+      "difficulty": "medium"
+    },
+    {
+      "id": "palabras-incompletas-025",
+      "type": "text",
+      "prompt": "Relá_p_go",
+      "answer": "Relámpago",
+      "difficulty": "medium"
+    },
+    {
+      "id": "palabras-incompletas-026",
+      "type": "text",
+      "prompt": "A_er_ijo",
+      "answer": "Acertijo",
+      "difficulty": "medium"
+    },
+    {
+      "id": "palabras-incompletas-027",
+      "type": "text",
+      "prompt": "Cont_adic_orio",
+      "answer": "Contradictorio",
+      "difficulty": "hard"
+    },
+    {
+      "id": "palabras-incompletas-028",
+      "type": "text",
+      "prompt": "Oto_rino_aringó_ogo",
+      "answer": "Otorrinolaringólogo",
+      "difficulty": "hard"
+    },
+    {
+      "id": "palabras-incompletas-029",
+      "type": "text",
+      "prompt": "D_soxirr_bonuc_eico",
+      "answer": "Desoxirribonucleico",
+      "difficulty": "hard"
+    },
+    {
+      "id": "palabras-incompletas-030",
+      "type": "text",
+      "prompt": "El_ctroencef_lo_rama",
+      "answer": "Electroencefalograma",
+      "difficulty": "hard"
+    },
+    {
+      "id": "palabras-incompletas-031",
+      "type": "text",
+      "prompt": "Paralelepí_ed_",
+      "answer": "Paralelepípedo",
+      "difficulty": "hard"
+    },
+    {
+      "id": "palabras-incompletas-032",
+      "type": "text",
+      "prompt": "Esternocleidom__toide_",
+      "answer": "Esternocleidomastoideo",
+      "difficulty": "hard"
+    },
+    {
+      "id": "palabras-incompletas-033",
+      "type": "text",
+      "prompt": "Incon_titucio_alidad",
+      "answer": "Inconstitucionalidad",
+      "difficulty": "hard"
+    },
+    {
+      "id": "palabras-incompletas-034",
+      "type": "text",
+      "prompt": "Idios_ncr_sia",
+      "answer": "Idiosincrasia",
+      "difficulty": "hard"
+    },
+    {
+      "id": "palabras-incompletas-035",
+      "type": "text",
+      "prompt": "Circun_tan_ial",
+      "answer": "Circunstancial",
+      "difficulty": "hard"
+    },
+    {
+      "id": "palabras-incompletas-036",
+      "type": "text",
+      "prompt": "Desafortuna_amen_e",
+      "answer": "Desafortunadamente",
+      "difficulty": "hard"
+    },
+    {
+      "id": "palabras-incompletas-037",
+      "type": "text",
+      "prompt": "Incompren_iblemen_e",
+      "answer": "Incomprensiblemente",
+      "difficulty": "hard"
+    },
+    {
+      "id": "palabras-incompletas-038",
+      "type": "text",
+      "prompt": "Anticonstitucionalm__te",
+      "answer": "Anticonstitucionalmente",
+      "difficulty": "hard"
+    },
+    {
+      "id": "palabras-incompletas-039",
+      "type": "text",
+      "prompt": "Inescrupulo_amen_e",
+      "answer": "Inescrupulosamente",
+      "difficulty": "hard"
+    },
+    {
+      "id": "palabras-incompletas-040",
+      "type": "text",
+      "prompt": "Desproporcio_ada_ente",
+      "answer": "Desproporcionadamente",
+      "difficulty": "hard"
+    }
+  ],
+  "version": 2,
+  "generator": null
+}
