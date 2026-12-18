@@ -23,6 +23,12 @@ test("Series y animes integra 80 títulos con IDs estables, rutas únicas y fuen
   assert.equal(new Set(deck.cards.map((card) => card.image)).size, 80);
   const replacement = deck.cards.find(card => card.id === "series-055");
   assert.equal(replacement?.image, "/media/series/asset-055.jpeg");
+  assert.equal(replacement?.answer, "Arcane");
+  assert.doesNotMatch(JSON.stringify(replacement), /Prison Break/i, "la tarjeta ya no conserva la respuesta obsoleta");
+  assert.deepEqual(replacement?.acceptedAnswers, []);
+  assert.equal(deck.cards.filter((card) => card.answer === "Arcane").length, 1, "Arcane no está duplicada");
+  assert.equal(replacement?.alt, "Imagen de una serie o anime", "el alt es neutral y no revela la respuesta");
+  assert.doesNotMatch(replacement?.image || "", /arcane/i, "la ruta pública no revela la respuesta");
   assert.match(replacement?.source?.origin || "", /asset-055\.jpeg/);
   assert.equal(visualPayloadHash(path.join(directory, "asset-055.jpeg")), visualPayloadHash(path.join(ROOT, "assets/deck-source-originals/series/asset-055.jpeg")));
 
