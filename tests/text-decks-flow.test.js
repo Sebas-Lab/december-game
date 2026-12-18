@@ -131,7 +131,8 @@ test("los siete mazos de texto completan pista privada, Pasar y Correcto sin fil
     const choices = expectedCards(categoryId);
     const expectedByPrompt = new Map(choices.map(card => [card.prompt, card.answer]));
     const summary = publicCatalog.body.categories.find(category => category.id === categoryId);
-    assert.equal(summary.totalCards, 40, `${categoryId} total`);
+    const expectedTotal = categoryId === "frases-peliculas" ? 70 : ["operaciones-matematicas", "numeros-romanos", "refranes-dichos-incompletos"].includes(categoryId) ? 60 : 40;
+    assert.equal(summary.totalCards, expectedTotal, `${categoryId} total`);
     assert.equal(summary.normalPlayable, true, `${categoryId} normal availability in isolated history`);
     assert.equal(Object.hasOwn(summary, "cards"), false, "public catalog contains summaries only");
     const unauthorizedCards = await server.get(`/api/host/decks/${categoryId}/cards`);

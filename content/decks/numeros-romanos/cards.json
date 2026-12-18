@@ -41,6 +41,26 @@
     { "id": "numeros-romanos-037", "type": "text", "difficulty": "hard", "prompt": "LX", "answer": "60", "acceptedAnswers": [] },
     { "id": "numeros-romanos-038", "type": "text", "difficulty": "hard", "prompt": "LXIX", "answer": "69", "acceptedAnswers": [] },
     { "id": "numeros-romanos-039", "type": "text", "difficulty": "hard", "prompt": "XC", "answer": "90", "acceptedAnswers": [] },
-    { "id": "numeros-romanos-040", "type": "text", "difficulty": "hard", "prompt": "C", "answer": "100", "acceptedAnswers": [] }
+    { "id": "numeros-romanos-040", "type": "text", "difficulty": "hard", "prompt": "C", "answer": "100", "acceptedAnswers": [] },
+    { "id": "numeros-romanos-041", "type": "text", "difficulty": "medium", "prompt": "CIV", "answer": "104", "acceptedAnswers": [] },
+    { "id": "numeros-romanos-042", "type": "text", "difficulty": "medium", "prompt": "CXIX", "answer": "119", "acceptedAnswers": [] },
+    { "id": "numeros-romanos-043", "type": "text", "difficulty": "medium", "prompt": "CXXXIV", "answer": "134", "acceptedAnswers": [] },
+    { "id": "numeros-romanos-044", "type": "text", "difficulty": "medium", "prompt": "CXLVIII", "answer": "148", "acceptedAnswers": [] },
+    { "id": "numeros-romanos-045", "type": "text", "difficulty": "medium", "prompt": "CLXIII", "answer": "163", "acceptedAnswers": [] },
+    { "id": "numeros-romanos-046", "type": "text", "difficulty": "medium", "prompt": "CLXXVI", "answer": "176", "acceptedAnswers": [] },
+    { "id": "numeros-romanos-047", "type": "text", "difficulty": "medium", "prompt": "CLXXXIX", "answer": "189", "acceptedAnswers": [] },
+    { "id": "numeros-romanos-048", "type": "text", "difficulty": "medium", "prompt": "CCIV", "answer": "204", "acceptedAnswers": [] },
+    { "id": "numeros-romanos-049", "type": "text", "difficulty": "medium", "prompt": "CCXLVIII", "answer": "248", "acceptedAnswers": [] },
+    { "id": "numeros-romanos-050", "type": "text", "difficulty": "medium", "prompt": "CCXCIV", "answer": "294", "acceptedAnswers": [] },
+    { "id": "numeros-romanos-051", "type": "text", "difficulty": "hard", "prompt": "CCCXLVII", "answer": "347", "acceptedAnswers": [] },
+    { "id": "numeros-romanos-052", "type": "text", "difficulty": "hard", "prompt": "CCCLXXXVIII", "answer": "388", "acceptedAnswers": [] },
+    { "id": "numeros-romanos-053", "type": "text", "difficulty": "hard", "prompt": "CDXLIX", "answer": "449", "acceptedAnswers": [] },
+    { "id": "numeros-romanos-054", "type": "text", "difficulty": "hard", "prompt": "CDXCVI", "answer": "496", "acceptedAnswers": [] },
+    { "id": "numeros-romanos-055", "type": "text", "difficulty": "hard", "prompt": "DXLIV", "answer": "544", "acceptedAnswers": [] },
+    { "id": "numeros-romanos-056", "type": "text", "difficulty": "hard", "prompt": "DCLXXVIII", "answer": "678", "acceptedAnswers": [] },
+    { "id": "numeros-romanos-057", "type": "text", "difficulty": "hard", "prompt": "DCCXLIX", "answer": "749", "acceptedAnswers": [] },
+    { "id": "numeros-romanos-058", "type": "text", "difficulty": "hard", "prompt": "DCCCLXIV", "answer": "864", "acceptedAnswers": [] },
+    { "id": "numeros-romanos-059", "type": "text", "difficulty": "hard", "prompt": "CMXLIV", "answer": "944", "acceptedAnswers": [] },
+    { "id": "numeros-romanos-060", "type": "text", "difficulty": "hard", "prompt": "MCMXCIX", "answer": "1999", "acceptedAnswers": [] }
   ]
 }

@@ -321,6 +321,166 @@
       "answer": "Y ellos se juntan",
       "acceptedAnswers": [],
       "difficulty": "hard"
+    },
+    {
+      "id": "refranes-dichos-incompletos-041",
+      "type": "text",
+      "prompt": "El que no arriesga…",
+      "answer": "No gana",
+      "acceptedAnswers": [],
+      "difficulty": "medium"
+    },
+    {
+      "id": "refranes-dichos-incompletos-042",
+      "type": "text",
+      "prompt": "Más vale solo…",
+      "answer": "Que mal acompañado",
+      "acceptedAnswers": [],
+      "difficulty": "medium"
+    },
+    {
+      "id": "refranes-dichos-incompletos-043",
+      "type": "text",
+      "prompt": "Donde hubo fuego…",
+      "answer": "Cenizas quedan",
+      "acceptedAnswers": [],
+      "difficulty": "medium"
+    },
+    {
+      "id": "refranes-dichos-incompletos-044",
+      "type": "text",
+      "prompt": "El que calla…",
+      "answer": "Otorga",
+      "acceptedAnswers": [],
+      "difficulty": "medium"
+    },
+    {
+      "id": "refranes-dichos-incompletos-045",
+      "type": "text",
+      "prompt": "Una imagen vale…",
+      "answer": "Más que mil palabras",
+      "acceptedAnswers": [],
+      "difficulty": "medium"
+    },
+    {
+      "id": "refranes-dichos-incompletos-046",
+      "type": "text",
+      "prompt": "La curiosidad…",
+      "answer": "Mató al gato",
+      "acceptedAnswers": [],
+      "difficulty": "medium"
+    },
+    {
+      "id": "refranes-dichos-incompletos-047",
+      "type": "text",
+      "prompt": "Las apariencias…",
+      "answer": "Engañan",
+      "acceptedAnswers": [],
+      "difficulty": "medium"
+    },
+    {
+      "id": "refranes-dichos-incompletos-048",
+      "type": "text",
+      "prompt": "Cada oveja…",
+      "answer": "Con su pareja",
+      "acceptedAnswers": [],
+      "difficulty": "medium"
+    },
+    {
+      "id": "refranes-dichos-incompletos-049",
+      "type": "text",
+      "prompt": "El que busca…",
+      "answer": "Encuentra",
+      "acceptedAnswers": [],
+      "difficulty": "medium"
+    },
+    {
+      "id": "refranes-dichos-incompletos-050",
+      "type": "text",
+      "prompt": "No por mucho madrugar…",
+      "answer": "Amanece más temprano",
+      "acceptedAnswers": [],
+      "difficulty": "medium"
+    },
+    {
+      "id": "refranes-dichos-incompletos-051",
+      "type": "text",
+      "prompt": "El que se fue a Sevilla…",
+      "answer": "Perdió su silla",
+      "acceptedAnswers": [],
+      "difficulty": "hard"
+    },
+    {
+      "id": "refranes-dichos-incompletos-052",
+      "type": "text",
+      "prompt": "Más vale maña…",
+      "answer": "Que fuerza",
+      "acceptedAnswers": [],
+      "difficulty": "hard"
+    },
+    {
+      "id": "refranes-dichos-incompletos-053",
+      "type": "text",
+      "prompt": "Lo barato…",
+      "answer": "Sale caro",
+      "acceptedAnswers": [],
+      "difficulty": "hard"
+    },
+    {
+      "id": "refranes-dichos-incompletos-054",
+      "type": "text",
+      "prompt": "De músico, poeta y loco…",
+      "answer": "Todos tenemos un poco",
+      "acceptedAnswers": [],
+      "difficulty": "hard"
+    },
+    {
+      "id": "refranes-dichos-incompletos-055",
+      "type": "text",
+      "prompt": "Donde manda capitán…",
+      "answer": "No manda marinero",
+      "acceptedAnswers": [],
+      "difficulty": "hard"
+    },
+    {
+      "id": "refranes-dichos-incompletos-056",
+      "type": "text",
+      "prompt": "El que la sigue…",
+      "answer": "La consigue",
+      "acceptedAnswers": [],
+      "difficulty": "hard"
+    },
+    {
+      "id": "refranes-dichos-incompletos-057",
+      "type": "text",
+      "prompt": "El muerto al hoyo…",
+      "answer": "Y el vivo al gozo",
+      "acceptedAnswers": [],
+      "difficulty": "hard"
+    },
+    {
+      "id": "refranes-dichos-incompletos-058",
+      "type": "text",
+      "prompt": "No se puede estar…",
+      "answer": "En misa y en la procesión",
+      "acceptedAnswers": [],
+      "difficulty": "hard"
+    },
+    {
+      "id": "refranes-dichos-incompletos-059",
+      "type": "text",
+      "prompt": "A perro flaco…",
+      "answer": "Todo son pulgas",
+      "acceptedAnswers": [],
+      "difficulty": "hard"
+    },
+    {
+      "id": "refranes-dichos-incompletos-060",
+      "type": "text",
+      "prompt": "Más vale malo conocido…",
+      "answer": "Que bueno por conocer",
+      "acceptedAnswers": [],
+      "difficulty": "hard"
     }
   ]
 }

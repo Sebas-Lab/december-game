@@ -15,6 +15,14 @@ const expected = [
   ["Grimer", "Muk", 38], ["Gastly", "Haunter", 25], ["Drowzee", "Hypno", 26], ["Krabby", "Kingler", 28], ["Voltorb", "Electrode", 30], ["Cubone", "Marowak", 28],
   ["Koffing", "Weezing", 35], ["Rhyhorn", "Rhydon", 42], ["Horsea", "Seadra", 32], ["Magikarp", "Gyarados", 20], ["Omanyte", "Omastar", 40], ["Kabuto", "Kabutops", 40],
   ["Dratini", "Dragonair", 30], ["Dragonair", "Dragonite", 55],
+  ["Chikorita", "Bayleef", 16], ["Bayleef", "Meganium", 32], ["Cyndaquil", "Quilava", 14], ["Quilava", "Typhlosion", 36],
+  ["Totodile", "Croconaw", 18], ["Croconaw", "Feraligatr", 30], ["Sentret", "Furret", 15], ["Hoothoot", "Noctowl", 20],
+  ["Ledyba", "Ledian", 18], ["Spinarak", "Ariados", 22], ["Mareep", "Flaaffy", 15], ["Flaaffy", "Ampharos", 30],
+  ["Hoppip", "Skiploom", 18], ["Skiploom", "Jumpluff", 27], ["Wooper", "Quagsire", 20], ["Treecko", "Grovyle", 16],
+  ["Grovyle", "Sceptile", 36], ["Torchic", "Combusken", 16], ["Combusken", "Blaziken", 36], ["Mudkip", "Marshtomp", 16],
+  ["Marshtomp", "Swampert", 36], ["Poochyena", "Mightyena", 18], ["Zigzagoon", "Linoone", 20], ["Silcoon", "Beautifly", 10],
+  ["Cascoon", "Dustox", 10], ["Lotad", "Lombre", 14], ["Seedot", "Nuzleaf", 14], ["Taillow", "Swellow", 22],
+  ["Wingull", "Pelipper", 25], ["Ralts", "Kirlia", 20],
 ];
 
 function assertNoImageTextMetadata(file) {
@@ -43,22 +51,22 @@ function assertNoImageTextMetadata(file) {
   }
 }
 
-test("Pokémon Experto tiene exactamente las 50 evoluciones y niveles definitivos verificados", () => {
+test("Pokémon Experto conserva las 50 evoluciones originales y añade 30 evoluciones verificadas", () => {
   const catalog = JSON.parse(fs.readFileSync(path.join(ROOT, "content/catalog.json"), "utf8"));
   const category = catalog.categories.find((item) => item.id === "pokemon-experto");
   const directory = path.join(ROOT, "content/decks/pokemon-experto");
   const deck = JSON.parse(fs.readFileSync(path.join(directory, "cards.json"), "utf8"));
-  assert.equal(category.targetCards, 50);
+  assert.equal(category.targetCards, 80);
   assert.equal(category.difficultyMode, "fixed");
   assert.equal(category.shuffleFixed, true);
   assert.equal(category.imagePromptPublic, false);
-  assert.equal(deck.cards.length, 50);
-  assert.deepEqual(deck.cards.map((card) => card.id), Array.from({ length: 50 }, (_, i) => `pokemon-experto-${String(i + 1).padStart(3, "0")}`));
-  assert.equal(new Set(deck.cards.map((card) => card.id)).size, 50);
-  assert.equal(new Set(deck.cards.map((card) => card.image)).size, 50);
-  assert.equal(new Set(deck.cards.map((card) => card.answer.match(/^Pokémon mostrado — (.+)$/m)?.[1])).size, 50);
+  assert.equal(deck.cards.length, 80);
+  assert.deepEqual(deck.cards.map((card) => card.id), Array.from({ length: 80 }, (_, i) => `pokemon-experto-${String(i + 1).padStart(3, "0")}`));
+  assert.equal(new Set(deck.cards.map((card) => card.id)).size, 80);
+  assert.equal(new Set(deck.cards.map((card) => card.image)).size, 80);
+  assert.equal(new Set(deck.cards.map((card) => card.answer.match(/^Pokémon mostrado — (.+)$/m)?.[1])).size, 80);
   assert.deepEqual(fs.readdirSync(directory).filter((file) => /^asset-\d{3}\.jpg$/i.test(file)).sort(), deck.cards.map((card) => path.posix.basename(card.image)).sort());
-  assert.equal(fs.readdirSync(path.join(ROOT, "assets/deck-source-originals/pokemon-experto")).filter((file) => /\.(?:png|jpe?g|webp)$/i.test(file)).length, 50);
+  assert.equal(fs.readdirSync(path.join(ROOT, "assets/deck-source-originals/pokemon-experto")).filter((file) => /\.(?:png|jpe?g|webp)$/i.test(file)).length, 80);
 
   for (const [index, card] of deck.cards.entries()) {
     const [shown, evolution, level] = expected[index];
@@ -83,7 +91,7 @@ test("Pokémon Experto tiene exactamente las 50 evoluciones y niveles definitivo
   assert.equal(expected.some(([shown]) => /^nidoran/i.test(shown)), false);
   assert.equal(fs.readdirSync(path.join(ROOT, "assets/deck-source-originals/pokemon-experto")).some((file) => /nidoran/i.test(file)), false);
   const sources = fs.readFileSync(path.join(directory, "FUENTES.md"), "utf8");
-  assert.match(sources, /50 aristas directas/);
+  assert.match(sources, /30 imágenes proporcionadas/);
   assert.match(sources, /No se encontraron discrepancias/);
   assert.match(sources, /Nidoran macho y hembra; Seel.*Goldeen/i);
 });

@@ -481,6 +481,166 @@
       "title": "Yo te amo",
       "artist": "Chayanne",
       "answer": "Yo te amo — Chayanne"
+    },
+    {
+      "id": "canciones-061",
+      "type": "audio",
+      "audioFile": "all_out_of_love_air_supply.mp3",
+      "title": "All Out of Love",
+      "answer": "All Out of Love — Air Supply",
+      "artist": "Air Supply"
+    },
+    {
+      "id": "canciones-062",
+      "type": "audio",
+      "audioFile": "always_bon_jovi.mp3",
+      "title": "Always",
+      "answer": "Always — Bon Jovi",
+      "artist": "Bon Jovi"
+    },
+    {
+      "id": "canciones-063",
+      "type": "audio",
+      "audioFile": "baby_come_back_player.mp3",
+      "title": "Baby Come Back",
+      "answer": "Baby Come Back — Player",
+      "artist": "Player"
+    },
+    {
+      "id": "canciones-064",
+      "type": "audio",
+      "audioFile": "beat_it_michael_jackson.mp3",
+      "title": "Beat It",
+      "answer": "Beat It — Michael Jackson",
+      "artist": "Michael Jackson"
+    },
+    {
+      "id": "canciones-065",
+      "type": "audio",
+      "audioFile": "black_or_white_michael_jackson.mp3",
+      "title": "Black or White",
+      "answer": "Black or White — Michael Jackson",
+      "artist": "Michael Jackson"
+    },
+    {
+      "id": "canciones-066",
+      "type": "audio",
+      "audioFile": "burning_heart_survivor.mp3",
+      "title": "Burning Heart",
+      "answer": "Burning Heart — Survivor",
+      "artist": "Survivor"
+    },
+    {
+      "id": "canciones-067",
+      "type": "audio",
+      "audioFile": "careless_whisper_george_michael.mp3",
+      "title": "Careless Whisper",
+      "answer": "Careless Whisper — George Michael",
+      "artist": "George Michael"
+    },
+    {
+      "id": "canciones-068",
+      "type": "audio",
+      "audioFile": "circles_post_malone.mp3",
+      "title": "Circles",
+      "answer": "Circles — Post Malone",
+      "artist": "Post Malone"
+    },
+    {
+      "id": "canciones-069",
+      "type": "audio",
+      "audioFile": "eternal_flame_the_bangles.mp3",
+      "title": "Eternal Flame",
+      "answer": "Eternal Flame — The Bangles",
+      "artist": "The Bangles"
+    },
+    {
+      "id": "canciones-070",
+      "type": "audio",
+      "audioFile": "eye_of_the_tiger_survivor.mp3",
+      "title": "Eye of the Tiger",
+      "answer": "Eye of the Tiger — Survivor",
+      "artist": "Survivor"
+    },
+    {
+      "id": "canciones-071",
+      "type": "audio",
+      "audioFile": "have_you_ever_seen_the_rain_creedence_clearwater_revival.mp3",
+      "title": "Have You Ever Seen the Rain",
+      "answer": "Have You Ever Seen the Rain — Creedence Clearwater Revival",
+      "artist": "Creedence Clearwater Revival"
+    },
+    {
+      "id": "canciones-072",
+      "type": "audio",
+      "audioFile": "how_deep_is_your_love_bee_gees.mp3",
+      "title": "How Deep Is Your Love",
+      "answer": "How Deep Is Your Love — Bee Gees",
+      "artist": "Bee Gees"
+    },
+    {
+      "id": "canciones-073",
+      "type": "audio",
+      "audioFile": "making_love_out_of_nothing_at_all_air_supply.mp3",
+      "title": "Making Love Out of Nothing at All",
+      "answer": "Making Love Out of Nothing at All — Air Supply",
+      "artist": "Air Supply"
+    },
+    {
+      "id": "canciones-074",
+      "type": "audio",
+      "audioFile": "never_gonna_give_you_up_rick_astley.mp3",
+      "title": "Never Gonna Give You Up",
+      "answer": "Never Gonna Give You Up — Rick Astley",
+      "artist": "Rick Astley"
+    },
+    {
+      "id": "canciones-075",
+      "type": "audio",
+      "audioFile": "shoot_to_thrill_ac_dc.mp3",
+      "title": "Shoot to Thrill",
+      "answer": "Shoot to Thrill — AC/DC",
+      "artist": "AC/DC"
+    },
+    {
+      "id": "canciones-076",
+      "type": "audio",
+      "audioFile": "take_on_me_aha.mp3",
+      "title": "Take On Me",
+      "answer": "Take On Me — a-ha",
+      "artist": "a-ha"
+    },
+    {
+      "id": "canciones-077",
+      "type": "audio",
+      "audioFile": "the_lady_in_red_chris_de_burgh.mp3",
+      "title": "The Lady in Red",
+      "answer": "The Lady in Red — Chris de Burgh",
+      "artist": "Chris de Burgh"
+    },
+    {
+      "id": "canciones-078",
+      "type": "audio",
+      "audioFile": "thriller_michael_jackson.mp3",
+      "title": "Thriller",
+      "answer": "Thriller — Michael Jackson",
+      "artist": "Michael Jackson"
+    },
+    {
+      "id": "canciones-079",
+      "type": "audio",
+      "audioFile": "too_much_heaven_bee_gees.mp3",
+      "title": "Too Much Heaven",
+      "answer": "Too Much Heaven — Bee Gees",
+      "artist": "Bee Gees"
+    },
+    {
+      "id": "canciones-080",
+      "type": "audio",
+      "audioFile": "total_eclipse_of_the_heart_bonnie_tyler.mp3",
+      "title": "Total Eclipse of the Heart",
+      "answer": "Total Eclipse of the Heart — Bonnie Tyler",
+      "artist": "Bonnie Tyler"
     }
   ]
 }

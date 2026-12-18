@@ -53,11 +53,11 @@ async function startServer(t) {
 }
 
 const AUDIO_DECKS = [
-  { id: "letra-de-canciones", file: "canciones", count: 60 },
-  { id: "sonidos-populares", file: "sonidos-populares", count: 31 },
+  { id: "letra-de-canciones", file: "canciones", count: 80 },
+  { id: "sonidos-populares", file: "sonidos-populares", count: 35 },
 ];
 
-test("Canciones y Sonidos Populares enlazan 91 MP3 existentes con títulos y respuestas coherentes", () => {
+test("Canciones y Sonidos Populares enlazan 115 MP3 existentes con títulos y respuestas coherentes", () => {
   const catalog = JSON.parse(fs.readFileSync(path.join(ROOT, "content/catalog.json"), "utf8"));
   let total = 0;
   for (const expected of AUDIO_DECKS) {
@@ -89,7 +89,7 @@ test("Canciones y Sonidos Populares enlazan 91 MP3 existentes con títulos y res
     }
     total += deck.cards.length;
   }
-  assert.equal(total, 91);
+  assert.equal(total, 115);
 });
 
 for (const expected of AUDIO_DECKS) {

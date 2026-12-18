@@ -60,7 +60,7 @@ La autoría y los permisos/licencias de redistribución no están verificados. N
 | 052 | `pasion_de_gavilanes.png` | `Pasión de Gavilanes` | `asset-052.png` |
 | 053 | `peaky_blinders.jpg` | `Peaky Blinders` | `asset-053.jpg` |
 | 054 | `pokemon.jpeg` | `Pokémon` | `asset-054.jpeg` |
-| 055 | `prison_break.jpg` | `Prison Break` | `asset-055.jpg` |
+| 055 | `asset-055.jpeg` (reemplazo proporcionado) | `Prison Break` | `asset-055.jpeg` |
 | 056 | `ranma_y_medio.png` | `Ranma ½` | `asset-056.png` |
 | 057 | `rebelde.jpg` | `Rebelde` | `asset-057.jpg` |
 | 058 | `sailor_moon.jpg` | `Sailor Moon` | `asset-058.jpg` |

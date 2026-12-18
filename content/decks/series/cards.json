@@ -723,12 +723,12 @@
     {
       "id": "series-055",
       "type": "image",
-      "image": "/media/series/asset-055.jpg",
+      "image": "/media/series/asset-055.jpeg",
       "alt": "Imagen de una serie o anime",
       "answer": "Prison Break",
       "acceptedAnswers": [],
       "source": {
-        "origin": "Imagen proporcionada por el usuario: prison_break.jpg",
+        "origin": "Imagen de reemplazo proporcionada por el usuario: asset-055.jpeg",
         "author": null,
         "license": "No indicada; derechos de redistribución no verificados."
       }

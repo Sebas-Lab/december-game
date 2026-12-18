@@ -213,8 +213,9 @@
       "supportsEra": true,
       "progressionStyle": "stepped",
       "deckFile": "decks/frases-peliculas/cards.json",
-      "targetCards": 40,
-      "section": "Cine, televisión y videojuegos"
+      "targetCards": 70,
+      "section": "Cine, televisión y videojuegos",
+      "pilotAllowed": false
     },
     {
       "id": "artistas-musicales",
@@ -248,7 +249,7 @@
       "difficultyMode": "fixed",
       "supportsEra": false,
       "progressionStyle": "stepped",
-      "targetCards": 60,
+      "targetCards": 80,
       "shuffleFixed": true,
       "deckFile": "decks/canciones/cards.json",
       "section": "Música",
@@ -261,7 +262,7 @@
       "difficultyMode": "fixed",
       "supportsEra": false,
       "progressionStyle": "stepped",
-      "targetCards": 31,
+      "targetCards": 35,
       "shuffleFixed": true,
       "deckFile": "decks/sonidos-populares/cards.json",
       "section": "Música",
@@ -446,7 +447,7 @@
       "progressionStyle": "stepped",
       "pilotAllowed": false,
       "pilotOnly": false,
-      "targetCards": 40,
+      "targetCards": 80,
       "deckFile": "decks/banderas/cards.json",
       "section": "Naturaleza, cultura y lugares"
     },
@@ -581,8 +582,9 @@
       "supportsEra": false,
       "progressionStyle": "stepped",
       "deckFile": "decks/refranes-dichos-incompletos/cards.json",
-      "targetCards": 40,
-      "section": "Conocimientos y palabras"
+      "targetCards": 60,
+      "section": "Conocimientos y palabras",
+      "pilotAllowed": false
     },
     {
       "id": "numeros-romanos",
@@ -593,7 +595,7 @@
       "progressionStyle": "stepped",
       "pilotAllowed": false,
       "pilotOnly": false,
-      "targetCards": 40,
+      "targetCards": 60,
       "deckFile": "decks/numeros-romanos/cards.json",
       "section": "Conocimientos y palabras"
     },
@@ -620,7 +622,7 @@
       "pilotAllowed": false,
       "progressionStyle": "stepped",
       "pilotOnly": false,
-      "targetCards": 40,
+      "targetCards": 60,
       "section": "Conocimientos y palabras"
     },
     {
@@ -682,7 +684,7 @@
       "supportsEra": false,
       "progressionStyle": "stepped",
       "deckFile": "decks/pokemon-experto/cards.json",
-      "targetCards": 50,
+      "targetCards": 80,
       "pilotAllowed": false,
       "pilotOnly": false,
       "section": "Pokémon",

@@ -175,8 +175,8 @@ test("Pokémon Experto muestra solo la imagen, mantiene evolución/nivel privado
   t.after(() => server.close());
   const decks = await server.get("/api/decks");
   const category = decks.body.categories.find((item) => item.id === "pokemon-experto");
-  assert.equal(category.totalCards, 50);
-  assert.equal(category.availableCards, 50);
+  assert.equal(category.totalCards, 80);
+  assert.equal(category.availableCards, 80);
   assert.equal(category.normalPlayable, true);
   const started = await server.post("/api/start", {
     players: ["Ada", "Rui"], category: "pokemon-experto", mode: "normal", durationSeconds: 45,

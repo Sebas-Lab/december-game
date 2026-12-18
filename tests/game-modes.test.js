@@ -253,17 +253,17 @@ test("Todos contra todos termina al consumir todas las tarjetas en vez de recicl
   assert.equal(started.status, 200);
   let state = await server.waitForStatus("playing");
   const visited = [state.audioUrl];
-  for (let index = 0; index < 31; index++) {
+  for (let index = 0; index < 35; index++) {
     const passed = await server.action("pass", `sounds-pass-${index}`);
     assert.equal(passed.status, 200);
     assert.equal(passed.body.phase, "revealing");
     assert.ok(passed.body.revealedAnswer, "cada Pasar revela la respuesta antes de seguir");
-    state = index < 30 ? await server.waitForPhase("turn") : await server.waitForStatus("deck_exhausted");
-    if (index < 30) visited.push(state.audioUrl);
+    state = index < 34 ? await server.waitForPhase("turn") : await server.waitForStatus("deck_exhausted");
+    if (index < 34) visited.push(state.audioUrl);
   }
   assert.equal(state.status, "deck_exhausted");
-  assert.equal(visited.length, 31);
-  assert.equal(new Set(visited).size, 31, "ningún sonido se repite y la presentación termina al agotar el mazo");
+  assert.equal(visited.length, 35);
+  assert.equal(new Set(visited).size, 35, "ningún sonido se repite y la presentación termina al agotar el mazo");
 });
 
 test("Por intentos descuenta fallos, conserva tarjeta, cambia turno sin permitir pasar y termina al alcanzar la meta", { timeout: 15_000 }, async (t) => {
@@ -349,6 +349,8 @@ test("sonidos populares muestra títulos y respuestas corregidos", () => {
     ["sonidos-populares-014", "Mario Bros"], ["sonidos-populares-021", "Plantas vs Zombies"],
     ["sonidos-populares-024", "GTA San Andreas"], ["sonidos-populares-029", "Volver al futuro"],
     ["sonidos-populares-030", "The Legend of Zelda"], ["sonidos-populares-031", "Moon Knight"],
+    ["sonidos-populares-032", "20th Century Fox"], ["sonidos-populares-033", "Reunión de emergencia de Among Us"],
+    ["sonidos-populares-034", "La Pantera Rosa"], ["sonidos-populares-035", "PlayStation 1"],
   ]);
   for (const [cardId, label] of corrected) {
     const card = deck.cards.find((item) => item.id === cardId);
@@ -361,7 +363,7 @@ test("todas las categorías disponibles aceptan los tres modos sin alterar pista
   const server = await startServer(t);
   const content = loadContent();
   const summaries = (await server.request("/api/decks")).body.categories;
-  const available = summaries.filter((summary) => summary.availableForGameModes);
+  const available = summaries.filter((summary) => summary.normalPlayable || summary.freeForAllPlayable);
   assert.ok(available.length > 0);
   for (const summary of available) {
     const category = content.categoriesById.get(summary.id);
@@ -389,6 +391,14 @@ test("todas las categorías disponibles aceptan los tres modos sin alterar pista
         return candidate.prompt === publicState.prompt;
       });
       assert.ok(card, `${summary.id} presenta una tarjeta propia del mazo en ${mode}`);
+      if (summary.id === "banderas") {
+        assert.equal(publicState.image.alt, "Bandera nacional", "la alt no revela el país");
+        assert.match(publicState.image.src, /^\/media\/banderas\/asset-\d{3}\.png$/);
+      }
+      if (summary.id === "pokemon-experto") {
+        assert.equal(publicState.image.alt, "Imagen de un Pokémon", "la alt no revela la especie");
+        assert.match(publicState.image.src, /^\/media\/pokemon-experto\/asset-\d{3}\.jpg$/);
+      }
       const expectedAnswer = card.sourceId
         ? resolveVerseCard(card, content.sourcesById, { answerScope: category.answerScope })?.answer
         : card.answer;

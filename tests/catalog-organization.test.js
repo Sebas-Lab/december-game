@@ -78,7 +78,7 @@ test("las fusiones preservan contenido y recursos, DC y Marvel quedan completos 
   const marioCategory = catalog.categories.find(item => item.id === "mario-bros");
   const marioDeck = JSON.parse(fs.readFileSync(path.join(ROOT, "content", marioCategory.deckFile), "utf8"));
   assert.equal(marioDeck.cards.length, 60, "Universo Mario Bros integra las 60 imágenes entregadas");
-  for (const [id, count] of [["letra-de-canciones", 60], ["sonidos-populares", 31]]) {
+  for (const [id, count] of [["letra-de-canciones", 80], ["sonidos-populares", 35]]) {
     const category = catalog.categories.find(item => item.id === id);
     const deck = JSON.parse(fs.readFileSync(path.join(ROOT, "content", category.deckFile), "utf8"));
     assert.equal(deck.cards.length, count, `${id} conserva el contenido aportado`);
@@ -148,14 +148,14 @@ test("las fusiones preservan contenido y recursos, DC y Marvel quedan completos 
 
   const expertCategory = catalog.categories.find(item => item.id === "pokemon-experto");
   const expert = JSON.parse(fs.readFileSync(path.join(ROOT, "content", expertCategory.deckFile), "utf8"));
-  assert.equal(expertCategory.targetCards, 50);
+  assert.equal(expertCategory.targetCards, 80);
   assert.equal(expertCategory.difficultyMode, "fixed");
   assert.equal(expertCategory.shuffleFixed, true);
   assert.equal(expertCategory.imagePromptPublic, false);
-  assert.equal(expert.cards.length, 50);
-  assert.equal(fs.readdirSync(path.join(ROOT, "content/decks/pokemon-experto")).filter(file => /^asset-\d{3}\.jpg$/i.test(file)).length, 50, "las 50 imágenes activas tienen nombres neutrales");
-  assert.equal(fs.readdirSync(path.join(ROOT, "assets/deck-source-originals/pokemon-experto")).filter(file => /\.(?:png|jpe?g|webp)$/i.test(file)).length, 50, "los originales se conservan fuera de las rutas públicas");
-  assert.match(fs.readFileSync(path.join(ROOT, "content/decks/pokemon-experto/FUENTES.md"), "utf8"), /50 aristas directas/);
+  assert.equal(expert.cards.length, 80);
+  assert.equal(fs.readdirSync(path.join(ROOT, "content/decks/pokemon-experto")).filter(file => /^asset-\d{3}\.jpg$/i.test(file)).length, 80, "las 80 imágenes activas tienen nombres neutrales");
+  assert.equal(fs.readdirSync(path.join(ROOT, "assets/deck-source-originals/pokemon-experto")).filter(file => /\.(?:png|jpe?g|webp)$/i.test(file)).length, 80, "los originales se conservan fuera de las rutas públicas");
+  assert.match(fs.readFileSync(path.join(ROOT, "content/decks/pokemon-experto/FUENTES.md"), "utf8"), /30 imágenes proporcionadas/);
   assert.match(fs.readFileSync(path.join(ROOT, "content/decks/pokemon-experto/FUENTES.md"), "utf8"), /PokéAPI/);
 
   const bibleUniverse = JSON.parse(fs.readFileSync(path.join(ROOT, "content/decks/universo-biblico/cards.json"), "utf8"));

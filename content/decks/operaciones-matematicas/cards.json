@@ -283,6 +283,146 @@
       "prompt": "947 + 586 = ?",
       "answer": "1533",
       "difficulty": "hard"
+    },
+    {
+      "id": "operaciones-matematicas-provided-041",
+      "type": "text",
+      "prompt": "42 + 29 = ?",
+      "answer": "71",
+      "difficulty": "medium"
+    },
+    {
+      "id": "operaciones-matematicas-provided-042",
+      "type": "text",
+      "prompt": "56 − 28 = ?",
+      "answer": "28",
+      "difficulty": "medium"
+    },
+    {
+      "id": "operaciones-matematicas-provided-043",
+      "type": "text",
+      "prompt": "7 × 8 = ?",
+      "answer": "56",
+      "difficulty": "medium"
+    },
+    {
+      "id": "operaciones-matematicas-provided-044",
+      "type": "text",
+      "prompt": "96 − 72 = ?",
+      "answer": "24",
+      "difficulty": "medium"
+    },
+    {
+      "id": "operaciones-matematicas-provided-045",
+      "type": "text",
+      "prompt": "17 + 15 = ?",
+      "answer": "32",
+      "difficulty": "medium"
+    },
+    {
+      "id": "operaciones-matematicas-provided-046",
+      "type": "text",
+      "prompt": "17 × 4 = ?",
+      "answer": "68",
+      "difficulty": "medium"
+    },
+    {
+      "id": "operaciones-matematicas-provided-047",
+      "type": "text",
+      "prompt": "72 − 36 = ?",
+      "answer": "36",
+      "difficulty": "medium"
+    },
+    {
+      "id": "operaciones-matematicas-provided-048",
+      "type": "text",
+      "prompt": "13 × 7 = ?",
+      "answer": "91",
+      "difficulty": "medium"
+    },
+    {
+      "id": "operaciones-matematicas-provided-049",
+      "type": "text",
+      "prompt": "34 − 13 = ?",
+      "answer": "21",
+      "difficulty": "medium"
+    },
+    {
+      "id": "operaciones-matematicas-provided-050",
+      "type": "text",
+      "prompt": "27 + 46 = ?",
+      "answer": "73",
+      "difficulty": "medium"
+    },
+    {
+      "id": "operaciones-matematicas-provided-051",
+      "type": "text",
+      "prompt": "347 + 586 = ?",
+      "answer": "933",
+      "difficulty": "hard"
+    },
+    {
+      "id": "operaciones-matematicas-provided-052",
+      "type": "text",
+      "prompt": "903 − 467 = ?",
+      "answer": "436",
+      "difficulty": "hard"
+    },
+    {
+      "id": "operaciones-matematicas-provided-053",
+      "type": "text",
+      "prompt": "48 × 17 = ?",
+      "answer": "816",
+      "difficulty": "hard"
+    },
+    {
+      "id": "operaciones-matematicas-provided-054",
+      "type": "text",
+      "prompt": "725 + 468 = ?",
+      "answer": "1193",
+      "difficulty": "hard"
+    },
+    {
+      "id": "operaciones-matematicas-provided-055",
+      "type": "text",
+      "prompt": "1204 − 786 = ?",
+      "answer": "418",
+      "difficulty": "hard"
+    },
+    {
+      "id": "operaciones-matematicas-provided-056",
+      "type": "text",
+      "prompt": "36 × 24 = ?",
+      "answer": "864",
+      "difficulty": "hard"
+    },
+    {
+      "id": "operaciones-matematicas-provided-057",
+      "type": "text",
+      "prompt": "1587 + 946 = ?",
+      "answer": "2533",
+      "difficulty": "hard"
+    },
+    {
+      "id": "operaciones-matematicas-provided-058",
+      "type": "text",
+      "prompt": "2000 − 847 = ?",
+      "answer": "1153",
+      "difficulty": "hard"
+    },
+    {
+      "id": "operaciones-matematicas-provided-059",
+      "type": "text",
+      "prompt": "58 × 27 = ?",
+      "answer": "1566",
+      "difficulty": "hard"
+    },
+    {
+      "id": "operaciones-matematicas-provided-060",
+      "type": "text",
+      "prompt": "83 × 46 = ?",
+      "answer": "3818",
+      "difficulty": "hard"
     }
   ]
 }

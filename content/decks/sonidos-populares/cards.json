@@ -218,6 +218,34 @@
       "audioFile": "moonknight.mp3",
       "title": "Moon Knight",
       "answer": "Moon Knight"
+    },
+    {
+      "id": "sonidos-populares-032",
+      "type": "audio",
+      "audioFile": "20th_fox_intro_sonido.mp3",
+      "title": "20th Century Fox",
+      "answer": "20th Century Fox"
+    },
+    {
+      "id": "sonidos-populares-033",
+      "type": "audio",
+      "audioFile": "emergencia_among_us_sonido.mp3",
+      "title": "Reunión de emergencia de Among Us",
+      "answer": "Reunión de emergencia de Among Us"
+    },
+    {
+      "id": "sonidos-populares-034",
+      "type": "audio",
+      "audioFile": "pantera_rosa_sonido.mp3",
+      "title": "La Pantera Rosa",
+      "answer": "La Pantera Rosa"
+    },
+    {
+      "id": "sonidos-populares-035",
+      "type": "audio",
+      "audioFile": "play_1_intro_song.mp3",
+      "title": "PlayStation 1",
+      "answer": "PlayStation 1"
     }
   ]
 }

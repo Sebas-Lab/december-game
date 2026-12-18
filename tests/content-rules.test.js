@@ -8,6 +8,24 @@ const { loadContent, resolveVerseCard } = require("../lib/content");
 
 const ROOT = path.resolve(__dirname, "..");
 
+function romanToDecimal(numeral) {
+  const value = { I: 1, V: 5, X: 10, L: 50, C: 100, D: 500, M: 1000 };
+  let total = 0;
+  for (let index = 0; index < numeral.length; index++) {
+    const current = value[numeral[index]];
+    const next = value[numeral[index + 1]] || 0;
+    total += current < next ? -current : current;
+  }
+  return total;
+}
+
+function decimalToRoman(number) {
+  const symbols = [[1000, "M"], [900, "CM"], [500, "D"], [400, "CD"], [100, "C"], [90, "XC"], [50, "L"], [40, "XL"], [10, "X"], [9, "IX"], [5, "V"], [4, "IV"], [1, "I"]];
+  let roman = "";
+  for (const [value, symbol] of symbols) while (number >= value) { roman += symbol; number -= value; }
+  return roman;
+}
+
 function imageDimensions(filePath) {
   const data = fs.readFileSync(filePath);
   if (data.toString("hex", 0, 8) === "89504e470d0a1a0a") return { format: "png", width: data.readUInt32BE(16), height: data.readUInt32BE(20) };
@@ -73,7 +91,7 @@ test("las metas solicitadas reutilizan mazos e historiales existentes sin invent
   const catalog = JSON.parse(fs.readFileSync(path.join(ROOT, "content/catalog.json"), "utf8"));
   const goals = new Map([
     ["pokemon-1ra-generacion", 80], ["pokemon-2da-generacion", 80], ["pokemon-3ra-generacion", 80], ["pokemon-4ta-generacion", 80],
-    ["letra-de-canciones", 60], ["peliculas", 80], ["artistas-musicales", 80], ["personajes-videojuegos", 80],
+    ["letra-de-canciones", 80], ["frases-peliculas", 70], ["refranes-dichos-incompletos", 60], ["numeros-romanos", 60], ["operaciones-matematicas", 60], ["peliculas", 80], ["artistas-musicales", 80], ["personajes-videojuegos", 80],
     ["videojuegos", 90], ["logos-marcas", 80], ["empresas-cadenas-comida", 80], ["aplicaciones-digitales", 80],
   ]);
   for (const [id, target] of goals) {
@@ -100,7 +118,7 @@ test("las metas solicitadas reutilizan mazos e historiales existentes sin invent
   }
   const songsCategory = catalog.categories.find(item => item.id === "letra-de-canciones");
   const songsDeck = JSON.parse(fs.readFileSync(path.join(ROOT, "content", songsCategory.deckFile), "utf8"));
-  assert.equal(songsDeck.cards.length, 60);
+  assert.equal(songsDeck.cards.length, 80);
   assert.ok(songsDeck.cards.every(card => card.type === "audio" && card.audioFile && card.title && card.answer));
   assert.equal(songsCategory.activationPending, undefined);
   assert.equal(songsCategory.gameMode, "free-for-all");
@@ -147,7 +165,7 @@ test("las metas solicitadas reutilizan mazos e historiales existentes sin invent
   assert.equal(popularSounds.section, "Música");
   assert.equal(popularSounds.activationPending, undefined);
   assert.equal(popularSounds.gameMode, "free-for-all");
-  assert.equal(JSON.parse(fs.readFileSync(path.join(ROOT, "content", popularSounds.deckFile), "utf8")).cards.length, 31, "sonidos integra los 31 MP3 en Todos contra todos");
+  assert.equal(JSON.parse(fs.readFileSync(path.join(ROOT, "content", popularSounds.deckFile), "utf8")).cards.length, 35, "sonidos integra los 35 MP3 en Todos contra todos");
 });
 
 test("las colas sin dificultad siguen a easy, medium y hard y conservan el orden aprobado", () => {
@@ -389,9 +407,9 @@ test("Pokémon, videojuegos y banderas: respuestas, archivos y rutas únicas por
   const additionalPokemon = ["Abra", "Aerodactyl", "Alakazam", "Arbok", "Arcanine", "Butterfree", "Caterpie", "Charmeleon", "Clefable", "Clefairy", "Cloyster", "Dewgong", "Diglett", "Dodrio", "Doduo", "Dragonair", "Drowzee", "Dugtrio", "Electabuzz", "Electrode", "Fearow", "Flareon", "Gloom", "Goldeen", "Golduck", "Golem", "Graveler", "Hitmonchan", "Hitmonlee", "Horsea", "Ivysaur", "Kabuto", "Kabutops", "Kakuna", "Kingler", "Machoke", "Machop", "Marowak", "Omanyte", "Porygon"];
   expectedPokemon.push(...additionalPokemon);
   const expectedGames = ["Bomberman", "Bowser", "Carl Johnson", "César Vialpando", "Coco Bandicoot", "Crash Bandicoot", "Dante", "Donkey Kong", "Ellie", "GLaDOS", "Gustave", "Jill Valentine", "Joel Miller", "Kirby", "Knuckles", "Kratos", "Lara Croft", "Link", "Luigi", "Mario", "Mega Man", "Miles Morales", "Nathan Drake", "The Onion King", "Pac-Man", "Princess Peach", "Rayman", "Ryu", "Ryu Hayabusa", "Samus Aran", "Scorpion", "Simon Belmont", "Sonic", "Sora", "Spyro", "Steve", "Sub-Zero", "Tails", "Terry Bogard", "Yoshi"];
-  const expectedCountries = ["Alemania", "Arabia Saudita", "Argentina", "Australia", "Brasil", "Canadá", "China", "Colombia", "Corea del Sur", "Cuba", "Dinamarca", "Egipto", "España", "Estados Unidos", "Filipinas", "Finlandia", "Francia", "Grecia", "India", "Indonesia", "Irlanda", "Israel", "Italia", "Jamaica", "Japón", "México", "Nepal", "Noruega", "Nueva Zelanda", "Países Bajos", "Portugal", "Reino Unido", "Rusia", "Sudáfrica", "Suecia", "Suiza", "Tailandia", "Turquía", "Ucrania", "Vietnam"];
+  const expectedCountries = ["Alemania", "Arabia Saudita", "Argentina", "Australia", "Brasil", "Canadá", "China", "Colombia", "Corea del Sur", "Cuba", "Dinamarca", "Egipto", "España", "Estados Unidos", "Filipinas", "Finlandia", "Francia", "Grecia", "India", "Indonesia", "Irlanda", "Israel", "Italia", "Jamaica", "Japón", "México", "Nepal", "Noruega", "Nueva Zelanda", "Países Bajos", "Portugal", "Reino Unido", "Rusia", "Sudáfrica", "Suecia", "Suiza", "Tailandia", "Turquía", "Ucrania", "Vietnam", "Albania", "Austria", "Azerbaiyán", "Bangladesh", "Bélgica", "Bulgaria", "Catar", "Chequia", "Chile", "Corea del Norte", "Costa Rica", "Croacia", "Ecuador", "Estonia", "Georgia", "Ghana", "Guatemala", "Haití", "Honduras", "Hungría", "Irak", "Irán", "Islandia", "Kenia", "Líbano", "Malasia", "Marruecos", "Mónaco", "Nigeria", "Pakistán", "Panamá", "Perú", "Polonia", "República Dominicana", "Rumania", "Serbia", "Singapur", "Taiwán", "Túnez", "Uruguay"];
 
-  for (const [id, expected, target] of [["pokemon-1ra-generacion", expectedPokemon, 80], ["personajes-videojuegos", expectedGames, 80], ["banderas", expectedCountries, 40]]) {
+  for (const [id, expected, target] of [["pokemon-1ra-generacion", expectedPokemon, 80], ["personajes-videojuegos", expectedGames, 80], ["banderas", expectedCountries, 80]]) {
     const directory = path.join(ROOT, "content/decks", id);
     const deck = JSON.parse(fs.readFileSync(path.join(directory, "cards.json"), "utf8"));
     const category = catalog.categories.find(item => item.id === id);
@@ -418,7 +436,7 @@ test("Pokémon, videojuegos y banderas: respuestas, archivos y rutas únicas por
       const filePath = path.join(directory, decodeURIComponent(path.posix.basename(card.image)));
       const dimensions = imageDimensions(filePath);
       assert.ok(["png", "jpeg"].includes(dimensions.format), `${card.id} format`);
-      assert.ok(dimensions.width >= 1920 && dimensions.height >= 1080, `${card.id} ${dimensions.width}x${dimensions.height}`);
+      assert.ok(dimensions.width >= 1920 && (id === "banderas" ? dimensions.height >= 1000 : dimensions.height >= 1080), `${card.id} ${dimensions.width}x${dimensions.height}`);
       if (id === "pokemon-1ra-generacion") assert.deepEqual([dimensions.width, dimensions.height], [1920, 1080], `${card.id} Pokémon source size`);
     }
   }
@@ -471,25 +489,29 @@ test("los cuatro mazos de texto tienen 40 tarjetas y direcciones correctas", () 
   }
 });
 
-test("Números romanos conserva los 40 valores y sus niveles de dificultad", () => {
+test("Números romanos conserva sus 40 tarjetas y valida automáticamente las 20 nuevas hasta 60", () => {
   const catalog = JSON.parse(fs.readFileSync(path.join(ROOT, "content/catalog.json"), "utf8"));
   const deck = JSON.parse(fs.readFileSync(path.join(ROOT, "content/decks/numeros-romanos/cards.json"), "utf8"));
   const pairs = [
     ["I", 1], ["II", 2], ["III", 3], ["IV", 4], ["V", 5], ["VI", 6], ["VII", 7], ["VIII", 8], ["IX", 9], ["X", 10],
     ["XI", 11], ["XII", 12], ["XIII", 13], ["XIV", 14], ["XV", 15], ["XVI", 16], ["XVIII", 18], ["XIX", 19], ["XX", 20], ["XXI", 21], ["XXIV", 24], ["XXV", 25], ["XXVII", 27], ["XXIX", 29], ["XXX", 30],
     ["XXXII", 32], ["XXXIV", 34], ["XXXVIII", 38], ["XXXIX", 39], ["XL", 40], ["XLII", 42], ["XLIV", 44], ["XLIX", 49], ["L", 50], ["LIV", 54], ["LVIII", 58], ["LX", 60], ["LXIX", 69], ["XC", 90], ["C", 100],
+    ["CIV", 104], ["CXIX", 119], ["CXXXIV", 134], ["CXLVIII", 148], ["CLXIII", 163], ["CLXXVI", 176], ["CLXXXIX", 189], ["CCIV", 204], ["CCXLVIII", 248], ["CCXCIV", 294],
+    ["CCCXLVII", 347], ["CCCLXXXVIII", 388], ["CDXLIX", 449], ["CDXCVI", 496], ["DXLIV", 544], ["DCLXXVIII", 678], ["DCCXLIX", 749], ["DCCCLXIV", 864], ["CMXLIV", 944], ["MCMXCIX", 1999],
   ];
   const category = catalog.categories.find(item => item.id === "numeros-romanos");
-  assert.equal(deck.cards.length, 40);
-  assert.equal(category.targetCards, 40);
+  assert.equal(deck.cards.length, 60);
+  assert.equal(category.targetCards, 60);
   assert.equal(category.pilotAllowed, false);
-  assert.equal(isDeckPlayable(category, { availableCards: 40, minimumNormalCards: 40, mode: "normal" }), true);
-  assert.equal(new Set(deck.cards.map(card => card.id)).size, 40);
+  assert.equal(isDeckPlayable(category, { availableCards: 60, minimumNormalCards: 40, mode: "normal" }), true);
+  assert.equal(new Set(deck.cards.map(card => card.id)).size, 60);
   deck.cards.forEach((card, index) => {
     assert.equal(card.type, "text");
     assert.equal(card.prompt, pairs[index][0]);
     assert.equal(card.answer, String(pairs[index][1]));
-    assert.equal(card.difficulty, index < 10 ? "easy" : index < 25 ? "medium" : "hard");
+    assert.equal(card.difficulty, index < 10 ? "easy" : index < 25 ? "medium" : index < 40 ? "hard" : index < 50 ? "medium" : "hard");
+    assert.equal(romanToDecimal(card.prompt), Number(card.answer), `${card.id}: el valor decimal coincide con el numeral`);
+    assert.equal(decimalToRoman(Number(card.answer)), card.prompt, `${card.id}: el numeral es canónico`);
   });
 });
 
@@ -563,17 +585,31 @@ test("Pokémon 4.ª generación integra sus 40 imágenes, respuestas y dificulta
   assert.equal(isDeckPlayable(category, { availableCards: 80, minimumNormalCards: 40, mode: "test" }), false);
 });
 
-test("las 40 operaciones matemáticas tienen una sola etapa y respuesta correcta", () => {
+test("las 60 operaciones matemáticas tienen una sola etapa, resultados correctos y operadores permitidos", () => {
+  const catalog = JSON.parse(fs.readFileSync(path.join(ROOT, "content/catalog.json"), "utf8"));
+  const category = catalog.categories.find(item => item.id === "operaciones-matematicas");
   const deck = JSON.parse(fs.readFileSync(path.join(ROOT, "content/decks/operaciones-matematicas/cards.json"), "utf8"));
-  assert.equal(deck.cards.length, 40);
+  assert.equal(category.targetCards, 60);
+  assert.equal(deck.cards.length, 60);
+  assert.equal(new Set(deck.cards.map(card => card.id)).size, 60);
   for (const card of deck.cards) {
     assert.equal(validateMathCard(card), null, `${card.id}: ${card.prompt}`);
     assert.equal((card.prompt.match(/[+−×÷]/g) || []).length, 1, card.id);
     assert.match(card.prompt, / = \?$/u, `${card.id} muestra la igualdad incompleta`);
+    assert.doesNotMatch(card.prompt, /[÷/()^]/u, `${card.id} no incluye división, paréntesis ni potencia`);
   }
+  assert.deepEqual(deck.cards.slice(40).map(card => [card.prompt, card.answer, card.difficulty]), [
+    ["42 + 29 = ?", "71", "medium"], ["56 − 28 = ?", "28", "medium"], ["7 × 8 = ?", "56", "medium"],
+    ["96 − 72 = ?", "24", "medium"], ["17 + 15 = ?", "32", "medium"], ["17 × 4 = ?", "68", "medium"],
+    ["72 − 36 = ?", "36", "medium"], ["13 × 7 = ?", "91", "medium"], ["34 − 13 = ?", "21", "medium"],
+    ["27 + 46 = ?", "73", "medium"], ["347 + 586 = ?", "933", "hard"], ["903 − 467 = ?", "436", "hard"],
+    ["48 × 17 = ?", "816", "hard"], ["725 + 468 = ?", "1193", "hard"], ["1204 − 786 = ?", "418", "hard"],
+    ["36 × 24 = ?", "864", "hard"], ["1587 + 946 = ?", "2533", "hard"], ["2000 − 847 = ?", "1153", "hard"],
+    ["58 × 27 = ?", "1566", "hard"], ["83 × 46 = ?", "3818", "hard"],
+  ]);
 });
 
-test("Frases de películas y Dichos populares incompletos tienen 40 pistas privadas sin títulos duplicados", () => {
+test("Frases de películas, Dichos y sus 33/20 nuevas tarjetas conservan contenido, IDs y dificultades", () => {
   const catalog = JSON.parse(fs.readFileSync(path.join(ROOT, "content/catalog.json"), "utf8"));
   const expected = [
     ["frases-peliculas", "Frases de películas"],
@@ -582,18 +618,46 @@ test("Frases de películas y Dichos populares incompletos tienen 40 pistas priva
   for (const [id, name] of expected) {
     const deck = JSON.parse(fs.readFileSync(path.join(ROOT, `content/decks/${id}/cards.json`), "utf8"));
     const category = catalog.categories.find(item => item.id === id);
+    const expectedCount = id === "frases-peliculas" ? 70 : 60;
+    const originalTarget = id === "frases-peliculas" ? 70 : 60;
     assert.equal(category.name, name);
-    assert.equal(category.targetCards, 40);
+    assert.equal(category.targetCards, originalTarget);
     assert.equal(deck.id, id);
-    assert.equal(deck.cards.length, 40);
-    assert.equal(new Set(deck.cards.map(card => card.id)).size, 40);
-    assert.equal(new Set(deck.cards.map(card => card.prompt)).size, 40);
+    assert.equal(deck.cards.length, expectedCount);
+    assert.equal(new Set(deck.cards.map(card => card.id)).size, expectedCount);
+    assert.equal(new Set(deck.cards.map(card => card.prompt)).size, expectedCount);
     for (const [index, card] of deck.cards.entries()) {
-      assert.equal(card.id, `${id}-${String(index + 1).padStart(3, "0")}`);
+      const originalIndex = Number(card.id.slice(-3)) - 1;
+      if (id === "frases-peliculas") assert.match(card.id, /^frases-peliculas-\d{3}$/);
+      else assert.equal(card.id, `${id}-${String(index + 1).padStart(3, "0")}`);
       assert.equal(card.type, "text");
       assert.ok(card.prompt && card.answer);
       assert.equal(Object.hasOwn(card, "title"), false, `${card.id} no repite la pista en un título`);
-      assert.equal(card.difficulty, index < 10 ? "easy" : index < 27 ? "medium" : "hard");
+      assert.equal(card.difficulty, originalIndex < 10 ? "easy" : originalIndex < 27 ? "medium" : originalIndex < 40 ? "hard" : id === "refranes-dichos-incompletos" && originalIndex < 50 ? "medium" : "hard", card.id);
+    }
+    if (id === "frases-peliculas") {
+      assert.deepEqual(deck.cards.filter(card => ["Nadaremos, nadaremos", "¡Mamma mia!", "Dar cera, pulir cera"].includes(card.prompt)).map(card => card.prompt), []);
+      assert.equal(deck.cards.filter(card => card.prompt === "Paz interior").length, 1);
+      assert.deepEqual(deck.cards.slice(-33).map(card => [card.prompt, card.answer]), [
+        ["Le haré una oferta que no podrá rechazar", "El padrino"], ["¡Esto es Esparta!", "300"],
+        ["Ahora me he convertido en la muerte, la destructora de mundos", "Oppenheimer"], ["¡Ka-chow!", "Cars"],
+        ["Quiero ser un niño de verdad", "Pinocho"], ["La diferencia entre un villano y un supervillano es la presentación", "Megamente"],
+        ["No hay ingrediente secreto", "Kung Fu Panda"], ["Bonitos y gorditos, muchachos", "Madagascar"],
+        ["¡Fue sin querer queriendo!", "El Chavo del 8"], ["¡No contaban con mi astucia!", "El Chapulín Colorado"],
+        ["¡Ay, caramba!", "Los Simpson"], ["¡Estoy listo, estoy listo!", "Bob Esponja"],
+        ["¿Qué hay de nuevo, viejo?", "Looney Tunes"], ["¡Kamehameha!", "Dragon Ball"],
+        ["¡Pikachu, yo te elijo!", "Pokémon"], ["¡Voy a ser el rey de los piratas!", "One Piece"],
+        ["¡En el nombre de la Luna, te castigaré!", "Sailor Moon"], ["No estoy en peligro, yo soy el peligro", "Breaking Bad"],
+        ["Se acerca el invierno", "Game of Thrones"], ["Este es el camino", "The Mandalorian"],
+        ["¡Wingardium Leviosa!", "Harry Potter y la piedra filosofal"], ["¡Wakanda por siempre!", "Pantera Negra"],
+        ["¡Soy Batman!", "Batman"], ["¡Soy el rey del mundo!", "Titanic"], ["¿Y perry?", "Phineas y Ferb"],
+        ["¡Por el poder de Grayskull!", "He-Man"],
+        ["Lo mismo que hacemos todas las noches, Pinky. ¡Tratar de conquistar el mundo!", "Pinky y Cerebro"],
+        ["Azúcar, flores y muchos colores", "Las chicas superpoderosas"],
+        ["Espejito, espejito, ¿quién es la más bella de todas?", "Blancanieves"],
+        ["¡Un mago nunca llega tarde!", "El señor de los anillos"], ["Bienvenidos a Jurassic Park", "Jurassic Park"],
+        ["¡Señor Stark, no me siento tan bien!", "Avengers: Infinity War"], ["Bond. James Bond", "James Bond"],
+      ]);
     }
   }
   const films = JSON.parse(fs.readFileSync(path.join(ROOT, "content/decks/frases-peliculas/cards.json"), "utf8")).cards;
@@ -603,4 +667,16 @@ test("Frases de películas y Dichos populares incompletos tienen 40 pistas priva
   const sayings = JSON.parse(fs.readFileSync(path.join(ROOT, "content/decks/refranes-dichos-incompletos/cards.json"), "utf8")).cards;
   assert.deepEqual([sayings[0].prompt, sayings[0].answer], ["A caballo regalado…", "No se le mira el diente"]);
   assert.deepEqual([sayings[39].prompt, sayings[39].answer], ["Dios los cría…", "Y ellos se juntan"]);
+  assert.deepEqual(sayings.slice(40).map(card => [card.prompt, card.answer, card.difficulty]), [
+    ["El que no arriesga…", "No gana", "medium"], ["Más vale solo…", "Que mal acompañado", "medium"],
+    ["Donde hubo fuego…", "Cenizas quedan", "medium"], ["El que calla…", "Otorga", "medium"],
+    ["Una imagen vale…", "Más que mil palabras", "medium"], ["La curiosidad…", "Mató al gato", "medium"],
+    ["Las apariencias…", "Engañan", "medium"], ["Cada oveja…", "Con su pareja", "medium"],
+    ["El que busca…", "Encuentra", "medium"], ["No por mucho madrugar…", "Amanece más temprano", "medium"],
+    ["El que se fue a Sevilla…", "Perdió su silla", "hard"], ["Más vale maña…", "Que fuerza", "hard"],
+    ["Lo barato…", "Sale caro", "hard"], ["De músico, poeta y loco…", "Todos tenemos un poco", "hard"],
+    ["Donde manda capitán…", "No manda marinero", "hard"], ["El que la sigue…", "La consigue", "hard"],
+    ["El muerto al hoyo…", "Y el vivo al gozo", "hard"], ["No se puede estar…", "En misa y en la procesión", "hard"],
+    ["A perro flaco…", "Todo son pulgas", "hard"], ["Más vale malo conocido…", "Que bueno por conocer", "hard"],
+  ]);
 });

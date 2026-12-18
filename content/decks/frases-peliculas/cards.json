@@ -91,14 +91,6 @@
       "difficulty": "medium"
     },
     {
-      "id": "frases-peliculas-012",
-      "type": "text",
-      "prompt": "Nadaremos, nadaremos",
-      "answer": "Buscando a Nemo",
-      "acceptedAnswers": [],
-      "difficulty": "medium"
-    },
-    {
       "id": "frases-peliculas-013",
       "type": "text",
       "prompt": "Volveré",
@@ -283,22 +275,6 @@
       "difficulty": "hard"
     },
     {
-      "id": "frases-peliculas-036",
-      "type": "text",
-      "prompt": "¡Mamma mia!",
-      "answer": "Super Mario Bros.: La película",
-      "acceptedAnswers": [],
-      "difficulty": "hard"
-    },
-    {
-      "id": "frases-peliculas-037",
-      "type": "text",
-      "prompt": "Dar cera, pulir cera",
-      "answer": "Karate Kid",
-      "acceptedAnswers": [],
-      "difficulty": "hard"
-    },
-    {
       "id": "frases-peliculas-038",
       "type": "text",
       "prompt": "Mi tesoro",
@@ -319,6 +295,270 @@
       "type": "text",
       "prompt": "Houston, tenemos un problema",
       "answer": "Apolo 13",
+      "acceptedAnswers": [],
+      "difficulty": "hard"
+    },
+    {
+      "id": "frases-peliculas-041",
+      "type": "text",
+      "prompt": "Le haré una oferta que no podrá rechazar",
+      "answer": "El padrino",
+      "acceptedAnswers": [],
+      "difficulty": "hard"
+    },
+    {
+      "id": "frases-peliculas-042",
+      "type": "text",
+      "prompt": "¡Esto es Esparta!",
+      "answer": "300",
+      "acceptedAnswers": [],
+      "difficulty": "hard"
+    },
+    {
+      "id": "frases-peliculas-043",
+      "type": "text",
+      "prompt": "Ahora me he convertido en la muerte, la destructora de mundos",
+      "answer": "Oppenheimer",
+      "acceptedAnswers": [],
+      "difficulty": "hard"
+    },
+    {
+      "id": "frases-peliculas-044",
+      "type": "text",
+      "prompt": "¡Ka-chow!",
+      "answer": "Cars",
+      "acceptedAnswers": [],
+      "difficulty": "hard"
+    },
+    {
+      "id": "frases-peliculas-045",
+      "type": "text",
+      "prompt": "Quiero ser un niño de verdad",
+      "answer": "Pinocho",
+      "acceptedAnswers": [],
+      "difficulty": "hard"
+    },
+    {
+      "id": "frases-peliculas-046",
+      "type": "text",
+      "prompt": "La diferencia entre un villano y un supervillano es la presentación",
+      "answer": "Megamente",
+      "acceptedAnswers": [],
+      "difficulty": "hard"
+    },
+    {
+      "id": "frases-peliculas-047",
+      "type": "text",
+      "prompt": "No hay ingrediente secreto",
+      "answer": "Kung Fu Panda",
+      "acceptedAnswers": [],
+      "difficulty": "hard"
+    },
+    {
+      "id": "frases-peliculas-048",
+      "type": "text",
+      "prompt": "Bonitos y gorditos, muchachos",
+      "answer": "Madagascar",
+      "acceptedAnswers": [],
+      "difficulty": "hard"
+    },
+    {
+      "id": "frases-peliculas-049",
+      "type": "text",
+      "prompt": "¡Fue sin querer queriendo!",
+      "answer": "El Chavo del 8",
+      "acceptedAnswers": [],
+      "difficulty": "hard"
+    },
+    {
+      "id": "frases-peliculas-050",
+      "type": "text",
+      "prompt": "¡No contaban con mi astucia!",
+      "answer": "El Chapulín Colorado",
+      "acceptedAnswers": [],
+      "difficulty": "hard"
+    },
+    {
+      "id": "frases-peliculas-051",
+      "type": "text",
+      "prompt": "¡Ay, caramba!",
+      "answer": "Los Simpson",
+      "acceptedAnswers": [],
+      "difficulty": "hard"
+    },
+    {
+      "id": "frases-peliculas-052",
+      "type": "text",
+      "prompt": "¡Estoy listo, estoy listo!",
+      "answer": "Bob Esponja",
+      "acceptedAnswers": [],
+      "difficulty": "hard"
+    },
+    {
+      "id": "frases-peliculas-053",
+      "type": "text",
+      "prompt": "¿Qué hay de nuevo, viejo?",
+      "answer": "Looney Tunes",
+      "acceptedAnswers": [],
+      "difficulty": "hard"
+    },
+    {
+      "id": "frases-peliculas-054",
+      "type": "text",
+      "prompt": "¡Kamehameha!",
+      "answer": "Dragon Ball",
+      "acceptedAnswers": [],
+      "difficulty": "hard"
+    },
+    {
+      "id": "frases-peliculas-055",
+      "type": "text",
+      "prompt": "¡Pikachu, yo te elijo!",
+      "answer": "Pokémon",
+      "acceptedAnswers": [],
+      "difficulty": "hard"
+    },
+    {
+      "id": "frases-peliculas-056",
+      "type": "text",
+      "prompt": "¡Voy a ser el rey de los piratas!",
+      "answer": "One Piece",
+      "acceptedAnswers": [],
+      "difficulty": "hard"
+    },
+    {
+      "id": "frases-peliculas-057",
+      "type": "text",
+      "prompt": "¡En el nombre de la Luna, te castigaré!",
+      "answer": "Sailor Moon",
+      "acceptedAnswers": [],
+      "difficulty": "hard"
+    },
+    {
+      "id": "frases-peliculas-058",
+      "type": "text",
+      "prompt": "No estoy en peligro, yo soy el peligro",
+      "answer": "Breaking Bad",
+      "acceptedAnswers": [],
+      "difficulty": "hard"
+    },
+    {
+      "id": "frases-peliculas-059",
+      "type": "text",
+      "prompt": "Se acerca el invierno",
+      "answer": "Game of Thrones",
+      "acceptedAnswers": [],
+      "difficulty": "hard"
+    },
+    {
+      "id": "frases-peliculas-060",
+      "type": "text",
+      "prompt": "Este es el camino",
+      "answer": "The Mandalorian",
+      "acceptedAnswers": [],
+      "difficulty": "hard"
+    },
+    {
+      "id": "frases-peliculas-061",
+      "type": "text",
+      "prompt": "¡Wingardium Leviosa!",
+      "answer": "Harry Potter y la piedra filosofal",
+      "acceptedAnswers": [],
+      "difficulty": "hard"
+    },
+    {
+      "id": "frases-peliculas-062",
+      "type": "text",
+      "prompt": "¡Wakanda por siempre!",
+      "answer": "Pantera Negra",
+      "acceptedAnswers": [],
+      "difficulty": "hard"
+    },
+    {
+      "id": "frases-peliculas-063",
+      "type": "text",
+      "prompt": "¡Soy Batman!",
+      "answer": "Batman",
+      "acceptedAnswers": [],
+      "difficulty": "hard"
+    },
+    {
+      "id": "frases-peliculas-064",
+      "type": "text",
+      "prompt": "¡Soy el rey del mundo!",
+      "answer": "Titanic",
+      "acceptedAnswers": [],
+      "difficulty": "hard"
+    },
+    {
+      "id": "frases-peliculas-065",
+      "type": "text",
+      "prompt": "¿Y perry?",
+      "answer": "Phineas y Ferb",
+      "acceptedAnswers": [],
+      "difficulty": "hard"
+    },
+    {
+      "id": "frases-peliculas-066",
+      "type": "text",
+      "prompt": "¡Por el poder de Grayskull!",
+      "answer": "He-Man",
+      "acceptedAnswers": [],
+      "difficulty": "hard"
+    },
+    {
+      "id": "frases-peliculas-067",
+      "type": "text",
+      "prompt": "Lo mismo que hacemos todas las noches, Pinky. ¡Tratar de conquistar el mundo!",
+      "answer": "Pinky y Cerebro",
+      "acceptedAnswers": [],
+      "difficulty": "hard"
+    },
+    {
+      "id": "frases-peliculas-068",
+      "type": "text",
+      "prompt": "Azúcar, flores y muchos colores",
+      "answer": "Las chicas superpoderosas",
+      "acceptedAnswers": [],
+      "difficulty": "hard"
+    },
+    {
+      "id": "frases-peliculas-069",
+      "type": "text",
+      "prompt": "Espejito, espejito, ¿quién es la más bella de todas?",
+      "answer": "Blancanieves",
+      "acceptedAnswers": [],
+      "difficulty": "hard"
+    },
+    {
+      "id": "frases-peliculas-070",
+      "type": "text",
+      "prompt": "¡Un mago nunca llega tarde!",
+      "answer": "El señor de los anillos",
+      "acceptedAnswers": [],
+      "difficulty": "hard"
+    },
+    {
+      "id": "frases-peliculas-071",
+      "type": "text",
+      "prompt": "Bienvenidos a Jurassic Park",
+      "answer": "Jurassic Park",
+      "acceptedAnswers": [],
+      "difficulty": "hard"
+    },
+    {
+      "id": "frases-peliculas-072",
+      "type": "text",
+      "prompt": "¡Señor Stark, no me siento tan bien!",
+      "answer": "Avengers: Infinity War",
+      "acceptedAnswers": [],
+      "difficulty": "hard"
+    },
+    {
+      "id": "frases-peliculas-073",
+      "type": "text",
+      "prompt": "Bond. James Bond",
+      "answer": "James Bond",
       "acceptedAnswers": [],
       "difficulty": "hard"
     }

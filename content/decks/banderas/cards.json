@@ -6,8 +6,8 @@
       "id": "banderas-alemania",
       "type": "image",
       "difficulty": "easy",
-      "image": "/media/banderas/alemania.png",
-      "alt": "Bandera de Alemania",
+      "image": "/media/banderas/asset-001.png",
+      "alt": "Bandera nacional",
       "answer": "Alemania",
       "acceptedAnswers": [],
       "source": {
@@ -20,8 +20,8 @@
       "id": "banderas-arabia-saudita",
       "type": "image",
       "difficulty": "hard",
-      "image": "/media/banderas/arabia%20saudita.png",
-      "alt": "Bandera de Arabia Saudita",
+      "image": "/media/banderas/asset-002.png",
+      "alt": "Bandera nacional",
       "answer": "Arabia Saudita",
       "acceptedAnswers": [],
       "source": {
@@ -34,8 +34,8 @@
       "id": "banderas-argentina",
       "type": "image",
       "difficulty": "easy",
-      "image": "/media/banderas/argentina.png",
-      "alt": "Bandera de Argentina",
+      "image": "/media/banderas/asset-003.png",
+      "alt": "Bandera nacional",
       "answer": "Argentina",
       "acceptedAnswers": [],
       "source": {
@@ -48,8 +48,8 @@
       "id": "banderas-australia",
       "type": "image",
       "difficulty": "easy",
-      "image": "/media/banderas/australia.png",
-      "alt": "Bandera de Australia",
+      "image": "/media/banderas/asset-004.png",
+      "alt": "Bandera nacional",
       "answer": "Australia",
       "acceptedAnswers": [],
       "source": {
@@ -62,8 +62,8 @@
       "id": "banderas-brasil",
       "type": "image",
       "difficulty": "easy",
-      "image": "/media/banderas/brasil.png",
-      "alt": "Bandera de Brasil",
+      "image": "/media/banderas/asset-005.png",
+      "alt": "Bandera nacional",
       "answer": "Brasil",
       "acceptedAnswers": [],
       "source": {
@@ -76,8 +76,8 @@
       "id": "banderas-canada",
       "type": "image",
       "difficulty": "easy",
-      "image": "/media/banderas/canada.png",
-      "alt": "Bandera de Canadá",
+      "image": "/media/banderas/asset-006.png",
+      "alt": "Bandera nacional",
       "answer": "Canadá",
       "acceptedAnswers": [],
       "source": {
@@ -90,8 +90,8 @@
       "id": "banderas-china",
       "type": "image",
       "difficulty": "easy",
-      "image": "/media/banderas/china.png",
-      "alt": "Bandera de China",
+      "image": "/media/banderas/asset-007.png",
+      "alt": "Bandera nacional",
       "answer": "China",
       "acceptedAnswers": [],
       "source": {
@@ -104,8 +104,8 @@
       "id": "banderas-colombia",
       "type": "image",
       "difficulty": "easy",
-      "image": "/media/banderas/colombia.png",
-      "alt": "Bandera de Colombia",
+      "image": "/media/banderas/asset-008.png",
+      "alt": "Bandera nacional",
       "answer": "Colombia",
       "acceptedAnswers": [],
       "source": {
@@ -118,8 +118,8 @@
       "id": "banderas-corea-del-sur",
       "type": "image",
       "difficulty": "hard",
-      "image": "/media/banderas/corea%20del%20sur.png",
-      "alt": "Bandera de Corea del Sur",
+      "image": "/media/banderas/asset-009.png",
+      "alt": "Bandera nacional",
       "answer": "Corea del Sur",
       "acceptedAnswers": [],
       "source": {
@@ -132,8 +132,8 @@
       "id": "banderas-cuba",
       "type": "image",
       "difficulty": "medium",
-      "image": "/media/banderas/cuba.png",
-      "alt": "Bandera de Cuba",
+      "image": "/media/banderas/asset-010.png",
+      "alt": "Bandera nacional",
       "answer": "Cuba",
       "acceptedAnswers": [],
       "source": {
@@ -146,8 +146,8 @@
       "id": "banderas-dinamarca",
       "type": "image",
       "difficulty": "hard",
-      "image": "/media/banderas/dinamarca.png",
-      "alt": "Bandera de Dinamarca",
+      "image": "/media/banderas/asset-011.png",
+      "alt": "Bandera nacional",
       "answer": "Dinamarca",
       "acceptedAnswers": [],
       "source": {
@@ -160,8 +160,8 @@
       "id": "banderas-egipto",
       "type": "image",
       "difficulty": "medium",
-      "image": "/media/banderas/egipto.png",
-      "alt": "Bandera de Egipto",
+      "image": "/media/banderas/asset-012.png",
+      "alt": "Bandera nacional",
       "answer": "Egipto",
       "acceptedAnswers": [],
       "source": {
@@ -174,8 +174,8 @@
       "id": "banderas-espana",
       "type": "image",
       "difficulty": "easy",
-      "image": "/media/banderas/espana.png",
-      "alt": "Bandera de España",
+      "image": "/media/banderas/asset-013.png",
+      "alt": "Bandera nacional",
       "answer": "España",
       "acceptedAnswers": [],
       "source": {
@@ -188,8 +188,8 @@
       "id": "banderas-estados-unidos",
       "type": "image",
       "difficulty": "easy",
-      "image": "/media/banderas/estados%20unidos.png",
-      "alt": "Bandera de Estados Unidos",
+      "image": "/media/banderas/asset-014.png",
+      "alt": "Bandera nacional",
       "answer": "Estados Unidos",
       "acceptedAnswers": [],
       "source": {
@@ -202,8 +202,8 @@
       "id": "banderas-filipinas",
       "type": "image",
       "difficulty": "hard",
-      "image": "/media/banderas/filipinas.png",
-      "alt": "Bandera de Filipinas",
+      "image": "/media/banderas/asset-015.png",
+      "alt": "Bandera nacional",
       "answer": "Filipinas",
       "acceptedAnswers": [],
       "source": {
@@ -216,8 +216,8 @@
       "id": "banderas-finlandia",
       "type": "image",
       "difficulty": "hard",
-      "image": "/media/banderas/finlandia.png",
-      "alt": "Bandera de Finlandia",
+      "image": "/media/banderas/asset-016.png",
+      "alt": "Bandera nacional",
       "answer": "Finlandia",
       "acceptedAnswers": [],
       "source": {
@@ -230,8 +230,8 @@
       "id": "banderas-francia",
       "type": "image",
       "difficulty": "easy",
-      "image": "/media/banderas/francia.png",
-      "alt": "Bandera de Francia",
+      "image": "/media/banderas/asset-017.png",
+      "alt": "Bandera nacional",
       "answer": "Francia",
       "acceptedAnswers": [],
       "source": {
@@ -244,8 +244,8 @@
       "id": "banderas-grecia",
       "type": "image",
       "difficulty": "hard",
-      "image": "/media/banderas/grecia.png",
-      "alt": "Bandera de Grecia",
+      "image": "/media/banderas/asset-018.png",
+      "alt": "Bandera nacional",
       "answer": "Grecia",
       "acceptedAnswers": [],
       "source": {
@@ -258,8 +258,8 @@
       "id": "banderas-india",
       "type": "image",
       "difficulty": "easy",
-      "image": "/media/banderas/india.png",
-      "alt": "Bandera de India",
+      "image": "/media/banderas/asset-019.png",
+      "alt": "Bandera nacional",
       "answer": "India",
       "acceptedAnswers": [],
       "source": {
@@ -272,8 +272,8 @@
       "id": "banderas-indonesia",
       "type": "image",
       "difficulty": "medium",
-      "image": "/media/banderas/indonesia.png",
-      "alt": "Bandera de Indonesia",
+      "image": "/media/banderas/asset-020.png",
+      "alt": "Bandera nacional",
       "answer": "Indonesia",
       "acceptedAnswers": [],
       "source": {
@@ -286,8 +286,8 @@
       "id": "banderas-irlanda",
       "type": "image",
       "difficulty": "medium",
-      "image": "/media/banderas/irlanda.png",
-      "alt": "Bandera de Irlanda",
+      "image": "/media/banderas/asset-021.png",
+      "alt": "Bandera nacional",
       "answer": "Irlanda",
       "acceptedAnswers": [],
       "source": {
@@ -300,8 +300,8 @@
       "id": "banderas-israel",
       "type": "image",
       "difficulty": "hard",
-      "image": "/media/banderas/israel.png",
-      "alt": "Bandera de Israel",
+      "image": "/media/banderas/asset-022.png",
+      "alt": "Bandera nacional",
       "answer": "Israel",
       "acceptedAnswers": [],
       "source": {
@@ -314,8 +314,8 @@
       "id": "banderas-italia",
       "type": "image",
       "difficulty": "easy",
-      "image": "/media/banderas/italia.png",
-      "alt": "Bandera de Italia",
+      "image": "/media/banderas/asset-023.png",
+      "alt": "Bandera nacional",
       "answer": "Italia",
       "acceptedAnswers": [],
       "source": {
@@ -328,8 +328,8 @@
       "id": "banderas-jamaica",
       "type": "image",
       "difficulty": "medium",
-      "image": "/media/banderas/jamaica.png",
-      "alt": "Bandera de Jamaica",
+      "image": "/media/banderas/asset-024.png",
+      "alt": "Bandera nacional",
       "answer": "Jamaica",
       "acceptedAnswers": [],
       "source": {
@@ -342,8 +342,8 @@
       "id": "banderas-japon",
       "type": "image",
       "difficulty": "easy",
-      "image": "/media/banderas/japon.png",
-      "alt": "Bandera de Japón",
+      "image": "/media/banderas/asset-025.png",
+      "alt": "Bandera nacional",
       "answer": "Japón",
       "acceptedAnswers": [],
       "source": {
@@ -356,8 +356,8 @@
       "id": "banderas-mexico",
       "type": "image",
       "difficulty": "easy",
-      "image": "/media/banderas/mexico.png",
-      "alt": "Bandera de México",
+      "image": "/media/banderas/asset-026.png",
+      "alt": "Bandera nacional",
       "answer": "México",
       "acceptedAnswers": [],
       "source": {
@@ -370,8 +370,8 @@
       "id": "banderas-nepal",
       "type": "image",
       "difficulty": "hard",
-      "image": "/media/banderas/nepal.png",
-      "alt": "Bandera de Nepal",
+      "image": "/media/banderas/asset-027.png",
+      "alt": "Bandera nacional",
       "answer": "Nepal",
       "acceptedAnswers": [],
       "source": {
@@ -384,8 +384,8 @@
       "id": "banderas-noruega",
       "type": "image",
       "difficulty": "medium",
-      "image": "/media/banderas/noruega.png",
-      "alt": "Bandera de Noruega",
+      "image": "/media/banderas/asset-028.png",
+      "alt": "Bandera nacional",
       "answer": "Noruega",
       "acceptedAnswers": [],
       "source": {
@@ -398,8 +398,8 @@
       "id": "banderas-nueva-zelanda",
       "type": "image",
       "difficulty": "hard",
-      "image": "/media/banderas/nueva%20zelanda.png",
-      "alt": "Bandera de Nueva Zelanda",
+      "image": "/media/banderas/asset-029.png",
+      "alt": "Bandera nacional",
       "answer": "Nueva Zelanda",
       "acceptedAnswers": [],
       "source": {
@@ -412,8 +412,8 @@
       "id": "banderas-paises-bajos",
       "type": "image",
       "difficulty": "hard",
-      "image": "/media/banderas/paises%20bajos.png",
-      "alt": "Bandera de Países Bajos",
+      "image": "/media/banderas/asset-030.png",
+      "alt": "Bandera nacional",
       "answer": "Países Bajos",
       "acceptedAnswers": [],
       "source": {
@@ -426,8 +426,8 @@
       "id": "banderas-portugal",
       "type": "image",
       "difficulty": "medium",
-      "image": "/media/banderas/portugal.png",
-      "alt": "Bandera de Portugal",
+      "image": "/media/banderas/asset-031.png",
+      "alt": "Bandera nacional",
       "answer": "Portugal",
       "acceptedAnswers": [],
       "source": {
@@ -440,8 +440,8 @@
       "id": "banderas-reino-unido",
       "type": "image",
       "difficulty": "easy",
-      "image": "/media/banderas/reino%20unido.png",
-      "alt": "Bandera de Reino Unido",
+      "image": "/media/banderas/asset-032.png",
+      "alt": "Bandera nacional",
       "answer": "Reino Unido",
       "acceptedAnswers": [],
       "source": {
@@ -454,8 +454,8 @@
       "id": "banderas-rusia",
       "type": "image",
       "difficulty": "easy",
-      "image": "/media/banderas/rusia.png",
-      "alt": "Bandera de Rusia",
+      "image": "/media/banderas/asset-033.png",
+      "alt": "Bandera nacional",
       "answer": "Rusia",
       "acceptedAnswers": [],
       "source": {
@@ -468,8 +468,8 @@
       "id": "banderas-sudafrica",
       "type": "image",
       "difficulty": "hard",
-      "image": "/media/banderas/sudafrica.png",
-      "alt": "Bandera de Sudáfrica",
+      "image": "/media/banderas/asset-034.png",
+      "alt": "Bandera nacional",
       "answer": "Sudáfrica",
       "acceptedAnswers": [],
       "source": {
@@ -482,8 +482,8 @@
       "id": "banderas-suecia",
       "type": "image",
       "difficulty": "medium",
-      "image": "/media/banderas/suecia.png",
-      "alt": "Bandera de Suecia",
+      "image": "/media/banderas/asset-035.png",
+      "alt": "Bandera nacional",
       "answer": "Suecia",
       "acceptedAnswers": [],
       "source": {
@@ -496,8 +496,8 @@
       "id": "banderas-suiza",
       "type": "image",
       "difficulty": "hard",
-      "image": "/media/banderas/suiza.png",
-      "alt": "Bandera de Suiza",
+      "image": "/media/banderas/asset-036.png",
+      "alt": "Bandera nacional",
       "answer": "Suiza",
       "acceptedAnswers": [],
       "source": {
@@ -510,8 +510,8 @@
       "id": "banderas-tailandia",
       "type": "image",
       "difficulty": "hard",
-      "image": "/media/banderas/tailandia.png",
-      "alt": "Bandera de Tailandia",
+      "image": "/media/banderas/asset-037.png",
+      "alt": "Bandera nacional",
       "answer": "Tailandia",
       "acceptedAnswers": [],
       "source": {
@@ -524,8 +524,8 @@
       "id": "banderas-turquia",
       "type": "image",
       "difficulty": "hard",
-      "image": "/media/banderas/turquia.png",
-      "alt": "Bandera de Turquía",
+      "image": "/media/banderas/asset-038.png",
+      "alt": "Bandera nacional",
       "answer": "Turquía",
       "acceptedAnswers": [],
       "source": {
@@ -538,8 +538,8 @@
       "id": "banderas-ucrania",
       "type": "image",
       "difficulty": "medium",
-      "image": "/media/banderas/ucrania.png",
-      "alt": "Bandera de Ucrania",
+      "image": "/media/banderas/asset-039.png",
+      "alt": "Bandera nacional",
       "answer": "Ucrania",
       "acceptedAnswers": [],
       "source": {
@@ -552,12 +552,572 @@
       "id": "banderas-vietnam",
       "type": "image",
       "difficulty": "medium",
-      "image": "/media/banderas/vietnam.png",
-      "alt": "Bandera de Vietnam",
+      "image": "/media/banderas/asset-040.png",
+      "alt": "Bandera nacional",
       "answer": "Vietnam",
       "acceptedAnswers": [],
       "source": {
         "origin": "Archivo local proporcionado: vietnam.png",
+        "author": null,
+        "license": "No indicada"
+      }
+    },
+    {
+      "id": "banderas-albania",
+      "type": "image",
+      "difficulty": "hard",
+      "image": "/media/banderas/asset-041.png",
+      "alt": "Bandera nacional",
+      "answer": "Albania",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: albania.png",
+        "author": null,
+        "license": "No indicada"
+      }
+    },
+    {
+      "id": "banderas-austria",
+      "type": "image",
+      "difficulty": "hard",
+      "image": "/media/banderas/asset-042.png",
+      "alt": "Bandera nacional",
+      "answer": "Austria",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: austria.png",
+        "author": null,
+        "license": "No indicada"
+      }
+    },
+    {
+      "id": "banderas-azerbaiyan",
+      "type": "image",
+      "difficulty": "hard",
+      "image": "/media/banderas/asset-043.png",
+      "alt": "Bandera nacional",
+      "answer": "Azerbaiyán",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: azerbaiyan.png",
+        "author": null,
+        "license": "No indicada"
+      }
+    },
+    {
+      "id": "banderas-bangladesh",
+      "type": "image",
+      "difficulty": "hard",
+      "image": "/media/banderas/asset-044.png",
+      "alt": "Bandera nacional",
+      "answer": "Bangladesh",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: bangladesh.png",
+        "author": null,
+        "license": "No indicada"
+      }
+    },
+    {
+      "id": "banderas-belgica",
+      "type": "image",
+      "difficulty": "hard",
+      "image": "/media/banderas/asset-045.png",
+      "alt": "Bandera nacional",
+      "answer": "Bélgica",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: belgica.png",
+        "author": null,
+        "license": "No indicada"
+      }
+    },
+    {
+      "id": "banderas-bulgaria",
+      "type": "image",
+      "difficulty": "hard",
+      "image": "/media/banderas/asset-046.png",
+      "alt": "Bandera nacional",
+      "answer": "Bulgaria",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: bulgaria.png",
+        "author": null,
+        "license": "No indicada"
+      }
+    },
+    {
+      "id": "banderas-catar",
+      "type": "image",
+      "difficulty": "hard",
+      "image": "/media/banderas/asset-047.png",
+      "alt": "Bandera nacional",
+      "answer": "Catar",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: catar.png",
+        "author": null,
+        "license": "No indicada"
+      }
+    },
+    {
+      "id": "banderas-chequia",
+      "type": "image",
+      "difficulty": "hard",
+      "image": "/media/banderas/asset-048.png",
+      "alt": "Bandera nacional",
+      "answer": "Chequia",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: chequia.png",
+        "author": null,
+        "license": "No indicada"
+      }
+    },
+    {
+      "id": "banderas-chile",
+      "type": "image",
+      "difficulty": "hard",
+      "image": "/media/banderas/asset-049.png",
+      "alt": "Bandera nacional",
+      "answer": "Chile",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: chile.png",
+        "author": null,
+        "license": "No indicada"
+      }
+    },
+    {
+      "id": "banderas-corea-del-norte",
+      "type": "image",
+      "difficulty": "hard",
+      "image": "/media/banderas/asset-050.png",
+      "alt": "Bandera nacional",
+      "answer": "Corea del Norte",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: corea_del_norte.png",
+        "author": null,
+        "license": "No indicada"
+      }
+    },
+    {
+      "id": "banderas-costa-rica",
+      "type": "image",
+      "difficulty": "hard",
+      "image": "/media/banderas/asset-051.png",
+      "alt": "Bandera nacional",
+      "answer": "Costa Rica",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: costa_rica.png",
+        "author": null,
+        "license": "No indicada"
+      }
+    },
+    {
+      "id": "banderas-croacia",
+      "type": "image",
+      "difficulty": "hard",
+      "image": "/media/banderas/asset-052.png",
+      "alt": "Bandera nacional",
+      "answer": "Croacia",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: croacia.png",
+        "author": null,
+        "license": "No indicada"
+      }
+    },
+    {
+      "id": "banderas-ecuador",
+      "type": "image",
+      "difficulty": "hard",
+      "image": "/media/banderas/asset-053.png",
+      "alt": "Bandera nacional",
+      "answer": "Ecuador",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: ecuador.png",
+        "author": null,
+        "license": "No indicada"
+      }
+    },
+    {
+      "id": "banderas-estonia",
+      "type": "image",
+      "difficulty": "hard",
+      "image": "/media/banderas/asset-054.png",
+      "alt": "Bandera nacional",
+      "answer": "Estonia",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: estonia.png",
+        "author": null,
+        "license": "No indicada"
+      }
+    },
+    {
+      "id": "banderas-georgia",
+      "type": "image",
+      "difficulty": "hard",
+      "image": "/media/banderas/asset-055.png",
+      "alt": "Bandera nacional",
+      "answer": "Georgia",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: georgia.png",
+        "author": null,
+        "license": "No indicada"
+      }
+    },
+    {
+      "id": "banderas-ghana",
+      "type": "image",
+      "difficulty": "hard",
+      "image": "/media/banderas/asset-056.png",
+      "alt": "Bandera nacional",
+      "answer": "Ghana",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: ghana.png",
+        "author": null,
+        "license": "No indicada"
+      }
+    },
+    {
+      "id": "banderas-guatemala",
+      "type": "image",
+      "difficulty": "hard",
+      "image": "/media/banderas/asset-057.png",
+      "alt": "Bandera nacional",
+      "answer": "Guatemala",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: guatemala.png",
+        "author": null,
+        "license": "No indicada"
+      }
+    },
+    {
+      "id": "banderas-haiti",
+      "type": "image",
+      "difficulty": "hard",
+      "image": "/media/banderas/asset-058.png",
+      "alt": "Bandera nacional",
+      "answer": "Haití",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: haiti.png",
+        "author": null,
+        "license": "No indicada"
+      }
+    },
+    {
+      "id": "banderas-honduras",
+      "type": "image",
+      "difficulty": "hard",
+      "image": "/media/banderas/asset-059.png",
+      "alt": "Bandera nacional",
+      "answer": "Honduras",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: honduras.png",
+        "author": null,
+        "license": "No indicada"
+      }
+    },
+    {
+      "id": "banderas-hungria",
+      "type": "image",
+      "difficulty": "hard",
+      "image": "/media/banderas/asset-060.png",
+      "alt": "Bandera nacional",
+      "answer": "Hungría",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: hungria.png",
+        "author": null,
+        "license": "No indicada"
+      }
+    },
+    {
+      "id": "banderas-irak",
+      "type": "image",
+      "difficulty": "hard",
+      "image": "/media/banderas/asset-061.png",
+      "alt": "Bandera nacional",
+      "answer": "Irak",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: irak.png",
+        "author": null,
+        "license": "No indicada"
+      }
+    },
+    {
+      "id": "banderas-iran",
+      "type": "image",
+      "difficulty": "hard",
+      "image": "/media/banderas/asset-062.png",
+      "alt": "Bandera nacional",
+      "answer": "Irán",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: iran.png",
+        "author": null,
+        "license": "No indicada"
+      }
+    },
+    {
+      "id": "banderas-islandia",
+      "type": "image",
+      "difficulty": "hard",
+      "image": "/media/banderas/asset-063.png",
+      "alt": "Bandera nacional",
+      "answer": "Islandia",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: islandia.png",
+        "author": null,
+        "license": "No indicada"
+      }
+    },
+    {
+      "id": "banderas-kenia",
+      "type": "image",
+      "difficulty": "hard",
+      "image": "/media/banderas/asset-064.png",
+      "alt": "Bandera nacional",
+      "answer": "Kenia",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: kenia.png",
+        "author": null,
+        "license": "No indicada"
+      }
+    },
+    {
+      "id": "banderas-libano",
+      "type": "image",
+      "difficulty": "hard",
+      "image": "/media/banderas/asset-065.png",
+      "alt": "Bandera nacional",
+      "answer": "Líbano",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: libano.png",
+        "author": null,
+        "license": "No indicada"
+      }
+    },
+    {
+      "id": "banderas-malasia",
+      "type": "image",
+      "difficulty": "hard",
+      "image": "/media/banderas/asset-066.png",
+      "alt": "Bandera nacional",
+      "answer": "Malasia",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: malasia.png",
+        "author": null,
+        "license": "No indicada"
+      }
+    },
+    {
+      "id": "banderas-marruecos",
+      "type": "image",
+      "difficulty": "hard",
+      "image": "/media/banderas/asset-067.png",
+      "alt": "Bandera nacional",
+      "answer": "Marruecos",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: marruecos.png",
+        "author": null,
+        "license": "No indicada"
+      }
+    },
+    {
+      "id": "banderas-monaco",
+      "type": "image",
+      "difficulty": "hard",
+      "image": "/media/banderas/asset-068.png",
+      "alt": "Bandera nacional",
+      "answer": "Mónaco",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: monaco.png",
+        "author": null,
+        "license": "No indicada"
+      }
+    },
+    {
+      "id": "banderas-nigeria",
+      "type": "image",
+      "difficulty": "hard",
+      "image": "/media/banderas/asset-069.png",
+      "alt": "Bandera nacional",
+      "answer": "Nigeria",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: nigeria.png",
+        "author": null,
+        "license": "No indicada"
+      }
+    },
+    {
+      "id": "banderas-pakistan",
+      "type": "image",
+      "difficulty": "hard",
+      "image": "/media/banderas/asset-070.png",
+      "alt": "Bandera nacional",
+      "answer": "Pakistán",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: pakistan.png",
+        "author": null,
+        "license": "No indicada"
+      }
+    },
+    {
+      "id": "banderas-panama",
+      "type": "image",
+      "difficulty": "hard",
+      "image": "/media/banderas/asset-071.png",
+      "alt": "Bandera nacional",
+      "answer": "Panamá",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: panama.png",
+        "author": null,
+        "license": "No indicada"
+      }
+    },
+    {
+      "id": "banderas-peru",
+      "type": "image",
+      "difficulty": "hard",
+      "image": "/media/banderas/asset-072.png",
+      "alt": "Bandera nacional",
+      "answer": "Perú",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: peru.png",
+        "author": null,
+        "license": "No indicada"
+      }
+    },
+    {
+      "id": "banderas-polonia",
+      "type": "image",
+      "difficulty": "hard",
+      "image": "/media/banderas/asset-073.png",
+      "alt": "Bandera nacional",
+      "answer": "Polonia",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: polonia.png",
+        "author": null,
+        "license": "No indicada"
+      }
+    },
+    {
+      "id": "banderas-republica-dominicana",
+      "type": "image",
+      "difficulty": "hard",
+      "image": "/media/banderas/asset-074.png",
+      "alt": "Bandera nacional",
+      "answer": "República Dominicana",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: republica_dominicana.png",
+        "author": null,
+        "license": "No indicada"
+      }
+    },
+    {
+      "id": "banderas-rumania",
+      "type": "image",
+      "difficulty": "hard",
+      "image": "/media/banderas/asset-075.png",
+      "alt": "Bandera nacional",
+      "answer": "Rumania",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: rumania.png",
+        "author": null,
+        "license": "No indicada"
+      }
+    },
+    {
+      "id": "banderas-serbia",
+      "type": "image",
+      "difficulty": "hard",
+      "image": "/media/banderas/asset-076.png",
+      "alt": "Bandera nacional",
+      "answer": "Serbia",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: serbia.png",
+        "author": null,
+        "license": "No indicada"
+      }
+    },
+    {
+      "id": "banderas-singapur",
+      "type": "image",
+      "difficulty": "hard",
+      "image": "/media/banderas/asset-077.png",
+      "alt": "Bandera nacional",
+      "answer": "Singapur",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: singapur.png",
+        "author": null,
+        "license": "No indicada"
+      }
+    },
+    {
+      "id": "banderas-taiwan",
+      "type": "image",
+      "difficulty": "hard",
+      "image": "/media/banderas/asset-078.png",
+      "alt": "Bandera nacional",
+      "answer": "Taiwán",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: taiwan.png",
+        "author": null,
+        "license": "No indicada"
+      }
+    },
+    {
+      "id": "banderas-tunez",
+      "type": "image",
+      "difficulty": "hard",
+      "image": "/media/banderas/asset-079.png",
+      "alt": "Bandera nacional",
+      "answer": "Túnez",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: tunez.png",
+        "author": null,
+        "license": "No indicada"
+      }
+    },
+    {
+      "id": "banderas-uruguay",
+      "type": "image",
+      "difficulty": "hard",
+      "image": "/media/banderas/asset-080.png",
+      "alt": "Bandera nacional",
+      "answer": "Uruguay",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: uruguay.png",
         "author": null,
         "license": "No indicada"
       }

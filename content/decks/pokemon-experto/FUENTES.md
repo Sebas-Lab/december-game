@@ -64,3 +64,41 @@ No se encontraron discrepancias con el listado definitivo.
 ## Permisos de imágenes
 
 Las imágenes fueron proporcionadas por el usuario. Autoría y permisos/licencia de redistribución no están indicados ni verificados; no publicar el mazo hasta confirmar derechos.
+
+
+## Integración de las tarjetas 051–080
+
+Se preservaron sin cambios las 50 tarjetas originales. Se añadieron 30 imágenes proporcionadas por el usuario y se conservaron sus originales en `assets/deck-source-originals/pokemon-experto/`; las rutas activas son neutrales. Las imágenes se revisaron visualmente: Wooper es la forma original de Johto y Zigzagoon la forma de Hoenn. Se consultó PokéAPI para verificar las especies, las cadenas y los niveles de evolución. Para Cyndaquil se usa nivel 14 (Pokémon Gold/Silver); PokéAPI también documenta 17 para juegos posteriores.
+
+| # | Pokémon mostrado | Evoluciona a | Nivel | Imagen pública | Fuente PokéAPI |
+|---:|---|---|---:|---|---|
+| 051 | Chikorita | Bayleef | 16 | `asset-051.jpg` | [especie](https://pokeapi.co/api/v2/pokemon-species/152/) · [cadena](https://pokeapi.co/api/v2/evolution-chain/79/) |
+| 052 | Bayleef | Meganium | 32 | `asset-052.jpg` | [especie](https://pokeapi.co/api/v2/pokemon-species/153/) · [cadena](https://pokeapi.co/api/v2/evolution-chain/79/) |
+| 053 | Cyndaquil | Quilava | 14 | `asset-053.jpg` | [especie](https://pokeapi.co/api/v2/pokemon-species/155/) · [cadena](https://pokeapi.co/api/v2/evolution-chain/80/) |
+| 054 | Quilava | Typhlosion | 36 | `asset-054.jpg` | [especie](https://pokeapi.co/api/v2/pokemon-species/156/) · [cadena](https://pokeapi.co/api/v2/evolution-chain/80/) |
+| 055 | Totodile | Croconaw | 18 | `asset-055.jpg` | [especie](https://pokeapi.co/api/v2/pokemon-species/158/) · [cadena](https://pokeapi.co/api/v2/evolution-chain/81/) |
+| 056 | Croconaw | Feraligatr | 30 | `asset-056.jpg` | [especie](https://pokeapi.co/api/v2/pokemon-species/159/) · [cadena](https://pokeapi.co/api/v2/evolution-chain/81/) |
+| 057 | Sentret | Furret | 15 | `asset-057.jpg` | [especie](https://pokeapi.co/api/v2/pokemon-species/161/) · [cadena](https://pokeapi.co/api/v2/evolution-chain/82/) |
+| 058 | Hoothoot | Noctowl | 20 | `asset-058.jpg` | [especie](https://pokeapi.co/api/v2/pokemon-species/163/) · [cadena](https://pokeapi.co/api/v2/evolution-chain/83/) |
+| 059 | Ledyba | Ledian | 18 | `asset-059.jpg` | [especie](https://pokeapi.co/api/v2/pokemon-species/165/) · [cadena](https://pokeapi.co/api/v2/evolution-chain/84/) |
+| 060 | Spinarak | Ariados | 22 | `asset-060.jpg` | [especie](https://pokeapi.co/api/v2/pokemon-species/167/) · [cadena](https://pokeapi.co/api/v2/evolution-chain/85/) |
+| 061 | Mareep | Flaaffy | 15 | `asset-061.jpg` | [especie](https://pokeapi.co/api/v2/pokemon-species/179/) · [cadena](https://pokeapi.co/api/v2/evolution-chain/89/) |
+| 062 | Flaaffy | Ampharos | 30 | `asset-062.jpg` | [especie](https://pokeapi.co/api/v2/pokemon-species/180/) · [cadena](https://pokeapi.co/api/v2/evolution-chain/89/) |
+| 063 | Hoppip | Skiploom | 18 | `asset-063.jpg` | [especie](https://pokeapi.co/api/v2/pokemon-species/187/) · [cadena](https://pokeapi.co/api/v2/evolution-chain/92/) |
+| 064 | Skiploom | Jumpluff | 27 | `asset-064.jpg` | [especie](https://pokeapi.co/api/v2/pokemon-species/188/) · [cadena](https://pokeapi.co/api/v2/evolution-chain/92/) |
+| 065 | Wooper | Quagsire | 20 | `asset-065.jpg` | [especie](https://pokeapi.co/api/v2/pokemon-species/194/) · [cadena](https://pokeapi.co/api/v2/evolution-chain/96/) |
+| 066 | Treecko | Grovyle | 16 | `asset-066.jpg` | [especie](https://pokeapi.co/api/v2/pokemon-species/252/) · [cadena](https://pokeapi.co/api/v2/evolution-chain/130/) |
+| 067 | Grovyle | Sceptile | 36 | `asset-067.jpg` | [especie](https://pokeapi.co/api/v2/pokemon-species/253/) · [cadena](https://pokeapi.co/api/v2/evolution-chain/130/) |
+| 068 | Torchic | Combusken | 16 | `asset-068.jpg` | [especie](https://pokeapi.co/api/v2/pokemon-species/255/) · [cadena](https://pokeapi.co/api/v2/evolution-chain/131/) |
+| 069 | Combusken | Blaziken | 36 | `asset-069.jpg` | [especie](https://pokeapi.co/api/v2/pokemon-species/256/) · [cadena](https://pokeapi.co/api/v2/evolution-chain/131/) |
+| 070 | Mudkip | Marshtomp | 16 | `asset-070.jpg` | [especie](https://pokeapi.co/api/v2/pokemon-species/258/) · [cadena](https://pokeapi.co/api/v2/evolution-chain/132/) |
+| 071 | Marshtomp | Swampert | 36 | `asset-071.jpg` | [especie](https://pokeapi.co/api/v2/pokemon-species/259/) · [cadena](https://pokeapi.co/api/v2/evolution-chain/132/) |
+| 072 | Poochyena | Mightyena | 18 | `asset-072.jpg` | [especie](https://pokeapi.co/api/v2/pokemon-species/261/) · [cadena](https://pokeapi.co/api/v2/evolution-chain/133/) |
+| 073 | Zigzagoon | Linoone | 20 | `asset-073.jpg` | [especie](https://pokeapi.co/api/v2/pokemon-species/263/) · [cadena](https://pokeapi.co/api/v2/evolution-chain/134/) |
+| 074 | Silcoon | Beautifly | 10 | `asset-074.jpg` | [especie](https://pokeapi.co/api/v2/pokemon-species/266/) · [cadena](https://pokeapi.co/api/v2/evolution-chain/135/) |
+| 075 | Cascoon | Dustox | 10 | `asset-075.jpg` | [especie](https://pokeapi.co/api/v2/pokemon-species/268/) · [cadena](https://pokeapi.co/api/v2/evolution-chain/135/) |
+| 076 | Lotad | Lombre | 14 | `asset-076.jpg` | [especie](https://pokeapi.co/api/v2/pokemon-species/270/) · [cadena](https://pokeapi.co/api/v2/evolution-chain/136/) |
+| 077 | Seedot | Nuzleaf | 14 | `asset-077.jpg` | [especie](https://pokeapi.co/api/v2/pokemon-species/273/) · [cadena](https://pokeapi.co/api/v2/evolution-chain/137/) |
+| 078 | Taillow | Swellow | 22 | `asset-078.jpg` | [especie](https://pokeapi.co/api/v2/pokemon-species/276/) · [cadena](https://pokeapi.co/api/v2/evolution-chain/138/) |
+| 079 | Wingull | Pelipper | 25 | `asset-079.jpg` | [especie](https://pokeapi.co/api/v2/pokemon-species/278/) · [cadena](https://pokeapi.co/api/v2/evolution-chain/139/) |
+| 080 | Ralts | Kirlia | 20 | `asset-080.jpg` | [especie](https://pokeapi.co/api/v2/pokemon-species/280/) · [cadena](https://pokeapi.co/api/v2/evolution-chain/140/) |
