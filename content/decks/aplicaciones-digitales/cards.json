@@ -6,111 +6,111 @@
       "id": "aplicaciones-digitales-001",
       "type": "image",
       "image": "/media/aplicaciones-digitales/asset-001.png",
-      "alt": "Símbolo de una aplicación digital",
+      "alt": "Icono de una aplicación",
       "answer": "WhatsApp",
       "difficulty": "easy",
       "source": {
-        "origin": "Simple Icons 16.40.0 (SVG): https://github.com/simple-icons/simple-icons/blob/16.40.0/icons/whatsapp.svg; procedencia de la marca: https://about.meta.com/brand/resources/whatsapp/whatsapp-brand",
-        "author": "Simple Icons contributors; marca de su titular",
-        "license": "Vector de Simple Icons bajo CC0 1.0 Universal (https://github.com/simple-icons/simple-icons/blob/16.40.0/LICENSE.md). Los nombres y marcas siguen perteneciendo a sus titulares."
+        "origin": "Archivo local proporcionado: whatsapp.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
       "id": "aplicaciones-digitales-002",
       "type": "image",
       "image": "/media/aplicaciones-digitales/asset-002.png",
-      "alt": "Símbolo de una aplicación digital",
+      "alt": "Icono de una aplicación",
       "answer": "Facebook",
       "difficulty": "easy",
       "source": {
-        "origin": "Simple Icons 16.40.0 (SVG): https://github.com/simple-icons/simple-icons/blob/16.40.0/icons/facebook.svg; procedencia de la marca: https://about.meta.com/brand/resources/facebook/logo",
-        "author": "Simple Icons contributors; marca de su titular",
-        "license": "Vector de Simple Icons bajo CC0 1.0 Universal (https://github.com/simple-icons/simple-icons/blob/16.40.0/LICENSE.md). Los nombres y marcas siguen perteneciendo a sus titulares."
+        "origin": "Archivo local proporcionado: facebook.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
       "id": "aplicaciones-digitales-003",
       "type": "image",
       "image": "/media/aplicaciones-digitales/asset-003.png",
-      "alt": "Símbolo de una aplicación digital",
+      "alt": "Icono de una aplicación",
       "answer": "Instagram",
       "difficulty": "easy",
       "source": {
-        "origin": "Simple Icons 16.40.0 (SVG): https://github.com/simple-icons/simple-icons/blob/16.40.0/icons/instagram.svg; procedencia de la marca: https://about.meta.com/brand/resources/instagram",
-        "author": "Simple Icons contributors; marca de su titular",
-        "license": "Vector de Simple Icons bajo CC0 1.0 Universal (https://github.com/simple-icons/simple-icons/blob/16.40.0/LICENSE.md). Los nombres y marcas siguen perteneciendo a sus titulares."
+        "origin": "Archivo local proporcionado: instagram.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
       "id": "aplicaciones-digitales-004",
       "type": "image",
       "image": "/media/aplicaciones-digitales/asset-004.png",
-      "alt": "Símbolo de una aplicación digital",
+      "alt": "Icono de una aplicación",
       "answer": "TikTok",
       "difficulty": "easy",
       "source": {
-        "origin": "Simple Icons 16.40.0 (SVG): https://github.com/simple-icons/simple-icons/blob/16.40.0/icons/tiktok.svg; procedencia de la marca: https://tiktok.com",
-        "author": "Simple Icons contributors; marca de su titular",
-        "license": "Vector de Simple Icons bajo CC0 1.0 Universal (https://github.com/simple-icons/simple-icons/blob/16.40.0/LICENSE.md). Los nombres y marcas siguen perteneciendo a sus titulares."
+        "origin": "Archivo local proporcionado: tiktok.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
       "id": "aplicaciones-digitales-005",
       "type": "image",
       "image": "/media/aplicaciones-digitales/asset-005.png",
-      "alt": "Símbolo de una aplicación digital",
+      "alt": "Icono de una aplicación",
       "answer": "YouTube",
       "difficulty": "easy",
       "source": {
-        "origin": "Simple Icons 16.40.0 (SVG): https://github.com/simple-icons/simple-icons/blob/16.40.0/icons/youtube.svg; procedencia de la marca: https://www.youtube.com/howyoutubeworks/resources/brand-resources/#logos-icons-and-colors",
-        "author": "Simple Icons contributors; marca de su titular",
-        "license": "Vector de Simple Icons bajo CC0 1.0 Universal (https://github.com/simple-icons/simple-icons/blob/16.40.0/LICENSE.md). Los nombres y marcas siguen perteneciendo a sus titulares."
+        "origin": "Archivo local proporcionado: youtube.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
       "id": "aplicaciones-digitales-006",
       "type": "image",
       "image": "/media/aplicaciones-digitales/asset-006.png",
-      "alt": "Símbolo de una aplicación digital",
+      "alt": "Icono de una aplicación",
       "answer": "Google Maps",
       "difficulty": "easy",
       "source": {
-        "origin": "Icono de la ficha oficial en Google Play: https://play.google.com/store/apps/details?id=com.google.android.apps.maps&hl=en&gl=US",
-        "author": "Google LLC",
-        "license": "Icono propietario/trademark del editor; Google Play no declara una licencia abierta ni concede aquí permiso de reutilización. Recurso reproducido para identificar la aplicación."
+        "origin": "Archivo local proporcionado: maps.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
       "id": "aplicaciones-digitales-007",
       "type": "image",
       "image": "/media/aplicaciones-digitales/asset-007.png",
-      "alt": "Símbolo de una aplicación digital",
+      "alt": "Icono de una aplicación",
       "answer": "Gmail",
       "difficulty": "easy",
       "source": {
-        "origin": "Icono de la ficha oficial en Google Play: https://play.google.com/store/apps/details?id=com.google.android.gm&hl=en&gl=US",
-        "author": "Google LLC",
-        "license": "Icono propietario/trademark del editor; Google Play no declara una licencia abierta ni concede aquí permiso de reutilización. Recurso reproducido para identificar la aplicación."
+        "origin": "Archivo local proporcionado: gmail.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
       "id": "aplicaciones-digitales-008",
       "type": "image",
       "image": "/media/aplicaciones-digitales/asset-008.png",
-      "alt": "Símbolo de una aplicación digital",
+      "alt": "Icono de una aplicación",
       "answer": "Spotify",
       "difficulty": "easy",
       "source": {
-        "origin": "Simple Icons 16.40.0 (SVG): https://github.com/simple-icons/simple-icons/blob/16.40.0/icons/spotify.svg; procedencia de la marca: https://developer.spotify.com/documentation/general/design-and-branding/#using-our-logo",
-        "author": "Simple Icons contributors; marca de su titular",
-        "license": "Vector de Simple Icons bajo CC0 1.0 Universal (https://github.com/simple-icons/simple-icons/blob/16.40.0/LICENSE.md). Los nombres y marcas siguen perteneciendo a sus titulares."
+        "origin": "Archivo local proporcionado: spotify.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
       "id": "aplicaciones-digitales-009",
       "type": "image",
       "image": "/media/aplicaciones-digitales/asset-009.png",
-      "alt": "Símbolo de una aplicación digital",
+      "alt": "Icono de una aplicación",
       "answer": "Netflix",
       "difficulty": "easy",
       "source": {
@@ -123,202 +123,202 @@
       "id": "aplicaciones-digitales-010",
       "type": "image",
       "image": "/media/aplicaciones-digitales/asset-010.png",
-      "alt": "Símbolo de una aplicación digital",
+      "alt": "Icono de una aplicación",
       "answer": "X",
       "difficulty": "easy",
       "source": {
-        "origin": "Simple Icons 16.40.0 (SVG): https://github.com/simple-icons/simple-icons/blob/16.40.0/icons/x.svg; procedencia de la marca: https://x.com",
-        "author": "Simple Icons contributors; marca de su titular",
-        "license": "Vector de Simple Icons bajo CC0 1.0 Universal (https://github.com/simple-icons/simple-icons/blob/16.40.0/LICENSE.md). Los nombres y marcas siguen perteneciendo a sus titulares."
+        "origin": "Archivo local proporcionado: x.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
       "id": "aplicaciones-digitales-011",
       "type": "image",
       "image": "/media/aplicaciones-digitales/asset-011.png",
-      "alt": "Símbolo de una aplicación digital",
+      "alt": "Icono de una aplicación",
       "answer": "Snapchat",
       "difficulty": "easy",
       "source": {
-        "origin": "Icono de la ficha oficial en Google Play: https://play.google.com/store/apps/details?id=com.snapchat.android&hl=en&gl=US",
-        "author": "Snap Inc.",
-        "license": "Icono propietario/trademark del editor; Google Play no declara una licencia abierta ni concede aquí permiso de reutilización. Recurso reproducido para identificar la aplicación."
+        "origin": "Archivo local proporcionado: snap_chat.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
       "id": "aplicaciones-digitales-012",
       "type": "image",
       "image": "/media/aplicaciones-digitales/asset-012.png",
-      "alt": "Símbolo de una aplicación digital",
+      "alt": "Icono de una aplicación",
       "answer": "Telegram",
       "difficulty": "easy",
       "source": {
-        "origin": "Simple Icons 16.40.0 (SVG): https://github.com/simple-icons/simple-icons/blob/16.40.0/icons/telegram.svg; procedencia de la marca: https://telegram.org/tour/screenshots",
-        "author": "Simple Icons contributors; marca de su titular",
-        "license": "Vector de Simple Icons bajo CC0 1.0 Universal (https://github.com/simple-icons/simple-icons/blob/16.40.0/LICENSE.md). Los nombres y marcas siguen perteneciendo a sus titulares."
+        "origin": "Archivo local proporcionado: telegram.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
       "id": "aplicaciones-digitales-013",
       "type": "image",
       "image": "/media/aplicaciones-digitales/asset-013.png",
-      "alt": "Símbolo de una aplicación digital",
+      "alt": "Icono de una aplicación",
       "answer": "Discord",
       "difficulty": "easy",
       "source": {
-        "origin": "Simple Icons 16.40.0 (SVG): https://github.com/simple-icons/simple-icons/blob/16.40.0/icons/discord.svg; procedencia de la marca: https://discord.com/branding",
-        "author": "Simple Icons contributors; marca de su titular",
-        "license": "Vector de Simple Icons bajo CC0 1.0 Universal (https://github.com/simple-icons/simple-icons/blob/16.40.0/LICENSE.md). Los nombres y marcas siguen perteneciendo a sus titulares."
+        "origin": "Archivo local proporcionado: discord.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
       "id": "aplicaciones-digitales-014",
       "type": "image",
       "image": "/media/aplicaciones-digitales/asset-014.png",
-      "alt": "Símbolo de una aplicación digital",
+      "alt": "Icono de una aplicación",
       "answer": "Reddit",
       "difficulty": "easy",
       "source": {
-        "origin": "Simple Icons 16.40.0 (SVG): https://github.com/simple-icons/simple-icons/blob/16.40.0/icons/reddit.svg; procedencia de la marca: https://www.redditinc.com/brand",
-        "author": "Simple Icons contributors; marca de su titular",
-        "license": "Vector de Simple Icons bajo CC0 1.0 Universal (https://github.com/simple-icons/simple-icons/blob/16.40.0/LICENSE.md). Los nombres y marcas siguen perteneciendo a sus titulares."
+        "origin": "Archivo local proporcionado: reddit.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
       "id": "aplicaciones-digitales-015",
       "type": "image",
       "image": "/media/aplicaciones-digitales/asset-015.png",
-      "alt": "Símbolo de una aplicación digital",
+      "alt": "Icono de una aplicación",
       "answer": "Pinterest",
       "difficulty": "easy",
       "source": {
-        "origin": "Simple Icons 16.40.0 (SVG): https://github.com/simple-icons/simple-icons/blob/16.40.0/icons/pinterest.svg; procedencia de la marca: https://business.pinterest.com/en/brand-guidelines",
-        "author": "Simple Icons contributors; marca de su titular",
-        "license": "Vector de Simple Icons bajo CC0 1.0 Universal (https://github.com/simple-icons/simple-icons/blob/16.40.0/LICENSE.md). Los nombres y marcas siguen perteneciendo a sus titulares."
+        "origin": "Archivo local proporcionado: pinterest.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
       "id": "aplicaciones-digitales-016",
       "type": "image",
       "image": "/media/aplicaciones-digitales/asset-016.png",
-      "alt": "Símbolo de una aplicación digital",
+      "alt": "Icono de una aplicación",
       "answer": "Twitch",
       "difficulty": "easy",
       "source": {
-        "origin": "Simple Icons 16.40.0 (SVG): https://github.com/simple-icons/simple-icons/blob/16.40.0/icons/twitch.svg; procedencia de la marca: https://brand.twitch.tv",
-        "author": "Simple Icons contributors; marca de su titular",
-        "license": "Vector de Simple Icons bajo CC0 1.0 Universal (https://github.com/simple-icons/simple-icons/blob/16.40.0/LICENSE.md). Los nombres y marcas siguen perteneciendo a sus titulares."
+        "origin": "Archivo local proporcionado: twicht.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
       "id": "aplicaciones-digitales-017",
       "type": "image",
       "image": "/media/aplicaciones-digitales/asset-017.png",
-      "alt": "Símbolo de una aplicación digital",
+      "alt": "Icono de una aplicación",
       "answer": "LinkedIn",
       "difficulty": "medium",
       "source": {
-        "origin": "Icono de la ficha oficial en Google Play: https://play.google.com/store/apps/details?id=com.linkedin.android&hl=en&gl=US",
-        "author": "LinkedIn",
-        "license": "Icono propietario/trademark del editor; Google Play no declara una licencia abierta ni concede aquí permiso de reutilización. Recurso reproducido para identificar la aplicación."
+        "origin": "Archivo local proporcionado: linkedin.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
       "id": "aplicaciones-digitales-018",
       "type": "image",
       "image": "/media/aplicaciones-digitales/asset-018.png",
-      "alt": "Símbolo de una aplicación digital",
+      "alt": "Icono de una aplicación",
       "answer": "Google Authenticator",
       "difficulty": "medium",
       "source": {
-        "origin": "Simple Icons 16.40.0 (SVG): https://github.com/simple-icons/simple-icons/blob/16.40.0/icons/googleauthenticator.svg; procedencia de la marca: https://commons.wikimedia.org/wiki/File:Google_Authenticator_(April_2023).svg",
-        "author": "Simple Icons contributors; marca de su titular",
-        "license": "Vector de Simple Icons bajo CC0 1.0 Universal (https://github.com/simple-icons/simple-icons/blob/16.40.0/LICENSE.md). Los nombres y marcas siguen perteneciendo a sus titulares."
+        "origin": "Archivo local proporcionado: google_authenticator.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
       "id": "aplicaciones-digitales-019",
       "type": "image",
       "image": "/media/aplicaciones-digitales/asset-019.png",
-      "alt": "Símbolo de una aplicación digital",
+      "alt": "Icono de una aplicación",
       "answer": "Google Drive",
       "difficulty": "medium",
       "source": {
-        "origin": "Icono de la ficha oficial en Google Play: https://play.google.com/store/apps/details?id=com.google.android.apps.docs&hl=en&gl=US",
-        "author": "Google LLC",
-        "license": "Icono propietario/trademark del editor; Google Play no declara una licencia abierta ni concede aquí permiso de reutilización. Recurso reproducido para identificar la aplicación."
+        "origin": "Archivo local proporcionado: drive.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
       "id": "aplicaciones-digitales-020",
       "type": "image",
       "image": "/media/aplicaciones-digitales/asset-020.png",
-      "alt": "Símbolo de una aplicación digital",
+      "alt": "Icono de una aplicación",
       "answer": "Messenger",
       "difficulty": "medium",
       "source": {
-        "origin": "Simple Icons 16.40.0 (SVG): https://github.com/simple-icons/simple-icons/blob/16.40.0/icons/messenger.svg; procedencia de la marca: https://about.meta.com/brand/resources/facebook/messenger-icon",
-        "author": "Simple Icons contributors; marca de su titular",
-        "license": "Vector de Simple Icons bajo CC0 1.0 Universal (https://github.com/simple-icons/simple-icons/blob/16.40.0/LICENSE.md). Los nombres y marcas siguen perteneciendo a sus titulares."
+        "origin": "Archivo local proporcionado: messenger.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
       "id": "aplicaciones-digitales-021",
       "type": "image",
       "image": "/media/aplicaciones-digitales/asset-021.png",
-      "alt": "Símbolo de una aplicación digital",
+      "alt": "Icono de una aplicación",
       "answer": "Threads",
       "difficulty": "medium",
       "source": {
-        "origin": "Simple Icons 16.40.0 (SVG): https://github.com/simple-icons/simple-icons/blob/16.40.0/icons/threads.svg; procedencia de la marca: https://www.meta.com/brand/resources/instagram/threads",
-        "author": "Simple Icons contributors; marca de su titular",
-        "license": "Vector de Simple Icons bajo CC0 1.0 Universal (https://github.com/simple-icons/simple-icons/blob/16.40.0/LICENSE.md). Los nombres y marcas siguen perteneciendo a sus titulares."
+        "origin": "Archivo local proporcionado: threads.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
       "id": "aplicaciones-digitales-022",
       "type": "image",
       "image": "/media/aplicaciones-digitales/asset-022.png",
-      "alt": "Símbolo de una aplicación digital",
+      "alt": "Icono de una aplicación",
       "answer": "CapCut",
       "difficulty": "medium",
       "source": {
-        "origin": "Icono de la ficha oficial en Google Play: https://play.google.com/store/apps/details?id=com.lemon.lvoverseas&hl=en&gl=US",
-        "author": "Bytedance Pte. Ltd.",
-        "license": "Icono propietario/trademark del editor; Google Play no declara una licencia abierta ni concede aquí permiso de reutilización. Recurso reproducido para identificar la aplicación."
+        "origin": "Archivo local proporcionado: cap_cut.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
       "id": "aplicaciones-digitales-023",
       "type": "image",
       "image": "/media/aplicaciones-digitales/asset-023.png",
-      "alt": "Símbolo de una aplicación digital",
+      "alt": "Icono de una aplicación",
       "answer": "Shazam",
       "difficulty": "medium",
       "source": {
-        "origin": "Simple Icons 16.40.0 (SVG): https://github.com/simple-icons/simple-icons/blob/16.40.0/icons/shazam.svg; procedencia de la marca: https://shazam.com",
-        "author": "Simple Icons contributors; marca de su titular",
-        "license": "Vector de Simple Icons bajo CC0 1.0 Universal (https://github.com/simple-icons/simple-icons/blob/16.40.0/LICENSE.md). Los nombres y marcas siguen perteneciendo a sus titulares."
+        "origin": "Archivo local proporcionado: shazam.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
       "id": "aplicaciones-digitales-024",
       "type": "image",
       "image": "/media/aplicaciones-digitales/asset-024.png",
-      "alt": "Símbolo de una aplicación digital",
+      "alt": "Icono de una aplicación",
       "answer": "Duolingo",
       "difficulty": "medium",
       "source": {
-        "origin": "Simple Icons 16.40.0 (SVG): https://github.com/simple-icons/simple-icons/blob/16.40.0/icons/duolingo.svg; procedencia de la marca: https://design.duolingo.com",
-        "author": "Simple Icons contributors; marca de su titular",
-        "license": "Vector de Simple Icons bajo CC0 1.0 Universal (https://github.com/simple-icons/simple-icons/blob/16.40.0/LICENSE.md). Los nombres y marcas siguen perteneciendo a sus titulares."
+        "origin": "Archivo local proporcionado: duolingo.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
       "id": "aplicaciones-digitales-025",
       "type": "image",
       "image": "/media/aplicaciones-digitales/asset-025.png",
-      "alt": "Símbolo de una aplicación digital",
+      "alt": "Icono de una aplicación",
       "answer": "Signal",
       "difficulty": "medium",
       "source": {
@@ -331,7 +331,7 @@
       "id": "aplicaciones-digitales-026",
       "type": "image",
       "image": "/media/aplicaciones-digitales/asset-026.png",
-      "alt": "Símbolo de una aplicación digital",
+      "alt": "Icono de una aplicación",
       "answer": "Cash App",
       "difficulty": "medium",
       "source": {
@@ -344,7 +344,7 @@
       "id": "aplicaciones-digitales-027",
       "type": "image",
       "image": "/media/aplicaciones-digitales/asset-027.png",
-      "alt": "Símbolo de una aplicación digital",
+      "alt": "Icono de una aplicación",
       "answer": "DoorDash",
       "difficulty": "medium",
       "source": {
@@ -357,46 +357,46 @@
       "id": "aplicaciones-digitales-028",
       "type": "image",
       "image": "/media/aplicaciones-digitales/asset-028.png",
-      "alt": "Símbolo de una aplicación digital",
+      "alt": "Icono de una aplicación",
       "answer": "Google Photos",
       "difficulty": "medium",
       "source": {
-        "origin": "Icono de la ficha oficial en Google Play: https://play.google.com/store/apps/details?id=com.google.android.apps.photos&hl=en&gl=US",
-        "author": "Google LLC",
-        "license": "Icono propietario/trademark del editor; Google Play no declara una licencia abierta ni concede aquí permiso de reutilización. Recurso reproducido para identificar la aplicación."
+        "origin": "Archivo local proporcionado: google_photos.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
       "id": "aplicaciones-digitales-029",
       "type": "image",
       "image": "/media/aplicaciones-digitales/asset-029.png",
-      "alt": "Símbolo de una aplicación digital",
+      "alt": "Icono de una aplicación",
       "answer": "Dropbox",
       "difficulty": "medium",
       "source": {
-        "origin": "Simple Icons 16.40.0 (SVG): https://github.com/simple-icons/simple-icons/blob/16.40.0/icons/dropbox.svg; procedencia de la marca: https://www.dropbox.com/branding",
-        "author": "Simple Icons contributors; marca de su titular",
-        "license": "Vector de Simple Icons bajo CC0 1.0 Universal (https://github.com/simple-icons/simple-icons/blob/16.40.0/LICENSE.md). Los nombres y marcas siguen perteneciendo a sus titulares."
+        "origin": "Archivo local proporcionado: dropbox.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
       "id": "aplicaciones-digitales-030",
       "type": "image",
       "image": "/media/aplicaciones-digitales/asset-030.png",
-      "alt": "Símbolo de una aplicación digital",
+      "alt": "Icono de una aplicación",
       "answer": "Microsoft Teams",
       "difficulty": "medium",
       "source": {
-        "origin": "Icono de la ficha oficial en Google Play: https://play.google.com/store/apps/details?id=com.microsoft.teams&hl=en&gl=US",
-        "author": "Microsoft Corporation",
-        "license": "Icono propietario/trademark del editor; Google Play no declara una licencia abierta ni concede aquí permiso de reutilización. Recurso reproducido para identificar la aplicación."
+        "origin": "Archivo local proporcionado: teams.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
       "id": "aplicaciones-digitales-031",
       "type": "image",
       "image": "/media/aplicaciones-digitales/asset-031.png",
-      "alt": "Símbolo de una aplicación digital",
+      "alt": "Icono de una aplicación",
       "answer": "Google Meet",
       "difficulty": "medium",
       "source": {
@@ -409,20 +409,20 @@
       "id": "aplicaciones-digitales-032",
       "type": "image",
       "image": "/media/aplicaciones-digitales/asset-032.png",
-      "alt": "Símbolo de una aplicación digital",
+      "alt": "Icono de una aplicación",
       "answer": "Waze",
       "difficulty": "medium",
       "source": {
-        "origin": "Simple Icons 16.40.0 (SVG): https://github.com/simple-icons/simple-icons/blob/16.40.0/icons/waze.svg; procedencia de la marca: https://www.waze.com",
-        "author": "Simple Icons contributors; marca de su titular",
-        "license": "Vector de Simple Icons bajo CC0 1.0 Universal (https://github.com/simple-icons/simple-icons/blob/16.40.0/LICENSE.md). Los nombres y marcas siguen perteneciendo a sus titulares."
+        "origin": "Archivo local proporcionado: waze.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
       "id": "aplicaciones-digitales-033",
       "type": "image",
       "image": "/media/aplicaciones-digitales/asset-033.png",
-      "alt": "Símbolo de una aplicación digital",
+      "alt": "Icono de una aplicación",
       "answer": "SoundCloud",
       "difficulty": "hard",
       "source": {
@@ -435,33 +435,33 @@
       "id": "aplicaciones-digitales-034",
       "type": "image",
       "image": "/media/aplicaciones-digitales/asset-034.png",
-      "alt": "Símbolo de una aplicación digital",
+      "alt": "Icono de una aplicación",
       "answer": "Steam",
       "difficulty": "hard",
       "source": {
-        "origin": "Simple Icons 16.40.0 (SVG): https://github.com/simple-icons/simple-icons/blob/16.40.0/icons/steam.svg; procedencia de la marca: https://partner.steamgames.com/doc/marketing/branding",
-        "author": "Simple Icons contributors; marca de su titular",
-        "license": "Vector de Simple Icons bajo CC0 1.0 Universal (https://github.com/simple-icons/simple-icons/blob/16.40.0/LICENSE.md). Los nombres y marcas siguen perteneciendo a sus titulares."
+        "origin": "Archivo local proporcionado: steam.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
       "id": "aplicaciones-digitales-035",
       "type": "image",
       "image": "/media/aplicaciones-digitales/asset-035.png",
-      "alt": "Símbolo de una aplicación digital",
+      "alt": "Icono de una aplicación",
       "answer": "Roblox",
       "difficulty": "hard",
       "source": {
-        "origin": "Simple Icons 16.40.0 (SVG): https://github.com/simple-icons/simple-icons/blob/16.40.0/icons/roblox.svg; procedencia de la marca: https://www.roblox.com",
-        "author": "Simple Icons contributors; marca de su titular",
-        "license": "Vector de Simple Icons bajo CC0 1.0 Universal (https://github.com/simple-icons/simple-icons/blob/16.40.0/LICENSE.md). Los nombres y marcas siguen perteneciendo a sus titulares."
+        "origin": "Archivo local proporcionado: roblox.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
       "id": "aplicaciones-digitales-036",
       "type": "image",
       "image": "/media/aplicaciones-digitales/asset-036.png",
-      "alt": "Símbolo de una aplicación digital",
+      "alt": "Icono de una aplicación",
       "answer": "PlayStation App",
       "difficulty": "hard",
       "source": {
@@ -474,7 +474,7 @@
       "id": "aplicaciones-digitales-037",
       "type": "image",
       "image": "/media/aplicaciones-digitales/asset-037.png",
-      "alt": "Símbolo de una aplicación digital",
+      "alt": "Icono de una aplicación",
       "answer": "Amazon Shopping",
       "difficulty": "hard",
       "source": {
@@ -487,39 +487,559 @@
       "id": "aplicaciones-digitales-038",
       "type": "image",
       "image": "/media/aplicaciones-digitales/asset-038.png",
-      "alt": "Símbolo de una aplicación digital",
+      "alt": "Icono de una aplicación",
       "answer": "Apple Music",
       "difficulty": "hard",
       "source": {
-        "origin": "Simple Icons 16.40.0 (SVG): https://github.com/simple-icons/simple-icons/blob/16.40.0/icons/applemusic.svg; procedencia de la marca: https://www.apple.com/itunes/marketing-on-music/identity-guidelines.html#apple-music-icon",
-        "author": "Simple Icons contributors; marca de su titular",
-        "license": "Vector de Simple Icons bajo CC0 1.0 Universal (https://github.com/simple-icons/simple-icons/blob/16.40.0/LICENSE.md). Los nombres y marcas siguen perteneciendo a sus titulares."
+        "origin": "Archivo local proporcionado: apple_music.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
       "id": "aplicaciones-digitales-039",
       "type": "image",
       "image": "/media/aplicaciones-digitales/asset-039.png",
-      "alt": "Símbolo de una aplicación digital",
+      "alt": "Icono de una aplicación",
       "answer": "Microsoft Outlook",
       "difficulty": "hard",
       "source": {
-        "origin": "Icono de la ficha oficial en Google Play: https://play.google.com/store/apps/details?id=com.microsoft.office.outlook&hl=en&gl=US",
-        "author": "Microsoft Corporation",
-        "license": "Icono propietario/trademark del editor; Google Play no declara una licencia abierta ni concede aquí permiso de reutilización. Recurso reproducido para identificar la aplicación."
+        "origin": "Archivo local proporcionado: outlook.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
       "id": "aplicaciones-digitales-040",
       "type": "image",
       "image": "/media/aplicaciones-digitales/asset-040.png",
-      "alt": "Símbolo de una aplicación digital",
+      "alt": "Icono de una aplicación",
       "answer": "Notion",
       "difficulty": "hard",
       "source": {
-        "origin": "Simple Icons 16.40.0 (SVG): https://github.com/simple-icons/simple-icons/blob/16.40.0/icons/notion.svg; procedencia de la marca: https://www.notion.so",
-        "author": "Simple Icons contributors; marca de su titular",
-        "license": "Vector de Simple Icons bajo CC0 1.0 Universal (https://github.com/simple-icons/simple-icons/blob/16.40.0/LICENSE.md). Los nombres y marcas siguen perteneciendo a sus titulares."
+        "origin": "Archivo local proporcionado: notion.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "aplicaciones-digitales-041",
+      "type": "image",
+      "image": "/media/aplicaciones-digitales/asset-041.png",
+      "alt": "Icono de una aplicación",
+      "answer": "Slack",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: slack.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "aplicaciones-digitales-042",
+      "type": "image",
+      "image": "/media/aplicaciones-digitales/asset-042.png",
+      "alt": "Icono de una aplicación",
+      "answer": "Trello",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: trello.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "aplicaciones-digitales-043",
+      "type": "image",
+      "image": "/media/aplicaciones-digitales/asset-043.png",
+      "alt": "Icono de una aplicación",
+      "answer": "Udemy",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: udemy.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "aplicaciones-digitales-044",
+      "type": "image",
+      "image": "/media/aplicaciones-digitales/asset-044.png",
+      "alt": "Icono de una aplicación",
+      "answer": "Kahoot",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: kahoot.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "aplicaciones-digitales-045",
+      "type": "image",
+      "image": "/media/aplicaciones-digitales/asset-045.png",
+      "alt": "Icono de una aplicación",
+      "answer": "Canva",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: canva.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "aplicaciones-digitales-046",
+      "type": "image",
+      "image": "/media/aplicaciones-digitales/asset-046.png",
+      "alt": "Icono de una aplicación",
+      "answer": "OneDrive",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: one_drive.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "aplicaciones-digitales-047",
+      "type": "image",
+      "image": "/media/aplicaciones-digitales/asset-047.png",
+      "alt": "Icono de una aplicación",
+      "answer": "Microsoft PowerPoint",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: powerpoint.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "aplicaciones-digitales-048",
+      "type": "image",
+      "image": "/media/aplicaciones-digitales/asset-048.png",
+      "alt": "Icono de una aplicación",
+      "answer": "Microsoft Excel",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: excel.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "aplicaciones-digitales-049",
+      "type": "image",
+      "image": "/media/aplicaciones-digitales/asset-049.png",
+      "alt": "Icono de una aplicación",
+      "answer": "Microsoft Word",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: word.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "aplicaciones-digitales-050",
+      "type": "image",
+      "image": "/media/aplicaciones-digitales/asset-050.png",
+      "alt": "Icono de una aplicación",
+      "answer": "Firefox",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: firefox.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "aplicaciones-digitales-051",
+      "type": "image",
+      "image": "/media/aplicaciones-digitales/asset-051.png",
+      "alt": "Icono de una aplicación",
+      "answer": "Safari",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: safari.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "aplicaciones-digitales-052",
+      "type": "image",
+      "image": "/media/aplicaciones-digitales/asset-052.png",
+      "alt": "Icono de una aplicación",
+      "answer": "Chrome",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: chrome.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "aplicaciones-digitales-053",
+      "type": "image",
+      "image": "/media/aplicaciones-digitales/asset-053.png",
+      "alt": "Icono de una aplicación",
+      "answer": "Google Docs",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: google_docs.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "aplicaciones-digitales-054",
+      "type": "image",
+      "image": "/media/aplicaciones-digitales/asset-054.png",
+      "alt": "Icono de una aplicación",
+      "answer": "Google Translate",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: google_translate.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "aplicaciones-digitales-055",
+      "type": "image",
+      "image": "/media/aplicaciones-digitales/asset-055.png",
+      "alt": "Icono de una aplicación",
+      "answer": "Google Calendar",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: google_calendar.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "aplicaciones-digitales-056",
+      "type": "image",
+      "image": "/media/aplicaciones-digitales/asset-056.png",
+      "alt": "Icono de una aplicación",
+      "answer": "Apple Maps",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: apple_maps.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "aplicaciones-digitales-057",
+      "type": "image",
+      "image": "/media/aplicaciones-digitales/asset-057.png",
+      "alt": "Icono de una aplicación",
+      "answer": "Skype",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: skype.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "aplicaciones-digitales-058",
+      "type": "image",
+      "image": "/media/aplicaciones-digitales/asset-058.png",
+      "alt": "Icono de una aplicación",
+      "answer": "Tumblr",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: tumblr.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "aplicaciones-digitales-059",
+      "type": "image",
+      "image": "/media/aplicaciones-digitales/asset-059.png",
+      "alt": "Icono de una aplicación",
+      "answer": "Crunchyroll",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: crunchyroll.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "aplicaciones-digitales-060",
+      "type": "image",
+      "image": "/media/aplicaciones-digitales/asset-060.png",
+      "alt": "Icono de una aplicación",
+      "answer": "SmartThings",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: smartthings.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "aplicaciones-digitales-061",
+      "type": "image",
+      "image": "/media/aplicaciones-digitales/asset-061.png",
+      "alt": "Icono de una aplicación",
+      "answer": "Apple Wallet",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: apple_wallet.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "aplicaciones-digitales-062",
+      "type": "image",
+      "image": "/media/aplicaciones-digitales/asset-062.png",
+      "alt": "Icono de una aplicación",
+      "answer": "Apple Podcasts",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: apple_podcast.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "aplicaciones-digitales-063",
+      "type": "image",
+      "image": "/media/aplicaciones-digitales/asset-063.png",
+      "alt": "Icono de una aplicación",
+      "answer": "Apple Health",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: apple_health.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "aplicaciones-digitales-064",
+      "type": "image",
+      "image": "/media/aplicaciones-digitales/asset-064.png",
+      "alt": "Icono de una aplicación",
+      "answer": "App Store",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: app_store.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "aplicaciones-digitales-065",
+      "type": "image",
+      "image": "/media/aplicaciones-digitales/asset-065.png",
+      "alt": "Icono de una aplicación",
+      "answer": "Google Play",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: google_play.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "aplicaciones-digitales-066",
+      "type": "image",
+      "image": "/media/aplicaciones-digitales/asset-066.png",
+      "alt": "Icono de una aplicación",
+      "answer": "Google Wallet",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: google_wallet.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "aplicaciones-digitales-067",
+      "type": "image",
+      "image": "/media/aplicaciones-digitales/asset-067.png",
+      "alt": "Icono de una aplicación",
+      "answer": "Google Home",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: google_home.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "aplicaciones-digitales-068",
+      "type": "image",
+      "image": "/media/aplicaciones-digitales/asset-068.png",
+      "alt": "Icono de una aplicación",
+      "answer": "Google Earth",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: google_earth.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "aplicaciones-digitales-069",
+      "type": "image",
+      "image": "/media/aplicaciones-digitales/asset-069.png",
+      "alt": "Icono de una aplicación",
+      "answer": "YouTube Music",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: youtube_music.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "aplicaciones-digitales-070",
+      "type": "image",
+      "image": "/media/aplicaciones-digitales/asset-070.png",
+      "alt": "Icono de una aplicación",
+      "answer": "Samsung Health",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: samsung_health.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "aplicaciones-digitales-071",
+      "type": "image",
+      "image": "/media/aplicaciones-digitales/asset-071.png",
+      "alt": "Icono de una aplicación",
+      "answer": "Microsoft Edge",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: edge.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "aplicaciones-digitales-072",
+      "type": "image",
+      "image": "/media/aplicaciones-digitales/asset-072.png",
+      "alt": "Icono de una aplicación",
+      "answer": "Opera",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: opera.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "aplicaciones-digitales-073",
+      "type": "image",
+      "image": "/media/aplicaciones-digitales/asset-073.png",
+      "alt": "Icono de una aplicación",
+      "answer": "Brave",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: brave.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "aplicaciones-digitales-074",
+      "type": "image",
+      "image": "/media/aplicaciones-digitales/asset-074.png",
+      "alt": "Icono de una aplicación",
+      "answer": "Computrabajo",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: computrabajo.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "aplicaciones-digitales-075",
+      "type": "image",
+      "image": "/media/aplicaciones-digitales/asset-075.png",
+      "alt": "Icono de una aplicación",
+      "answer": "Jira",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: jira.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "aplicaciones-digitales-076",
+      "type": "image",
+      "image": "/media/aplicaciones-digitales/asset-076.png",
+      "alt": "Icono de una aplicación",
+      "answer": "ClickUp",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: click_up.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "aplicaciones-digitales-077",
+      "type": "image",
+      "image": "/media/aplicaciones-digitales/asset-077.png",
+      "alt": "Icono de una aplicación",
+      "answer": "Figma",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: figma.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "aplicaciones-digitales-078",
+      "type": "image",
+      "image": "/media/aplicaciones-digitales/asset-078.png",
+      "alt": "Icono de una aplicación",
+      "answer": "Blender",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: blender.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "aplicaciones-digitales-079",
+      "type": "image",
+      "image": "/media/aplicaciones-digitales/asset-079.png",
+      "alt": "Icono de una aplicación",
+      "answer": "Visual Studio Code",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: visual_studio_code.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "aplicaciones-digitales-080",
+      "type": "image",
+      "image": "/media/aplicaciones-digitales/asset-080.png",
+      "alt": "Icono de una aplicación",
+      "answer": "Postman",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: postman.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     }
   ]

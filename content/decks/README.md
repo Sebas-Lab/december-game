@@ -1,69 +1,64 @@
-# Carpetas de los 60 mazos
+# Carpetas de los 54 mazos activos
 
-Cada carpeta contiene `cards.json`. Agrega las tarjetas al array `cards` de la categoría correspondiente. El `id` de la carpeta coincide con el `id` estable del catálogo.
+Cada carpeta activa contiene un `cards.json`; las imágenes exclusivas se guardan junto a él. El catálogo declara IDs, rutas, disponibilidad y encabezados visuales en `content/catalog.json`. Los encabezados de sección no son mazos seleccionables.
 
-| Carpeta | Categoría |
-|---|---|
-| `personajes-marvel/` | Personajes de Marvel |
-| `personajes-dc/` | Personajes de DC |
-| `personajes-harry-potter/` | Mundo de Harry Potter |
-| `personajes-star-wars/` | Personajes de Star Wars |
-| `personajes-disney/` | Personajes de Disney |
-| `personajes-pixar/` | Personajes de Pixar |
-| `personajes-dreamworks/` | Personajes de DreamWorks |
-| `titulos-animes/` | Títulos de animes |
-| `dragon-ball-z/` | Mundo de Dragon Ball |
-| `series/` | Series |
-| `peliculas/` | Películas |
-| `videojuegos/` | Videojuegos |
-| `items-videojuegos/` | Ítems de videojuegos |
-| `artistas-musicales/` | Artistas musicales |
-| `futbolistas/` | Futbolistas |
-| `marcas-carros/` | Marcas de carros |
-| `dispositivos-tecnologicos/` | Dispositivos tecnológicos |
-| `comidas/` | Comidas |
-| `empresas-cadenas-comida/` | Empresas y cadenas de comida |
-| `verduras-vegetales/` | Verduras y vegetales |
-| `frutas/` | Frutas |
-| `objetos-hogar/` | Objetos del hogar |
-| `juegos-mesa/` | Juegos de mesa |
-| `animales/` | Animales |
-| `banderas/` | Banderas |
-| `monumentos-lugares-emblematicos/` | Monumentos y lugares emblemáticos |
-| `electrodomesticos/` | Electrodomésticos |
-| `personajes-senor-anillos/` | Personajes del Señor de los Anillos |
-| `personajes-caricaturas-clasicas/` | Personajes de caricaturas clásicas |
-| `actores-actrices/` | Actores y actrices |
-| `objetos-iconicos-peliculas-series/` | Objetos icónicos de películas y series |
-| `personajes-videojuegos/` | Personajes de videojuegos |
-| `consolas/` | Consolas |
-| `instrumentos-musicales/` | Instrumentos musicales |
-| `logos-bandas-grupos/` | Logos de bandas y grupos musicales |
-| `medios-transporte/` | Medios de transporte |
-| `logos-marcas/` | Logos de marcas |
-| `aplicaciones-digitales/` | Aplicaciones digitales |
-| `bebidas/` | Bebidas |
-| `personajes-peliculas/` | Personajes de películas |
-| `personas-influyentes/` | Personas influyentes |
-| `juguetes/` | Juguetes |
-| `partes-items-carro/` | Partes e ítems de un carro |
-| `frases-peliculas/` | Frases de películas |
-| `versiculos-biblicos/` | Versículos bíblicos |
-| `versiculos-biblicos-invertidos/` | Versículos bíblicos invertidos |
-| `refranes-dichos-incompletos/` | Dichos populares incompletos |
-| `numeros-romanos/` | Números romanos |
-| `operaciones-matematicas/` | Operaciones matemáticas |
-| `espacio/` | Espacio |
-| `mitologia/` | Mitología |
-| `cosas-picar/` | Cosas para picar |
-| `series-nickelodeon/` | Series de Nickelodeon |
-| `series-cartoon-network/` | Series de Cartoon Network |
-| `personajes-simpson/` | Personajes de Los Simpson |
-| `escuela-aprendizaje/` | Escuela y aprendizaje |
-| `herramientas-reparaciones/` | Herramientas y reparaciones |
-| `himnos-coros-estrofa/` | Himnos y coros por estrofa |
-| `pokemon-1ra-generacion/` | Pokémon 1ra generación |
-| `pokemon-4ta-generacion/` | Pokémon 4ta generación |
-| `palabras-incompletas/` | Palabras incompletas |
+| Carpeta | Categoría | Sección |
+|---|---|---|
+| `personajes-harry-potter/` | Universo Harry Potter | Universos |
+| `personajes-star-wars/` | Universo Star Wars | Universos |
+| `dragon-ball-z/` | Universo Dragon Ball | Universos |
+| `universo-resident/` | Universo Resident Evil | Universos |
+| `personajes-senor-anillos/` | Universo Señor de los Anillos | Universos |
+| `personajes-simpson/` | Universo Simpson | Universos |
+| `personajes-marvel/` | Personajes de Marvel | Cine, televisión y videojuegos |
+| `personajes-dc/` | Personajes de DC | Cine, televisión y videojuegos |
+| `personajes-television-animacion/` | Personajes de televisión y animación | Cine, televisión y videojuegos |
+| `actores-actrices/` | Actores/Actrices | Cine, televisión y videojuegos |
+| `peliculas/` | Películas | Cine, televisión y videojuegos |
+| `series/` | Series y animes | Cine, televisión y videojuegos |
+| `videojuegos/` | Videojuegos | Cine, televisión y videojuegos |
+| `personajes-videojuegos/` | Personajes de videojuegos | Cine, televisión y videojuegos |
+| `mario-bros/` | Universo Mario Bros | Universos |
+| `consolas/` | Consolas | Cine, televisión y videojuegos |
+| `frases-peliculas/` | Frases de películas | Cine, televisión y videojuegos |
+| `artistas-musicales/` | Artistas musicales | Música |
+| `instrumentos-musicales/` | Instrumentos musicales | Música |
+| `canciones/` | Canciones | Música |
+| `sonidos-populares/` | Sonidos Populares | Música |
+| `empresas-cadenas-comida/` | Logos de comida | Marcas y aplicaciones |
+| `logos-marcas/` | Logos de empresas | Marcas y aplicaciones |
+| `aplicaciones-digitales/` | Aplicaciones digitales | Marcas y aplicaciones |
+| `marcas-carros/` | Marcas de carros | Marcas y aplicaciones |
+| `dispositivos-tecnologicos/` | Dispositivos tecnológicos | Objetos y vida cotidiana |
+| `objetos-hogar/` | Objetos del hogar | Objetos y vida cotidiana |
+| `electrodomesticos/` | Electrodomésticos | Objetos y vida cotidiana |
+| `profesiones/` | Profesiones | Objetos y vida cotidiana |
+| `deportes/` | Deportes | Objetos y vida cotidiana |
+| `partes-items-carro/` | Partes de un carro | Objetos y vida cotidiana |
+| `medios-transporte/` | Medios de transporte | Objetos y vida cotidiana |
+| `verduras-vegetales/` | Verduras/Vegetales | Objetos y vida cotidiana |
+| `frutas/` | Frutas | Objetos y vida cotidiana |
+| `animales/` | Animales | Naturaleza, cultura y lugares |
+| `banderas/` | Banderas | Naturaleza, cultura y lugares |
+| `monumentos-lugares-emblematicos/` | Monumentos/Lugares emblemáticos | Naturaleza, cultura y lugares |
+| `personas-influyentes/` | Personas influyentes | Naturaleza, cultura y lugares |
+| `mitologia/` | Mitología | Naturaleza, cultura y lugares |
+| `espacio/` | Espacio | Naturaleza, cultura y lugares |
+| `versiculos-biblicos/` | Versículos bíblicos | Biblia |
+| `libros-de-la-biblia/` | Libros de la Biblia | Biblia |
+| `hazanas-biblicas/` | Hazañas bíblicas | Biblia |
+| `universo-biblico/` | Universo bíblico | Biblia |
+| `himnos-coros-estrofa/` | Himnos | Biblia |
+| `refranes-dichos-incompletos/` | Dichos populares incompletos | Conocimientos y palabras |
+| `numeros-romanos/` | Números romanos | Conocimientos y palabras |
+| `palabras-incompletas/` | Palabras incompletas | Conocimientos y palabras |
+| `operaciones-matematicas/` | Operaciones matemáticas | Conocimientos y palabras |
+| `pokemon-1ra-generacion/` | Pokémon 1.ª generación | Pokémon |
+| `pokemon-2da-generacion/` | Pokémon 2.ª generación | Pokémon |
+| `pokemon-3ra-generacion/` | Pokémon 3.ª generación | Pokémon |
+| `pokemon-4ta-generacion/` | Pokémon 4.ª generación | Pokémon |
+| `pokemon-experto/` | Pokémon Experto | Pokémon |
 
-Las imágenes de cada categoría se guardan junto a `cards.json` en `content/decks/<id-de-categoría>/` y se referencian como `/media/<id-de-categoría>/<archivo>`. Usa nombres neutrales como `asset-001.png` para que las rutas no revelen las respuestas; registra el mapeo de nombres originales en `FUENTES.md`. Consulta `content/README.md` para el formato de cada tarjeta y ejecuta `npm run validate-content` al terminar.
+Las categorías consolidadas cuyos mazos de origen estaban vacíos conservan sus carpetas antiguas en `content/retired-decks/`; no se borraron recursos ni archivos físicos. Las tarjetas futuras deben mantener respuestas privadas: las pistas públicas no deben incluir la solución. El contenido de una categoría aparece disponible solo cuando su recuento real cumple el mínimo de juego.
+
+Las imágenes usan nombres neutrales; registra mapeos, origen y estado de licencia en `FUENTES.md`. Los mazos `difficultyMode: "fixed"` no asignan dificultades inventadas; `shuffleFixed: true` solicita mezclar al iniciar una partida. Ejecuta `npm run validate-content` después de editar contenido.

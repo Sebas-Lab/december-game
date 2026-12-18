@@ -1,0 +1,223 @@
+{
+  "schemaVersion": 1,
+  "id": "sonidos-populares",
+  "cards": [
+    {
+      "id": "sonidos-populares-001",
+      "type": "audio",
+      "audioFile": "among_us.mp3",
+      "title": "Among Us",
+      "answer": "Among Us"
+    },
+    {
+      "id": "sonidos-populares-002",
+      "type": "audio",
+      "audioFile": "avengers_theme.mp3",
+      "title": "Avengers",
+      "answer": "Avengers"
+    },
+    {
+      "id": "sonidos-populares-003",
+      "type": "audio",
+      "audioFile": "castlevania.mp3",
+      "title": "Castlevania",
+      "answer": "Castlevania"
+    },
+    {
+      "id": "sonidos-populares-004",
+      "type": "audio",
+      "audioFile": "chapulin_colorado_theme.mp3",
+      "title": "Chapulín Colorado",
+      "answer": "Chapulín Colorado"
+    },
+    {
+      "id": "sonidos-populares-005",
+      "type": "audio",
+      "audioFile": "chavo_del_8_theme.mp3",
+      "title": "El Chavo del 8",
+      "answer": "El Chavo del 8"
+    },
+    {
+      "id": "sonidos-populares-006",
+      "type": "audio",
+      "audioFile": "crash.mp3",
+      "title": "Crash",
+      "answer": "Crash"
+    },
+    {
+      "id": "sonidos-populares-007",
+      "type": "audio",
+      "audioFile": "expedientes_x_theme.mp3",
+      "title": "Expedientes X",
+      "answer": "Expedientes X"
+    },
+    {
+      "id": "sonidos-populares-008",
+      "type": "audio",
+      "audioFile": "god_of_war.mp3",
+      "title": "God Of War",
+      "answer": "God Of War"
+    },
+    {
+      "id": "sonidos-populares-009",
+      "type": "audio",
+      "audioFile": "harry_potter_theme.mp3",
+      "title": "Harry Potter",
+      "answer": "Harry Potter"
+    },
+    {
+      "id": "sonidos-populares-010",
+      "type": "audio",
+      "audioFile": "jurassic_park_theme.mp3",
+      "title": "Jurassic Park",
+      "answer": "Jurassic Park"
+    },
+    {
+      "id": "sonidos-populares-011",
+      "type": "audio",
+      "audioFile": "kungfu_panda_theme.mp3",
+      "title": "Kung Fu Panda",
+      "answer": "Kung Fu Panda"
+    },
+    {
+      "id": "sonidos-populares-012",
+      "type": "audio",
+      "audioFile": "los_simpsons_theme.mp3",
+      "title": "Los Simpsons",
+      "answer": "Los Simpsons"
+    },
+    {
+      "id": "sonidos-populares-013",
+      "type": "audio",
+      "audioFile": "mario_start.mp3",
+      "title": "Estrella de Mario",
+      "answer": "Estrella de Mario"
+    },
+    {
+      "id": "sonidos-populares-014",
+      "type": "audio",
+      "audioFile": "mario_theme.mp3",
+      "title": "Mario Bros",
+      "answer": "Mario Bros"
+    },
+    {
+      "id": "sonidos-populares-015",
+      "type": "audio",
+      "audioFile": "matrix.mp3",
+      "title": "Matrix",
+      "answer": "Matrix"
+    },
+    {
+      "id": "sonidos-populares-016",
+      "type": "audio",
+      "audioFile": "minecraft.mp3",
+      "title": "Minecraft",
+      "answer": "Minecraft"
+    },
+    {
+      "id": "sonidos-populares-017",
+      "type": "audio",
+      "audioFile": "mision_imposible_theme.mp3",
+      "title": "Misión Imposible",
+      "answer": "Misión Imposible"
+    },
+    {
+      "id": "sonidos-populares-018",
+      "type": "audio",
+      "audioFile": "pac_man.mp3",
+      "title": "Pac Man",
+      "answer": "Pac Man"
+    },
+    {
+      "id": "sonidos-populares-019",
+      "type": "audio",
+      "audioFile": "parasite_eve.mp3",
+      "title": "Parasite Eve",
+      "answer": "Parasite Eve"
+    },
+    {
+      "id": "sonidos-populares-020",
+      "type": "audio",
+      "audioFile": "piratas_del_caribe_theme.mp3",
+      "title": "Piratas del Caribe",
+      "answer": "Piratas del Caribe"
+    },
+    {
+      "id": "sonidos-populares-021",
+      "type": "audio",
+      "audioFile": "plantas_vs_zombies.mp3",
+      "title": "Plantas vs Zombies",
+      "answer": "Plantas vs Zombies"
+    },
+    {
+      "id": "sonidos-populares-022",
+      "type": "audio",
+      "audioFile": "pokemon.mp3",
+      "title": "Pokemon",
+      "answer": "Pokemon"
+    },
+    {
+      "id": "sonidos-populares-023",
+      "type": "audio",
+      "audioFile": "rocky.mp3",
+      "title": "Rocky",
+      "answer": "Rocky"
+    },
+    {
+      "id": "sonidos-populares-024",
+      "type": "audio",
+      "audioFile": "san_andreas.mp3",
+      "title": "GTA San Andreas",
+      "answer": "GTA San Andreas"
+    },
+    {
+      "id": "sonidos-populares-025",
+      "type": "audio",
+      "audioFile": "shrek.mp3",
+      "title": "Shrek",
+      "answer": "Shrek"
+    },
+    {
+      "id": "sonidos-populares-026",
+      "type": "audio",
+      "audioFile": "space_invaders.mp3",
+      "title": "Space Invaders",
+      "answer": "Space Invaders"
+    },
+    {
+      "id": "sonidos-populares-027",
+      "type": "audio",
+      "audioFile": "toy_story.mp3",
+      "title": "Toy Story",
+      "answer": "Toy Story"
+    },
+    {
+      "id": "sonidos-populares-028",
+      "type": "audio",
+      "audioFile": "undertale.mp3",
+      "title": "Undertale",
+      "answer": "Undertale"
+    },
+    {
+      "id": "sonidos-populares-029",
+      "type": "audio",
+      "audioFile": "volver_al_futuro.mp3",
+      "title": "Volver al futuro",
+      "answer": "Volver al futuro"
+    },
+    {
+      "id": "sonidos-populares-030",
+      "type": "audio",
+      "audioFile": "zelda.mp3",
+      "title": "The Legend of Zelda",
+      "answer": "The Legend of Zelda"
+    },
+    {
+      "id": "sonidos-populares-031",
+      "type": "audio",
+      "audioFile": "moonknight.mp3",
+      "title": "Moon Knight",
+      "answer": "Moon Knight"
+    }
+  ]
+}

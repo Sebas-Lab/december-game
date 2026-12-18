@@ -6,8 +6,8 @@
       "id": "pokemon-articuno",
       "type": "image",
       "difficulty": "hard",
-      "image": "/media/pokemon-1ra-generacion/articuno.png",
-      "alt": "Articuno",
+      "image": "/media/pokemon-1ra-generacion/asset-001.png",
+      "alt": "Imagen de un Pokémon",
       "answer": "Articuno",
       "acceptedAnswers": [],
       "source": {
@@ -20,8 +20,8 @@
       "id": "pokemon-beedrill",
       "type": "image",
       "difficulty": "medium",
-      "image": "/media/pokemon-1ra-generacion/beedrill.png",
-      "alt": "Beedrill",
+      "image": "/media/pokemon-1ra-generacion/asset-002.png",
+      "alt": "Imagen de un Pokémon",
       "answer": "Beedrill",
       "acceptedAnswers": [],
       "source": {
@@ -34,8 +34,8 @@
       "id": "pokemon-bellsprout",
       "type": "image",
       "difficulty": "easy",
-      "image": "/media/pokemon-1ra-generacion/bellsprout.png",
-      "alt": "Bellsprout",
+      "image": "/media/pokemon-1ra-generacion/asset-003.png",
+      "alt": "Imagen de un Pokémon",
       "answer": "Bellsprout",
       "acceptedAnswers": [],
       "source": {
@@ -48,8 +48,8 @@
       "id": "pokemon-040",
       "type": "image",
       "difficulty": "easy",
-      "image": "/media/pokemon-1ra-generacion/bulbasaur.png",
-      "alt": "Bulbasaur",
+      "image": "/media/pokemon-1ra-generacion/asset-004.png",
+      "alt": "Imagen de un Pokémon",
       "answer": "Bulbasaur",
       "acceptedAnswers": [],
       "source": {
@@ -62,8 +62,8 @@
       "id": "pokemon-039",
       "type": "image",
       "difficulty": "medium",
-      "image": "/media/pokemon-1ra-generacion/chansey.png",
-      "alt": "Chansey",
+      "image": "/media/pokemon-1ra-generacion/asset-005.png",
+      "alt": "Imagen de un Pokémon",
       "answer": "Chansey",
       "acceptedAnswers": [],
       "source": {
@@ -76,8 +76,8 @@
       "id": "pokemon-025",
       "type": "image",
       "difficulty": "easy",
-      "image": "/media/pokemon-1ra-generacion/cubone.png",
-      "alt": "Cubone",
+      "image": "/media/pokemon-1ra-generacion/asset-006.png",
+      "alt": "Imagen de un Pokémon",
       "answer": "Cubone",
       "acceptedAnswers": [],
       "source": {
@@ -90,8 +90,8 @@
       "id": "pokemon-021",
       "type": "image",
       "difficulty": "easy",
-      "image": "/media/pokemon-1ra-generacion/ditto.png",
-      "alt": "Ditto",
+      "image": "/media/pokemon-1ra-generacion/asset-007.png",
+      "alt": "Imagen de un Pokémon",
       "answer": "Ditto",
       "acceptedAnswers": [],
       "source": {
@@ -104,8 +104,8 @@
       "id": "pokemon-exeggcute",
       "type": "image",
       "difficulty": "medium",
-      "image": "/media/pokemon-1ra-generacion/exeggcute.png",
-      "alt": "Exeggcute",
+      "image": "/media/pokemon-1ra-generacion/asset-008.png",
+      "alt": "Imagen de un Pokémon",
       "answer": "Exeggcute",
       "acceptedAnswers": [],
       "source": {
@@ -118,8 +118,8 @@
       "id": "pokemon-026",
       "type": "image",
       "difficulty": "medium",
-      "image": "/media/pokemon-1ra-generacion/farfetch%E2%80%99d.png",
-      "alt": "Farfetch'd",
+      "image": "/media/pokemon-1ra-generacion/asset-009.png",
+      "alt": "Imagen de un Pokémon",
       "answer": "Farfetch'd",
       "acceptedAnswers": [],
       "source": {
@@ -132,8 +132,8 @@
       "id": "pokemon-029",
       "type": "image",
       "difficulty": "medium",
-      "image": "/media/pokemon-1ra-generacion/gastly.png",
-      "alt": "Gastly",
+      "image": "/media/pokemon-1ra-generacion/asset-010.png",
+      "alt": "Imagen de un Pokémon",
       "answer": "Gastly",
       "acceptedAnswers": [],
       "source": {
@@ -146,8 +146,8 @@
       "id": "pokemon-grimer",
       "type": "image",
       "difficulty": "easy",
-      "image": "/media/pokemon-1ra-generacion/grimer.png",
-      "alt": "Grimer",
+      "image": "/media/pokemon-1ra-generacion/asset-011.png",
+      "alt": "Imagen de un Pokémon",
       "answer": "Grimer",
       "acceptedAnswers": [],
       "source": {
@@ -160,8 +160,8 @@
       "id": "pokemon-growlithe",
       "type": "image",
       "difficulty": "easy",
-      "image": "/media/pokemon-1ra-generacion/growlithe.png",
-      "alt": "Growlithe",
+      "image": "/media/pokemon-1ra-generacion/asset-012.png",
+      "alt": "Imagen de un Pokémon",
       "answer": "Growlithe",
       "acceptedAnswers": [],
       "source": {
@@ -174,8 +174,8 @@
       "id": "pokemon-028",
       "type": "image",
       "difficulty": "easy",
-      "image": "/media/pokemon-1ra-generacion/koffing.png",
-      "alt": "Koffing",
+      "image": "/media/pokemon-1ra-generacion/asset-013.png",
+      "alt": "Imagen de un Pokémon",
       "answer": "Koffing",
       "acceptedAnswers": [],
       "source": {
@@ -188,8 +188,8 @@
       "id": "pokemon-030",
       "type": "image",
       "difficulty": "medium",
-      "image": "/media/pokemon-1ra-generacion/lickitung.png",
-      "alt": "Lickitung",
+      "image": "/media/pokemon-1ra-generacion/asset-014.png",
+      "alt": "Imagen de un Pokémon",
       "answer": "Lickitung",
       "acceptedAnswers": [],
       "source": {
@@ -202,8 +202,8 @@
       "id": "pokemon-031",
       "type": "image",
       "difficulty": "medium",
-      "image": "/media/pokemon-1ra-generacion/magnemite.png",
-      "alt": "Magnemite",
+      "image": "/media/pokemon-1ra-generacion/asset-015.png",
+      "alt": "Imagen de un Pokémon",
       "answer": "Magnemite",
       "acceptedAnswers": [],
       "source": {
@@ -216,8 +216,8 @@
       "id": "pokemon-mankey",
       "type": "image",
       "difficulty": "medium",
-      "image": "/media/pokemon-1ra-generacion/mankey.png",
-      "alt": "Mankey",
+      "image": "/media/pokemon-1ra-generacion/asset-016.png",
+      "alt": "Imagen de un Pokémon",
       "answer": "Mankey",
       "acceptedAnswers": [],
       "source": {
@@ -230,8 +230,8 @@
       "id": "pokemon-024",
       "type": "image",
       "difficulty": "hard",
-      "image": "/media/pokemon-1ra-generacion/moltres.png",
-      "alt": "Moltres",
+      "image": "/media/pokemon-1ra-generacion/asset-017.png",
+      "alt": "Imagen de un Pokémon",
       "answer": "Moltres",
       "acceptedAnswers": [],
       "source": {
@@ -244,8 +244,8 @@
       "id": "pokemon-muk",
       "type": "image",
       "difficulty": "hard",
-      "image": "/media/pokemon-1ra-generacion/muk.png",
-      "alt": "Muk",
+      "image": "/media/pokemon-1ra-generacion/asset-018.png",
+      "alt": "Imagen de un Pokémon",
       "answer": "Muk",
       "acceptedAnswers": [],
       "source": {
@@ -258,8 +258,8 @@
       "id": "pokemon-nidoran-female",
       "type": "image",
       "difficulty": "medium",
-      "image": "/media/pokemon-1ra-generacion/nidoran_hembra.png",
-      "alt": "Nidoran♀",
+      "image": "/media/pokemon-1ra-generacion/asset-019.png",
+      "alt": "Imagen de un Pokémon",
       "answer": "Nidoran♀",
       "acceptedAnswers": [],
       "source": {
@@ -272,8 +272,8 @@
       "id": "pokemon-nidorina",
       "type": "image",
       "difficulty": "hard",
-      "image": "/media/pokemon-1ra-generacion/nidorina.png",
-      "alt": "Nidorina",
+      "image": "/media/pokemon-1ra-generacion/asset-020.png",
+      "alt": "Imagen de un Pokémon",
       "answer": "Nidorina",
       "acceptedAnswers": [],
       "source": {
@@ -286,8 +286,8 @@
       "id": "pokemon-nidorino",
       "type": "image",
       "difficulty": "hard",
-      "image": "/media/pokemon-1ra-generacion/nidorino.png",
-      "alt": "Nidorino",
+      "image": "/media/pokemon-1ra-generacion/asset-021.png",
+      "alt": "Imagen de un Pokémon",
       "answer": "Nidorino",
       "acceptedAnswers": [],
       "source": {
@@ -300,8 +300,8 @@
       "id": "pokemon-008",
       "type": "image",
       "difficulty": "easy",
-      "image": "/media/pokemon-1ra-generacion/oddish.png",
-      "alt": "Oddish",
+      "image": "/media/pokemon-1ra-generacion/asset-022.png",
+      "alt": "Imagen de un Pokémon",
       "answer": "Oddish",
       "acceptedAnswers": [],
       "source": {
@@ -314,8 +314,8 @@
       "id": "pokemon-pidgeotto",
       "type": "image",
       "difficulty": "medium",
-      "image": "/media/pokemon-1ra-generacion/pidgeotto.png",
-      "alt": "Pidgeotto",
+      "image": "/media/pokemon-1ra-generacion/asset-023.png",
+      "alt": "Imagen de un Pokémon",
       "answer": "Pidgeotto",
       "acceptedAnswers": [],
       "source": {
@@ -328,8 +328,8 @@
       "id": "pokemon-pinsir",
       "type": "image",
       "difficulty": "hard",
-      "image": "/media/pokemon-1ra-generacion/pinsir.png",
-      "alt": "Pinsir",
+      "image": "/media/pokemon-1ra-generacion/asset-024.png",
+      "alt": "Imagen de un Pokémon",
       "answer": "Pinsir",
       "acceptedAnswers": [],
       "source": {
@@ -342,8 +342,8 @@
       "id": "pokemon-poliwhirl",
       "type": "image",
       "difficulty": "easy",
-      "image": "/media/pokemon-1ra-generacion/poliwhirl.png",
-      "alt": "Poliwhirl",
+      "image": "/media/pokemon-1ra-generacion/asset-025.png",
+      "alt": "Imagen de un Pokémon",
       "answer": "Poliwhirl",
       "acceptedAnswers": [],
       "source": {
@@ -356,8 +356,8 @@
       "id": "pokemon-013",
       "type": "image",
       "difficulty": "easy",
-      "image": "/media/pokemon-1ra-generacion/ponyta.png",
-      "alt": "Ponyta",
+      "image": "/media/pokemon-1ra-generacion/asset-026.png",
+      "alt": "Imagen de un Pokémon",
       "answer": "Ponyta",
       "acceptedAnswers": [],
       "source": {
@@ -370,8 +370,8 @@
       "id": "pokemon-rattata",
       "type": "image",
       "difficulty": "easy",
-      "image": "/media/pokemon-1ra-generacion/ratata.png",
-      "alt": "Rattata",
+      "image": "/media/pokemon-1ra-generacion/asset-027.png",
+      "alt": "Imagen de un Pokémon",
       "answer": "Rattata",
       "acceptedAnswers": [],
       "source": {
@@ -384,8 +384,8 @@
       "id": "pokemon-032",
       "type": "image",
       "difficulty": "easy",
-      "image": "/media/pokemon-1ra-generacion/sandshrew.png",
-      "alt": "Sandshrew",
+      "image": "/media/pokemon-1ra-generacion/asset-028.png",
+      "alt": "Imagen de un Pokémon",
       "answer": "Sandshrew",
       "acceptedAnswers": [],
       "source": {
@@ -398,8 +398,8 @@
       "id": "pokemon-scyther",
       "type": "image",
       "difficulty": "hard",
-      "image": "/media/pokemon-1ra-generacion/scyther.png",
-      "alt": "Scyther",
+      "image": "/media/pokemon-1ra-generacion/asset-029.png",
+      "alt": "Imagen de un Pokémon",
       "answer": "Scyther",
       "acceptedAnswers": [],
       "source": {
@@ -412,8 +412,8 @@
       "id": "pokemon-seadra",
       "type": "image",
       "difficulty": "medium",
-      "image": "/media/pokemon-1ra-generacion/seadra.png",
-      "alt": "Seadra",
+      "image": "/media/pokemon-1ra-generacion/asset-030.png",
+      "alt": "Imagen de un Pokémon",
       "answer": "Seadra",
       "acceptedAnswers": [],
       "source": {
@@ -426,8 +426,8 @@
       "id": "pokemon-seel",
       "type": "image",
       "difficulty": "easy",
-      "image": "/media/pokemon-1ra-generacion/seel.png",
-      "alt": "Seel",
+      "image": "/media/pokemon-1ra-generacion/asset-031.png",
+      "alt": "Imagen de un Pokémon",
       "answer": "Seel",
       "acceptedAnswers": [],
       "source": {
@@ -440,8 +440,8 @@
       "id": "pokemon-slowpoke",
       "type": "image",
       "difficulty": "easy",
-      "image": "/media/pokemon-1ra-generacion/slowpoke.png",
-      "alt": "Slowpoke",
+      "image": "/media/pokemon-1ra-generacion/asset-032.png",
+      "alt": "Imagen de un Pokémon",
       "answer": "Slowpoke",
       "acceptedAnswers": [],
       "source": {
@@ -454,8 +454,8 @@
       "id": "pokemon-snorlax",
       "type": "image",
       "difficulty": "easy",
-      "image": "/media/pokemon-1ra-generacion/snorlax.png",
-      "alt": "Snorlax",
+      "image": "/media/pokemon-1ra-generacion/asset-033.png",
+      "alt": "Imagen de un Pokémon",
       "answer": "Snorlax",
       "acceptedAnswers": [],
       "source": {
@@ -468,8 +468,8 @@
       "id": "pokemon-035",
       "type": "image",
       "difficulty": "medium",
-      "image": "/media/pokemon-1ra-generacion/staryu.png",
-      "alt": "Staryu",
+      "image": "/media/pokemon-1ra-generacion/asset-034.png",
+      "alt": "Imagen de un Pokémon",
       "answer": "Staryu",
       "acceptedAnswers": [],
       "source": {
@@ -482,8 +482,8 @@
       "id": "pokemon-014",
       "type": "image",
       "difficulty": "medium",
-      "image": "/media/pokemon-1ra-generacion/tentacool.png",
-      "alt": "Tentacool",
+      "image": "/media/pokemon-1ra-generacion/asset-035.png",
+      "alt": "Imagen de un Pokémon",
       "answer": "Tentacool",
       "acceptedAnswers": [],
       "source": {
@@ -496,8 +496,8 @@
       "id": "pokemon-tentacruel",
       "type": "image",
       "difficulty": "hard",
-      "image": "/media/pokemon-1ra-generacion/tentacruel.png",
-      "alt": "Tentacruel",
+      "image": "/media/pokemon-1ra-generacion/asset-036.png",
+      "alt": "Imagen de un Pokémon",
       "answer": "Tentacruel",
       "acceptedAnswers": [],
       "source": {
@@ -510,8 +510,8 @@
       "id": "pokemon-038",
       "type": "image",
       "difficulty": "medium",
-      "image": "/media/pokemon-1ra-generacion/vulpix.png",
-      "alt": "Vulpix",
+      "image": "/media/pokemon-1ra-generacion/asset-037.png",
+      "alt": "Imagen de un Pokémon",
       "answer": "Vulpix",
       "acceptedAnswers": [],
       "source": {
@@ -524,8 +524,8 @@
       "id": "pokemon-weedle",
       "type": "image",
       "difficulty": "easy",
-      "image": "/media/pokemon-1ra-generacion/weedle.png",
-      "alt": "Weedle",
+      "image": "/media/pokemon-1ra-generacion/asset-038.png",
+      "alt": "Imagen de un Pokémon",
       "answer": "Weedle",
       "acceptedAnswers": [],
       "source": {
@@ -538,8 +538,8 @@
       "id": "pokemon-weezing",
       "type": "image",
       "difficulty": "medium",
-      "image": "/media/pokemon-1ra-generacion/weezing.png",
-      "alt": "Weezing",
+      "image": "/media/pokemon-1ra-generacion/asset-039.png",
+      "alt": "Imagen de un Pokémon",
       "answer": "Weezing",
       "acceptedAnswers": [],
       "source": {
@@ -552,14 +552,574 @@
       "id": "pokemon-019",
       "type": "image",
       "difficulty": "hard",
-      "image": "/media/pokemon-1ra-generacion/zapdos.png",
-      "alt": "Zapdos",
+      "image": "/media/pokemon-1ra-generacion/asset-040.png",
+      "alt": "Imagen de un Pokémon",
       "answer": "Zapdos",
       "acceptedAnswers": [],
       "source": {
         "origin": "Archivo local proporcionado: zapdos.png",
         "author": null,
         "license": "No indicada"
+      }
+    },
+    {
+      "id": "pokemon-1ra-generacion-041",
+      "type": "image",
+      "difficulty": "easy",
+      "image": "/media/pokemon-1ra-generacion/asset-041.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Abra",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: abra.jpg",
+        "author": null,
+        "license": "No indicada; pendiente de verificación"
+      }
+    },
+    {
+      "id": "pokemon-1ra-generacion-042",
+      "type": "image",
+      "difficulty": "easy",
+      "image": "/media/pokemon-1ra-generacion/asset-042.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Aerodactyl",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: aerodactyl.jpg",
+        "author": null,
+        "license": "No indicada; pendiente de verificación"
+      }
+    },
+    {
+      "id": "pokemon-1ra-generacion-043",
+      "type": "image",
+      "difficulty": "easy",
+      "image": "/media/pokemon-1ra-generacion/asset-043.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Alakazam",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: alakazam.jpg",
+        "author": null,
+        "license": "No indicada; pendiente de verificación"
+      }
+    },
+    {
+      "id": "pokemon-1ra-generacion-044",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/pokemon-1ra-generacion/asset-044.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Arbok",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: arbok.jpg",
+        "author": null,
+        "license": "No indicada; pendiente de verificación"
+      }
+    },
+    {
+      "id": "pokemon-1ra-generacion-045",
+      "type": "image",
+      "difficulty": "easy",
+      "image": "/media/pokemon-1ra-generacion/asset-045.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Arcanine",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: arcanine.jpg",
+        "author": null,
+        "license": "No indicada; pendiente de verificación"
+      }
+    },
+    {
+      "id": "pokemon-1ra-generacion-046",
+      "type": "image",
+      "difficulty": "easy",
+      "image": "/media/pokemon-1ra-generacion/asset-046.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Butterfree",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: butterfree.jpg",
+        "author": null,
+        "license": "No indicada; pendiente de verificación"
+      }
+    },
+    {
+      "id": "pokemon-1ra-generacion-047",
+      "type": "image",
+      "difficulty": "easy",
+      "image": "/media/pokemon-1ra-generacion/asset-047.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Caterpie",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: caterpie.jpg",
+        "author": null,
+        "license": "No indicada; pendiente de verificación"
+      }
+    },
+    {
+      "id": "pokemon-1ra-generacion-048",
+      "type": "image",
+      "difficulty": "easy",
+      "image": "/media/pokemon-1ra-generacion/asset-048.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Charmeleon",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: charmeleon.jpg",
+        "author": null,
+        "license": "No indicada; pendiente de verificación"
+      }
+    },
+    {
+      "id": "pokemon-1ra-generacion-049",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/pokemon-1ra-generacion/asset-049.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Clefable",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: clefable.jpg",
+        "author": null,
+        "license": "No indicada; pendiente de verificación"
+      }
+    },
+    {
+      "id": "pokemon-1ra-generacion-050",
+      "type": "image",
+      "difficulty": "easy",
+      "image": "/media/pokemon-1ra-generacion/asset-050.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Clefairy",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: clefairy.jpg",
+        "author": null,
+        "license": "No indicada; pendiente de verificación"
+      }
+    },
+    {
+      "id": "pokemon-1ra-generacion-051",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/pokemon-1ra-generacion/asset-051.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Cloyster",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: cloyster.jpg",
+        "author": null,
+        "license": "No indicada; pendiente de verificación"
+      }
+    },
+    {
+      "id": "pokemon-1ra-generacion-052",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/pokemon-1ra-generacion/asset-052.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Dewgong",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: dewgong.jpg",
+        "author": null,
+        "license": "No indicada; pendiente de verificación"
+      }
+    },
+    {
+      "id": "pokemon-1ra-generacion-053",
+      "type": "image",
+      "difficulty": "easy",
+      "image": "/media/pokemon-1ra-generacion/asset-053.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Diglett",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: diglett.jpg",
+        "author": null,
+        "license": "No indicada; pendiente de verificación"
+      }
+    },
+    {
+      "id": "pokemon-1ra-generacion-054",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/pokemon-1ra-generacion/asset-054.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Dodrio",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: dodrio.jpg",
+        "author": null,
+        "license": "No indicada; pendiente de verificación"
+      }
+    },
+    {
+      "id": "pokemon-1ra-generacion-055",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/pokemon-1ra-generacion/asset-055.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Doduo",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: doduo.jpg",
+        "author": null,
+        "license": "No indicada; pendiente de verificación"
+      }
+    },
+    {
+      "id": "pokemon-1ra-generacion-056",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/pokemon-1ra-generacion/asset-056.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Dragonair",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: dragonair.jpg",
+        "author": null,
+        "license": "No indicada; pendiente de verificación"
+      }
+    },
+    {
+      "id": "pokemon-1ra-generacion-057",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/pokemon-1ra-generacion/asset-057.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Drowzee",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: drowzee.jpg",
+        "author": null,
+        "license": "No indicada; pendiente de verificación"
+      }
+    },
+    {
+      "id": "pokemon-1ra-generacion-058",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/pokemon-1ra-generacion/asset-058.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Dugtrio",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: dugtrio.jpg",
+        "author": null,
+        "license": "No indicada; pendiente de verificación"
+      }
+    },
+    {
+      "id": "pokemon-1ra-generacion-059",
+      "type": "image",
+      "difficulty": "easy",
+      "image": "/media/pokemon-1ra-generacion/asset-059.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Electabuzz",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: electabuzz.jpg",
+        "author": null,
+        "license": "No indicada; pendiente de verificación"
+      }
+    },
+    {
+      "id": "pokemon-1ra-generacion-060",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/pokemon-1ra-generacion/asset-060.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Electrode",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: electrode.jpg",
+        "author": null,
+        "license": "No indicada; pendiente de verificación"
+      }
+    },
+    {
+      "id": "pokemon-1ra-generacion-061",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/pokemon-1ra-generacion/asset-061.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Fearow",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: fearow.jpg",
+        "author": null,
+        "license": "No indicada; pendiente de verificación"
+      }
+    },
+    {
+      "id": "pokemon-1ra-generacion-062",
+      "type": "image",
+      "difficulty": "easy",
+      "image": "/media/pokemon-1ra-generacion/asset-062.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Flareon",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: flareon.jpg",
+        "author": null,
+        "license": "No indicada; pendiente de verificación"
+      }
+    },
+    {
+      "id": "pokemon-1ra-generacion-063",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/pokemon-1ra-generacion/asset-063.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Gloom",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: gloom.jpg",
+        "author": null,
+        "license": "No indicada; pendiente de verificación"
+      }
+    },
+    {
+      "id": "pokemon-1ra-generacion-064",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/pokemon-1ra-generacion/asset-064.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Goldeen",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: goldeen.jpg",
+        "author": null,
+        "license": "No indicada; pendiente de verificación"
+      }
+    },
+    {
+      "id": "pokemon-1ra-generacion-065",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/pokemon-1ra-generacion/asset-065.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Golduck",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: golduck.jpg",
+        "author": null,
+        "license": "No indicada; pendiente de verificación"
+      }
+    },
+    {
+      "id": "pokemon-1ra-generacion-066",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/pokemon-1ra-generacion/asset-066.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Golem",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: golem.jpg",
+        "author": null,
+        "license": "No indicada; pendiente de verificación"
+      }
+    },
+    {
+      "id": "pokemon-1ra-generacion-067",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/pokemon-1ra-generacion/asset-067.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Graveler",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: graveler.jpg",
+        "author": null,
+        "license": "No indicada; pendiente de verificación"
+      }
+    },
+    {
+      "id": "pokemon-1ra-generacion-068",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/pokemon-1ra-generacion/asset-068.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Hitmonchan",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: hitmonchan.jpg",
+        "author": null,
+        "license": "No indicada; pendiente de verificación"
+      }
+    },
+    {
+      "id": "pokemon-1ra-generacion-069",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/pokemon-1ra-generacion/asset-069.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Hitmonlee",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: hitmonlee.jpg",
+        "author": null,
+        "license": "No indicada; pendiente de verificación"
+      }
+    },
+    {
+      "id": "pokemon-1ra-generacion-070",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/pokemon-1ra-generacion/asset-070.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Horsea",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: horsea.jpg",
+        "author": null,
+        "license": "No indicada; pendiente de verificación"
+      }
+    },
+    {
+      "id": "pokemon-1ra-generacion-071",
+      "type": "image",
+      "difficulty": "easy",
+      "image": "/media/pokemon-1ra-generacion/asset-071.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Ivysaur",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: ivysaur.jpg",
+        "author": null,
+        "license": "No indicada; pendiente de verificación"
+      }
+    },
+    {
+      "id": "pokemon-1ra-generacion-072",
+      "type": "image",
+      "difficulty": "hard",
+      "image": "/media/pokemon-1ra-generacion/asset-072.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Kabuto",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: kabuto.jpg",
+        "author": null,
+        "license": "No indicada; pendiente de verificación"
+      }
+    },
+    {
+      "id": "pokemon-1ra-generacion-073",
+      "type": "image",
+      "difficulty": "hard",
+      "image": "/media/pokemon-1ra-generacion/asset-073.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Kabutops",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: kabutops.jpg",
+        "author": null,
+        "license": "No indicada; pendiente de verificación"
+      }
+    },
+    {
+      "id": "pokemon-1ra-generacion-074",
+      "type": "image",
+      "difficulty": "medium",
+      "image": "/media/pokemon-1ra-generacion/asset-074.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Kakuna",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: kakuna.jpg",
+        "author": null,
+        "license": "No indicada; pendiente de verificación"
+      }
+    },
+    {
+      "id": "pokemon-1ra-generacion-075",
+      "type": "image",
+      "difficulty": "hard",
+      "image": "/media/pokemon-1ra-generacion/asset-075.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Kingler",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: kingler.jpg",
+        "author": null,
+        "license": "No indicada; pendiente de verificación"
+      }
+    },
+    {
+      "id": "pokemon-1ra-generacion-076",
+      "type": "image",
+      "difficulty": "hard",
+      "image": "/media/pokemon-1ra-generacion/asset-076.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Machoke",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: machoke.jpg",
+        "author": null,
+        "license": "No indicada; pendiente de verificación"
+      }
+    },
+    {
+      "id": "pokemon-1ra-generacion-077",
+      "type": "image",
+      "difficulty": "hard",
+      "image": "/media/pokemon-1ra-generacion/asset-077.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Machop",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: machop.jpg",
+        "author": null,
+        "license": "No indicada; pendiente de verificación"
+      }
+    },
+    {
+      "id": "pokemon-1ra-generacion-078",
+      "type": "image",
+      "difficulty": "hard",
+      "image": "/media/pokemon-1ra-generacion/asset-078.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Marowak",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: marowak.jpg",
+        "author": null,
+        "license": "No indicada; pendiente de verificación"
+      }
+    },
+    {
+      "id": "pokemon-1ra-generacion-079",
+      "type": "image",
+      "difficulty": "hard",
+      "image": "/media/pokemon-1ra-generacion/asset-079.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Omanyte",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: omanyte.jpg",
+        "author": null,
+        "license": "No indicada; pendiente de verificación"
+      }
+    },
+    {
+      "id": "pokemon-1ra-generacion-080",
+      "type": "image",
+      "difficulty": "hard",
+      "image": "/media/pokemon-1ra-generacion/asset-080.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Porygon",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: porygon.jpg",
+        "author": null,
+        "license": "No indicada; pendiente de verificación"
       }
     }
   ]

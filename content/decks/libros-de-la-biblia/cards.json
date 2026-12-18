@@ -1,0 +1,570 @@
+{
+  "schemaVersion": 1,
+  "id": "libros-de-la-biblia",
+  "version": 2,
+  "generator": null,
+  "cards": [
+    {
+      "id": "libros-de-la-biblia-001",
+      "type": "text",
+      "prompt": "El libro antes de Éxodo es… ¿Cuál es?",
+      "answer": "Génesis",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "libros-de-la-biblia-002",
+      "type": "text",
+      "prompt": "El libro antes de Números es… ¿Cuál es?",
+      "answer": "Levítico",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "libros-de-la-biblia-003",
+      "type": "text",
+      "prompt": "El libro antes de Deuteronomio es… ¿Cuál es?",
+      "answer": "Números",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "libros-de-la-biblia-004",
+      "type": "text",
+      "prompt": "El libro antes de Josué es… ¿Cuál es?",
+      "answer": "Deuteronomio",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "libros-de-la-biblia-005",
+      "type": "text",
+      "prompt": "El libro antes de 1 Samuel es… ¿Cuál es?",
+      "answer": "Rut",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "libros-de-la-biblia-006",
+      "type": "text",
+      "prompt": "El libro antes de 2 Samuel es… ¿Cuál es?",
+      "answer": "1 Samuel",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "libros-de-la-biblia-007",
+      "type": "text",
+      "prompt": "El libro antes de 1 Reyes es… ¿Cuál es?",
+      "answer": "2 Samuel",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "libros-de-la-biblia-008",
+      "type": "text",
+      "prompt": "El libro antes de 2 Crónicas es… ¿Cuál es?",
+      "answer": "1 Crónicas",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "libros-de-la-biblia-009",
+      "type": "text",
+      "prompt": "El libro antes de Esdras es… ¿Cuál es?",
+      "answer": "2 Crónicas",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "libros-de-la-biblia-010",
+      "type": "text",
+      "prompt": "El libro antes de Ester es… ¿Cuál es?",
+      "answer": "Nehemías",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "libros-de-la-biblia-011",
+      "type": "text",
+      "prompt": "El libro antes de Job es… ¿Cuál es?",
+      "answer": "Ester",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "libros-de-la-biblia-012",
+      "type": "text",
+      "prompt": "El libro antes de Salmos es… ¿Cuál es?",
+      "answer": "Job",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "libros-de-la-biblia-013",
+      "type": "text",
+      "prompt": "El libro antes de Cantares es… ¿Cuál es?",
+      "answer": "Eclesiastés",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "libros-de-la-biblia-014",
+      "type": "text",
+      "prompt": "El libro antes de Isaías es… ¿Cuál es?",
+      "answer": "Cantares",
+      "acceptedAnswers": [
+        "Cantar de los Cantares"
+      ]
+    },
+    {
+      "id": "libros-de-la-biblia-015",
+      "type": "text",
+      "prompt": "El libro antes de Jeremías es… ¿Cuál es?",
+      "answer": "Isaías",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "libros-de-la-biblia-016",
+      "type": "text",
+      "prompt": "El libro antes de Daniel es… ¿Cuál es?",
+      "answer": "Ezequiel",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "libros-de-la-biblia-017",
+      "type": "text",
+      "prompt": "El libro antes de Oseas es… ¿Cuál es?",
+      "answer": "Daniel",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "libros-de-la-biblia-018",
+      "type": "text",
+      "prompt": "El libro antes de Abdías es… ¿Cuál es?",
+      "answer": "Amós",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "libros-de-la-biblia-019",
+      "type": "text",
+      "prompt": "El libro antes de Jonás es… ¿Cuál es?",
+      "answer": "Abdías",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "libros-de-la-biblia-020",
+      "type": "text",
+      "prompt": "El libro antes de Miqueas es… ¿Cuál es?",
+      "answer": "Jonás",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "libros-de-la-biblia-021",
+      "type": "text",
+      "prompt": "El libro antes de Habacuc es… ¿Cuál es?",
+      "answer": "Nahúm",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "libros-de-la-biblia-022",
+      "type": "text",
+      "prompt": "El libro antes de Sofonías es… ¿Cuál es?",
+      "answer": "Habacuc",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "libros-de-la-biblia-023",
+      "type": "text",
+      "prompt": "El libro antes de Hageo es… ¿Cuál es?",
+      "answer": "Sofonías",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "libros-de-la-biblia-024",
+      "type": "text",
+      "prompt": "El libro antes de Mateo es… ¿Cuál es?",
+      "answer": "Malaquías",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "libros-de-la-biblia-025",
+      "type": "text",
+      "prompt": "El libro antes de Marcos es… ¿Cuál es?",
+      "answer": "Mateo",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "libros-de-la-biblia-026",
+      "type": "text",
+      "prompt": "El libro antes de Juan es… ¿Cuál es?",
+      "answer": "Lucas",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "libros-de-la-biblia-027",
+      "type": "text",
+      "prompt": "El libro antes de Hechos es… ¿Cuál es?",
+      "answer": "Juan",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "libros-de-la-biblia-028",
+      "type": "text",
+      "prompt": "El libro antes de Romanos es… ¿Cuál es?",
+      "answer": "Hechos",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "libros-de-la-biblia-029",
+      "type": "text",
+      "prompt": "El libro antes de Gálatas es… ¿Cuál es?",
+      "answer": "2 Corintios",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "libros-de-la-biblia-030",
+      "type": "text",
+      "prompt": "El libro antes de Efesios es… ¿Cuál es?",
+      "answer": "Gálatas",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "libros-de-la-biblia-031",
+      "type": "text",
+      "prompt": "El libro antes de Filipenses es… ¿Cuál es?",
+      "answer": "Efesios",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "libros-de-la-biblia-032",
+      "type": "text",
+      "prompt": "El libro antes de 2 Tesalonicenses es… ¿Cuál es?",
+      "answer": "1 Tesalonicenses",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "libros-de-la-biblia-033",
+      "type": "text",
+      "prompt": "El libro antes de 1 Timoteo es… ¿Cuál es?",
+      "answer": "2 Tesalonicenses",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "libros-de-la-biblia-034",
+      "type": "text",
+      "prompt": "El libro antes de Filemón es… ¿Cuál es?",
+      "answer": "Tito",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "libros-de-la-biblia-035",
+      "type": "text",
+      "prompt": "El libro antes de Hebreos es… ¿Cuál es?",
+      "answer": "Filemón",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "libros-de-la-biblia-036",
+      "type": "text",
+      "prompt": "El libro antes de Santiago es… ¿Cuál es?",
+      "answer": "Hebreos",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "libros-de-la-biblia-037",
+      "type": "text",
+      "prompt": "El libro antes de 2 Juan es… ¿Cuál es?",
+      "answer": "1 Juan",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "libros-de-la-biblia-038",
+      "type": "text",
+      "prompt": "El libro antes de 3 Juan es… ¿Cuál es?",
+      "answer": "2 Juan",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "libros-de-la-biblia-039",
+      "type": "text",
+      "prompt": "El libro antes de Judas es… ¿Cuál es?",
+      "answer": "3 Juan",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "libros-de-la-biblia-040",
+      "type": "text",
+      "prompt": "El libro antes de Apocalipsis es… ¿Cuál es?",
+      "answer": "Judas",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "libros-de-la-biblia-041",
+      "type": "text",
+      "prompt": "El libro después de Génesis es… ¿Cuál es?",
+      "answer": "Éxodo",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "libros-de-la-biblia-042",
+      "type": "text",
+      "prompt": "El libro después de Éxodo es… ¿Cuál es?",
+      "answer": "Levítico",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "libros-de-la-biblia-043",
+      "type": "text",
+      "prompt": "El libro después de Deuteronomio es… ¿Cuál es?",
+      "answer": "Josué",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "libros-de-la-biblia-044",
+      "type": "text",
+      "prompt": "El libro después de Josué es… ¿Cuál es?",
+      "answer": "Jueces",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "libros-de-la-biblia-045",
+      "type": "text",
+      "prompt": "El libro después de Jueces es… ¿Cuál es?",
+      "answer": "Rut",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "libros-de-la-biblia-046",
+      "type": "text",
+      "prompt": "El libro después de 2 Samuel es… ¿Cuál es?",
+      "answer": "1 Reyes",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "libros-de-la-biblia-047",
+      "type": "text",
+      "prompt": "El libro después de 1 Reyes es… ¿Cuál es?",
+      "answer": "2 Reyes",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "libros-de-la-biblia-048",
+      "type": "text",
+      "prompt": "El libro después de 2 Reyes es… ¿Cuál es?",
+      "answer": "1 Crónicas",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "libros-de-la-biblia-049",
+      "type": "text",
+      "prompt": "El libro después de 2 Crónicas es… ¿Cuál es?",
+      "answer": "Esdras",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "libros-de-la-biblia-050",
+      "type": "text",
+      "prompt": "El libro después de Esdras es… ¿Cuál es?",
+      "answer": "Nehemías",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "libros-de-la-biblia-051",
+      "type": "text",
+      "prompt": "El libro después de Job es… ¿Cuál es?",
+      "answer": "Salmos",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "libros-de-la-biblia-052",
+      "type": "text",
+      "prompt": "El libro después de Salmos es… ¿Cuál es?",
+      "answer": "Proverbios",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "libros-de-la-biblia-053",
+      "type": "text",
+      "prompt": "El libro después de Proverbios es… ¿Cuál es?",
+      "answer": "Eclesiastés",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "libros-de-la-biblia-054",
+      "type": "text",
+      "prompt": "El libro después de Isaías es… ¿Cuál es?",
+      "answer": "Jeremías",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "libros-de-la-biblia-055",
+      "type": "text",
+      "prompt": "El libro después de Jeremías es… ¿Cuál es?",
+      "answer": "Lamentaciones",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "libros-de-la-biblia-056",
+      "type": "text",
+      "prompt": "El libro después de Lamentaciones es… ¿Cuál es?",
+      "answer": "Ezequiel",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "libros-de-la-biblia-057",
+      "type": "text",
+      "prompt": "El libro después de Daniel es… ¿Cuál es?",
+      "answer": "Oseas",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "libros-de-la-biblia-058",
+      "type": "text",
+      "prompt": "El libro después de Oseas es… ¿Cuál es?",
+      "answer": "Joel",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "libros-de-la-biblia-059",
+      "type": "text",
+      "prompt": "El libro después de Joel es… ¿Cuál es?",
+      "answer": "Amós",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "libros-de-la-biblia-060",
+      "type": "text",
+      "prompt": "El libro después de Jonás es… ¿Cuál es?",
+      "answer": "Miqueas",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "libros-de-la-biblia-061",
+      "type": "text",
+      "prompt": "El libro después de Miqueas es… ¿Cuál es?",
+      "answer": "Nahúm",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "libros-de-la-biblia-062",
+      "type": "text",
+      "prompt": "El libro después de Sofonías es… ¿Cuál es?",
+      "answer": "Hageo",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "libros-de-la-biblia-063",
+      "type": "text",
+      "prompt": "El libro después de Hageo es… ¿Cuál es?",
+      "answer": "Zacarías",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "libros-de-la-biblia-064",
+      "type": "text",
+      "prompt": "El libro después de Zacarías es… ¿Cuál es?",
+      "answer": "Malaquías",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "libros-de-la-biblia-065",
+      "type": "text",
+      "prompt": "El libro después de Mateo es… ¿Cuál es?",
+      "answer": "Marcos",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "libros-de-la-biblia-066",
+      "type": "text",
+      "prompt": "El libro después de Marcos es… ¿Cuál es?",
+      "answer": "Lucas",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "libros-de-la-biblia-067",
+      "type": "text",
+      "prompt": "El libro después de Hechos es… ¿Cuál es?",
+      "answer": "Romanos",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "libros-de-la-biblia-068",
+      "type": "text",
+      "prompt": "El libro después de Romanos es… ¿Cuál es?",
+      "answer": "1 Corintios",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "libros-de-la-biblia-069",
+      "type": "text",
+      "prompt": "El libro después de 1 Corintios es… ¿Cuál es?",
+      "answer": "2 Corintios",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "libros-de-la-biblia-070",
+      "type": "text",
+      "prompt": "El libro después de Efesios es… ¿Cuál es?",
+      "answer": "Filipenses",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "libros-de-la-biblia-071",
+      "type": "text",
+      "prompt": "El libro después de Filipenses es… ¿Cuál es?",
+      "answer": "Colosenses",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "libros-de-la-biblia-072",
+      "type": "text",
+      "prompt": "El libro después de Colosenses es… ¿Cuál es?",
+      "answer": "1 Tesalonicenses",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "libros-de-la-biblia-073",
+      "type": "text",
+      "prompt": "El libro después de 2 Tesalonicenses es… ¿Cuál es?",
+      "answer": "1 Timoteo",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "libros-de-la-biblia-074",
+      "type": "text",
+      "prompt": "El libro después de 1 Timoteo es… ¿Cuál es?",
+      "answer": "2 Timoteo",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "libros-de-la-biblia-075",
+      "type": "text",
+      "prompt": "El libro después de 2 Timoteo es… ¿Cuál es?",
+      "answer": "Tito",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "libros-de-la-biblia-076",
+      "type": "text",
+      "prompt": "El libro después de Hebreos es… ¿Cuál es?",
+      "answer": "Santiago",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "libros-de-la-biblia-077",
+      "type": "text",
+      "prompt": "El libro después de Santiago es… ¿Cuál es?",
+      "answer": "1 Pedro",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "libros-de-la-biblia-078",
+      "type": "text",
+      "prompt": "El libro después de 1 Pedro es… ¿Cuál es?",
+      "answer": "2 Pedro",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "libros-de-la-biblia-079",
+      "type": "text",
+      "prompt": "El libro después de 2 Pedro es… ¿Cuál es?",
+      "answer": "1 Juan",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "libros-de-la-biblia-080",
+      "type": "text",
+      "prompt": "El libro después de Judas es… ¿Cuál es?",
+      "answer": "Apocalipsis",
+      "acceptedAnswers": []
+    }
+  ]
+}

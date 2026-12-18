@@ -7,6 +7,33 @@ const roundImage = document.querySelector("#round-image");
 const ambientImage = document.querySelector("#ambient-image");
 const textPrompt = document.querySelector("#text-prompt");
 const answerZone = document.querySelector(".answer-zone");
+const countdownOverlay = document.querySelector("#screen-countdown");
+const countdownValueElement = document.querySelector("#screen-countdown-value");
+const enableAudioButton = document.querySelector("#enable-audio");
+const enableClipAudioButton = document.querySelector("#enable-audio-clip");
+const audioStage = document.querySelector("#audio-stage");
+const audioStageLabel = document.querySelector("#audio-stage-label");
+const audioStageAnswer = document.querySelector("#audio-stage-answer");
+const scoreboard = document.querySelector(".scoreboard");
+const publicReveal = document.querySelector("#public-reveal");
+const publicRevealText = document.querySelector("#public-reveal-text");
+const attemptsGoal = document.querySelector("#attempts-goal");
+const attemptsGoalValue = document.querySelector("#attempts-goal-value");
+const playerOneAttemptInfo = document.querySelector("#player-one-attempt-info");
+const playerOneScore = document.querySelector("#player-one-score");
+const playerOneLives = document.querySelector("#player-one-lives");
+const playerOneTurn = document.querySelector("#player-one-turn");
+const playerTwoAttemptInfo = document.querySelector("#player-two-attempt-info");
+const playerTwoScore = document.querySelector("#player-two-score");
+const playerTwoLives = document.querySelector("#player-two-lives");
+const playerTwoTurn = document.querySelector("#player-two-turn");
+const closingMessage = document.querySelector("#closing-message");
+const closingAttemptResult = document.querySelector("#closing-attempt-result");
+const closingWinner = document.querySelector("#closing-winner");
+const closingPlayerOneName = document.querySelector("#closing-player-one-name");
+const closingPlayerTwoName = document.querySelector("#closing-player-two-name");
+const closingPlayerOneScore = document.querySelector("#closing-player-one-score");
+const closingPlayerTwoScore = document.querySelector("#closing-player-two-score");
 
 const MUSIC_VOLUME = 0.18;
 const DUCKED_MUSIC_VOLUME = 0.055;
@@ -15,11 +42,13 @@ const duelSong = new Audio("/sounds/duel_song.mp3");
 const correctSound = new Audio("/sounds/correct_answer.mp3");
 const wrongSound = new Audio("/sounds/wrong_answer.mp3");
 const endSound = new Audio("/sounds/end_round.mp3");
+const roundClip = new Audio("/sounds/correct_answer.mp3");
 duelSong.loop = true;
 duelSong.preload = "auto";
 correctSound.preload = "auto";
 wrongSound.preload = "auto";
 endSound.preload = "auto";
+roundClip.preload = "none";
 duelSong.volume = MUSIC_VOLUME;
 correctSound.volume = 0.78;
 wrongSound.volume = 0.78;
@@ -43,6 +72,83 @@ let audioGestureRequired = true;
 let silentPreflightActive = false;
 let silentPreflightPending = false;
 let duckTimer = null;
+let countdownAudioContext = null;
+let pendingCountdownCue = null;
+let lastCountdownCueKey = null;
+let lastRoundClipKey = null;
+let roundClipStartTimer = null;
+let scheduledRoundClipKey = null;
+let previousAttemptsSnapshot = null;
+let activeRoundClipPlayback = null;
+let activeImageDisplayRequest = null;
+const screenClientId = (() => {
+  const createId = () => window.crypto?.randomUUID?.() || `${Date.now()}-${Math.random().toString(36).slice(2)}`;
+  try {
+    const existing = sessionStorage.getItem("december-screen-client-id");
+    if (existing) return existing;
+    const created = createId();
+    sessionStorage.setItem("december-screen-client-id", created);
+    return created;
+  } catch {
+    const prefix = "december-screen-client:";
+    try {
+      if (window.name.startsWith(prefix)) return window.name.slice(prefix.length);
+      const created = createId();
+      window.name = `${prefix}${created}`;
+      return created;
+    } catch {
+      return createId();
+    }
+  }
+})();
+
+function sendImageDisplayEvent(event, request, retry = 0) {
+  if (!request || activeImageDisplayRequest !== request) return Promise.resolve(null);
+  return fetch("/api/image-display", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    keepalive: true,
+    body: JSON.stringify({
+      gameId: request.gameId,
+      sequence: request.sequence,
+      clientId: screenClientId,
+      event,
+    }),
+  }).then(async (response) => {
+    const result = { ok: response.ok, status: response.status, body: await response.json() };
+    if (!result.ok && result.status !== 409 && retry < 8 && activeImageDisplayRequest === request) {
+      window.setTimeout(() => sendImageDisplayEvent(event, request, retry + 1), 500);
+    }
+    return result;
+  }).catch(() => {
+    if (retry < 8 && activeImageDisplayRequest === request) {
+      window.setTimeout(() => sendImageDisplayEvent(event, request, retry + 1), 500);
+    }
+    return null;
+  });
+}
+
+roundImage.addEventListener("load", () => {
+  const request = activeImageDisplayRequest;
+  if (!request || roundImage.getAttribute("src") !== request.displaySrc
+    || roundImage.currentSrc && !roundImage.currentSrc.includes(`dg-image-seq=${request.sequence}`)) return;
+  const decoded = typeof roundImage.decode === "function" ? roundImage.decode() : Promise.resolve();
+  Promise.resolve(decoded)
+    .then(() => {
+      if (activeImageDisplayRequest === request) sendImageDisplayEvent("loaded", request);
+    })
+    .catch(() => {
+      if (activeImageDisplayRequest === request) sendImageDisplayEvent("error", request);
+    });
+});
+
+roundImage.addEventListener("error", () => {
+  const request = activeImageDisplayRequest;
+  if (request && roundImage.getAttribute("src") === request.displaySrc
+    && (!roundImage.currentSrc || roundImage.currentSrc.includes(`dg-image-seq=${request.sequence}`))) {
+    sendImageDisplayEvent("error", request);
+  }
+});
 
 function setConnection(online) {
   const dot = waitingConnection.querySelector(".status-dot");
@@ -52,10 +158,100 @@ function setConnection(online) {
 
 function showAudioEnableButton() {
   audioGestureRequired = true;
+  if (enableAudioButton && !countdownOverlay.hidden) enableAudioButton.hidden = false;
+  if (enableClipAudioButton && pendingAudioEvent?.kind === "clip" && !audioStage.hidden) enableClipAudioButton.hidden = false;
 }
 
 function hideAudioEnableButton() {
   audioGestureRequired = false;
+  if (enableAudioButton) enableAudioButton.hidden = true;
+  if (enableClipAudioButton) enableClipAudioButton.hidden = true;
+}
+
+function unlockCountdownAudioFromGesture() {
+  const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+  if (!AudioContextClass) return;
+  try {
+    if (!countdownAudioContext) countdownAudioContext = new AudioContextClass();
+    if (countdownAudioContext.state === "suspended") {
+      countdownAudioContext.resume().then(() => {
+        if (pendingCountdownCue) {
+          const pending = pendingCountdownCue;
+          pendingCountdownCue = null;
+          playCountdownPercussion(pending.value, pending.gameId);
+        }
+      }).catch(showAudioEnableButton);
+    } else if (pendingCountdownCue) {
+      const pending = pendingCountdownCue;
+      pendingCountdownCue = null;
+      playCountdownPercussion(pending.value, pending.gameId);
+    }
+  } catch {
+    showAudioEnableButton();
+  }
+}
+
+function playCountdownPercussion(value, gameId) {
+  const key = `${gameId}:${value}`;
+  if (lastCountdownCueKey === key) return;
+  let playedKeys = [];
+  try { playedKeys = JSON.parse(sessionStorage.getItem("december-countdown-cues") || "[]"); } catch {}
+  if (playedKeys.includes(key)) return;
+  const context = countdownAudioContext;
+  if (!context || context.state !== "running") {
+    pendingCountdownCue = { value, gameId };
+    showAudioEnableButton();
+    return;
+  }
+  lastCountdownCueKey = key;
+  try { sessionStorage.setItem("december-countdown-cues", JSON.stringify([...playedKeys, key].slice(-32))); } catch {}
+  try {
+    const now = context.currentTime;
+    const makeTone = (frequency, endFrequency, duration, peak, type = "sine", delay = 0) => {
+      const oscillator = context.createOscillator();
+      const gain = context.createGain();
+      oscillator.type = type;
+      oscillator.frequency.setValueAtTime(frequency, now + delay);
+      oscillator.frequency.exponentialRampToValueAtTime(Math.max(20, endFrequency), now + delay + duration);
+      gain.gain.setValueAtTime(0.0001, now + delay);
+      gain.gain.exponentialRampToValueAtTime(peak, now + delay + 0.012);
+      gain.gain.exponentialRampToValueAtTime(0.0001, now + delay + duration);
+      oscillator.connect(gain);
+      gain.connect(context.destination);
+      oscillator.start(now + delay);
+      oscillator.stop(now + delay + duration + 0.02);
+    };
+    if (value === "¡YA!") {
+      makeTone(180, 48, 0.32, 0.7, "triangle");
+      makeTone(720, 240, 0.2, 0.24, "sine", 0.025);
+    } else {
+      makeTone(145, 54, 0.2, 0.55, "triangle");
+    }
+  } catch {
+    showAudioEnableButton();
+  }
+}
+
+function processCountdownSound(state) {
+  const value = state.countdownValue;
+  if (!value || !state.gameId) {
+    if (pendingCountdownCue?.gameId === state.gameId) pendingCountdownCue = null;
+    return;
+  }
+  const key = `${state.gameId}:${value}`;
+  if (lastCountdownCueKey === key) return;
+  let playedKeys = [];
+  try { playedKeys = JSON.parse(sessionStorage.getItem("december-countdown-cues") || "[]"); } catch {}
+  if (playedKeys.includes(key)) return;
+  playCountdownPercussion(value, state.gameId);
+}
+
+function renderCountdown(state) {
+  const value = state.countdownValue || null;
+  countdownOverlay.hidden = !value;
+  countdownValueElement.textContent = value || "";
+  countdownOverlay.classList.toggle("is-go", value === "¡YA!");
+  enableAudioButton.hidden = true;
 }
 
 function saveMusicPosition() {
@@ -173,23 +369,192 @@ function playOneShot(kind, state) {
   }
 }
 
+function sendAudioPlaybackEvent(event, playback) {
+  if (!playback) return Promise.resolve(null);
+  return fetch("/api/audio-playback", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    keepalive: event !== "started",
+    body: JSON.stringify({
+      gameId: playback.gameId,
+      sequence: playback.sequence,
+      clientId: playback.clientId,
+      playbackId: playback.playbackId,
+      playbackStartedAt: playback.playbackStartedAt,
+      event,
+    }),
+  }).then(async (response) => ({ ok: response.ok, body: await response.json() }))
+    .catch(() => null);
+}
+
+function stopRoundClip() {
+  if (roundClipStartTimer !== null) window.clearTimeout(roundClipStartTimer);
+  roundClipStartTimer = null;
+  scheduledRoundClipKey = null;
+  activeRoundClipPlayback = null;
+  roundClip.pause();
+  try { roundClip.currentTime = 0; } catch {}
+  if (pendingAudioEvent?.kind === "clip") pendingAudioEvent = null;
+}
+
+function scheduleRoundClip(state) {
+  const key = `${state.gameId}:${state.audioPlaySequence}`;
+  if (scheduledRoundClipKey === key) return;
+  if (roundClipStartTimer !== null) window.clearTimeout(roundClipStartTimer);
+  scheduledRoundClipKey = key;
+  roundClipStartTimer = window.setTimeout(() => {
+    roundClipStartTimer = null;
+    scheduledRoundClipKey = null;
+    const current = previousAudioState;
+    if (current?.status !== "playing" || current.gameId !== state.gameId
+      || current.audioPlaySequence !== state.audioPlaySequence || current.audioUrl !== state.audioUrl
+      || current.countdownValue || !["turn", "listening"].includes(current.phase)) return;
+    playRoundClip(state);
+  }, 350);
+}
+
+function playRoundClip(state, fromGesture = false) {
+  if (!state.audioUrl || !state.gameId || state.audioPlaySequence === null) return;
+  const key = `${state.gameId}:${state.audioPlaySequence}`;
+  if (lastRoundClipKey === key && !(fromGesture && pendingAudioEvent?.kind === "clip" && pendingAudioEvent.key === key)) return;
+  lastRoundClipKey = key;
+  stopRoundClip();
+  const playback = {
+    key,
+    gameId: state.gameId,
+    sequence: state.audioPlaySequence,
+    clientId: screenClientId,
+    playbackId: `${Date.now()}-${Math.random().toString(36).slice(2)}`,
+    playbackStartedAt: Date.now(),
+    endedSent: false,
+    errorSent: false,
+  };
+  activeRoundClipPlayback = playback;
+  roundClip.src = state.audioUrl;
+
+  const reportStarted = () => {
+    if (activeRoundClipPlayback !== playback) return;
+    pendingAudioEvent = null;
+    audioActivated = true;
+    hideAudioEnableButton();
+    sendAudioPlaybackEvent("started", playback).then((result) => {
+      if (result?.ok && result.body?.accepted === false && activeRoundClipPlayback === playback) stopRoundClip();
+    });
+  };
+  const reportFailure = () => {
+    if (activeRoundClipPlayback !== playback || playback.errorSent) return;
+    playback.errorSent = true;
+    pendingAudioEvent = { kind: "clip", key, gameId: playback.gameId, sequence: playback.sequence };
+    showAudioEnableButton();
+    sendAudioPlaybackEvent("error", playback);
+  };
+
+  try {
+    const request = roundClip.play();
+    if (request && typeof request.then === "function") request.then(reportStarted).catch(reportFailure);
+    else reportStarted();
+  } catch {
+    reportFailure();
+  }
+}
+
+roundClip.addEventListener("ended", () => {
+  const playback = activeRoundClipPlayback;
+  if (!playback || playback.endedSent) return;
+  playback.endedSent = true;
+  pendingAudioEvent = null;
+  hideAudioEnableButton();
+  sendAudioPlaybackEvent("ended", playback);
+});
+roundClip.addEventListener("error", () => {
+  const playback = activeRoundClipPlayback;
+  if (playback) {
+    if (playback.errorSent) return;
+    playback.errorSent = true;
+    pendingAudioEvent = { kind: "clip", key: playback.key, gameId: playback.gameId, sequence: playback.sequence };
+    sendAudioPlaybackEvent("error", playback);
+  }
+  showAudioEnableButton();
+});
+
+function audioStateSnapshot(state) {
+  return {
+    status: state.status,
+    phase: state.phase,
+    version: state.version,
+    gameId: state.gameId,
+    mode: state.mode,
+    gameMode: gameModeForState(state),
+    cardType: state.cardType,
+    audioUrl: state.audioUrl,
+    audioPlaySequence: state.audioPlaySequence,
+    countdownValue: state.countdownValue,
+    players: Array.isArray(state.players) ? state.players.map((player) => ({ score: player.score, attemptsRemaining: player.attemptsRemaining })) : [],
+  };
+}
+
 function processAudioState(state) {
   const previous = previousAudioState;
+  const gameMode = gameModeForState(state);
+  const suppressGameMusic = ["letra-de-canciones", "sonidos-populares"].includes(state.categoryId);
+  const hasAudioCard = state.status === "playing" && state.cardType === "audio" && Boolean(state.audioUrl);
+  const clipInProgress = hasAudioCard
+    && (state.audioPlaybackStatus === undefined || ["pending", "playing"].includes(state.audioPlaybackStatus));
+
+  const duelAudioWaiting = hasAudioCard && state.phase === "listening";
+  const previousAudioIsDifferent = previous?.status === "playing" && previous.gameId === state.gameId
+    && previous.cardType === "audio"
+    && (!hasAudioCard || previous.audioPlaySequence !== state.audioPlaySequence);
+  if (previousAudioIsDifferent || (hasAudioCard && state.phase === "revealing")) stopRoundClip();
+
+  if (duelAudioWaiting) {
+    if (clipInProgress || suppressGameMusic) stopDuelMusic();
+    else startDuelMusic(state);
+    if (state.audioPlaybackStatus === "pending" && !state.countdownValue) {
+      const key = `${state.gameId}:${state.audioPlaySequence}`;
+      const needsBreather = previous?.gameId !== state.gameId || previous.audioUrl !== state.audioUrl
+        || (previous.countdownValue === "¡YA!" && !state.countdownValue);
+      if (scheduledRoundClipKey !== key) {
+        if (needsBreather && lastRoundClipKey !== key) scheduleRoundClip(state);
+        else playRoundClip(state);
+      }
+    }
+    else if (!clipInProgress) stopRoundClip();
+    previousAudioState = audioStateSnapshot(state);
+    return;
+  }
+
   if (state.status === "playing") {
-    startDuelMusic(state);
+    if (clipInProgress || suppressGameMusic) stopDuelMusic();
+    else startDuelMusic(state);
+    if (hasAudioCard && clipInProgress && state.phase === "turn" && !state.countdownValue) {
+      const key = `${state.gameId}:${state.audioPlaySequence}`;
+      const needsBreather = previous?.gameId !== state.gameId || previous.audioUrl !== state.audioUrl
+        || (previous.countdownValue === "¡YA!" && !state.countdownValue);
+      if (scheduledRoundClipKey !== key) {
+        if (needsBreather && lastRoundClipKey !== key) scheduleRoundClip(state);
+        else playRoundClip(state);
+      }
+    } else stopRoundClip();
     const answerTransition = previous
       && previous.status === "playing"
       && previous.gameId === state.gameId
-      && previous.phase === "turn"
+      && ["turn", "listening"].includes(previous.phase)
       && state.phase === "revealing"
       && previous.version !== state.version;
+    const wrongAttemptTransition = gameMode === "attempts"
+      && previous?.status === "playing"
+      && previous.gameId === state.gameId
+      && (state.players || []).some((player, index) => Number(player.attemptsRemaining) < Number(previous.players?.[index]?.attemptsRemaining));
     const eventKey = `${state.gameId}:${state.version}`;
-    if (answerTransition && lastOutcomeEventKey !== eventKey) {
+    if ((answerTransition || wrongAttemptTransition) && lastOutcomeEventKey !== eventKey) {
       lastOutcomeEventKey = eventKey;
-      playOneShot(state.revealOutcome === "pass" ? "wrong" : "correct", state);
+      const outcome = wrongAttemptTransition && !answerTransition || state.revealOutcome === "pass" ? "wrong" : "correct";
+      playOneShot(outcome, state);
     }
   } else {
-    const endedThisPage = state.status === "finished"
+    stopRoundClip();
+    const endedThisPage = ["finished", "deck_exhausted"].includes(state.status)
       && previous?.status === "playing"
       && previous.gameId === state.gameId
       && endSoundedGameId !== state.gameId;
@@ -200,7 +565,7 @@ function processAudioState(state) {
       stopDuelMusic();
     }
   }
-  previousAudioState = { status: state.status, phase: state.phase, version: state.version, gameId: state.gameId };
+  previousAudioState = audioStateSnapshot(state);
 }
 
 duelSong.addEventListener("loadedmetadata", restoreMusicPosition);
@@ -243,8 +608,13 @@ function silentlyUnlockAudio(audio, { keepPlaying = false, restoreVolume = 1 } =
 }
 
 function activateAudioFromGesture() {
-  if (audioActivated || silentPreflightPending) return;
+  unlockCountdownAudioFromGesture();
   const state = previousAudioState;
+  if (state?.status === "playing" && state.cardType === "audio" && pendingAudioEvent?.kind === "clip" && pendingAudioEvent.gameId === state.gameId) {
+    playRoundClip(state, true);
+    return;
+  }
+  if (audioActivated || silentPreflightPending) return;
   blockedMusicGameId = null;
   if (state?.status === "finished" && pendingAudioEvent?.kind === "end" && pendingAudioEvent.gameId === state.gameId) {
     const pending = pendingAudioEvent;
@@ -269,13 +639,14 @@ function activateAudioFromGesture() {
     : silentlyUnlockAudio(duelSong, { keepPlaying: true, restoreVolume: MUSIC_VOLUME });
   Promise.all([
     musicUnlock,
+    silentlyUnlockAudio(roundClip, { restoreVolume: 1 }),
     silentlyUnlockAudio(correctSound, { restoreVolume: 0.78 }),
     silentlyUnlockAudio(wrongSound, { restoreVolume: 0.78 }),
     silentlyUnlockAudio(endSound, { restoreVolume: 0.72 }),
-  ]).then(([musicReady, correctReady, wrongReady, endReady]) => {
+  ]).then(([musicReady, clipReady, correctReady, wrongReady, endReady]) => {
     silentPreflightPending = false;
     silentPreflightActive = musicReady;
-    audioActivated = musicReady && correctReady && wrongReady && endReady;
+    audioActivated = musicReady && clipReady && correctReady && wrongReady && endReady;
     if (audioActivated) {
       blockedMusicGameId = null;
       pendingAudioEvent = null;
@@ -301,8 +672,63 @@ function stopFinishTransition() {
   finishStarted = false;
   finishComplete = false;
   gameView.classList.remove("is-ending");
-  closingView.classList.remove("is-rising");
+  closingView.classList.remove("is-rising", "is-final-score", "is-final-score-rising");
   closingView.hidden = true;
+  closingAttemptResult.hidden = true;
+}
+
+function gameModeForState(state) {
+  if (["duel", "free-for-all", "attempts"].includes(state.gameMode)) return state.gameMode;
+  return state.mode === "free-for-all" ? "free-for-all" : "duel";
+}
+
+function renderAttemptPlayerLives(container, player, maxAttempts) {
+  const remaining = Math.max(0, Math.min(maxAttempts, Number(player?.attemptsRemaining) || 0));
+  const markers = [];
+  for (let index = 0; index < maxAttempts; index++) {
+    const available = index < remaining;
+    const marker = document.createElement("span");
+    marker.className = `screen-life${available ? " is-available" : " is-consumed"}`;
+    marker.textContent = available ? "●" : "○";
+    marker.dataset.attemptIndex = String(index);
+    marker.setAttribute("aria-hidden", "true");
+    markers.push(marker);
+  }
+  container.replaceChildren(...markers);
+  container.setAttribute("aria-label", `${remaining} de ${maxAttempts} intentos disponibles`);
+  return { remaining, markers };
+}
+
+function revealHymnAnswer(prompt, answer) {
+  const lines = String(prompt || "").split("\n");
+  if ((lines.at(-1) || "").trim() === "_______?") lines.pop();
+  const firstBlank = lines.findIndex((line) => /^_{4,}$/u.test(line.trim()));
+  if (firstBlank < 0) return `${prompt || ""}\n${answer || ""}`.trim();
+  let lastBlank = firstBlank;
+  while (lastBlank + 1 < lines.length && /^_{4,}$/u.test(lines[lastBlank + 1].trim())) lastBlank += 1;
+  lines.splice(firstBlank, lastBlank - firstBlank + 1, ...String(answer || "").split("\n"));
+  return lines.join("\n");
+}
+
+const INLINE_COMPLETION_CATEGORIES = new Set([
+  "operaciones-matematicas", "palabras-incompletas", "refranes-dichos-incompletos",
+]);
+
+function revealInlineAnswer(categoryId, prompt, answer) {
+  const clue = String(prompt || "").trim();
+  const solution = String(answer || "").trim();
+  if (categoryId === "operaciones-matematicas") {
+    const expression = clue.endsWith(" = ?") ? clue.slice(0, -4) : clue;
+    return `${expression} = ${solution}`;
+  }
+  if (categoryId === "palabras-incompletas") return solution;
+  if (categoryId === "refranes-dichos-incompletos") {
+    const prefix = clue.endsWith("…") ? clue.slice(0, -1).trimEnd() : clue.endsWith("...") ? clue.slice(0, -3).trimEnd() : clue;
+    const continuation = solution ? `${solution[0].toLocaleLowerCase("es")}${solution.slice(1)}` : "";
+    const completed = `${prefix} ${continuation}`.trim();
+    return completed.endsWith(".") || completed.endsWith("!") || completed.endsWith("?") ? completed : `${completed}.`;
+  }
+  return clue;
 }
 
 function renderMatch(state) {
@@ -310,35 +736,152 @@ function renderMatch(state) {
   renderedVersion = state.version;
   renderedStatus = state.status;
 
-  document.querySelector("#player-one-name").textContent = state.players[0].name;
-  document.querySelector("#player-two-name").textContent = state.players[1].name;
-  document.querySelector("#player-one-time").textContent = state.players[0].remainingSeconds;
-  document.querySelector("#player-two-time").textContent = state.players[1].remainingSeconds;
+  const gameMode = gameModeForState(state);
+  const isFreeForAll = gameMode === "free-for-all";
+  const isAttempts = gameMode === "attempts";
+  const players = Array.isArray(state.players) ? state.players : [];
+  const playerOneCard = document.querySelector("#player-one-card");
+  const playerTwoCard = document.querySelector("#player-two-card");
+  const playerOneName = document.querySelector("#player-one-name");
+  const playerTwoName = document.querySelector("#player-two-name");
+  const playerOneTimer = document.querySelector("#player-one-card .timer");
+  const playerTwoTimer = document.querySelector("#player-two-card .timer");
+  const playerOneAttempts = document.querySelector("#player-one-attempt-info");
+  const playerTwoAttempts = document.querySelector("#player-two-attempt-info");
+  const playerOneTurn = document.querySelector("#player-one-turn");
+  const playerTwoTurn = document.querySelector("#player-two-turn");
+  const playerOneScore = document.querySelector("#player-one-score");
+  const playerTwoScore = document.querySelector("#player-two-score");
+  const playerOneLives = document.querySelector("#player-one-lives");
+  const playerTwoLives = document.querySelector("#player-two-lives");
+  const playerOne = players[0] || {};
+  const playerTwo = players[1] || {};
+  const playing = state.status === "playing";
+  const maxAttempts = Number.isSafeInteger(state.maxAttempts) && state.maxAttempts > 0 ? state.maxAttempts : 0;
+
+  gameView.classList.toggle("is-free-for-all", isFreeForAll);
+  gameView.classList.toggle("is-attempts", isAttempts);
+  scoreboard.hidden = isFreeForAll;
+  scoreboard.setAttribute("aria-label", isAttempts ? "Nombres, puntuación e intentos" : "Nombres, tiempos y respuesta");
+  playerOneAttempts.hidden = !isAttempts;
+  playerTwoAttempts.hidden = !isAttempts;
+  playerOneTimer.hidden = !["duel"].includes(gameMode);
+  playerTwoTimer.hidden = !["duel"].includes(gameMode);
+  attemptsGoal.hidden = !isAttempts || state.phase === "revealing";
+  attemptsGoalValue.textContent = String(state.pointsToWin ?? "");
+
+  if (!isFreeForAll && players.length >= 2) {
+    playerOneName.textContent = playerOne.name || "";
+    playerTwoName.textContent = playerTwo.name || "";
+    if (gameMode === "duel") {
+      document.querySelector("#player-one-time").textContent = playerOne.remainingSeconds ?? "";
+      document.querySelector("#player-two-time").textContent = playerTwo.remainingSeconds ?? "";
+    } else if (isAttempts) {
+      playerOneScore.textContent = String(Number(playerOne.score) || 0);
+      playerTwoScore.textContent = String(Number(playerTwo.score) || 0);
+      playerOneTurn.hidden = !(playing && state.activePlayerIndex === 0);
+      playerTwoTurn.hidden = !(playing && state.activePlayerIndex === 1);
+      const currentLives = [
+        renderAttemptPlayerLives(playerOneLives, playerOne, maxAttempts),
+        renderAttemptPlayerLives(playerTwoLives, playerTwo, maxAttempts),
+      ];
+      const sameGame = previousAttemptsSnapshot?.gameId === state.gameId;
+      if (sameGame && state.version !== previousAttemptsSnapshot.version) {
+        previousAttemptsSnapshot.remaining.forEach((previousRemaining, playerIndex) => {
+          const nextRemaining = currentLives[playerIndex].remaining;
+          for (let lostIndex = nextRemaining; lostIndex < previousRemaining; lostIndex++) {
+            const marker = currentLives[playerIndex].markers[lostIndex];
+            if (!marker) continue;
+            marker.classList.add("is-breaking");
+            marker.addEventListener("animationend", () => marker.classList.remove("is-breaking"), { once: true });
+          }
+        });
+      }
+      previousAttemptsSnapshot = {
+        gameId: state.gameId,
+        version: state.version,
+        remaining: currentLives.map((item) => item.remaining),
+      };
+    }
+  }
+  if (!isAttempts) previousAttemptsSnapshot = null;
+
+  playerOneCard.classList.toggle("is-active", playing && !isFreeForAll && state.activePlayerIndex === 0);
+  playerTwoCard.classList.toggle("is-active", playing && !isFreeForAll && state.activePlayerIndex === 1);
 
   const hasImage = state.cardType === "image" && Boolean(state.image?.src);
   const hasText = state.cardType === "text" && Boolean(state.prompt);
+  const hasImagePrompt = hasImage && Boolean(state.prompt);
+  const hasPrompt = hasText || hasImagePrompt;
+  const isHymnPrompt = state.categoryId === "himnos-coros-estrofa" && state.cardType === "text";
+  const isInlineCompletionPrompt = INLINE_COMPLETION_CATEGORIES.has(state.categoryId) && state.cardType === "text";
   if (hasImage) {
-    if (roundImage.getAttribute("src") !== state.image.src) roundImage.src = state.image.src;
-    if (ambientImage.getAttribute("src") !== state.image.src) ambientImage.src = state.image.src;
+    const sequence = Number.isSafeInteger(state.imageSequence) ? state.imageSequence : 0;
+    const imageKey = `${state.gameId}:${sequence}:${state.image.src}`;
+    if (activeImageDisplayRequest?.key !== imageKey) {
+      const separator = state.image.src.includes("?") ? "&" : "?";
+      const displaySrc = `${state.image.src}${separator}dg-image-seq=${sequence}`;
+      activeImageDisplayRequest = { key: imageKey, gameId: state.gameId, sequence, displaySrc };
+      if (["ready", "error"].includes(state.imageLoadStatus)) sendImageDisplayEvent("loading", activeImageDisplayRequest);
+      roundImage.src = displaySrc;
+      ambientImage.src = displaySrc;
+    }
     roundImage.alt = state.image.alt || "Imagen de la tarjeta";
-  }
+  } else activeImageDisplayRequest = null;
   roundImage.hidden = !hasImage;
   ambientImage.hidden = !hasImage;
+  const hasAudio = state.cardType === "audio" && Boolean(state.audioUrl);
+  audioStage.hidden = !hasAudio;
+  audioStage.classList.toggle("is-playing", hasAudio && state.audioPlaybackStatus !== "error" && ["turn", "listening"].includes(state.phase));
   const answer = state.phase === "revealing" ? (state.revealedAnswer || "") : "";
-  const longTextAnswer = hasText && answer.length > 60;
-  textPrompt.textContent = hasText ? (longTextAnswer ? answer : state.prompt) : "";
-  textPrompt.classList.toggle("is-answer", longTextAnswer);
-  textPrompt.classList.toggle("is-failed-answer", longTextAnswer && state.revealOutcome === "pass");
-  textPrompt.hidden = !hasText;
-  answerZone.hidden = longTextAnswer;
+  audioStageLabel.textContent = state.audioPlaybackStatus === "error"
+    ? "No se pudo reproducir · toca para reintentar"
+    : state.gameMode === "duel" && state.phase === "listening" ? "Escucha el clip · el reloj está pausado" : "Escucha el clip";
+  audioStageLabel.hidden = Boolean(answer);
+  audioStageAnswer.textContent = answer;
+  audioStageAnswer.hidden = !answer;
+  enableClipAudioButton.hidden = !(hasAudio && pendingAudioEvent?.kind === "clip");
+  const longTextAnswer = !isFreeForAll && hasText && answer.length > 60;
+  const isHymnReveal = isHymnPrompt && state.phase === "revealing" && Boolean(answer);
+  const isInlineCompletionReveal = isInlineCompletionPrompt && state.phase === "revealing" && Boolean(answer);
+  const showPromptAnswer = longTextAnswer || isHymnReveal || isInlineCompletionReveal;
+  const promptText = String(state.prompt || "");
+  const hymnPromptWithQuestion = isHymnPrompt && !promptText.trimEnd().endsWith("_______?")
+    ? `${promptText}\n_______?`
+    : promptText;
+  const visibleTextPrompt = isHymnReveal
+    ? revealHymnAnswer(promptText, answer)
+    : isInlineCompletionReveal
+      ? revealInlineAnswer(state.categoryId, promptText, answer)
+      : longTextAnswer ? answer : isHymnPrompt ? hymnPromptWithQuestion : state.prompt;
+  const isMathReveal = isInlineCompletionReveal && state.categoryId === "operaciones-matematicas";
+  if (hasPrompt && isMathReveal) {
+    const expression = promptText.endsWith(" = ?")
+      ? promptText.slice(0, -4)
+      : promptText.endsWith("?") ? promptText.slice(0, -1).trimEnd() : promptText.trimEnd();
+    const answerLine = document.createElement("span");
+    answerLine.classList.add("inline-math-line");
+    const answerValue = document.createElement("span");
+    answerValue.classList.add("inline-math-answer");
+    answerValue.classList.add(state.revealOutcome === "pass" ? "is-failed" : "is-correct");
+    answerValue.textContent = answer;
+    answerLine.replaceChildren(document.createTextNode(`${expression} = `), answerValue);
+    textPrompt.replaceChildren(answerLine);
+  } else textPrompt.textContent = hasPrompt ? `${visibleTextPrompt || ""}` : "";
+  textPrompt.classList.toggle("is-hymn-prompt", isHymnPrompt);
+  textPrompt.classList.toggle("is-answer", showPromptAnswer && !isMathReveal);
+  textPrompt.classList.toggle("is-failed-answer", showPromptAnswer && !isMathReveal && state.revealOutcome === "pass");
+  textPrompt.hidden = !hasPrompt;
+  answerZone.hidden = isFreeForAll;
   answerZone.classList.toggle("is-failed", state.phase === "revealing" && state.revealOutcome === "pass");
+  const showPublicReveal = isFreeForAll && !isHymnPrompt && !isInlineCompletionPrompt && state.status === "playing" && state.phase === "revealing"
+    && state.cardType !== "audio" && Boolean(state.revealedAnswer);
+  publicReveal.hidden = !showPublicReveal;
+  publicRevealText.textContent = showPublicReveal ? state.revealedAnswer : "";
 
-  translationBadge.hidden = !["versiculos-biblicos", "versiculos-biblicos-invertidos"].includes(state.categoryId);
-  const playing = state.status === "playing";
-  document.querySelector("#player-one-card").classList.toggle("is-active", playing && state.activePlayerIndex === 0);
-  document.querySelector("#player-two-card").classList.toggle("is-active", playing && state.activePlayerIndex === 1);
-  document.querySelector("#revealed-answer").textContent = answer && !longTextAnswer ? answer : "\u00a0";
-  answerZone.classList.toggle("is-revealed", Boolean(answer && !longTextAnswer));
+  translationBadge.hidden = isFreeForAll || !["versiculos-biblicos", "versiculos-biblicos-invertidos"].includes(state.categoryId);
+  document.querySelector("#revealed-answer").textContent = answer && !showPromptAnswer ? answer : "\u00a0";
+  answerZone.classList.toggle("is-revealed", Boolean(answer && !showPromptAnswer));
   waitingView.hidden = true;
   gameView.hidden = false;
 }
@@ -346,6 +889,23 @@ function renderMatch(state) {
 function beginFinishTransition(state) {
   if (finishStarted || finishComplete) return;
   finishStarted = true;
+  const gameMode = gameModeForState(state);
+  const showFinalScore = gameMode === "attempts" && Boolean(state.winner);
+  closingAttemptResult.hidden = !showFinalScore;
+  closingView.classList.toggle("is-final-score", showFinalScore);
+  closingMessage.classList.toggle("is-neutral-finish", gameMode === "free-for-all");
+  if (gameMode === "attempts" && state.winner) {
+    closingMessage.textContent = "Partida finalizada";
+    closingWinner.textContent = state.winner;
+    closingPlayerOneName.textContent = state.players?.[0]?.name || "Jugador 1";
+    closingPlayerTwoName.textContent = state.players?.[1]?.name || "Jugador 2";
+    closingPlayerOneScore.textContent = String(Number(state.players?.[0]?.score) || 0);
+    closingPlayerTwoScore.textContent = String(Number(state.players?.[1]?.score) || 0);
+  } else {
+    closingMessage.textContent = gameMode === "free-for-all"
+      ? (state.status === "deck_exhausted" ? "Mazo agotado" : "Partida finalizada")
+      : gameMode === "attempts" ? "Partida finalizada · sin ganador" : "Duelo finalizado";
+  }
   renderMatch(state);
   waitingView.hidden = true;
   closingView.hidden = true;
@@ -355,18 +915,38 @@ function beginFinishTransition(state) {
   fadeTimer = window.setTimeout(() => {
     gameView.hidden = true;
     closingView.hidden = false;
-    requestAnimationFrame(() => closingView.classList.add("is-rising"));
-    returnToWaitingTimer = window.setTimeout(() => {
+    if (showFinalScore) closingView.classList.add("is-final-score");
+    else requestAnimationFrame(() => closingView.classList.add("is-rising"));
+    const finishToWaiting = () => {
       closingView.hidden = true;
-      closingView.classList.remove("is-rising");
+      closingView.classList.remove("is-rising", "is-final-score", "is-final-score-rising");
       waitingView.hidden = false;
       finishComplete = true;
-    }, 2_400);
+    };
+    if (showFinalScore) {
+      returnToWaitingTimer = window.setTimeout(() => {
+        closingView.classList.add("is-final-score-rising");
+        returnToWaitingTimer = window.setTimeout(finishToWaiting, 2_400);
+      }, 3_000);
+    } else {
+      returnToWaitingTimer = window.setTimeout(finishToWaiting, 2_400);
+    }
   }, 350);
 }
 
 function renderGame(state) {
   processAudioState(state);
+  processCountdownSound(state);
+  renderCountdown(state);
+  if (state.status === "countdown") {
+    stopFinishTransition();
+    renderedVersion = state.version;
+    renderedStatus = state.status;
+    waitingView.hidden = Boolean(state.countdownValue);
+    gameView.hidden = true;
+    if (audioActivated) hideAudioEnableButton();
+    return;
+  }
   if (state.status === "waiting") {
     stopFinishTransition();
     renderedVersion = state.version;

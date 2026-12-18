@@ -4,8 +4,8 @@ process.env.PERSIST_DECK_USAGE = "false";
 process.env.NETLIFY_STATIC_MEDIA = "true";
 
 // includedFiles in this source config are resolved from this entrypoint's directory.
-// Keep only runtime JSON and non-image fallbacks/audio in the server package; card
-// images are published separately under dist/netlify/media.
+// Keep runtime JSON and existing short game effects in the server package;
+// card media (images and category MP3 clips) is published separately as static files.
 export const config = {
   includedFiles: [
     "../../content/catalog.json",

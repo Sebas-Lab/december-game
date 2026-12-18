@@ -1,0 +1,758 @@
+{
+  "schemaVersion": 1,
+  "id": "pokemon-experto",
+  "version": 1,
+  "generator": null,
+  "cards": [
+    {
+      "id": "pokemon-experto-001",
+      "type": "image",
+      "image": "/media/pokemon-experto/asset-001.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Pokémon mostrado — Bulbasaur\nEvoluciona a — Ivysaur\nNivel — 16",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: bulbasaur.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados.",
+        "reference": "https://pokeapi.co/api/v2/pokemon-species/1/",
+        "evolutionReference": "https://pokeapi.co/api/v2/evolution-chain/1/"
+      }
+    },
+    {
+      "id": "pokemon-experto-002",
+      "type": "image",
+      "image": "/media/pokemon-experto/asset-002.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Pokémon mostrado — Ivysaur\nEvoluciona a — Venusaur\nNivel — 32",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: ivysaur.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados.",
+        "reference": "https://pokeapi.co/api/v2/pokemon-species/2/",
+        "evolutionReference": "https://pokeapi.co/api/v2/evolution-chain/1/"
+      }
+    },
+    {
+      "id": "pokemon-experto-003",
+      "type": "image",
+      "image": "/media/pokemon-experto/asset-003.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Pokémon mostrado — Charmander\nEvoluciona a — Charmeleon\nNivel — 16",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: charmander.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados.",
+        "reference": "https://pokeapi.co/api/v2/pokemon-species/4/",
+        "evolutionReference": "https://pokeapi.co/api/v2/evolution-chain/2/"
+      }
+    },
+    {
+      "id": "pokemon-experto-004",
+      "type": "image",
+      "image": "/media/pokemon-experto/asset-004.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Pokémon mostrado — Charmeleon\nEvoluciona a — Charizard\nNivel — 36",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: charmeleon.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados.",
+        "reference": "https://pokeapi.co/api/v2/pokemon-species/5/",
+        "evolutionReference": "https://pokeapi.co/api/v2/evolution-chain/2/"
+      }
+    },
+    {
+      "id": "pokemon-experto-005",
+      "type": "image",
+      "image": "/media/pokemon-experto/asset-005.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Pokémon mostrado — Squirtle\nEvoluciona a — Wartortle\nNivel — 16",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: squirtle.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados.",
+        "reference": "https://pokeapi.co/api/v2/pokemon-species/7/",
+        "evolutionReference": "https://pokeapi.co/api/v2/evolution-chain/3/"
+      }
+    },
+    {
+      "id": "pokemon-experto-006",
+      "type": "image",
+      "image": "/media/pokemon-experto/asset-006.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Pokémon mostrado — Wartortle\nEvoluciona a — Blastoise\nNivel — 36",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: wartortle.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados.",
+        "reference": "https://pokeapi.co/api/v2/pokemon-species/8/",
+        "evolutionReference": "https://pokeapi.co/api/v2/evolution-chain/3/"
+      }
+    },
+    {
+      "id": "pokemon-experto-007",
+      "type": "image",
+      "image": "/media/pokemon-experto/asset-007.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Pokémon mostrado — Caterpie\nEvoluciona a — Metapod\nNivel — 7",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: caterpie.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados.",
+        "reference": "https://pokeapi.co/api/v2/pokemon-species/10/",
+        "evolutionReference": "https://pokeapi.co/api/v2/evolution-chain/4/"
+      }
+    },
+    {
+      "id": "pokemon-experto-008",
+      "type": "image",
+      "image": "/media/pokemon-experto/asset-008.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Pokémon mostrado — Metapod\nEvoluciona a — Butterfree\nNivel — 10",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: metapod.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados.",
+        "reference": "https://pokeapi.co/api/v2/pokemon-species/11/",
+        "evolutionReference": "https://pokeapi.co/api/v2/evolution-chain/4/"
+      }
+    },
+    {
+      "id": "pokemon-experto-009",
+      "type": "image",
+      "image": "/media/pokemon-experto/asset-009.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Pokémon mostrado — Weedle\nEvoluciona a — Kakuna\nNivel — 7",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: weedle.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados.",
+        "reference": "https://pokeapi.co/api/v2/pokemon-species/13/",
+        "evolutionReference": "https://pokeapi.co/api/v2/evolution-chain/5/"
+      }
+    },
+    {
+      "id": "pokemon-experto-010",
+      "type": "image",
+      "image": "/media/pokemon-experto/asset-010.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Pokémon mostrado — Kakuna\nEvoluciona a — Beedrill\nNivel — 10",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: kakuna.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados.",
+        "reference": "https://pokeapi.co/api/v2/pokemon-species/14/",
+        "evolutionReference": "https://pokeapi.co/api/v2/evolution-chain/5/"
+      }
+    },
+    {
+      "id": "pokemon-experto-011",
+      "type": "image",
+      "image": "/media/pokemon-experto/asset-011.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Pokémon mostrado — Pidgey\nEvoluciona a — Pidgeotto\nNivel — 18",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: pidgey.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados.",
+        "reference": "https://pokeapi.co/api/v2/pokemon-species/16/",
+        "evolutionReference": "https://pokeapi.co/api/v2/evolution-chain/6/"
+      }
+    },
+    {
+      "id": "pokemon-experto-012",
+      "type": "image",
+      "image": "/media/pokemon-experto/asset-012.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Pokémon mostrado — Pidgeotto\nEvoluciona a — Pidgeot\nNivel — 36",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: pidgeotto.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados.",
+        "reference": "https://pokeapi.co/api/v2/pokemon-species/17/",
+        "evolutionReference": "https://pokeapi.co/api/v2/evolution-chain/6/"
+      }
+    },
+    {
+      "id": "pokemon-experto-013",
+      "type": "image",
+      "image": "/media/pokemon-experto/asset-013.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Pokémon mostrado — Rattata\nEvoluciona a — Raticate\nNivel — 20",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: rattata.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados.",
+        "reference": "https://pokeapi.co/api/v2/pokemon-species/19/",
+        "evolutionReference": "https://pokeapi.co/api/v2/evolution-chain/7/"
+      }
+    },
+    {
+      "id": "pokemon-experto-014",
+      "type": "image",
+      "image": "/media/pokemon-experto/asset-014.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Pokémon mostrado — Spearow\nEvoluciona a — Fearow\nNivel — 20",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: spearow.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados.",
+        "reference": "https://pokeapi.co/api/v2/pokemon-species/21/",
+        "evolutionReference": "https://pokeapi.co/api/v2/evolution-chain/8/"
+      }
+    },
+    {
+      "id": "pokemon-experto-015",
+      "type": "image",
+      "image": "/media/pokemon-experto/asset-015.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Pokémon mostrado — Ekans\nEvoluciona a — Arbok\nNivel — 22",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: ekans.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados.",
+        "reference": "https://pokeapi.co/api/v2/pokemon-species/23/",
+        "evolutionReference": "https://pokeapi.co/api/v2/evolution-chain/9/"
+      }
+    },
+    {
+      "id": "pokemon-experto-016",
+      "type": "image",
+      "image": "/media/pokemon-experto/asset-016.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Pokémon mostrado — Sandshrew\nEvoluciona a — Sandslash\nNivel — 22",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: sandshrew.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados.",
+        "reference": "https://pokeapi.co/api/v2/pokemon-species/27/",
+        "evolutionReference": "https://pokeapi.co/api/v2/evolution-chain/11/"
+      }
+    },
+    {
+      "id": "pokemon-experto-017",
+      "type": "image",
+      "image": "/media/pokemon-experto/asset-017.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Pokémon mostrado — Seel\nEvoluciona a — Dewgong\nNivel — 34",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: seel.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados.",
+        "reference": "https://pokeapi.co/api/v2/pokemon-species/86/",
+        "evolutionReference": "https://pokeapi.co/api/v2/evolution-chain/37/"
+      }
+    },
+    {
+      "id": "pokemon-experto-018",
+      "type": "image",
+      "image": "/media/pokemon-experto/asset-018.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Pokémon mostrado — Goldeen\nEvoluciona a — Seaking\nNivel — 33",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: goldeen.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados.",
+        "reference": "https://pokeapi.co/api/v2/pokemon-species/118/",
+        "evolutionReference": "https://pokeapi.co/api/v2/evolution-chain/55/"
+      }
+    },
+    {
+      "id": "pokemon-experto-019",
+      "type": "image",
+      "image": "/media/pokemon-experto/asset-019.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Pokémon mostrado — Zubat\nEvoluciona a — Golbat\nNivel — 22",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: zubat.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados.",
+        "reference": "https://pokeapi.co/api/v2/pokemon-species/41/",
+        "evolutionReference": "https://pokeapi.co/api/v2/evolution-chain/17/"
+      }
+    },
+    {
+      "id": "pokemon-experto-020",
+      "type": "image",
+      "image": "/media/pokemon-experto/asset-020.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Pokémon mostrado — Oddish\nEvoluciona a — Gloom\nNivel — 21",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: oddish.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados.",
+        "reference": "https://pokeapi.co/api/v2/pokemon-species/43/",
+        "evolutionReference": "https://pokeapi.co/api/v2/evolution-chain/18/"
+      }
+    },
+    {
+      "id": "pokemon-experto-021",
+      "type": "image",
+      "image": "/media/pokemon-experto/asset-021.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Pokémon mostrado — Paras\nEvoluciona a — Parasect\nNivel — 24",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: paras.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados.",
+        "reference": "https://pokeapi.co/api/v2/pokemon-species/46/",
+        "evolutionReference": "https://pokeapi.co/api/v2/evolution-chain/19/"
+      }
+    },
+    {
+      "id": "pokemon-experto-022",
+      "type": "image",
+      "image": "/media/pokemon-experto/asset-022.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Pokémon mostrado — Venonat\nEvoluciona a — Venomoth\nNivel — 31",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: venonat.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados.",
+        "reference": "https://pokeapi.co/api/v2/pokemon-species/48/",
+        "evolutionReference": "https://pokeapi.co/api/v2/evolution-chain/20/"
+      }
+    },
+    {
+      "id": "pokemon-experto-023",
+      "type": "image",
+      "image": "/media/pokemon-experto/asset-023.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Pokémon mostrado — Diglett\nEvoluciona a — Dugtrio\nNivel — 26",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: diglett.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados.",
+        "reference": "https://pokeapi.co/api/v2/pokemon-species/50/",
+        "evolutionReference": "https://pokeapi.co/api/v2/evolution-chain/21/"
+      }
+    },
+    {
+      "id": "pokemon-experto-024",
+      "type": "image",
+      "image": "/media/pokemon-experto/asset-024.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Pokémon mostrado — Meowth\nEvoluciona a — Persian\nNivel — 28",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: meowth.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados.",
+        "reference": "https://pokeapi.co/api/v2/pokemon-species/52/",
+        "evolutionReference": "https://pokeapi.co/api/v2/evolution-chain/22/"
+      }
+    },
+    {
+      "id": "pokemon-experto-025",
+      "type": "image",
+      "image": "/media/pokemon-experto/asset-025.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Pokémon mostrado — Psyduck\nEvoluciona a — Golduck\nNivel — 33",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: psyduck.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados.",
+        "reference": "https://pokeapi.co/api/v2/pokemon-species/54/",
+        "evolutionReference": "https://pokeapi.co/api/v2/evolution-chain/23/"
+      }
+    },
+    {
+      "id": "pokemon-experto-026",
+      "type": "image",
+      "image": "/media/pokemon-experto/asset-026.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Pokémon mostrado — Mankey\nEvoluciona a — Primeape\nNivel — 28",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: mankey.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados.",
+        "reference": "https://pokeapi.co/api/v2/pokemon-species/56/",
+        "evolutionReference": "https://pokeapi.co/api/v2/evolution-chain/24/"
+      }
+    },
+    {
+      "id": "pokemon-experto-027",
+      "type": "image",
+      "image": "/media/pokemon-experto/asset-027.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Pokémon mostrado — Poliwag\nEvoluciona a — Poliwhirl\nNivel — 25",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: poliwag.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados.",
+        "reference": "https://pokeapi.co/api/v2/pokemon-species/60/",
+        "evolutionReference": "https://pokeapi.co/api/v2/evolution-chain/26/"
+      }
+    },
+    {
+      "id": "pokemon-experto-028",
+      "type": "image",
+      "image": "/media/pokemon-experto/asset-028.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Pokémon mostrado — Abra\nEvoluciona a — Kadabra\nNivel — 16",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: abra.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados.",
+        "reference": "https://pokeapi.co/api/v2/pokemon-species/63/",
+        "evolutionReference": "https://pokeapi.co/api/v2/evolution-chain/27/"
+      }
+    },
+    {
+      "id": "pokemon-experto-029",
+      "type": "image",
+      "image": "/media/pokemon-experto/asset-029.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Pokémon mostrado — Machop\nEvoluciona a — Machoke\nNivel — 28",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: machop.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados.",
+        "reference": "https://pokeapi.co/api/v2/pokemon-species/66/",
+        "evolutionReference": "https://pokeapi.co/api/v2/evolution-chain/28/"
+      }
+    },
+    {
+      "id": "pokemon-experto-030",
+      "type": "image",
+      "image": "/media/pokemon-experto/asset-030.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Pokémon mostrado — Bellsprout\nEvoluciona a — Weepinbell\nNivel — 21",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: bellsprout.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados.",
+        "reference": "https://pokeapi.co/api/v2/pokemon-species/69/",
+        "evolutionReference": "https://pokeapi.co/api/v2/evolution-chain/29/"
+      }
+    },
+    {
+      "id": "pokemon-experto-031",
+      "type": "image",
+      "image": "/media/pokemon-experto/asset-031.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Pokémon mostrado — Tentacool\nEvoluciona a — Tentacruel\nNivel — 30",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: tentacool.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados.",
+        "reference": "https://pokeapi.co/api/v2/pokemon-species/72/",
+        "evolutionReference": "https://pokeapi.co/api/v2/evolution-chain/30/"
+      }
+    },
+    {
+      "id": "pokemon-experto-032",
+      "type": "image",
+      "image": "/media/pokemon-experto/asset-032.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Pokémon mostrado — Geodude\nEvoluciona a — Graveler\nNivel — 25",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: geodude.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados.",
+        "reference": "https://pokeapi.co/api/v2/pokemon-species/74/",
+        "evolutionReference": "https://pokeapi.co/api/v2/evolution-chain/31/"
+      }
+    },
+    {
+      "id": "pokemon-experto-033",
+      "type": "image",
+      "image": "/media/pokemon-experto/asset-033.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Pokémon mostrado — Ponyta\nEvoluciona a — Rapidash\nNivel — 40",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: ponyta.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados.",
+        "reference": "https://pokeapi.co/api/v2/pokemon-species/77/",
+        "evolutionReference": "https://pokeapi.co/api/v2/evolution-chain/32/"
+      }
+    },
+    {
+      "id": "pokemon-experto-034",
+      "type": "image",
+      "image": "/media/pokemon-experto/asset-034.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Pokémon mostrado — Slowpoke\nEvoluciona a — Slowbro\nNivel — 37",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: slowpoke.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados.",
+        "reference": "https://pokeapi.co/api/v2/pokemon-species/79/",
+        "evolutionReference": "https://pokeapi.co/api/v2/evolution-chain/33/"
+      }
+    },
+    {
+      "id": "pokemon-experto-035",
+      "type": "image",
+      "image": "/media/pokemon-experto/asset-035.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Pokémon mostrado — Magnemite\nEvoluciona a — Magneton\nNivel — 30",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: magnemite.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados.",
+        "reference": "https://pokeapi.co/api/v2/pokemon-species/81/",
+        "evolutionReference": "https://pokeapi.co/api/v2/evolution-chain/34/"
+      }
+    },
+    {
+      "id": "pokemon-experto-036",
+      "type": "image",
+      "image": "/media/pokemon-experto/asset-036.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Pokémon mostrado — Doduo\nEvoluciona a — Dodrio\nNivel — 31",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: doduo.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados.",
+        "reference": "https://pokeapi.co/api/v2/pokemon-species/84/",
+        "evolutionReference": "https://pokeapi.co/api/v2/evolution-chain/36/"
+      }
+    },
+    {
+      "id": "pokemon-experto-037",
+      "type": "image",
+      "image": "/media/pokemon-experto/asset-037.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Pokémon mostrado — Grimer\nEvoluciona a — Muk\nNivel — 38",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: grimer.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados.",
+        "reference": "https://pokeapi.co/api/v2/pokemon-species/88/",
+        "evolutionReference": "https://pokeapi.co/api/v2/evolution-chain/38/"
+      }
+    },
+    {
+      "id": "pokemon-experto-038",
+      "type": "image",
+      "image": "/media/pokemon-experto/asset-038.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Pokémon mostrado — Gastly\nEvoluciona a — Haunter\nNivel — 25",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: gastly.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados.",
+        "reference": "https://pokeapi.co/api/v2/pokemon-species/92/",
+        "evolutionReference": "https://pokeapi.co/api/v2/evolution-chain/40/"
+      }
+    },
+    {
+      "id": "pokemon-experto-039",
+      "type": "image",
+      "image": "/media/pokemon-experto/asset-039.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Pokémon mostrado — Drowzee\nEvoluciona a — Hypno\nNivel — 26",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: drowzee.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados.",
+        "reference": "https://pokeapi.co/api/v2/pokemon-species/96/",
+        "evolutionReference": "https://pokeapi.co/api/v2/evolution-chain/42/"
+      }
+    },
+    {
+      "id": "pokemon-experto-040",
+      "type": "image",
+      "image": "/media/pokemon-experto/asset-040.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Pokémon mostrado — Krabby\nEvoluciona a — Kingler\nNivel — 28",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: krabby.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados.",
+        "reference": "https://pokeapi.co/api/v2/pokemon-species/98/",
+        "evolutionReference": "https://pokeapi.co/api/v2/evolution-chain/43/"
+      }
+    },
+    {
+      "id": "pokemon-experto-041",
+      "type": "image",
+      "image": "/media/pokemon-experto/asset-041.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Pokémon mostrado — Voltorb\nEvoluciona a — Electrode\nNivel — 30",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: voltorb.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados.",
+        "reference": "https://pokeapi.co/api/v2/pokemon-species/100/",
+        "evolutionReference": "https://pokeapi.co/api/v2/evolution-chain/44/"
+      }
+    },
+    {
+      "id": "pokemon-experto-042",
+      "type": "image",
+      "image": "/media/pokemon-experto/asset-042.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Pokémon mostrado — Cubone\nEvoluciona a — Marowak\nNivel — 28",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: cubone.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados.",
+        "reference": "https://pokeapi.co/api/v2/pokemon-species/104/",
+        "evolutionReference": "https://pokeapi.co/api/v2/evolution-chain/46/"
+      }
+    },
+    {
+      "id": "pokemon-experto-043",
+      "type": "image",
+      "image": "/media/pokemon-experto/asset-043.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Pokémon mostrado — Koffing\nEvoluciona a — Weezing\nNivel — 35",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: koffing.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados.",
+        "reference": "https://pokeapi.co/api/v2/pokemon-species/109/",
+        "evolutionReference": "https://pokeapi.co/api/v2/evolution-chain/49/"
+      }
+    },
+    {
+      "id": "pokemon-experto-044",
+      "type": "image",
+      "image": "/media/pokemon-experto/asset-044.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Pokémon mostrado — Rhyhorn\nEvoluciona a — Rhydon\nNivel — 42",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: rhyhorn.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados.",
+        "reference": "https://pokeapi.co/api/v2/pokemon-species/111/",
+        "evolutionReference": "https://pokeapi.co/api/v2/evolution-chain/50/"
+      }
+    },
+    {
+      "id": "pokemon-experto-045",
+      "type": "image",
+      "image": "/media/pokemon-experto/asset-045.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Pokémon mostrado — Horsea\nEvoluciona a — Seadra\nNivel — 32",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: horsea.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados.",
+        "reference": "https://pokeapi.co/api/v2/pokemon-species/116/",
+        "evolutionReference": "https://pokeapi.co/api/v2/evolution-chain/54/"
+      }
+    },
+    {
+      "id": "pokemon-experto-046",
+      "type": "image",
+      "image": "/media/pokemon-experto/asset-046.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Pokémon mostrado — Magikarp\nEvoluciona a — Gyarados\nNivel — 20",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: magikarp.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados.",
+        "reference": "https://pokeapi.co/api/v2/pokemon-species/129/",
+        "evolutionReference": "https://pokeapi.co/api/v2/evolution-chain/64/"
+      }
+    },
+    {
+      "id": "pokemon-experto-047",
+      "type": "image",
+      "image": "/media/pokemon-experto/asset-047.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Pokémon mostrado — Omanyte\nEvoluciona a — Omastar\nNivel — 40",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: omanyte.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados.",
+        "reference": "https://pokeapi.co/api/v2/pokemon-species/138/",
+        "evolutionReference": "https://pokeapi.co/api/v2/evolution-chain/69/"
+      }
+    },
+    {
+      "id": "pokemon-experto-048",
+      "type": "image",
+      "image": "/media/pokemon-experto/asset-048.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Pokémon mostrado — Kabuto\nEvoluciona a — Kabutops\nNivel — 40",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: kabuto.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados.",
+        "reference": "https://pokeapi.co/api/v2/pokemon-species/140/",
+        "evolutionReference": "https://pokeapi.co/api/v2/evolution-chain/70/"
+      }
+    },
+    {
+      "id": "pokemon-experto-049",
+      "type": "image",
+      "image": "/media/pokemon-experto/asset-049.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Pokémon mostrado — Dratini\nEvoluciona a — Dragonair\nNivel — 30",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: dratini.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados.",
+        "reference": "https://pokeapi.co/api/v2/pokemon-species/147/",
+        "evolutionReference": "https://pokeapi.co/api/v2/evolution-chain/76/"
+      }
+    },
+    {
+      "id": "pokemon-experto-050",
+      "type": "image",
+      "image": "/media/pokemon-experto/asset-050.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Pokémon mostrado — Dragonair\nEvoluciona a — Dragonite\nNivel — 55",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: dragonair.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados.",
+        "reference": "https://pokeapi.co/api/v2/pokemon-species/148/",
+        "evolutionReference": "https://pokeapi.co/api/v2/evolution-chain/76/"
+      }
+    }
+  ]
+}

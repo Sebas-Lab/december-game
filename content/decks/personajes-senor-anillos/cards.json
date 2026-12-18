@@ -1,5 +1,533 @@
 {
   "schemaVersion": 1,
   "id": "personajes-senor-anillos",
-  "cards": []
+  "cards": [
+    {
+      "id": "personajes-senor-anillos-001",
+      "type": "image",
+      "image": "/media/personajes-senor-anillos/asset-001.png",
+      "alt": "Imagen para identificar",
+      "answer": "Alfrid",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-senor-anillos-002",
+      "type": "image",
+      "image": "/media/personajes-senor-anillos/asset-002.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Andúril",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-senor-anillos-003",
+      "type": "image",
+      "image": "/media/personajes-senor-anillos/asset-003.png",
+      "alt": "Imagen para identificar",
+      "answer": "Anillo Único",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-senor-anillos-004",
+      "type": "image",
+      "image": "/media/personajes-senor-anillos/asset-004.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Aragorn",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-senor-anillos-005",
+      "type": "image",
+      "image": "/media/personajes-senor-anillos/asset-005.jpeg",
+      "alt": "Imagen para identificar",
+      "answer": "Arwen",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-senor-anillos-006",
+      "type": "image",
+      "image": "/media/personajes-senor-anillos/asset-006.png",
+      "alt": "Imagen para identificar",
+      "answer": "Bilbo Bolsón",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-senor-anillos-007",
+      "type": "image",
+      "image": "/media/personajes-senor-anillos/asset-007.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Bombur",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-senor-anillos-008",
+      "type": "image",
+      "image": "/media/personajes-senor-anillos/asset-008.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Boromir",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-senor-anillos-009",
+      "type": "image",
+      "image": "/media/personajes-senor-anillos/asset-009.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Celeborn",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-senor-anillos-010",
+      "type": "image",
+      "image": "/media/personajes-senor-anillos/asset-010.png",
+      "alt": "Imagen para identificar",
+      "answer": "Denethor",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-senor-anillos-011",
+      "type": "image",
+      "image": "/media/personajes-senor-anillos/asset-011.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Ella-Laraña",
+      "acceptedAnswers": [
+        "Shelob"
+      ],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-senor-anillos-012",
+      "type": "image",
+      "image": "/media/personajes-senor-anillos/asset-012.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Elrond",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-senor-anillos-013",
+      "type": "image",
+      "image": "/media/personajes-senor-anillos/asset-013.png",
+      "alt": "Imagen para identificar",
+      "answer": "Éowyn",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-senor-anillos-014",
+      "type": "image",
+      "image": "/media/personajes-senor-anillos/asset-014.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Faramir",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-senor-anillos-015",
+      "type": "image",
+      "image": "/media/personajes-senor-anillos/asset-015.jpeg",
+      "alt": "Imagen para identificar",
+      "answer": "Frodo Bolsón",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-senor-anillos-016",
+      "type": "image",
+      "image": "/media/personajes-senor-anillos/asset-016.png",
+      "alt": "Imagen para identificar",
+      "answer": "Galadriel",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-senor-anillos-017",
+      "type": "image",
+      "image": "/media/personajes-senor-anillos/asset-017.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Gandalf",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-senor-anillos-018",
+      "type": "image",
+      "image": "/media/personajes-senor-anillos/asset-018.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Gimli",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-senor-anillos-019",
+      "type": "image",
+      "image": "/media/personajes-senor-anillos/asset-019.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Gollum",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-senor-anillos-020",
+      "type": "image",
+      "image": "/media/personajes-senor-anillos/asset-020.png",
+      "alt": "Imagen para identificar",
+      "answer": "Gothmog",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-senor-anillos-021",
+      "type": "image",
+      "image": "/media/personajes-senor-anillos/asset-021.png",
+      "alt": "Imagen para identificar",
+      "answer": "Grishnákh",
+      "acceptedAnswers": [
+        "Grishnakh"
+      ],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-senor-anillos-022",
+      "type": "image",
+      "image": "/media/personajes-senor-anillos/asset-022.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Isildur",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-senor-anillos-023",
+      "type": "image",
+      "image": "/media/personajes-senor-anillos/asset-023.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "La Comarca",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-senor-anillos-024",
+      "type": "image",
+      "image": "/media/personajes-senor-anillos/asset-024.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Legolas",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-senor-anillos-025",
+      "type": "image",
+      "image": "/media/personajes-senor-anillos/asset-025.png",
+      "alt": "Imagen para identificar",
+      "answer": "Minas Morgul",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-senor-anillos-026",
+      "type": "image",
+      "image": "/media/personajes-senor-anillos/asset-026.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Minas Tirith",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-senor-anillos-027",
+      "type": "image",
+      "image": "/media/personajes-senor-anillos/asset-027.png",
+      "alt": "Imagen para identificar",
+      "answer": "Mordor",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-senor-anillos-028",
+      "type": "image",
+      "image": "/media/personajes-senor-anillos/asset-028.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Nori",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-senor-anillos-029",
+      "type": "image",
+      "image": "/media/personajes-senor-anillos/asset-029.png",
+      "alt": "Imagen para identificar",
+      "answer": "Pippin",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-senor-anillos-030",
+      "type": "image",
+      "image": "/media/personajes-senor-anillos/asset-030.png",
+      "alt": "Imagen para identificar",
+      "answer": "Rey Brujo de Angmar",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-senor-anillos-031",
+      "type": "image",
+      "image": "/media/personajes-senor-anillos/asset-031.png",
+      "alt": "Imagen para identificar",
+      "answer": "Théoden",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-senor-anillos-032",
+      "type": "image",
+      "image": "/media/personajes-senor-anillos/asset-032.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Sam Gamyi",
+      "acceptedAnswers": [
+        "Samsagaz Gamyi",
+        "Samwise Gamgee"
+      ],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-senor-anillos-033",
+      "type": "image",
+      "image": "/media/personajes-senor-anillos/asset-033.png",
+      "alt": "Imagen para identificar",
+      "answer": "Saruman",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-senor-anillos-034",
+      "type": "image",
+      "image": "/media/personajes-senor-anillos/asset-034.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Sauron",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-senor-anillos-035",
+      "type": "image",
+      "image": "/media/personajes-senor-anillos/asset-035.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Shadowfax",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-senor-anillos-036",
+      "type": "image",
+      "image": "/media/personajes-senor-anillos/asset-036.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Smaug",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-senor-anillos-037",
+      "type": "image",
+      "image": "/media/personajes-senor-anillos/asset-037.png",
+      "alt": "Imagen para identificar",
+      "answer": "Tauriel",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-senor-anillos-038",
+      "type": "image",
+      "image": "/media/personajes-senor-anillos/asset-038.png",
+      "alt": "Imagen para identificar",
+      "answer": "Thorin",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-senor-anillos-039",
+      "type": "image",
+      "image": "/media/personajes-senor-anillos/asset-039.png",
+      "alt": "Imagen para identificar",
+      "answer": "Thranduil",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-senor-anillos-040",
+      "type": "image",
+      "image": "/media/personajes-senor-anillos/asset-040.png",
+      "alt": "Imagen para identificar",
+      "answer": "Éomer",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    }
+  ]
 }

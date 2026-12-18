@@ -6,50 +6,50 @@
       "id": "personajes-videojuegos-bomberman",
       "type": "image",
       "difficulty": "easy",
-      "image": "/media/personajes-videojuegos/bomberman.jpg",
-      "alt": "Bomberman",
+      "image": "/media/personajes-videojuegos/asset-001.jpg",
+      "alt": "Imagen del personaje",
       "answer": "Bomberman",
       "acceptedAnswers": [],
       "source": {
         "origin": "Archivo local proporcionado: bomberman.jpg",
         "author": null,
-        "license": "No indicada"
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
       "id": "personajes-videojuegos-bowser",
       "type": "image",
       "difficulty": "easy",
-      "image": "/media/personajes-videojuegos/bowser.jpg",
-      "alt": "Bowser",
+      "image": "/media/personajes-videojuegos/asset-002.jpg",
+      "alt": "Imagen del personaje",
       "answer": "Bowser",
       "acceptedAnswers": [],
       "source": {
         "origin": "Archivo local proporcionado: bowser.jpg",
         "author": null,
-        "license": "No indicada"
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
       "id": "personajes-videojuegos-carl-johnson",
       "type": "image",
       "difficulty": "medium",
-      "image": "/media/personajes-videojuegos/carl_jhonson.png",
-      "alt": "Carl Johnson",
+      "image": "/media/personajes-videojuegos/asset-003.png",
+      "alt": "Imagen del personaje",
       "answer": "Carl Johnson",
       "acceptedAnswers": [],
       "source": {
         "origin": "Archivo local proporcionado: carl_jhonson.png",
         "author": null,
-        "license": "No indicada"
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
       "id": "personajes-videojuegos-cesar-vialpando",
       "type": "image",
       "difficulty": "hard",
-      "image": "/media/personajes-videojuegos/cesar.jpg",
-      "alt": "César Vialpando",
+      "image": "/media/personajes-videojuegos/asset-004.jpg",
+      "alt": "Imagen del personaje",
       "answer": "César Vialpando",
       "acceptedAnswers": [
         "Cesar Vialpando"
@@ -57,127 +57,127 @@
       "source": {
         "origin": "Archivo local proporcionado: cesar.jpg",
         "author": null,
-        "license": "No indicada"
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
       "id": "personajes-videojuegos-coco-bandicoot",
       "type": "image",
       "difficulty": "medium",
-      "image": "/media/personajes-videojuegos/coco_bandicoot.jpg",
-      "alt": "Coco Bandicoot",
+      "image": "/media/personajes-videojuegos/asset-005.jpg",
+      "alt": "Imagen del personaje",
       "answer": "Coco Bandicoot",
       "acceptedAnswers": [],
       "source": {
         "origin": "Archivo local proporcionado: coco_bandicoot.jpg",
         "author": null,
-        "license": "No indicada"
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
       "id": "personajes-videojuegos-crash-bandicoot",
       "type": "image",
       "difficulty": "easy",
-      "image": "/media/personajes-videojuegos/crash_bandicoot.jpg",
-      "alt": "Crash Bandicoot",
+      "image": "/media/personajes-videojuegos/asset-006.jpg",
+      "alt": "Imagen del personaje",
       "answer": "Crash Bandicoot",
       "acceptedAnswers": [],
       "source": {
         "origin": "Archivo local proporcionado: crash_bandicoot.jpg",
         "author": null,
-        "license": "No indicada"
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
       "id": "personajes-videojuegos-dante",
       "type": "image",
       "difficulty": "medium",
-      "image": "/media/personajes-videojuegos/dante.jpg",
-      "alt": "Dante",
+      "image": "/media/personajes-videojuegos/asset-007.jpg",
+      "alt": "Imagen del personaje",
       "answer": "Dante",
       "acceptedAnswers": [],
       "source": {
         "origin": "Archivo local proporcionado: dante.jpg",
         "author": null,
-        "license": "No indicada"
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
       "id": "personajes-videojuegos-donkey-kong",
       "type": "image",
       "difficulty": "easy",
-      "image": "/media/personajes-videojuegos/donkey_kong.jpg",
-      "alt": "Donkey Kong",
+      "image": "/media/personajes-videojuegos/asset-008.jpg",
+      "alt": "Imagen del personaje",
       "answer": "Donkey Kong",
       "acceptedAnswers": [],
       "source": {
         "origin": "Archivo local proporcionado: donkey_kong.jpg",
         "author": null,
-        "license": "No indicada"
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
       "id": "personajes-videojuegos-ellie",
       "type": "image",
       "difficulty": "medium",
-      "image": "/media/personajes-videojuegos/ellie.png",
-      "alt": "Ellie",
+      "image": "/media/personajes-videojuegos/asset-009.png",
+      "alt": "Imagen del personaje",
       "answer": "Ellie",
       "acceptedAnswers": [],
       "source": {
         "origin": "Archivo local proporcionado: ellie.png",
         "author": null,
-        "license": "No indicada"
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
       "id": "personajes-videojuegos-glados",
       "type": "image",
       "difficulty": "hard",
-      "image": "/media/personajes-videojuegos/glados.jpg",
-      "alt": "GLaDOS",
+      "image": "/media/personajes-videojuegos/asset-010.jpg",
+      "alt": "Imagen del personaje",
       "answer": "GLaDOS",
       "acceptedAnswers": [],
       "source": {
         "origin": "Archivo local proporcionado: glados.jpg",
         "author": null,
-        "license": "No indicada"
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
       "id": "personajes-videojuegos-gustave",
       "type": "image",
       "difficulty": "hard",
-      "image": "/media/personajes-videojuegos/gustave.jpg",
-      "alt": "Gustave",
+      "image": "/media/personajes-videojuegos/asset-011.jpg",
+      "alt": "Imagen del personaje",
       "answer": "Gustave",
       "acceptedAnswers": [],
       "source": {
         "origin": "Archivo local proporcionado: gustave.jpg",
         "author": null,
-        "license": "No indicada"
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
       "id": "personajes-videojuegos-jill-valentine",
       "type": "image",
       "difficulty": "medium",
-      "image": "/media/personajes-videojuegos/jill.png",
-      "alt": "Jill Valentine",
+      "image": "/media/personajes-videojuegos/asset-012.png",
+      "alt": "Imagen del personaje",
       "answer": "Jill Valentine",
       "acceptedAnswers": [],
       "source": {
         "origin": "Archivo local proporcionado: jill.png",
         "author": null,
-        "license": "No indicada"
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
       "id": "personajes-videojuegos-joel-miller",
       "type": "image",
       "difficulty": "medium",
-      "image": "/media/personajes-videojuegos/joel.png",
-      "alt": "Joel Miller",
+      "image": "/media/personajes-videojuegos/asset-013.png",
+      "alt": "Imagen del personaje",
       "answer": "Joel Miller",
       "acceptedAnswers": [
         "Joel"
@@ -185,385 +185,905 @@
       "source": {
         "origin": "Archivo local proporcionado: joel.png",
         "author": null,
-        "license": "No indicada"
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
       "id": "personajes-videojuegos-kirby",
       "type": "image",
       "difficulty": "easy",
-      "image": "/media/personajes-videojuegos/kirby.png",
-      "alt": "Kirby",
+      "image": "/media/personajes-videojuegos/asset-014.png",
+      "alt": "Imagen del personaje",
       "answer": "Kirby",
       "acceptedAnswers": [],
       "source": {
         "origin": "Archivo local proporcionado: kirby.png",
         "author": null,
-        "license": "No indicada"
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
       "id": "personajes-videojuegos-knuckles",
       "type": "image",
       "difficulty": "easy",
-      "image": "/media/personajes-videojuegos/knuckless.jpg",
-      "alt": "Knuckles",
+      "image": "/media/personajes-videojuegos/asset-015.jpg",
+      "alt": "Imagen del personaje",
       "answer": "Knuckles",
       "acceptedAnswers": [],
       "source": {
         "origin": "Archivo local proporcionado: knuckless.jpg",
         "author": null,
-        "license": "No indicada"
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
       "id": "personajes-videojuegos-kratos",
       "type": "image",
       "difficulty": "medium",
-      "image": "/media/personajes-videojuegos/kratos.png",
-      "alt": "Kratos",
+      "image": "/media/personajes-videojuegos/asset-016.png",
+      "alt": "Imagen del personaje",
       "answer": "Kratos",
       "acceptedAnswers": [],
       "source": {
         "origin": "Archivo local proporcionado: kratos.png",
         "author": null,
-        "license": "No indicada"
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
       "id": "personajes-videojuegos-lara-croft",
       "type": "image",
       "difficulty": "easy",
-      "image": "/media/personajes-videojuegos/lara_croft.jpg",
-      "alt": "Lara Croft",
+      "image": "/media/personajes-videojuegos/asset-017.jpg",
+      "alt": "Imagen del personaje",
       "answer": "Lara Croft",
       "acceptedAnswers": [],
       "source": {
         "origin": "Archivo local proporcionado: lara_croft.jpg",
         "author": null,
-        "license": "No indicada"
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
       "id": "personajes-videojuegos-link",
       "type": "image",
       "difficulty": "easy",
-      "image": "/media/personajes-videojuegos/link.jpg",
-      "alt": "Link",
+      "image": "/media/personajes-videojuegos/asset-018.jpg",
+      "alt": "Imagen del personaje",
       "answer": "Link",
       "acceptedAnswers": [],
       "source": {
         "origin": "Archivo local proporcionado: link.jpg",
         "author": null,
-        "license": "No indicada"
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
       "id": "personajes-videojuegos-luigi",
       "type": "image",
       "difficulty": "easy",
-      "image": "/media/personajes-videojuegos/luigi.png",
-      "alt": "Luigi",
+      "image": "/media/personajes-videojuegos/asset-019.png",
+      "alt": "Imagen del personaje",
       "answer": "Luigi",
       "acceptedAnswers": [],
       "source": {
         "origin": "Archivo local proporcionado: luigi.png",
         "author": null,
-        "license": "No indicada"
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
       "id": "personajes-videojuegos-mario",
       "type": "image",
       "difficulty": "easy",
-      "image": "/media/personajes-videojuegos/mario.jpg",
-      "alt": "Mario",
+      "image": "/media/personajes-videojuegos/asset-020.jpg",
+      "alt": "Imagen del personaje",
       "answer": "Mario",
       "acceptedAnswers": [],
       "source": {
         "origin": "Archivo local proporcionado: mario.jpg",
         "author": null,
-        "license": "No indicada"
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
       "id": "personajes-videojuegos-mega-man",
       "type": "image",
       "difficulty": "medium",
-      "image": "/media/personajes-videojuegos/megaman.png",
-      "alt": "Mega Man",
+      "image": "/media/personajes-videojuegos/asset-021.png",
+      "alt": "Imagen del personaje",
       "answer": "Mega Man",
       "acceptedAnswers": [],
       "source": {
         "origin": "Archivo local proporcionado: megaman.png",
         "author": null,
-        "license": "No indicada"
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
       "id": "personajes-videojuegos-miles-morales",
       "type": "image",
       "difficulty": "medium",
-      "image": "/media/personajes-videojuegos/miles_morales.jpg",
-      "alt": "Miles Morales",
+      "image": "/media/personajes-videojuegos/asset-022.jpg",
+      "alt": "Imagen del personaje",
       "answer": "Miles Morales",
       "acceptedAnswers": [],
       "source": {
         "origin": "Archivo local proporcionado: miles_morales.jpg",
         "author": null,
-        "license": "No indicada"
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
       "id": "personajes-videojuegos-nathan-drake",
       "type": "image",
       "difficulty": "medium",
-      "image": "/media/personajes-videojuegos/nathan_drake.png",
-      "alt": "Nathan Drake",
+      "image": "/media/personajes-videojuegos/asset-023.png",
+      "alt": "Imagen del personaje",
       "answer": "Nathan Drake",
       "acceptedAnswers": [],
       "source": {
         "origin": "Archivo local proporcionado: nathan_drake.png",
         "author": null,
-        "license": "No indicada"
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
       "id": "personajes-videojuegos-the-onion-king",
       "type": "image",
       "difficulty": "hard",
-      "image": "/media/personajes-videojuegos/onion_king.jpg",
-      "alt": "The Onion King",
+      "image": "/media/personajes-videojuegos/asset-024.jpg",
+      "alt": "Imagen del personaje",
       "answer": "The Onion King",
       "acceptedAnswers": [],
       "source": {
         "origin": "Archivo local proporcionado: onion_king.jpg",
         "author": null,
-        "license": "No indicada"
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
       "id": "personajes-videojuegos-pac-man",
       "type": "image",
       "difficulty": "easy",
-      "image": "/media/personajes-videojuegos/pacman.jpg",
-      "alt": "Pac-Man",
+      "image": "/media/personajes-videojuegos/asset-025.jpg",
+      "alt": "Imagen del personaje",
       "answer": "Pac-Man",
       "acceptedAnswers": [],
       "source": {
         "origin": "Archivo local proporcionado: pacman.jpg",
         "author": null,
-        "license": "No indicada"
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
       "id": "personajes-videojuegos-princess-peach",
       "type": "image",
       "difficulty": "easy",
-      "image": "/media/personajes-videojuegos/peach_princess.jpeg",
-      "alt": "Princess Peach",
+      "image": "/media/personajes-videojuegos/asset-026.jpeg",
+      "alt": "Imagen del personaje",
       "answer": "Princess Peach",
       "acceptedAnswers": [],
       "source": {
         "origin": "Archivo local proporcionado: peach_princess.jpeg",
         "author": null,
-        "license": "No indicada"
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
       "id": "personajes-videojuegos-rayman",
       "type": "image",
       "difficulty": "medium",
-      "image": "/media/personajes-videojuegos/rayman.jpg",
-      "alt": "Rayman",
+      "image": "/media/personajes-videojuegos/asset-027.jpg",
+      "alt": "Imagen del personaje",
       "answer": "Rayman",
       "acceptedAnswers": [],
       "source": {
         "origin": "Archivo local proporcionado: rayman.jpg",
         "author": null,
-        "license": "No indicada"
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
       "id": "personajes-videojuegos-ryu",
       "type": "image",
       "difficulty": "medium",
-      "image": "/media/personajes-videojuegos/ryu.jpg",
-      "alt": "Ryu",
+      "image": "/media/personajes-videojuegos/asset-028.jpg",
+      "alt": "Imagen del personaje",
       "answer": "Ryu",
       "acceptedAnswers": [],
       "source": {
         "origin": "Archivo local proporcionado: ryu.jpg",
         "author": null,
-        "license": "No indicada"
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
       "id": "personajes-videojuegos-ryu-hayabusa",
       "type": "image",
       "difficulty": "hard",
-      "image": "/media/personajes-videojuegos/ryu_hayabusa.jpg",
-      "alt": "Ryu Hayabusa",
+      "image": "/media/personajes-videojuegos/asset-029.jpg",
+      "alt": "Imagen del personaje",
       "answer": "Ryu Hayabusa",
       "acceptedAnswers": [],
       "source": {
         "origin": "Archivo local proporcionado: ryu_hayabusa.jpg",
         "author": null,
-        "license": "No indicada"
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
       "id": "personajes-videojuegos-samus-aran",
       "type": "image",
       "difficulty": "medium",
-      "image": "/media/personajes-videojuegos/sammus.jpg",
-      "alt": "Samus Aran",
+      "image": "/media/personajes-videojuegos/asset-030.jpg",
+      "alt": "Imagen del personaje",
       "answer": "Samus Aran",
       "acceptedAnswers": [],
       "source": {
         "origin": "Archivo local proporcionado: sammus.jpg",
         "author": null,
-        "license": "No indicada"
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
       "id": "personajes-videojuegos-scorpion",
       "type": "image",
       "difficulty": "medium",
-      "image": "/media/personajes-videojuegos/scorpion.png",
-      "alt": "Scorpion",
+      "image": "/media/personajes-videojuegos/asset-031.png",
+      "alt": "Imagen del personaje",
       "answer": "Scorpion",
       "acceptedAnswers": [],
       "source": {
         "origin": "Archivo local proporcionado: scorpion.png",
         "author": null,
-        "license": "No indicada"
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
       "id": "personajes-videojuegos-simon-belmont",
       "type": "image",
       "difficulty": "hard",
-      "image": "/media/personajes-videojuegos/simon_belmond.png",
-      "alt": "Simon Belmont",
+      "image": "/media/personajes-videojuegos/asset-032.png",
+      "alt": "Imagen del personaje",
       "answer": "Simon Belmont",
       "acceptedAnswers": [],
       "source": {
         "origin": "Archivo local proporcionado: simon_belmond.png",
         "author": null,
-        "license": "No indicada"
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
       "id": "personajes-videojuegos-sonic",
       "type": "image",
       "difficulty": "easy",
-      "image": "/media/personajes-videojuegos/sonic.jpg",
-      "alt": "Sonic",
+      "image": "/media/personajes-videojuegos/asset-033.jpg",
+      "alt": "Imagen del personaje",
       "answer": "Sonic",
       "acceptedAnswers": [],
       "source": {
         "origin": "Archivo local proporcionado: sonic.jpg",
         "author": null,
-        "license": "No indicada"
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
       "id": "personajes-videojuegos-sora",
       "type": "image",
       "difficulty": "medium",
-      "image": "/media/personajes-videojuegos/sora.jpg",
-      "alt": "Sora",
+      "image": "/media/personajes-videojuegos/asset-034.jpg",
+      "alt": "Imagen del personaje",
       "answer": "Sora",
       "acceptedAnswers": [],
       "source": {
         "origin": "Archivo local proporcionado: sora.jpg",
         "author": null,
-        "license": "No indicada"
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
       "id": "personajes-videojuegos-spyro",
       "type": "image",
       "difficulty": "easy",
-      "image": "/media/personajes-videojuegos/spyro.jpg",
-      "alt": "Spyro",
+      "image": "/media/personajes-videojuegos/asset-035.jpg",
+      "alt": "Imagen del personaje",
       "answer": "Spyro",
       "acceptedAnswers": [],
       "source": {
         "origin": "Archivo local proporcionado: spyro.jpg",
         "author": null,
-        "license": "No indicada"
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
       "id": "personajes-videojuegos-steve",
       "type": "image",
       "difficulty": "easy",
-      "image": "/media/personajes-videojuegos/steve.jpg",
-      "alt": "Steve",
+      "image": "/media/personajes-videojuegos/asset-036.jpg",
+      "alt": "Imagen del personaje",
       "answer": "Steve",
       "acceptedAnswers": [],
       "source": {
         "origin": "Archivo local proporcionado: steve.jpg",
         "author": null,
-        "license": "No indicada"
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
       "id": "personajes-videojuegos-sub-zero",
       "type": "image",
       "difficulty": "medium",
-      "image": "/media/personajes-videojuegos/subzero.png",
-      "alt": "Sub-Zero",
+      "image": "/media/personajes-videojuegos/asset-037.png",
+      "alt": "Imagen del personaje",
       "answer": "Sub-Zero",
       "acceptedAnswers": [],
       "source": {
         "origin": "Archivo local proporcionado: subzero.png",
         "author": null,
-        "license": "No indicada"
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
       "id": "personajes-videojuegos-tails",
       "type": "image",
       "difficulty": "easy",
-      "image": "/media/personajes-videojuegos/tails.jpg",
-      "alt": "Tails",
+      "image": "/media/personajes-videojuegos/asset-038.jpg",
+      "alt": "Imagen del personaje",
       "answer": "Tails",
       "acceptedAnswers": [],
       "source": {
         "origin": "Archivo local proporcionado: tails.jpg",
         "author": null,
-        "license": "No indicada"
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
       "id": "personajes-videojuegos-terry-bogard",
       "type": "image",
       "difficulty": "hard",
-      "image": "/media/personajes-videojuegos/terry_bogard.jpg",
-      "alt": "Terry Bogard",
+      "image": "/media/personajes-videojuegos/asset-039.jpg",
+      "alt": "Imagen del personaje",
       "answer": "Terry Bogard",
       "acceptedAnswers": [],
       "source": {
         "origin": "Archivo local proporcionado: terry_bogard.jpg",
         "author": null,
-        "license": "No indicada"
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
       "id": "personajes-videojuegos-yoshi",
       "type": "image",
       "difficulty": "easy",
-      "image": "/media/personajes-videojuegos/yoshi.png",
-      "alt": "Yoshi",
+      "image": "/media/personajes-videojuegos/asset-040.png",
+      "alt": "Imagen del personaje",
       "answer": "Yoshi",
       "acceptedAnswers": [],
       "source": {
         "origin": "Archivo local proporcionado: yoshi.png",
         "author": null,
-        "license": "No indicada"
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-videojuegos-041",
+      "type": "image",
+      "image": "/media/personajes-videojuegos/asset-041.jpg",
+      "alt": "Imagen del personaje",
+      "answer": "Tracer",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: tracer.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-videojuegos-042",
+      "type": "image",
+      "image": "/media/personajes-videojuegos/asset-042.png",
+      "alt": "Imagen del personaje",
+      "answer": "D.Va",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: dva.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-videojuegos-043",
+      "type": "image",
+      "image": "/media/personajes-videojuegos/asset-043.jpg",
+      "alt": "Imagen del personaje",
+      "answer": "Creeper",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: creeper.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-videojuegos-044",
+      "type": "image",
+      "image": "/media/personajes-videojuegos/asset-044.jpg",
+      "alt": "Imagen del personaje",
+      "answer": "Trevor Philips",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: trevor.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-videojuegos-045",
+      "type": "image",
+      "image": "/media/personajes-videojuegos/asset-045.jpg",
+      "alt": "Imagen del personaje",
+      "answer": "Arthur Morgan",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: arthur_morgan.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-videojuegos-046",
+      "type": "image",
+      "image": "/media/personajes-videojuegos/asset-046.jpg",
+      "alt": "Imagen del personaje",
+      "answer": "Cortana",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: cortana.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-videojuegos-047",
+      "type": "image",
+      "image": "/media/personajes-videojuegos/asset-047.png",
+      "alt": "Imagen del personaje",
+      "answer": "Tifa Lockhart",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: tifa_lockhart.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-videojuegos-048",
+      "type": "image",
+      "image": "/media/personajes-videojuegos/asset-048.jpg",
+      "alt": "Imagen del personaje",
+      "answer": "Sephiroth",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: sephiroth.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-videojuegos-049",
+      "type": "image",
+      "image": "/media/personajes-videojuegos/asset-049.jpg",
+      "alt": "Imagen del personaje",
+      "answer": "Cloud Strife",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: cloud.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-videojuegos-050",
+      "type": "image",
+      "image": "/media/personajes-videojuegos/asset-050.jpg",
+      "alt": "Imagen del personaje",
+      "answer": "Leon S. Kennedy",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: leon.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-videojuegos-051",
+      "type": "image",
+      "image": "/media/personajes-videojuegos/asset-051.jpg",
+      "alt": "Imagen del personaje",
+      "answer": "Aku Aku",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: aku_aku.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-videojuegos-052",
+      "type": "image",
+      "image": "/media/personajes-videojuegos/asset-052.jpg",
+      "alt": "Imagen del personaje",
+      "answer": "Neo Cortex",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: neo_cortex.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-videojuegos-053",
+      "type": "image",
+      "image": "/media/personajes-videojuegos/asset-053.jpeg",
+      "alt": "Imagen del personaje",
+      "answer": "Fox McCloud",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: fox.jpeg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-videojuegos-054",
+      "type": "image",
+      "image": "/media/personajes-videojuegos/asset-054.jpg",
+      "alt": "Imagen del personaje",
+      "answer": "Gordon Freeman",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: gordon_freeman.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-videojuegos-055",
+      "type": "image",
+      "image": "/media/personajes-videojuegos/asset-055.jpg",
+      "alt": "Imagen del personaje",
+      "answer": "Jinx",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: jinx.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-videojuegos-056",
+      "type": "image",
+      "image": "/media/personajes-videojuegos/asset-056.png",
+      "alt": "Imagen del personaje",
+      "answer": "Sans",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: sans.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-videojuegos-057",
+      "type": "image",
+      "image": "/media/personajes-videojuegos/asset-057.jpg",
+      "alt": "Imagen del personaje",
+      "answer": "Jett",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: jett.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-videojuegos-058",
+      "type": "image",
+      "image": "/media/personajes-videojuegos/asset-058.jpg",
+      "alt": "Imagen del personaje",
+      "answer": "Chamber",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: chamber.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-videojuegos-059",
+      "type": "image",
+      "image": "/media/personajes-videojuegos/asset-059.jpg",
+      "alt": "Imagen del personaje",
+      "answer": "Wraith",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: wraith.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-videojuegos-060",
+      "type": "image",
+      "image": "/media/personajes-videojuegos/asset-060.jpeg",
+      "alt": "Imagen del personaje",
+      "answer": "Heavy",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: heavy.jpeg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-videojuegos-061",
+      "type": "image",
+      "image": "/media/personajes-videojuegos/asset-061.png",
+      "alt": "Imagen del personaje",
+      "answer": "Wander",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: Wander.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-videojuegos-062",
+      "type": "image",
+      "image": "/media/personajes-videojuegos/asset-062.jpg",
+      "alt": "Imagen del personaje",
+      "answer": "Corvo Attano",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: corvo_attano.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-videojuegos-063",
+      "type": "image",
+      "image": "/media/personajes-videojuegos/asset-063.jpg",
+      "alt": "Imagen del personaje",
+      "answer": "Bayonetta",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: bayoneta.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-videojuegos-064",
+      "type": "image",
+      "image": "/media/personajes-videojuegos/asset-064.jpg",
+      "alt": "Imagen del personaje",
+      "answer": "Midna",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: midna.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-videojuegos-065",
+      "type": "image",
+      "image": "/media/personajes-videojuegos/asset-065.jpg",
+      "alt": "Imagen del personaje",
+      "answer": "Isabelle",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: Isabelle.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-videojuegos-066",
+      "type": "image",
+      "image": "/media/personajes-videojuegos/asset-066.png",
+      "alt": "Imagen del personaje",
+      "answer": "Olimar",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: olimar.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-videojuegos-067",
+      "type": "image",
+      "image": "/media/personajes-videojuegos/asset-067.jpg",
+      "alt": "Imagen del personaje",
+      "answer": "Marcus Fenix",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: marcus_fenix.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-videojuegos-068",
+      "type": "image",
+      "image": "/media/personajes-videojuegos/asset-068.png",
+      "alt": "Imagen del personaje",
+      "answer": "Astro Bot",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: astro_bot.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-videojuegos-069",
+      "type": "image",
+      "image": "/media/personajes-videojuegos/asset-069.jpg",
+      "alt": "Imagen del personaje",
+      "answer": "Cayde-6",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: cayde_6.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-videojuegos-070",
+      "type": "image",
+      "image": "/media/personajes-videojuegos/asset-070.jpg",
+      "alt": "Imagen del personaje",
+      "answer": "Aiden Pearce",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: aiden_pearce.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-videojuegos-071",
+      "type": "image",
+      "image": "/media/personajes-videojuegos/asset-071.jpg",
+      "alt": "Imagen del personaje",
+      "answer": "Palico",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: palico.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-videojuegos-072",
+      "type": "image",
+      "image": "/media/personajes-videojuegos/asset-072.png",
+      "alt": "Imagen del personaje",
+      "answer": "Deacon St. John",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: deacon_john.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-videojuegos-073",
+      "type": "image",
+      "image": "/media/personajes-videojuegos/asset-073.jpg",
+      "alt": "Imagen del personaje",
+      "answer": "Nemesis",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: nemesis.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-videojuegos-074",
+      "type": "image",
+      "image": "/media/personajes-videojuegos/asset-074.jpg",
+      "alt": "Imagen del personaje",
+      "answer": "The Butcher",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: the_butcher.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-videojuegos-075",
+      "type": "image",
+      "image": "/media/personajes-videojuegos/asset-075.jpeg",
+      "alt": "Imagen del personaje",
+      "answer": "Pyramid Head",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: piramid_head.jpeg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-videojuegos-076",
+      "type": "image",
+      "image": "/media/personajes-videojuegos/asset-076.jpg",
+      "alt": "Imagen del personaje",
+      "answer": "Big Smoke",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: big_smoke.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-videojuegos-077",
+      "type": "image",
+      "image": "/media/personajes-videojuegos/asset-077.jpg",
+      "alt": "Imagen del personaje",
+      "answer": "Lady Dimitrescu",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: lady_dimitrescu.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-videojuegos-078",
+      "type": "image",
+      "image": "/media/personajes-videojuegos/asset-078.jpg",
+      "alt": "Imagen del personaje",
+      "answer": "Slender Man",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: slender_man.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-videojuegos-079",
+      "type": "image",
+      "image": "/media/personajes-videojuegos/asset-079.png",
+      "alt": "Imagen del personaje",
+      "answer": "Springtrap",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: springtrap.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-videojuegos-080",
+      "type": "image",
+      "image": "/media/personajes-videojuegos/asset-080.jpg",
+      "alt": "Imagen del personaje",
+      "answer": "Dracula",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: dracula.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     }
   ]

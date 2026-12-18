@@ -1,0 +1,1048 @@
+{
+  "schemaVersion": 1,
+  "id": "universo-biblico",
+  "version": 2,
+  "generator": null,
+  "cards": [
+    {
+      "id": "universo-biblico-001",
+      "type": "image",
+      "image": "/media/universo-biblico/asset-001.png",
+      "alt": "Imagen de una historia bíblica",
+      "answer": "El arca de Noé",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local existente; original archivado fuera de la carpeta pública como el_arca_de_noe.png.",
+        "author": null,
+        "license": "No indicada; permisos de publicación y redistribución por verificar."
+      }
+    },
+    {
+      "id": "universo-biblico-002",
+      "type": "image",
+      "image": "/media/universo-biblico/asset-002.png",
+      "alt": "Imagen de una historia bíblica",
+      "answer": "La Torre de Babel",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local existente; original archivado fuera de la carpeta pública como torre_de_babel.png.",
+        "author": null,
+        "license": "No indicada; permisos de publicación y redistribución por verificar."
+      }
+    },
+    {
+      "id": "universo-biblico-003",
+      "type": "image",
+      "image": "/media/universo-biblico/asset-003.png",
+      "alt": "Imagen de una historia bíblica",
+      "answer": "Sodoma y Gomorra",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local existente; original archivado fuera de la carpeta pública como sodoma_y_gomorra.png.",
+        "author": null,
+        "license": "No indicada; permisos de publicación y redistribución por verificar."
+      }
+    },
+    {
+      "id": "universo-biblico-004",
+      "type": "image",
+      "image": "/media/universo-biblico/asset-004.png",
+      "alt": "Imagen de una historia bíblica",
+      "answer": "José y la túnica de colores",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local existente; original archivado fuera de la carpeta pública como josé_y_la_túnica_de_colores.png.",
+        "author": null,
+        "license": "No indicada; permisos de publicación y redistribución por verificar."
+      }
+    },
+    {
+      "id": "universo-biblico-005",
+      "type": "image",
+      "image": "/media/universo-biblico/asset-005.png",
+      "alt": "Imagen de una historia bíblica",
+      "answer": "Moisés en la canasta",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local existente; original archivado fuera de la carpeta pública como moises_en_la_canasta.png.",
+        "author": null,
+        "license": "No indicada; permisos de publicación y redistribución por verificar."
+      }
+    },
+    {
+      "id": "universo-biblico-006",
+      "type": "image",
+      "image": "/media/universo-biblico/asset-006.png",
+      "alt": "Imagen de una historia bíblica",
+      "answer": "La zarza ardiente",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local existente; original archivado fuera de la carpeta pública como la_zarza_ardiente.png.",
+        "author": null,
+        "license": "No indicada; permisos de publicación y redistribución por verificar."
+      }
+    },
+    {
+      "id": "universo-biblico-007",
+      "type": "image",
+      "image": "/media/universo-biblico/asset-007.png",
+      "alt": "Imagen de una historia bíblica",
+      "answer": "Las diez plagas de Egipto",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local existente; original archivado fuera de la carpeta pública como las_diez_plagas.png.",
+        "author": null,
+        "license": "No indicada; permisos de publicación y redistribución por verificar."
+      }
+    },
+    {
+      "id": "universo-biblico-008",
+      "type": "image",
+      "image": "/media/universo-biblico/asset-008.png",
+      "alt": "Imagen de una historia bíblica",
+      "answer": "El cruce del mar Rojo",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local existente; original archivado fuera de la carpeta pública como cruce_del_mar_rojo.png.",
+        "author": null,
+        "license": "No indicada; permisos de publicación y redistribución por verificar."
+      }
+    },
+    {
+      "id": "universo-biblico-009",
+      "type": "image",
+      "image": "/media/universo-biblico/asset-009.png",
+      "alt": "Imagen de una historia bíblica",
+      "answer": "Los Diez Mandamientos",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local existente; original archivado fuera de la carpeta pública como los_diez_mandamientos.png.",
+        "author": null,
+        "license": "No indicada; permisos de publicación y redistribución por verificar."
+      }
+    },
+    {
+      "id": "universo-biblico-010",
+      "type": "image",
+      "image": "/media/universo-biblico/asset-010.png",
+      "alt": "Imagen de una historia bíblica",
+      "answer": "La caída de los muros de Jericó",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local existente; original archivado fuera de la carpeta pública como caida_de_los_muros_de_jerico.png.",
+        "author": null,
+        "license": "No indicada; permisos de publicación y redistribución por verificar."
+      }
+    },
+    {
+      "id": "universo-biblico-011",
+      "type": "image",
+      "image": "/media/universo-biblico/asset-011.png",
+      "alt": "Imagen de una historia bíblica",
+      "answer": "David y Goliat",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local existente; original archivado fuera de la carpeta pública como david_y_goliat.png.",
+        "author": null,
+        "license": "No indicada; permisos de publicación y redistribución por verificar."
+      }
+    },
+    {
+      "id": "universo-biblico-012",
+      "type": "image",
+      "image": "/media/universo-biblico/asset-012.png",
+      "alt": "Imagen de una historia bíblica",
+      "answer": "Sansón derriba las columnas",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local existente; original archivado fuera de la carpeta pública como Sanson_derriba_las_columnas.png.",
+        "author": null,
+        "license": "No indicada; permisos de publicación y redistribución por verificar."
+      }
+    },
+    {
+      "id": "universo-biblico-013",
+      "type": "image",
+      "image": "/media/universo-biblico/asset-013.png",
+      "alt": "Imagen de una historia bíblica",
+      "answer": "Jonás y el gran pez",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local existente; original archivado fuera de la carpeta pública como jonas_y_el_gran_pez.png.",
+        "author": null,
+        "license": "No indicada; permisos de publicación y redistribución por verificar."
+      }
+    },
+    {
+      "id": "universo-biblico-014",
+      "type": "image",
+      "image": "/media/universo-biblico/asset-014.png",
+      "alt": "Imagen de una historia bíblica",
+      "answer": "Daniel en el foso de los leones",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local existente; original archivado fuera de la carpeta pública como daniel_en_el_foso_de_los_leones.png.",
+        "author": null,
+        "license": "No indicada; permisos de publicación y redistribución por verificar."
+      }
+    },
+    {
+      "id": "universo-biblico-015",
+      "type": "image",
+      "image": "/media/universo-biblico/asset-015.png",
+      "alt": "Imagen de una historia bíblica",
+      "answer": "Los tres jóvenes en el horno de fuego",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local existente; original archivado fuera de la carpeta pública como tres_jovenes_en_el_horno_de_fuego.png.",
+        "author": null,
+        "license": "No indicada; permisos de publicación y redistribución por verificar."
+      }
+    },
+    {
+      "id": "universo-biblico-016",
+      "type": "image",
+      "image": "/media/universo-biblico/asset-016.png",
+      "alt": "Imagen de una historia bíblica",
+      "answer": "Ester salva a su pueblo",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local existente; original archivado fuera de la carpeta pública como ester_salva_a_su_pueblo.png.",
+        "author": null,
+        "license": "No indicada; permisos de publicación y redistribución por verificar."
+      }
+    },
+    {
+      "id": "universo-biblico-017",
+      "type": "image",
+      "image": "/media/universo-biblico/asset-017.png",
+      "alt": "Imagen de una historia bíblica",
+      "answer": "Elías y el fuego del cielo",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local existente; original archivado fuera de la carpeta pública como elias_y_el_fuego_del_cielo.png.",
+        "author": null,
+        "license": "No indicada; permisos de publicación y redistribución por verificar."
+      }
+    },
+    {
+      "id": "universo-biblico-018",
+      "type": "image",
+      "image": "/media/universo-biblico/asset-018.png",
+      "alt": "Imagen de una historia bíblica",
+      "answer": "El nacimiento de Jesús",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local existente; original archivado fuera de la carpeta pública como el_nacimiento_de_jesus.png.",
+        "author": null,
+        "license": "No indicada; permisos de publicación y redistribución por verificar."
+      }
+    },
+    {
+      "id": "universo-biblico-019",
+      "type": "image",
+      "image": "/media/universo-biblico/asset-019.png",
+      "alt": "Imagen de una historia bíblica",
+      "answer": "Los Reyes Magos y la estrella de Belén",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local existente; original archivado fuera de la carpeta pública como los_reyes_magos_y_la_estrella_de_belen.png.",
+        "author": null,
+        "license": "No indicada; permisos de publicación y redistribución por verificar."
+      }
+    },
+    {
+      "id": "universo-biblico-020",
+      "type": "image",
+      "image": "/media/universo-biblico/asset-020.png",
+      "alt": "Imagen de una historia bíblica",
+      "answer": "El bautismo de Jesús",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local existente; original archivado fuera de la carpeta pública como el_bautismo_de_jesus.png.",
+        "author": null,
+        "license": "No indicada; permisos de publicación y redistribución por verificar."
+      }
+    },
+    {
+      "id": "universo-biblico-021",
+      "type": "image",
+      "image": "/media/universo-biblico/asset-021.png",
+      "alt": "Imagen de una historia bíblica",
+      "answer": "Las bodas de Caná",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local existente; original archivado fuera de la carpeta pública como las_bodas_de_caná.png.",
+        "author": null,
+        "license": "No indicada; permisos de publicación y redistribución por verificar."
+      }
+    },
+    {
+      "id": "universo-biblico-022",
+      "type": "image",
+      "image": "/media/universo-biblico/asset-022.png",
+      "alt": "Imagen de una historia bíblica",
+      "answer": "Jesús calma la tempestad",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local existente; original archivado fuera de la carpeta pública como jesus_calma_la_tempestad.png.",
+        "author": null,
+        "license": "No indicada; permisos de publicación y redistribución por verificar."
+      }
+    },
+    {
+      "id": "universo-biblico-023",
+      "type": "image",
+      "image": "/media/universo-biblico/asset-023.png",
+      "alt": "Imagen de una historia bíblica",
+      "answer": "Jesús camina sobre el agua",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local existente; original archivado fuera de la carpeta pública como jesus_camina_sobre_el_agua.png.",
+        "author": null,
+        "license": "No indicada; permisos de publicación y redistribución por verificar."
+      }
+    },
+    {
+      "id": "universo-biblico-024",
+      "type": "image",
+      "image": "/media/universo-biblico/asset-024.png",
+      "alt": "Imagen de una historia bíblica",
+      "answer": "La multiplicación de los panes y los peces",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local existente; original archivado fuera de la carpeta pública como multiplicacion_de_los_panes_y_los_peces.png.",
+        "author": null,
+        "license": "No indicada; permisos de publicación y redistribución por verificar."
+      }
+    },
+    {
+      "id": "universo-biblico-025",
+      "type": "image",
+      "image": "/media/universo-biblico/asset-025.png",
+      "alt": "Imagen de una historia bíblica",
+      "answer": "La pesca milagrosa",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local existente; original archivado fuera de la carpeta pública como la_pesca_milagrosa.png.",
+        "author": null,
+        "license": "No indicada; permisos de publicación y redistribución por verificar."
+      }
+    },
+    {
+      "id": "universo-biblico-026",
+      "type": "image",
+      "image": "/media/universo-biblico/asset-026.png",
+      "alt": "Imagen de una historia bíblica",
+      "answer": "El buen samaritano",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local existente; original archivado fuera de la carpeta pública como el_buen_samaritano.png.",
+        "author": null,
+        "license": "No indicada; permisos de publicación y redistribución por verificar."
+      }
+    },
+    {
+      "id": "universo-biblico-027",
+      "type": "image",
+      "image": "/media/universo-biblico/asset-027.png",
+      "alt": "Imagen de una historia bíblica",
+      "answer": "El hijo pródigo",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local existente; original archivado fuera de la carpeta pública como el_hijo_prodigo.png.",
+        "author": null,
+        "license": "No indicada; permisos de publicación y redistribución por verificar."
+      }
+    },
+    {
+      "id": "universo-biblico-028",
+      "type": "image",
+      "image": "/media/universo-biblico/asset-028.png",
+      "alt": "Imagen de una historia bíblica",
+      "answer": "La oveja perdida",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local existente; original archivado fuera de la carpeta pública como la_oveja_perdida.png.",
+        "author": null,
+        "license": "No indicada; permisos de publicación y redistribución por verificar."
+      }
+    },
+    {
+      "id": "universo-biblico-029",
+      "type": "image",
+      "image": "/media/universo-biblico/asset-029.png",
+      "alt": "Imagen de una historia bíblica",
+      "answer": "Zaqueo en el árbol",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local existente; original archivado fuera de la carpeta pública como zaqueo_en_el_arbol.png.",
+        "author": null,
+        "license": "No indicada; permisos de publicación y redistribución por verificar."
+      }
+    },
+    {
+      "id": "universo-biblico-030",
+      "type": "image",
+      "image": "/media/universo-biblico/asset-030.png",
+      "alt": "Imagen de una historia bíblica",
+      "answer": "Jesús resucita a Lázaro",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local existente; original archivado fuera de la carpeta pública como jesus_resucita_a_Lazaro.png.",
+        "author": null,
+        "license": "No indicada; permisos de publicación y redistribución por verificar."
+      }
+    },
+    {
+      "id": "universo-biblico-031",
+      "type": "image",
+      "image": "/media/universo-biblico/asset-031.png",
+      "alt": "Imagen de una historia bíblica",
+      "answer": "La entrada de Jesús en Jerusalén",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local existente; original archivado fuera de la carpeta pública como entrada_de_jesus_en_jerusalen.png.",
+        "author": null,
+        "license": "No indicada; permisos de publicación y redistribución por verificar."
+      }
+    },
+    {
+      "id": "universo-biblico-032",
+      "type": "image",
+      "image": "/media/universo-biblico/asset-032.png",
+      "alt": "Imagen de una historia bíblica",
+      "answer": "La última cena",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local existente; original archivado fuera de la carpeta pública como la_ultima_cena.png.",
+        "author": null,
+        "license": "No indicada; permisos de publicación y redistribución por verificar."
+      }
+    },
+    {
+      "id": "universo-biblico-033",
+      "type": "image",
+      "image": "/media/universo-biblico/asset-033.png",
+      "alt": "Imagen de una historia bíblica",
+      "answer": "Jesús ora en Getsemaní",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local existente; original archivado fuera de la carpeta pública como jesus_ora_en_getsemani.png.",
+        "author": null,
+        "license": "No indicada; permisos de publicación y redistribución por verificar."
+      }
+    },
+    {
+      "id": "universo-biblico-034",
+      "type": "image",
+      "image": "/media/universo-biblico/asset-034.png",
+      "alt": "Imagen de una historia bíblica",
+      "answer": "La crucifixión de Jesús",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local existente; original archivado fuera de la carpeta pública como la_crucifixion_de_jesus.png.",
+        "author": null,
+        "license": "No indicada; permisos de publicación y redistribución por verificar."
+      }
+    },
+    {
+      "id": "universo-biblico-035",
+      "type": "image",
+      "image": "/media/universo-biblico/asset-035.png",
+      "alt": "Imagen de una historia bíblica",
+      "answer": "La tumba vacía",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local existente; original archivado fuera de la carpeta pública como La-tumba-vacia-1920x1080.png.",
+        "author": null,
+        "license": "No indicada; permisos de publicación y redistribución por verificar."
+      }
+    },
+    {
+      "id": "universo-biblico-036",
+      "type": "image",
+      "image": "/media/universo-biblico/asset-036.png",
+      "alt": "Imagen de una historia bíblica",
+      "answer": "Jesús se aparece a Tomás",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local existente; original archivado fuera de la carpeta pública como jesus_se_aparece_a_tomas.png.",
+        "author": null,
+        "license": "No indicada; permisos de publicación y redistribución por verificar."
+      }
+    },
+    {
+      "id": "universo-biblico-037",
+      "type": "image",
+      "image": "/media/universo-biblico/asset-037.png",
+      "alt": "Imagen de una historia bíblica",
+      "answer": "La ascensión de Jesús",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local existente; original archivado fuera de la carpeta pública como la_ascension_de_Jesus.png.",
+        "author": null,
+        "license": "No indicada; permisos de publicación y redistribución por verificar."
+      }
+    },
+    {
+      "id": "universo-biblico-038",
+      "type": "image",
+      "image": "/media/universo-biblico/asset-038.png",
+      "alt": "Imagen de una historia bíblica",
+      "answer": "Pentecostés",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local existente; original archivado fuera de la carpeta pública como pentecostes.png.",
+        "author": null,
+        "license": "No indicada; permisos de publicación y redistribución por verificar."
+      }
+    },
+    {
+      "id": "universo-biblico-039",
+      "type": "image",
+      "image": "/media/universo-biblico/asset-039.png",
+      "alt": "Imagen de una historia bíblica",
+      "answer": "La conversión de Saulo",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local existente; original archivado fuera de la carpeta pública como la_conversion_de_saulo.png.",
+        "author": null,
+        "license": "No indicada; permisos de publicación y redistribución por verificar."
+      }
+    },
+    {
+      "id": "universo-biblico-040",
+      "type": "image",
+      "image": "/media/universo-biblico/asset-040.png",
+      "alt": "Imagen de una historia bíblica",
+      "answer": "Pablo y Silas en la cárcel",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local existente; original archivado fuera de la carpeta pública como pablo_y_silas_en_la_carcel.png.",
+        "author": null,
+        "license": "No indicada; permisos de publicación y redistribución por verificar."
+      }
+    },
+    {
+      "id": "universo-biblico-041",
+      "type": "image",
+      "image": "/media/universo-biblico/asset-041.png",
+      "alt": "Imagen de una historia bíblica",
+      "answer": "La creación del mundo",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local existente; original archivado fuera de la carpeta pública como la_creacion_del_mundo.png.",
+        "author": null,
+        "license": "No indicada; permisos de publicación y redistribución por verificar."
+      }
+    },
+    {
+      "id": "universo-biblico-042",
+      "type": "image",
+      "image": "/media/universo-biblico/asset-042.png",
+      "alt": "Imagen de una historia bíblica",
+      "answer": "Adán y Eva comen el fruto prohibido",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local existente; original archivado fuera de la carpeta pública como adan_y_eva_fruto_prohibido.png.",
+        "author": null,
+        "license": "No indicada; permisos de publicación y redistribución por verificar."
+      }
+    },
+    {
+      "id": "universo-biblico-043",
+      "type": "image",
+      "image": "/media/universo-biblico/asset-043.png",
+      "alt": "Imagen de una historia bíblica",
+      "answer": "Caín y Abel presentan sus ofrendas",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local existente; original archivado fuera de la carpeta pública como cain_y_abel_dan_sus_ofrendas.png.",
+        "author": null,
+        "license": "No indicada; permisos de publicación y redistribución por verificar."
+      }
+    },
+    {
+      "id": "universo-biblico-044",
+      "type": "image",
+      "image": "/media/universo-biblico/asset-044.png",
+      "alt": "Imagen de una historia bíblica",
+      "answer": "Dios detiene a Abraham antes del sacrificio de Isaac",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local existente; original archivado fuera de la carpeta pública como dios_detiene_a_abraham_antes_del_sacrificio_de_isaac.png.",
+        "author": null,
+        "license": "No indicada; permisos de publicación y redistribución por verificar."
+      }
+    },
+    {
+      "id": "universo-biblico-045",
+      "type": "image",
+      "image": "/media/universo-biblico/asset-045.png",
+      "alt": "Imagen de una historia bíblica",
+      "answer": "El sueño de la escalera de Jacob",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local existente; original archivado fuera de la carpeta pública como la_escalera_de_jacob.png.",
+        "author": null,
+        "license": "No indicada; permisos de publicación y redistribución por verificar."
+      }
+    },
+    {
+      "id": "universo-biblico-046",
+      "type": "image",
+      "image": "/media/universo-biblico/asset-046.png",
+      "alt": "Imagen de una historia bíblica",
+      "answer": "El becerro de oro",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local existente; original archivado fuera de la carpeta pública como el_becerro_de_oro.png.",
+        "author": null,
+        "license": "No indicada; permisos de publicación y redistribución por verificar."
+      }
+    },
+    {
+      "id": "universo-biblico-047",
+      "type": "image",
+      "image": "/media/universo-biblico/asset-047.png",
+      "alt": "Imagen de una historia bíblica",
+      "answer": "El maná del cielo",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local existente; original archivado fuera de la carpeta pública como el_mana_del_cielo.png.",
+        "author": null,
+        "license": "No indicada; permisos de publicación y redistribución por verificar."
+      }
+    },
+    {
+      "id": "universo-biblico-048",
+      "type": "image",
+      "image": "/media/universo-biblico/asset-048.png",
+      "alt": "Imagen de una historia bíblica",
+      "answer": "La serpiente de bronce",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local existente; original archivado fuera de la carpeta pública como la_serpiente_de_bronce.png.",
+        "author": null,
+        "license": "No indicada; permisos de publicación y redistribución por verificar."
+      }
+    },
+    {
+      "id": "universo-biblico-049",
+      "type": "image",
+      "image": "/media/universo-biblico/asset-049.png",
+      "alt": "Imagen de una historia bíblica",
+      "answer": "Sansón y Dalila",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local existente; original archivado fuera de la carpeta pública como sanson_y_dalila.png.",
+        "author": null,
+        "license": "No indicada; permisos de publicación y redistribución por verificar."
+      }
+    },
+    {
+      "id": "universo-biblico-050",
+      "type": "image",
+      "image": "/media/universo-biblico/asset-050.png",
+      "alt": "Imagen de una historia bíblica",
+      "answer": "El juicio de Salomón",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local existente; original archivado fuera de la carpeta pública como el_juicio_de_salomon.png.",
+        "author": null,
+        "license": "No indicada; permisos de publicación y redistribución por verificar."
+      }
+    },
+    {
+      "id": "universo-biblico-051",
+      "type": "image",
+      "image": "/media/universo-biblico/asset-051.png",
+      "alt": "Imagen de una historia bíblica",
+      "answer": "Elías y el carro de fuego",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local existente; original archivado fuera de la carpeta pública como elias_y_el_carro_de_fuego.png.",
+        "author": null,
+        "license": "No indicada; permisos de publicación y redistribución por verificar."
+      }
+    },
+    {
+      "id": "universo-biblico-052",
+      "type": "image",
+      "image": "/media/universo-biblico/asset-052.png",
+      "alt": "Imagen de una historia bíblica",
+      "answer": "El valle de los huesos secos",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local existente; original archivado fuera de la carpeta pública como el_valle_de_los_huesos_secos.png.",
+        "author": null,
+        "license": "No indicada; permisos de publicación y redistribución por verificar."
+      }
+    },
+    {
+      "id": "universo-biblico-053",
+      "type": "image",
+      "image": "/media/universo-biblico/asset-053.png",
+      "alt": "Imagen de una historia bíblica",
+      "answer": "Los cuatro jinetes del Apocalipsis",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local existente; original archivado fuera de la carpeta pública como los_cuatro_jinetes_del_apocalipsis.png.",
+        "author": null,
+        "license": "No indicada; permisos de publicación y redistribución por verificar."
+      }
+    },
+    {
+      "id": "universo-biblico-054",
+      "type": "image",
+      "image": "/media/universo-biblico/asset-054.png",
+      "alt": "Imagen de una historia bíblica",
+      "answer": "La tentación de Jesús en el desierto",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local existente; original archivado fuera de la carpeta pública como la_tentacion_de_Jesus_en_el_desierto.png.",
+        "author": null,
+        "license": "No indicada; permisos de publicación y redistribución por verificar."
+      }
+    },
+    {
+      "id": "universo-biblico-055",
+      "type": "image",
+      "image": "/media/universo-biblico/asset-055.png",
+      "alt": "Imagen de una historia bíblica",
+      "answer": "La transfiguración de Jesús",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local existente; original archivado fuera de la carpeta pública como la_transfiguracion_de_jesus.png.",
+        "author": null,
+        "license": "No indicada; permisos de publicación y redistribución por verificar."
+      }
+    },
+    {
+      "id": "universo-biblico-056",
+      "type": "image",
+      "image": "/media/universo-biblico/asset-056.png",
+      "alt": "Imagen de una historia bíblica",
+      "answer": "Jesús sana al paralítico bajado por el techo",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local existente; original archivado fuera de la carpeta pública como jesus_sana_al_paralitico_bajado_por_el_techo.png.",
+        "author": null,
+        "license": "No indicada; permisos de publicación y redistribución por verificar."
+      }
+    },
+    {
+      "id": "universo-biblico-057",
+      "type": "image",
+      "image": "/media/universo-biblico/asset-057.png",
+      "alt": "Imagen de una historia bíblica",
+      "answer": "La mujer que toca el manto de Jesús",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local existente; original archivado fuera de la carpeta pública como la_mujer_que_toca_el_manto_de_jesus.png.",
+        "author": null,
+        "license": "No indicada; permisos de publicación y redistribución por verificar."
+      }
+    },
+    {
+      "id": "universo-biblico-058",
+      "type": "image",
+      "image": "/media/universo-biblico/asset-058.png",
+      "alt": "Imagen de una historia bíblica",
+      "answer": "Jesús expulsa a los mercaderes del templo",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local existente; original archivado fuera de la carpeta pública como jesus_expulsa_a_los_mercaderes_del_templo.png.",
+        "author": null,
+        "license": "No indicada; permisos de publicación y redistribución por verificar."
+      }
+    },
+    {
+      "id": "universo-biblico-059",
+      "type": "image",
+      "image": "/media/universo-biblico/asset-059.png",
+      "alt": "Imagen de una historia bíblica",
+      "answer": "Pedro niega a Jesús",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local existente; original archivado fuera de la carpeta pública como pedro_niega_a_jesus.png.",
+        "author": null,
+        "license": "No indicada; permisos de publicación y redistribución por verificar."
+      }
+    },
+    {
+      "id": "universo-biblico-060",
+      "type": "image",
+      "image": "/media/universo-biblico/asset-060.png",
+      "alt": "Imagen de una historia bíblica",
+      "answer": "Judas besa a Jesús",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local existente; original archivado fuera de la carpeta pública como judas_besa_la_mano_de_jesus.png.",
+        "author": null,
+        "license": "No indicada; permisos de publicación y redistribución por verificar."
+      }
+    },
+    {
+      "id": "universo-biblico-061",
+      "type": "image",
+      "image": "/media/universo-biblico/asset-061.png",
+      "alt": "Imagen de una historia bíblica",
+      "answer": "Jesús lava los pies de sus discípulos",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local existente; original archivado fuera de la carpeta pública como jesus_lava_los_pies_de_sus_discipulos.png.",
+        "author": null,
+        "license": "No indicada; permisos de publicación y redistribución por verificar."
+      }
+    },
+    {
+      "id": "universo-biblico-062",
+      "type": "image",
+      "image": "/media/universo-biblico/asset-062.png",
+      "alt": "Imagen de una historia bíblica",
+      "answer": "Jesús y la mujer samaritana junto al pozo",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local existente; original archivado fuera de la carpeta pública como jesus_y_la_mujer_samaritana_junto_al_pozo.png.",
+        "author": null,
+        "license": "No indicada; permisos de publicación y redistribución por verificar."
+      }
+    },
+    {
+      "id": "universo-biblico-063",
+      "type": "image",
+      "image": "/media/universo-biblico/asset-063.png",
+      "alt": "Imagen de una historia bíblica",
+      "answer": "Pilato se lava las manos",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local existente; original archivado fuera de la carpeta pública como pilato_se_lava_las_manos.png.",
+        "author": null,
+        "license": "No indicada; permisos de publicación y redistribución por verificar."
+      }
+    },
+    {
+      "id": "universo-biblico-064",
+      "type": "image",
+      "image": "/media/universo-biblico/asset-064.png",
+      "alt": "Imagen de una historia bíblica",
+      "answer": "José interpreta los sueños del faraón",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local existente; original archivado fuera de la carpeta pública como jose_interpreta_los_suenos_del_faraon.png.",
+        "author": null,
+        "license": "No indicada; permisos de publicación y redistribución por verificar."
+      }
+    },
+    {
+      "id": "universo-biblico-065",
+      "type": "image",
+      "image": "/media/universo-biblico/asset-065.png",
+      "alt": "Imagen de una historia bíblica",
+      "answer": "Jacob lucha con el ángel",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local existente; original archivado fuera de la carpeta pública como jacob_lucha_con_el_angel.png.",
+        "author": null,
+        "license": "No indicada; permisos de publicación y redistribución por verificar."
+      }
+    },
+    {
+      "id": "universo-biblico-066",
+      "type": "image",
+      "image": "/media/universo-biblico/asset-066.png",
+      "alt": "Imagen de una historia bíblica",
+      "answer": "Balaam y la burra que habla",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local existente; original archivado fuera de la carpeta pública como balaam_y_la_burra_que_habla.png.",
+        "author": null,
+        "license": "No indicada; permisos de publicación y redistribución por verificar."
+      }
+    },
+    {
+      "id": "universo-biblico-067",
+      "type": "image",
+      "image": "/media/universo-biblico/asset-067.png",
+      "alt": "Imagen de una historia bíblica",
+      "answer": "Gedeón y sus trescientos hombres",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local existente; original archivado fuera de la carpeta pública como gedeon_y_sus_trescientos_hombres.png.",
+        "author": null,
+        "license": "No indicada; permisos de publicación y redistribución por verificar."
+      }
+    },
+    {
+      "id": "universo-biblico-068",
+      "type": "image",
+      "image": "/media/universo-biblico/asset-068.png",
+      "alt": "Imagen de una historia bíblica",
+      "answer": "Rut recoge espigas en el campo de Booz",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local existente; original archivado fuera de la carpeta pública como rut_recoge_espigas_en_el_campo_de_booz.png.",
+        "author": null,
+        "license": "No indicada; permisos de publicación y redistribución por verificar."
+      }
+    },
+    {
+      "id": "universo-biblico-069",
+      "type": "image",
+      "image": "/media/universo-biblico/asset-069.png",
+      "alt": "Imagen de una historia bíblica",
+      "answer": "Naamán se sumerge en el río Jordán",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local existente; original archivado fuera de la carpeta pública como naaman_se_sumerge_en_el_rio_jordan.png.",
+        "author": null,
+        "license": "No indicada; permisos de publicación y redistribución por verificar."
+      }
+    },
+    {
+      "id": "universo-biblico-070",
+      "type": "image",
+      "image": "/media/universo-biblico/asset-070.png",
+      "alt": "Imagen de una historia bíblica",
+      "answer": "La escritura en la pared del rey Belsasar",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local existente; original archivado fuera de la carpeta pública como la_escritura_en_la_pared_de_belsasar.png.",
+        "author": null,
+        "license": "No indicada; permisos de publicación y redistribución por verificar."
+      }
+    },
+    {
+      "id": "universo-biblico-071",
+      "type": "image",
+      "image": "/media/universo-biblico/asset-071.png",
+      "alt": "Imagen de una historia bíblica",
+      "answer": "El sueño de la gran estatua de Nabucodonosor",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local existente; original archivado fuera de la carpeta pública como el_sueño_de_la_gran_estatua_de_nabucodonosor.png.",
+        "author": null,
+        "license": "No indicada; permisos de publicación y redistribución por verificar."
+      }
+    },
+    {
+      "id": "universo-biblico-072",
+      "type": "image",
+      "image": "/media/universo-biblico/asset-072.png",
+      "alt": "Imagen de una historia bíblica",
+      "answer": "Elías alimentado por los cuervos",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local existente; original archivado fuera de la carpeta pública como elias_alimentado_por_los_cuervos.png.",
+        "author": null,
+        "license": "No indicada; permisos de publicación y redistribución por verificar."
+      }
+    },
+    {
+      "id": "universo-biblico-073",
+      "type": "image",
+      "image": "/media/universo-biblico/asset-073.png",
+      "alt": "Imagen de una historia bíblica",
+      "answer": "Los espías y las uvas de Canaán",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local existente; original archivado fuera de la carpeta pública como los_espias_y_las_uvas_de_canaan.png.",
+        "author": null,
+        "license": "No indicada; permisos de publicación y redistribución por verificar."
+      }
+    },
+    {
+      "id": "universo-biblico-074",
+      "type": "image",
+      "image": "/media/universo-biblico/asset-074.png",
+      "alt": "Imagen de una historia bíblica",
+      "answer": "La primera Pascua",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local existente; original archivado fuera de la carpeta pública como la_primera_pascua.png.",
+        "author": null,
+        "license": "No indicada; permisos de publicación y redistribución por verificar."
+      }
+    },
+    {
+      "id": "universo-biblico-075",
+      "type": "image",
+      "image": "/media/universo-biblico/asset-075.png",
+      "alt": "Imagen de una historia bíblica",
+      "answer": "Jesús y la mujer acusada de adulterio",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local existente; original archivado fuera de la carpeta pública como jesus_y_la_mujer_acusada_de_adulterio.png.",
+        "author": null,
+        "license": "No indicada; permisos de publicación y redistribución por verificar."
+      }
+    },
+    {
+      "id": "universo-biblico-076",
+      "type": "image",
+      "image": "/media/universo-biblico/asset-076.png",
+      "alt": "Imagen de una historia bíblica",
+      "answer": "Jesús libera al hombre de Gerasa",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local existente; original archivado fuera de la carpeta pública como jesus_libera_al_hombre_de_gerasa.png.",
+        "author": null,
+        "license": "No indicada; permisos de publicación y redistribución por verificar."
+      }
+    },
+    {
+      "id": "universo-biblico-077",
+      "type": "image",
+      "image": "/media/universo-biblico/asset-077.png",
+      "alt": "Imagen de una historia bíblica",
+      "answer": "Jesús sana al ciego de nacimiento",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local existente; original archivado fuera de la carpeta pública como jesus_sana_al_ciego_de_nacimiento.png.",
+        "author": null,
+        "license": "No indicada; permisos de publicación y redistribución por verificar."
+      }
+    },
+    {
+      "id": "universo-biblico-078",
+      "type": "image",
+      "image": "/media/universo-biblico/asset-078.png",
+      "alt": "Imagen de una historia bíblica",
+      "answer": "La visión de Pedro y el lienzo de animales",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local existente; original archivado fuera de la carpeta pública como la_vision_de_Pedro_y_el_lienzo_de_animales.png.",
+        "author": null,
+        "license": "No indicada; permisos de publicación y redistribución por verificar."
+      }
+    },
+    {
+      "id": "universo-biblico-079",
+      "type": "image",
+      "image": "/media/universo-biblico/asset-079.png",
+      "alt": "Imagen de una historia bíblica",
+      "answer": "Pablo sobrevive al naufragio en Malta",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local existente; original archivado fuera de la carpeta pública como pablo_sobrevive_al_naufragio_en_malta.png.",
+        "author": null,
+        "license": "No indicada; permisos de publicación y redistribución por verificar."
+      }
+    },
+    {
+      "id": "universo-biblico-080",
+      "type": "image",
+      "image": "/media/universo-biblico/asset-080.png",
+      "alt": "Imagen de una historia bíblica",
+      "answer": "La parábola de las diez vírgenes",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen local existente; original archivado fuera de la carpeta pública como la_parabola_de_las_diez_virgenes.png.",
+        "author": null,
+        "license": "No indicada; permisos de publicación y redistribución por verificar."
+      }
+    }
+  ]
+}

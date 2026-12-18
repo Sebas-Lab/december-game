@@ -1,0 +1,885 @@
+{
+  "schemaVersion": 1,
+  "id": "hazanas-biblicas",
+  "version": 2,
+  "generator": null,
+  "cards": [
+    {
+      "id": "hazanas-biblicas-001",
+      "type": "text",
+      "prompt": "Construí un arca para salvar a mi familia y a los animales del diluvio.\n\n¿Quién soy?",
+      "answer": "Noé",
+      "acceptedAnswers": [
+        "Noe",
+        "Noah"
+      ],
+      "reference": "Génesis 6–9",
+      "difficulty": "easy"
+    },
+    {
+      "id": "hazanas-biblicas-002",
+      "type": "text",
+      "prompt": "Dios me formó del polvo de la tierra y me dio vida.\n\n¿Quién soy?",
+      "answer": "Adán",
+      "acceptedAnswers": [
+        "Adam"
+      ],
+      "reference": "Génesis 2:7",
+      "difficulty": "easy"
+    },
+    {
+      "id": "hazanas-biblicas-003",
+      "type": "text",
+      "prompt": "Hablé con la serpiente y compartí el fruto prohibido con mi esposo.\n\n¿Quién soy?",
+      "answer": "Eva",
+      "acceptedAnswers": [
+        "Eve"
+      ],
+      "reference": "Génesis 3",
+      "difficulty": "easy"
+    },
+    {
+      "id": "hazanas-biblicas-004",
+      "type": "text",
+      "prompt": "Maté a mi hermano Abel y después Dios me preguntó dónde estaba.\n\n¿Quién soy?",
+      "answer": "Caín",
+      "acceptedAnswers": [
+        "Cain"
+      ],
+      "reference": "Génesis 4",
+      "difficulty": "easy"
+    },
+    {
+      "id": "hazanas-biblicas-005",
+      "type": "text",
+      "prompt": "Estuve dispuesto a ofrecer a mi hijo Isaac, pero Dios me detuvo.\n\n¿Quién soy?",
+      "answer": "Abraham",
+      "acceptedAnswers": [
+        "Abram"
+      ],
+      "reference": "Génesis 22",
+      "difficulty": "easy"
+    },
+    {
+      "id": "hazanas-biblicas-006",
+      "type": "text",
+      "prompt": "Tuve un hijo en mi vejez, aunque al principio me parecía imposible.\n\n¿Quién soy?",
+      "answer": "Sara",
+      "acceptedAnswers": [
+        "Sarah"
+      ],
+      "reference": "Génesis 21",
+      "difficulty": "easy"
+    },
+    {
+      "id": "hazanas-biblicas-007",
+      "type": "text",
+      "prompt": "Bendije a Jacob creyendo que estaba bendiciendo a mi hijo Esaú.\n\n¿Quién soy?",
+      "answer": "Isaac",
+      "acceptedAnswers": [],
+      "reference": "Génesis 27",
+      "difficulty": "easy"
+    },
+    {
+      "id": "hazanas-biblicas-008",
+      "type": "text",
+      "prompt": "Soñé con una escalera que llegaba al cielo y tenía ángeles subiendo y bajando.\n\n¿Quién soy?",
+      "answer": "Jacob",
+      "acceptedAnswers": [
+        "Israel"
+      ],
+      "reference": "Génesis 28",
+      "difficulty": "easy"
+    },
+    {
+      "id": "hazanas-biblicas-009",
+      "type": "text",
+      "prompt": "Interpreté los sueños del faraón sobre siete años de abundancia y siete de hambre.\n\n¿Quién soy?",
+      "answer": "José, hijo de Jacob",
+      "acceptedAnswers": [
+        "José de Egipto",
+        "José hijo de Jacob"
+      ],
+      "reference": "Génesis 41",
+      "difficulty": "easy"
+    },
+    {
+      "id": "hazanas-biblicas-010",
+      "type": "text",
+      "prompt": "Extendí mi mano sobre el mar Rojo y el pueblo de Israel pudo cruzar.\n\n¿Quién soy?",
+      "answer": "Moisés",
+      "acceptedAnswers": [
+        "Moises"
+      ],
+      "reference": "Éxodo 14",
+      "difficulty": "easy"
+    },
+    {
+      "id": "hazanas-biblicas-011",
+      "type": "text",
+      "prompt": "Hice un becerro de oro con las joyas que me entregó el pueblo.\n\n¿Quién soy?",
+      "answer": "Aarón",
+      "acceptedAnswers": [
+        "Aaron"
+      ],
+      "reference": "Éxodo 32",
+      "difficulty": "easy"
+    },
+    {
+      "id": "hazanas-biblicas-012",
+      "type": "text",
+      "prompt": "Pedí que el sol se detuviera sobre Gabaón durante una batalla.\n\n¿Quién soy?",
+      "answer": "Josué",
+      "acceptedAnswers": [
+        "Josue"
+      ],
+      "reference": "Josué 10:12–14",
+      "difficulty": "easy"
+    },
+    {
+      "id": "hazanas-biblicas-013",
+      "type": "text",
+      "prompt": "Escondí a dos espías israelitas en mi casa de Jericó.\n\n¿Quién soy?",
+      "answer": "Rahab",
+      "acceptedAnswers": [
+        "Rajab"
+      ],
+      "reference": "Josué 2",
+      "difficulty": "easy"
+    },
+    {
+      "id": "hazanas-biblicas-014",
+      "type": "text",
+      "prompt": "Guié a solo trescientos hombres con antorchas, cántaros y trompetas.\n\n¿Quién soy?",
+      "answer": "Gedeón",
+      "acceptedAnswers": [
+        "Gedeon"
+      ],
+      "reference": "Jueces 7",
+      "difficulty": "easy"
+    },
+    {
+      "id": "hazanas-biblicas-015",
+      "type": "text",
+      "prompt": "Me llevé las puertas de Gaza hasta la cima de un monte.\n\n¿Quién soy?",
+      "answer": "Sansón",
+      "acceptedAnswers": [
+        "Samson"
+      ],
+      "reference": "Jueces 16:1–3",
+      "difficulty": "easy"
+    },
+    {
+      "id": "hazanas-biblicas-016",
+      "type": "text",
+      "prompt": "Vendí mi derecho de primogenitura a mi hermano por un guiso.\n\n¿Quién soy?",
+      "answer": "Esaú",
+      "acceptedAnswers": [
+        "Esau"
+      ],
+      "reference": "Génesis 25:29–34",
+      "difficulty": "easy"
+    },
+    {
+      "id": "hazanas-biblicas-017",
+      "type": "text",
+      "prompt": "Dejé mi tierra de Moab para acompañar a mi suegra Noemí.\n\n¿Quién soy?",
+      "answer": "Rut",
+      "acceptedAnswers": [
+        "Ruth"
+      ],
+      "reference": "Rut 1",
+      "difficulty": "easy"
+    },
+    {
+      "id": "hazanas-biblicas-018",
+      "type": "text",
+      "prompt": "De niño escuché que me llamaban durante la noche y pensé que era el sacerdote Elí.\n\n¿Quién soy?",
+      "answer": "Samuel",
+      "acceptedAnswers": [],
+      "reference": "1 Samuel 3",
+      "difficulty": "easy"
+    },
+    {
+      "id": "hazanas-biblicas-019",
+      "type": "text",
+      "prompt": "Cuando todavía era pastor, vencí al gigante filisteo Goliat.\n\n¿Quién soy?",
+      "answer": "David",
+      "acceptedAnswers": [],
+      "reference": "1 Samuel 17",
+      "difficulty": "easy"
+    },
+    {
+      "id": "hazanas-biblicas-020",
+      "type": "text",
+      "prompt": "Fui el primer rey de Israel y Samuel me ungió como rey.\n\n¿Quién soy?",
+      "answer": "Saúl",
+      "acceptedAnswers": [
+        "Saul"
+      ],
+      "reference": "1 Samuel 10",
+      "difficulty": "easy"
+    },
+    {
+      "id": "hazanas-biblicas-021",
+      "type": "text",
+      "prompt": "Cuando Dios me ofreció concederme un deseo, pedí sabiduría para gobernar.\n\n¿Quién soy?",
+      "answer": "Salomón",
+      "acceptedAnswers": [
+        "Salomon"
+      ],
+      "reference": "1 Reyes 3:5–12",
+      "difficulty": "easy"
+    },
+    {
+      "id": "hazanas-biblicas-022",
+      "type": "text",
+      "prompt": "En el monte Carmelo, Dios respondió a mi oración con fuego del cielo.\n\n¿Quién soy?",
+      "answer": "Elías",
+      "acceptedAnswers": [
+        "Elias"
+      ],
+      "reference": "1 Reyes 18",
+      "difficulty": "easy"
+    },
+    {
+      "id": "hazanas-biblicas-023",
+      "type": "text",
+      "prompt": "Prediqué en Nínive y después me molesté porque Dios perdonó a la ciudad.\n\n¿Quién soy?",
+      "answer": "Jonás",
+      "acceptedAnswers": [
+        "Jonas"
+      ],
+      "reference": "Jonás 3–4",
+      "difficulty": "easy"
+    },
+    {
+      "id": "hazanas-biblicas-024",
+      "type": "text",
+      "prompt": "Me arrojaron a un foso de leones, pero ninguno me hizo daño.\n\n¿Quién soy?",
+      "answer": "Daniel",
+      "acceptedAnswers": [],
+      "reference": "Daniel 6",
+      "difficulty": "easy"
+    },
+    {
+      "id": "hazanas-biblicas-025",
+      "type": "text",
+      "prompt": "Arriesgué mi vida al presentarme ante el rey para salvar a mi pueblo.\n\n¿Quién soy?",
+      "answer": "Ester",
+      "acceptedAnswers": [
+        "Esther"
+      ],
+      "reference": "Ester 4–8",
+      "difficulty": "easy"
+    },
+    {
+      "id": "hazanas-biblicas-026",
+      "type": "text",
+      "prompt": "Perdí mis bienes y a mis hijos, pero seguí buscando a Dios en medio del sufrimiento.\n\n¿Quién soy?",
+      "answer": "Job",
+      "acceptedAnswers": [],
+      "reference": "Job 1–2",
+      "difficulty": "easy"
+    },
+    {
+      "id": "hazanas-biblicas-027",
+      "type": "text",
+      "prompt": "Recibí a Jesús en mi casa y me afané en servirlo mientras mi hermana María lo escuchaba.\n\n¿Quién soy?",
+      "answer": "Marta",
+      "acceptedAnswers": [
+        "Martha"
+      ],
+      "reference": "Lucas 10:38–42",
+      "difficulty": "easy"
+    },
+    {
+      "id": "hazanas-biblicas-028",
+      "type": "text",
+      "prompt": "Crié a Ester y me negué a arrodillarme ante Amán.\n\n¿Quién soy?",
+      "answer": "Mardoqueo",
+      "acceptedAnswers": [
+        "Mordecai"
+      ],
+      "reference": "Ester 2:7; 3:2–5",
+      "difficulty": "easy"
+    },
+    {
+      "id": "hazanas-biblicas-029",
+      "type": "text",
+      "prompt": "El ángel Gabriel me anunció que tendría a Jesús.\n\n¿Quién soy?",
+      "answer": "María, madre de Jesús",
+      "acceptedAnswers": [
+        "María de Nazaret",
+        "Virgen María"
+      ],
+      "reference": "Lucas 1:26–38",
+      "difficulty": "easy"
+    },
+    {
+      "id": "hazanas-biblicas-030",
+      "type": "text",
+      "prompt": "Llevé a María y al niño Jesús a Egipto después de recibir una advertencia en sueños.\n\n¿Quién soy?",
+      "answer": "José de Nazaret",
+      "acceptedAnswers": [
+        "José, esposo de María",
+        "José el carpintero"
+      ],
+      "reference": "Mateo 2:13–15",
+      "difficulty": "easy"
+    },
+    {
+      "id": "hazanas-biblicas-031",
+      "type": "text",
+      "prompt": "Bauticé a Jesús en el río Jordán.\n\n¿Quién soy?",
+      "answer": "Juan el Bautista",
+      "acceptedAnswers": [
+        "Juan Bautista"
+      ],
+      "reference": "Mateo 3:13–17",
+      "difficulty": "easy"
+    },
+    {
+      "id": "hazanas-biblicas-032",
+      "type": "text",
+      "prompt": "Reconocí a Jesús como el Cristo cuando preguntó a sus discípulos quién creían que era.\n\n¿Quién soy?",
+      "answer": "Pedro",
+      "acceptedAnswers": [
+        "Simón Pedro",
+        "Simón, hijo de Jonás"
+      ],
+      "reference": "Mateo 16:13–17",
+      "difficulty": "easy"
+    },
+    {
+      "id": "hazanas-biblicas-033",
+      "type": "text",
+      "prompt": "Recibí treinta monedas de plata por entregar a Jesús.\n\n¿Quién soy?",
+      "answer": "Judas Iscariote",
+      "acceptedAnswers": [
+        "Judas"
+      ],
+      "reference": "Mateo 26:14–16",
+      "difficulty": "easy"
+    },
+    {
+      "id": "hazanas-biblicas-034",
+      "type": "text",
+      "prompt": "Llevé a mi hermano Simón a conocer a Jesús.\n\n¿Quién soy?",
+      "answer": "Andrés",
+      "acceptedAnswers": [
+        "Andrew"
+      ],
+      "reference": "Juan 1:40–42",
+      "difficulty": "easy"
+    },
+    {
+      "id": "hazanas-biblicas-035",
+      "type": "text",
+      "prompt": "Camino a Damasco, una luz del cielo me hizo caer al suelo y escuché la voz de Jesús.\n\n¿Quién soy?",
+      "answer": "Pablo, también llamado Saulo",
+      "acceptedAnswers": [
+        "Pablo",
+        "Saulo de Tarso"
+      ],
+      "reference": "Hechos 9:1–9; 13:9",
+      "difficulty": "easy"
+    },
+    {
+      "id": "hazanas-biblicas-036",
+      "type": "text",
+      "prompt": "Dejé mi mesa de recaudación de impuestos cuando Jesús me llamó a seguirlo.\n\n¿Quién soy?",
+      "answer": "Mateo",
+      "acceptedAnswers": [
+        "Leví",
+        "Levi"
+      ],
+      "reference": "Mateo 9:9",
+      "difficulty": "easy"
+    },
+    {
+      "id": "hazanas-biblicas-037",
+      "type": "text",
+      "prompt": "Me subí a un árbol para ver a Jesús porque era de baja estatura.\n\n¿Quién soy?",
+      "answer": "Zaqueo",
+      "acceptedAnswers": [
+        "Zaccheo"
+      ],
+      "reference": "Lucas 19:1–10",
+      "difficulty": "easy"
+    },
+    {
+      "id": "hazanas-biblicas-038",
+      "type": "text",
+      "prompt": "Estaba ciego junto al camino en Jericó y recuperé la vista después de que Jesús me llamó.\n\n¿Quién soy?",
+      "answer": "Bartimeo",
+      "acceptedAnswers": [
+        "Bartimeo, hijo de Timeo"
+      ],
+      "reference": "Marcos 10:46–52",
+      "difficulty": "easy"
+    },
+    {
+      "id": "hazanas-biblicas-039",
+      "type": "text",
+      "prompt": "Convertí el agua de unas tinajas en vino durante una boda.\n\n¿Quién soy?",
+      "answer": "Jesús",
+      "acceptedAnswers": [
+        "Jesucristo"
+      ],
+      "reference": "Juan 2:1–11",
+      "difficulty": "easy"
+    },
+    {
+      "id": "hazanas-biblicas-040",
+      "type": "text",
+      "prompt": "Caminé sobre el agua hacia una barca en la que estaban mis discípulos.\n\n¿Quién soy?",
+      "answer": "Jesús",
+      "acceptedAnswers": [
+        "Jesucristo"
+      ],
+      "reference": "Mateo 14:22–33",
+      "difficulty": "easy"
+    },
+    {
+      "id": "hazanas-biblicas-041",
+      "type": "text",
+      "prompt": "Hice que el hierro de un hacha flotara después de caer al agua.\n\n¿Quién soy?",
+      "answer": "Eliseo",
+      "acceptedAnswers": [
+        "Eliseo el profeta"
+      ],
+      "reference": "2 Reyes 6:1–7",
+      "difficulty": "medium"
+    },
+    {
+      "id": "hazanas-biblicas-042",
+      "type": "text",
+      "prompt": "Me sumergí siete veces en el Jordán y quedé limpio de mi lepra.\n\n¿Quién soy?",
+      "answer": "Naamán",
+      "acceptedAnswers": [
+        "Naaman"
+      ],
+      "reference": "2 Reyes 5:10–14",
+      "difficulty": "medium"
+    },
+    {
+      "id": "hazanas-biblicas-043",
+      "type": "text",
+      "prompt": "Di agua a un viajero y a sus camellos junto a un pozo. Después me casé con Isaac.\n\n¿Quién soy?",
+      "answer": "Rebeca",
+      "acceptedAnswers": [
+        "Rebecca"
+      ],
+      "reference": "Génesis 24",
+      "difficulty": "medium"
+    },
+    {
+      "id": "hazanas-biblicas-044",
+      "type": "text",
+      "prompt": "Miré hacia atrás mientras huía de Sodoma y quedé convertida en una estatua de sal.\n\n¿Quién soy?",
+      "answer": "La esposa de Lot",
+      "acceptedAnswers": [
+        "Mujer de Lot"
+      ],
+      "reference": "Génesis 19:26",
+      "difficulty": "medium"
+    },
+    {
+      "id": "hazanas-biblicas-045",
+      "type": "text",
+      "prompt": "Luché durante la noche con una figura misteriosa y recibí el nombre de Israel.\n\n¿Quién soy?",
+      "answer": "Jacob",
+      "acceptedAnswers": [
+        "Israel"
+      ],
+      "reference": "Génesis 32:24–30",
+      "difficulty": "medium"
+    },
+    {
+      "id": "hazanas-biblicas-046",
+      "type": "text",
+      "prompt": "Me di a conocer a mis hermanos en Egipto después de que me vendieran años atrás.\n\n¿Quién soy?",
+      "answer": "José, hijo de Jacob",
+      "acceptedAnswers": [
+        "José de Egipto",
+        "José hijo de Jacob"
+      ],
+      "reference": "Génesis 45:1–15",
+      "difficulty": "medium"
+    },
+    {
+      "id": "hazanas-biblicas-047",
+      "type": "text",
+      "prompt": "Después de cruzar el mar Rojo, dirigí a las mujeres con panderos y danzas.\n\n¿Quién soy?",
+      "answer": "Miriam",
+      "acceptedAnswers": [
+        "María, hermana de Moisés",
+        "Miriam, hermana de Moisés"
+      ],
+      "reference": "Éxodo 15:20–21",
+      "difficulty": "medium"
+    },
+    {
+      "id": "hazanas-biblicas-048",
+      "type": "text",
+      "prompt": "Exploré Canaán con Josué y, muchos años después, pedí Hebrón como heredad.\n\n¿Quién soy?",
+      "answer": "Caleb",
+      "acceptedAnswers": [],
+      "reference": "Números 14:6–9; Josué 14:6–14",
+      "difficulty": "medium"
+    },
+    {
+      "id": "hazanas-biblicas-049",
+      "type": "text",
+      "prompt": "Juzgaba a Israel bajo una palmera y llamé a Barac para enfrentar a Sísara.\n\n¿Quién soy?",
+      "answer": "Débora",
+      "acceptedAnswers": [
+        "Debora"
+      ],
+      "reference": "Jueces 4:4–9",
+      "difficulty": "medium"
+    },
+    {
+      "id": "hazanas-biblicas-050",
+      "type": "text",
+      "prompt": "Permití a Rut recoger espigas en mis campos y después me casé con ella.\n\n¿Quién soy?",
+      "answer": "Booz",
+      "acceptedAnswers": [
+        "Boaz"
+      ],
+      "reference": "Rut 2; 4:13",
+      "difficulty": "medium"
+    },
+    {
+      "id": "hazanas-biblicas-051",
+      "type": "text",
+      "prompt": "Oré con angustia por un hijo y después lo dediqué al servicio de Dios.\n\n¿Quién soy?",
+      "answer": "Ana, madre de Samuel",
+      "acceptedAnswers": [
+        "Ana de Ramá",
+        "Hannah"
+      ],
+      "reference": "1 Samuel 1",
+      "difficulty": "medium"
+    },
+    {
+      "id": "hazanas-biblicas-052",
+      "type": "text",
+      "prompt": "Ayudé a David a escapar de mi padre, el rey Saúl.\n\n¿Quién soy?",
+      "answer": "Jonatán",
+      "acceptedAnswers": [
+        "Jonathan"
+      ],
+      "reference": "1 Samuel 20",
+      "difficulty": "medium"
+    },
+    {
+      "id": "hazanas-biblicas-053",
+      "type": "text",
+      "prompt": "Llevé alimentos a David y evité que se vengara de mi esposo Nabal.\n\n¿Quién soy?",
+      "answer": "Abigail",
+      "acceptedAnswers": [],
+      "reference": "1 Samuel 25:18–35",
+      "difficulty": "medium"
+    },
+    {
+      "id": "hazanas-biblicas-054",
+      "type": "text",
+      "prompt": "Conté al rey David la historia de un hombre que le quitó a su vecino su única oveja.\n\n¿Quién soy?",
+      "answer": "Natán",
+      "acceptedAnswers": [
+        "Natan",
+        "profeta Natán"
+      ],
+      "reference": "2 Samuel 12:1–7",
+      "difficulty": "medium"
+    },
+    {
+      "id": "hazanas-biblicas-055",
+      "type": "text",
+      "prompt": "Unos cuervos me llevaron alimento mientras permanecía junto al arroyo de Querit.\n\n¿Quién soy?",
+      "answer": "Elías",
+      "acceptedAnswers": [
+        "Elias"
+      ],
+      "reference": "1 Reyes 17:2–6",
+      "difficulty": "medium"
+    },
+    {
+      "id": "hazanas-biblicas-056",
+      "type": "text",
+      "prompt": "Compartí mi última harina y aceite con un profeta, y mis provisiones no se agotaron.\n\n¿Quién soy?",
+      "answer": "La viuda de Sarepta",
+      "acceptedAnswers": [
+        "Viuda de Sidón"
+      ],
+      "reference": "1 Reyes 17:8–16",
+      "difficulty": "medium"
+    },
+    {
+      "id": "hazanas-biblicas-057",
+      "type": "text",
+      "prompt": "Pedí una señal de que sanaría y vi retroceder diez grados la sombra del reloj.\n\n¿Quién soy?",
+      "answer": "Ezequías",
+      "acceptedAnswers": [
+        "Ezequias"
+      ],
+      "reference": "2 Reyes 20:8–11",
+      "difficulty": "medium"
+    },
+    {
+      "id": "hazanas-biblicas-058",
+      "type": "text",
+      "prompt": "Encontré el libro de la ley en el templo durante el reinado de Josías.\n\n¿Quién soy?",
+      "answer": "Hilcías",
+      "acceptedAnswers": [
+        "Hilkiah"
+      ],
+      "reference": "2 Reyes 22:8–10",
+      "difficulty": "medium"
+    },
+    {
+      "id": "hazanas-biblicas-059",
+      "type": "text",
+      "prompt": "Me arrojaron a una cisterna llena de lodo y Ebed-melec ayudó a sacarme.\n\n¿Quién soy?",
+      "answer": "Jeremías",
+      "acceptedAnswers": [
+        "Jeremias"
+      ],
+      "reference": "Jeremías 38:6–13",
+      "difficulty": "medium"
+    },
+    {
+      "id": "hazanas-biblicas-060",
+      "type": "text",
+      "prompt": "Interpreté la escritura misteriosa que apareció en la pared durante un banquete real.\n\n¿Quién soy?",
+      "answer": "Daniel",
+      "acceptedAnswers": [],
+      "reference": "Daniel 5:13–28",
+      "difficulty": "medium"
+    },
+    {
+      "id": "hazanas-biblicas-061",
+      "type": "text",
+      "prompt": "Soñé con una enorme estatua de varios metales que terminó destruida por una piedra.\n\n¿Quién soy?",
+      "answer": "Nabucodonosor",
+      "acceptedAnswers": [
+        "Nabucodonosor II"
+      ],
+      "reference": "Daniel 2",
+      "difficulty": "hard"
+    },
+    {
+      "id": "hazanas-biblicas-062",
+      "type": "text",
+      "prompt": "Iba montado en una burra cuando el animal comenzó a hablarme.\n\n¿Quién soy?",
+      "answer": "Balaam",
+      "acceptedAnswers": [],
+      "reference": "Números 22:21–35",
+      "difficulty": "hard"
+    },
+    {
+      "id": "hazanas-biblicas-063",
+      "type": "text",
+      "prompt": "Pedí permiso al rey para regresar a Jerusalén y reconstruí sus murallas.\n\n¿Quién soy?",
+      "answer": "Nehemías",
+      "acceptedAnswers": [
+        "Nehemias"
+      ],
+      "reference": "Nehemías 2–6",
+      "difficulty": "hard"
+    },
+    {
+      "id": "hazanas-biblicas-064",
+      "type": "text",
+      "prompt": "Leí públicamente el libro de la ley ante el pueblo reunido en Jerusalén.\n\n¿Quién soy?",
+      "answer": "Esdras",
+      "acceptedAnswers": [
+        "Ezra"
+      ],
+      "reference": "Nehemías 8:1–8",
+      "difficulty": "hard"
+    },
+    {
+      "id": "hazanas-biblicas-065",
+      "type": "text",
+      "prompt": "Quedé sin poder hablar hasta que confirmé por escrito el nombre de mi hijo Juan.\n\n¿Quién soy?",
+      "answer": "Zacarías, padre de Juan el Bautista",
+      "acceptedAnswers": [
+        "Zacarías",
+        "Zacarias"
+      ],
+      "reference": "Lucas 1:18–22, 57–64",
+      "difficulty": "hard"
+    },
+    {
+      "id": "hazanas-biblicas-066",
+      "type": "text",
+      "prompt": "Recibí a María en mi casa y el niño que llevaba en mi vientre saltó de alegría.\n\n¿Quién soy?",
+      "answer": "Elisabet",
+      "acceptedAnswers": [
+        "Isabel",
+        "Elizabeth"
+      ],
+      "reference": "Lucas 1:39–45",
+      "difficulty": "hard"
+    },
+    {
+      "id": "hazanas-biblicas-067",
+      "type": "text",
+      "prompt": "Tomé al niño Jesús en mis brazos cuando sus padres lo llevaron al templo.\n\n¿Quién soy?",
+      "answer": "Simeón",
+      "acceptedAnswers": [
+        "Simeon"
+      ],
+      "reference": "Lucas 2:25–32",
+      "difficulty": "hard"
+    },
+    {
+      "id": "hazanas-biblicas-068",
+      "type": "text",
+      "prompt": "Me obligaron a llevar la cruz de Jesús cuando lo conducían hacia el lugar de su crucifixión.\n\n¿Quién soy?",
+      "answer": "Simón de Cirene",
+      "acceptedAnswers": [
+        "Simon de Cirene"
+      ],
+      "reference": "Mateo 27:32",
+      "difficulty": "hard"
+    },
+    {
+      "id": "hazanas-biblicas-069",
+      "type": "text",
+      "prompt": "Visité a Jesús de noche para preguntarle sobre nacer de nuevo.\n\n¿Quién soy?",
+      "answer": "Nicodemo",
+      "acceptedAnswers": [
+        "Nicodemus"
+      ],
+      "reference": "Juan 3:1–10",
+      "difficulty": "hard"
+    },
+    {
+      "id": "hazanas-biblicas-070",
+      "type": "text",
+      "prompt": "Conversé con Jesús junto a un pozo y después fui a contar a mi pueblo lo que había sucedido.\n\n¿Quién soy?",
+      "answer": "La mujer samaritana",
+      "acceptedAnswers": [
+        "Mujer de Samaria",
+        "La samaritana"
+      ],
+      "reference": "Juan 4:7–30",
+      "difficulty": "hard"
+    },
+    {
+      "id": "hazanas-biblicas-071",
+      "type": "text",
+      "prompt": "Comí un rollo que Dios me entregó y descubrí que sabía dulce como la miel.\n\n¿Quién soy?",
+      "answer": "Ezequiel",
+      "acceptedAnswers": [
+        "Ezequiel el profeta"
+      ],
+      "reference": "Ezequiel 2:8–3:3",
+      "difficulty": "hard"
+    },
+    {
+      "id": "hazanas-biblicas-072",
+      "type": "text",
+      "prompt": "Ungí los pies de Jesús con perfume y los sequé con mi cabello.\n\n¿Quién soy?",
+      "answer": "María de Betania",
+      "acceptedAnswers": [
+        "María, hermana de Marta",
+        "María de Betania"
+      ],
+      "reference": "Juan 12:1–8",
+      "difficulty": "hard"
+    },
+    {
+      "id": "hazanas-biblicas-073",
+      "type": "text",
+      "prompt": "Pedí a Pilato el cuerpo de Jesús y lo coloqué en un sepulcro.\n\n¿Quién soy?",
+      "answer": "José de Arimatea",
+      "acceptedAnswers": [
+        "José de Arimatea"
+      ],
+      "reference": "Mateo 27:57–60",
+      "difficulty": "hard"
+    },
+    {
+      "id": "hazanas-biblicas-074",
+      "type": "text",
+      "prompt": "Caminé hacia Emaús con otro discípulo y reconocí a Jesús cuando partió el pan.\n\n¿Quién soy?",
+      "answer": "Cleofas",
+      "acceptedAnswers": [
+        "Cleopas"
+      ],
+      "reference": "Lucas 24:13–35",
+      "difficulty": "hard"
+    },
+    {
+      "id": "hazanas-biblicas-075",
+      "type": "text",
+      "prompt": "Expliqué al funcionario etíope una profecía de Isaías y después lo bauticé.\n\n¿Quién soy?",
+      "answer": "Felipe el evangelista",
+      "acceptedAnswers": [
+        "Felipe"
+      ],
+      "reference": "Hechos 8:26–40",
+      "difficulty": "hard"
+    },
+    {
+      "id": "hazanas-biblicas-076",
+      "type": "text",
+      "prompt": "Visité a Saulo en Damasco y, después de poner mis manos sobre él, recuperó la vista.\n\n¿Quién soy?",
+      "answer": "Ananías de Damasco",
+      "acceptedAnswers": [
+        "Ananias de Damasco"
+      ],
+      "reference": "Hechos 9:10–18",
+      "difficulty": "hard"
+    },
+    {
+      "id": "hazanas-biblicas-077",
+      "type": "text",
+      "prompt": "Era un centurión romano y un ángel me indicó que enviara a buscar a Pedro.\n\n¿Quién soy?",
+      "answer": "Cornelio",
+      "acceptedAnswers": [
+        "Cornelius"
+      ],
+      "reference": "Hechos 10:1–8",
+      "difficulty": "hard"
+    },
+    {
+      "id": "hazanas-biblicas-078",
+      "type": "text",
+      "prompt": "Vendía telas de púrpura en Filipos y recibí a Pablo y sus compañeros en mi casa.\n\n¿Quién soy?",
+      "answer": "Lidia",
+      "acceptedAnswers": [
+        "Lydia"
+      ],
+      "reference": "Hechos 16:14–15",
+      "difficulty": "hard"
+    },
+    {
+      "id": "hazanas-biblicas-079",
+      "type": "text",
+      "prompt": "Ante el concilio vi los cielos abiertos y a Jesús a la derecha de Dios.\n\n¿Quién soy?",
+      "answer": "Esteban",
+      "acceptedAnswers": [
+        "Stephen"
+      ],
+      "reference": "Hechos 7:54–60",
+      "difficulty": "hard"
+    },
+    {
+      "id": "hazanas-biblicas-080",
+      "type": "text",
+      "prompt": "Me quedé dormido mientras Pablo hablaba, caí desde un tercer piso y después volví a la vida.\n\n¿Quién soy?",
+      "answer": "Eutico",
+      "acceptedAnswers": [
+        "Eutychus"
+      ],
+      "reference": "Hechos 20:7–12",
+      "difficulty": "hard"
+    }
+  ]
+}

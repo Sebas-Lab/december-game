@@ -1,0 +1,366 @@
+{
+  "schemaVersion": 1,
+  "id": "mario-bros",
+  "cards": [
+    {
+      "id": "mario-bros-001",
+      "type": "image",
+      "image": "/media/mario-bros/asset-001.png",
+      "answer": "Birdo"
+    },
+    {
+      "id": "mario-bros-002",
+      "type": "image",
+      "image": "/media/mario-bros/asset-002.png",
+      "answer": "Blooper"
+    },
+    {
+      "id": "mario-bros-003",
+      "type": "image",
+      "image": "/media/mario-bros/asset-003.png",
+      "answer": "Bloque de Interrogacion"
+    },
+    {
+      "id": "mario-bros-004",
+      "type": "image",
+      "image": "/media/mario-bros/asset-004.png",
+      "answer": "Bloque de Ladrillos"
+    },
+    {
+      "id": "mario-bros-005",
+      "type": "image",
+      "image": "/media/mario-bros/asset-005.jpg",
+      "answer": "Bloque POW"
+    },
+    {
+      "id": "mario-bros-006",
+      "type": "image",
+      "image": "/media/mario-bros/asset-006.png",
+      "answer": "Boo"
+    },
+    {
+      "id": "mario-bros-007",
+      "type": "image",
+      "image": "/media/mario-bros/asset-007.jpg",
+      "answer": "Boom Boom"
+    },
+    {
+      "id": "mario-bros-008",
+      "type": "image",
+      "image": "/media/mario-bros/asset-008.jpg",
+      "answer": "Bowser Jr."
+    },
+    {
+      "id": "mario-bros-009",
+      "type": "image",
+      "image": "/media/mario-bros/asset-009.jpg",
+      "answer": "Bowser"
+    },
+    {
+      "id": "mario-bros-010",
+      "type": "image",
+      "image": "/media/mario-bros/asset-010.jpeg",
+      "answer": "Buzzy Beetle"
+    },
+    {
+      "id": "mario-bros-011",
+      "type": "image",
+      "image": "/media/mario-bros/asset-011.jpg",
+      "answer": "Campana Felina"
+    },
+    {
+      "id": "mario-bros-012",
+      "type": "image",
+      "image": "/media/mario-bros/asset-012.jpg",
+      "answer": "Cappy"
+    },
+    {
+      "id": "mario-bros-013",
+      "type": "image",
+      "image": "/media/mario-bros/asset-013.jpeg",
+      "answer": "Cascara de Platano"
+    },
+    {
+      "id": "mario-bros-014",
+      "type": "image",
+      "image": "/media/mario-bros/asset-014.png",
+      "answer": "Castillo de Bowser"
+    },
+    {
+      "id": "mario-bros-015",
+      "type": "image",
+      "image": "/media/mario-bros/asset-015.png",
+      "answer": "Castillo de Peach"
+    },
+    {
+      "id": "mario-bros-016",
+      "type": "image",
+      "image": "/media/mario-bros/asset-016.png",
+      "answer": "Champinon Rojo"
+    },
+    {
+      "id": "mario-bros-017",
+      "type": "image",
+      "image": "/media/mario-bros/asset-017.png",
+      "answer": "Champinon Verde"
+    },
+    {
+      "id": "mario-bros-018",
+      "type": "image",
+      "image": "/media/mario-bros/asset-018.jpg",
+      "answer": "Cheep Cheep"
+    },
+    {
+      "id": "mario-bros-019",
+      "type": "image",
+      "image": "/media/mario-bros/asset-019.jpeg",
+      "answer": "Chomp"
+    },
+    {
+      "id": "mario-bros-020",
+      "type": "image",
+      "image": "/media/mario-bros/asset-020.jpg",
+      "answer": "Diddy Kong"
+    },
+    {
+      "id": "mario-bros-021",
+      "type": "image",
+      "image": "/media/mario-bros/asset-021.png",
+      "answer": "Donkey Kong"
+    },
+    {
+      "id": "mario-bros-022",
+      "type": "image",
+      "image": "/media/mario-bros/asset-022.png",
+      "answer": "Flor de Fuego"
+    },
+    {
+      "id": "mario-bros-023",
+      "type": "image",
+      "image": "/media/mario-bros/asset-023.png",
+      "answer": "Floruga"
+    },
+    {
+      "id": "mario-bros-024",
+      "type": "image",
+      "image": "/media/mario-bros/asset-024.png",
+      "answer": "Goomba"
+    },
+    {
+      "id": "mario-bros-025",
+      "type": "image",
+      "image": "/media/mario-bros/asset-025.jpg",
+      "answer": "Hoja de Mapache"
+    },
+    {
+      "id": "mario-bros-026",
+      "type": "image",
+      "image": "/media/mario-bros/asset-026.png",
+      "answer": "Huesitos"
+    },
+    {
+      "id": "mario-bros-027",
+      "type": "image",
+      "image": "/media/mario-bros/asset-027.png",
+      "answer": "Huevo de Yoshi"
+    },
+    {
+      "id": "mario-bros-028",
+      "type": "image",
+      "image": "/media/mario-bros/asset-028.png",
+      "answer": "Kamek"
+    },
+    {
+      "id": "mario-bros-029",
+      "type": "image",
+      "image": "/media/mario-bros/asset-029.jpeg",
+      "answer": "Koopa Troopa"
+    },
+    {
+      "id": "mario-bros-030",
+      "type": "image",
+      "image": "/media/mario-bros/asset-030.png",
+      "answer": "Lakitu"
+    },
+    {
+      "id": "mario-bros-031",
+      "type": "image",
+      "image": "/media/mario-bros/asset-031.png",
+      "answer": "Luigi"
+    },
+    {
+      "id": "mario-bros-032",
+      "type": "image",
+      "image": "/media/mario-bros/asset-032.jpg",
+      "answer": "Luma"
+    },
+    {
+      "id": "mario-bros-033",
+      "type": "image",
+      "image": "/media/mario-bros/asset-033.png",
+      "answer": "Mansion de Luigi"
+    },
+    {
+      "id": "mario-bros-034",
+      "type": "image",
+      "image": "/media/mario-bros/asset-034.jpg",
+      "answer": "Mario"
+    },
+    {
+      "id": "mario-bros-035",
+      "type": "image",
+      "image": "/media/mario-bros/asset-035.png",
+      "answer": "Moneda Dorada"
+    },
+    {
+      "id": "mario-bros-036",
+      "type": "image",
+      "image": "/media/mario-bros/asset-036.jpg",
+      "answer": "Nave Odyssey"
+    },
+    {
+      "id": "mario-bros-037",
+      "type": "image",
+      "image": "/media/mario-bros/asset-037.png",
+      "answer": "Pauline"
+    },
+    {
+      "id": "mario-bros-038",
+      "type": "image",
+      "image": "/media/mario-bros/asset-038.png",
+      "answer": "Planta Pirana"
+    },
+    {
+      "id": "mario-bros-039",
+      "type": "image",
+      "image": "/media/mario-bros/asset-039.png",
+      "answer": "Pluma de Capa"
+    },
+    {
+      "id": "mario-bros-040",
+      "type": "image",
+      "image": "/media/mario-bros/asset-040.jpg",
+      "answer": "Pokey"
+    },
+    {
+      "id": "mario-bros-041",
+      "type": "image",
+      "image": "/media/mario-bros/asset-041.jpg",
+      "answer": "Pom Pom"
+    },
+    {
+      "id": "mario-bros-042",
+      "type": "image",
+      "image": "/media/mario-bros/asset-042.jpg",
+      "answer": "Poochy"
+    },
+    {
+      "id": "mario-bros-043",
+      "type": "image",
+      "image": "/media/mario-bros/asset-043.png",
+      "answer": "Princesa Daisy"
+    },
+    {
+      "id": "mario-bros-044",
+      "type": "image",
+      "image": "/media/mario-bros/asset-044.png",
+      "answer": "Princesa Peach"
+    },
+    {
+      "id": "mario-bros-045",
+      "type": "image",
+      "image": "/media/mario-bros/asset-045.jpg",
+      "answer": "Reino de las Arenas"
+    },
+    {
+      "id": "mario-bros-046",
+      "type": "image",
+      "image": "/media/mario-bros/asset-046.jpg",
+      "answer": "Rey Boo"
+    },
+    {
+      "id": "mario-bros-047",
+      "type": "image",
+      "image": "/media/mario-bros/asset-047.jpg",
+      "answer": "Rosalina"
+    },
+    {
+      "id": "mario-bros-048",
+      "type": "image",
+      "image": "/media/mario-bros/asset-048.png",
+      "answer": "Senda Arcoiris"
+    },
+    {
+      "id": "mario-bros-049",
+      "type": "image",
+      "image": "/media/mario-bros/asset-049.jpeg",
+      "answer": "Shy Guy"
+    },
+    {
+      "id": "mario-bros-050",
+      "type": "image",
+      "image": "/media/mario-bros/asset-050.jpeg",
+      "answer": "Super Bellota"
+    },
+    {
+      "id": "mario-bros-051",
+      "type": "image",
+      "image": "/media/mario-bros/asset-051.jpg",
+      "answer": "Supercorona"
+    },
+    {
+      "id": "mario-bros-052",
+      "type": "image",
+      "image": "/media/mario-bros/asset-052.png",
+      "answer": "Superestrella"
+    },
+    {
+      "id": "mario-bros-053",
+      "type": "image",
+      "image": "/media/mario-bros/asset-053.jpg",
+      "answer": "Swooper"
+    },
+    {
+      "id": "mario-bros-054",
+      "type": "image",
+      "image": "/media/mario-bros/asset-054.jpg",
+      "answer": "Toad"
+    },
+    {
+      "id": "mario-bros-055",
+      "type": "image",
+      "image": "/media/mario-bros/asset-055.jpg",
+      "answer": "Toadette"
+    },
+    {
+      "id": "mario-bros-056",
+      "type": "image",
+      "image": "/media/mario-bros/asset-056.png",
+      "answer": "Traje de Rana"
+    },
+    {
+      "id": "mario-bros-057",
+      "type": "image",
+      "image": "/media/mario-bros/asset-057.png",
+      "answer": "Tuberia Verde"
+    },
+    {
+      "id": "mario-bros-058",
+      "type": "image",
+      "image": "/media/mario-bros/asset-058.jpg",
+      "answer": "Waluigi"
+    },
+    {
+      "id": "mario-bros-059",
+      "type": "image",
+      "image": "/media/mario-bros/asset-059.jpg",
+      "answer": "Wario"
+    },
+    {
+      "id": "mario-bros-060",
+      "type": "image",
+      "image": "/media/mario-bros/asset-060.png",
+      "answer": "Yoshi"
+    }
+  ]
+}

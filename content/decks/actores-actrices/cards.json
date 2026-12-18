@@ -1,5 +1,528 @@
 {
   "schemaVersion": 1,
   "id": "actores-actrices",
-  "cards": []
+  "version": 1,
+  "generator": null,
+  "cards": [
+    {
+      "id": "actores-actrices-001",
+      "type": "image",
+      "image": "/media/actores-actrices/asset-001.jpg",
+      "alt": "Retrato de una persona",
+      "answer": "Adam Sandler",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: adam_sandler.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "actores-actrices-002",
+      "type": "image",
+      "image": "/media/actores-actrices/asset-002.jpg",
+      "alt": "Retrato de una persona",
+      "answer": "Al Pacino",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: al_pacino.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "actores-actrices-003",
+      "type": "image",
+      "image": "/media/actores-actrices/asset-003.jpg",
+      "alt": "Retrato de una persona",
+      "answer": "Angelina Jolie",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: angelina_jolie.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "actores-actrices-004",
+      "type": "image",
+      "image": "/media/actores-actrices/asset-004.png",
+      "alt": "Retrato de una persona",
+      "answer": "Anthony Hopkins",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: anthony_hopkins.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "actores-actrices-005",
+      "type": "image",
+      "image": "/media/actores-actrices/asset-005.png",
+      "alt": "Retrato de una persona",
+      "answer": "Arnold Schwarzenegger",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: arnold_schwarzenegger.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "actores-actrices-006",
+      "type": "image",
+      "image": "/media/actores-actrices/asset-006.jpg",
+      "alt": "Retrato de una persona",
+      "answer": "Brad Pitt",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: brad_pitt.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "actores-actrices-007",
+      "type": "image",
+      "image": "/media/actores-actrices/asset-007.png",
+      "alt": "Retrato de una persona",
+      "answer": "Cantinflas",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: cantinflas.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "actores-actrices-008",
+      "type": "image",
+      "image": "/media/actores-actrices/asset-008.jpg",
+      "alt": "Retrato de una persona",
+      "answer": "Chris Pratt",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: chris_pratt.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "actores-actrices-009",
+      "type": "image",
+      "image": "/media/actores-actrices/asset-009.png",
+      "alt": "Retrato de una persona",
+      "answer": "Chuck Norris",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: chuck_norris.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "actores-actrices-010",
+      "type": "image",
+      "image": "/media/actores-actrices/asset-010.png",
+      "alt": "Retrato de una persona",
+      "answer": "Denzel Washington",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: denzel_washington.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "actores-actrices-011",
+      "type": "image",
+      "image": "/media/actores-actrices/asset-011.jpg",
+      "alt": "Retrato de una persona",
+      "answer": "Dwayne Johnson",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: dwayne_johnson.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "actores-actrices-012",
+      "type": "image",
+      "image": "/media/actores-actrices/asset-012.png",
+      "alt": "Retrato de una persona",
+      "answer": "Emma Stone",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: emma_stone.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "actores-actrices-013",
+      "type": "image",
+      "image": "/media/actores-actrices/asset-013.jpg",
+      "alt": "Retrato de una persona",
+      "answer": "Emma Watson",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: emma_watson.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "actores-actrices-014",
+      "type": "image",
+      "image": "/media/actores-actrices/asset-014.png",
+      "alt": "Retrato de una persona",
+      "answer": "Harrison Ford",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: harrison_ford.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "actores-actrices-015",
+      "type": "image",
+      "image": "/media/actores-actrices/asset-015.jpg",
+      "alt": "Retrato de una persona",
+      "answer": "Henry Cavill",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: henry_cavill.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "actores-actrices-016",
+      "type": "image",
+      "image": "/media/actores-actrices/asset-016.png",
+      "alt": "Retrato de una persona",
+      "answer": "Hugh Jackman",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: hugh_jackman.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "actores-actrices-017",
+      "type": "image",
+      "image": "/media/actores-actrices/asset-017.jpg",
+      "alt": "Retrato de una persona",
+      "answer": "Jason Statham",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: jason_statham.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "actores-actrices-018",
+      "type": "image",
+      "image": "/media/actores-actrices/asset-018.jpg",
+      "alt": "Retrato de una persona",
+      "answer": "Jim Carrey",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: jim_carrey.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "actores-actrices-019",
+      "type": "image",
+      "image": "/media/actores-actrices/asset-019.png",
+      "alt": "Retrato de una persona",
+      "answer": "Johnny Depp",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: johnny_depp.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "actores-actrices-020",
+      "type": "image",
+      "image": "/media/actores-actrices/asset-020.jpg",
+      "alt": "Retrato de una persona",
+      "answer": "Julia Roberts",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: julia_roberts.jpeg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "actores-actrices-021",
+      "type": "image",
+      "image": "/media/actores-actrices/asset-021.png",
+      "alt": "Retrato de una persona",
+      "answer": "Keanu Reeves",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: keanu_reeves.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "actores-actrices-022",
+      "type": "image",
+      "image": "/media/actores-actrices/asset-022.jpg",
+      "alt": "Retrato de una persona",
+      "answer": "Leonardo DiCaprio",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: leonardo_dicaprio.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "actores-actrices-023",
+      "type": "image",
+      "image": "/media/actores-actrices/asset-023.png",
+      "alt": "Retrato de una persona",
+      "answer": "Margot Robbie",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: margot_robbie.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "actores-actrices-024",
+      "type": "image",
+      "image": "/media/actores-actrices/asset-024.jpg",
+      "alt": "Retrato de una persona",
+      "answer": "Megan Fox",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: megan_fox.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "actores-actrices-025",
+      "type": "image",
+      "image": "/media/actores-actrices/asset-025.jpg",
+      "alt": "Retrato de una persona",
+      "answer": "Morgan Freeman",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: morgan_freeman.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "actores-actrices-026",
+      "type": "image",
+      "image": "/media/actores-actrices/asset-026.jpg",
+      "alt": "Retrato de una persona",
+      "answer": "Paul Rudd",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: paul_rudd.jpeg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "actores-actrices-027",
+      "type": "image",
+      "image": "/media/actores-actrices/asset-027.png",
+      "alt": "Retrato de una persona",
+      "answer": "Pedro Pascal",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: pedro_pascal.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "actores-actrices-028",
+      "type": "image",
+      "image": "/media/actores-actrices/asset-028.jpg",
+      "alt": "Retrato de una persona",
+      "answer": "Robert De Niro",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: robert_de_niro.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "actores-actrices-029",
+      "type": "image",
+      "image": "/media/actores-actrices/asset-029.jpg",
+      "alt": "Retrato de una persona",
+      "answer": "Robert Downey Jr.",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: robert_downey_jr.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "actores-actrices-030",
+      "type": "image",
+      "image": "/media/actores-actrices/asset-030.jpg",
+      "alt": "Retrato de una persona",
+      "answer": "Roberto Gómez Bolaños",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: robert_gomes_bolaños.jpeg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "actores-actrices-031",
+      "type": "image",
+      "image": "/media/actores-actrices/asset-031.png",
+      "alt": "Retrato de una persona",
+      "answer": "Ryan Reynolds",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: ryan_reynolds.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "actores-actrices-032",
+      "type": "image",
+      "image": "/media/actores-actrices/asset-032.jpg",
+      "alt": "Retrato de una persona",
+      "answer": "Samuel L. Jackson",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: samuel_l_jackson.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "actores-actrices-033",
+      "type": "image",
+      "image": "/media/actores-actrices/asset-033.jpg",
+      "alt": "Retrato de una persona",
+      "answer": "Sebastian Stan",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: sebastian_stan.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "actores-actrices-034",
+      "type": "image",
+      "image": "/media/actores-actrices/asset-034.png",
+      "alt": "Retrato de una persona",
+      "answer": "Sylvester Stallone",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: sylvester_stallone.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "actores-actrices-035",
+      "type": "image",
+      "image": "/media/actores-actrices/asset-035.jpg",
+      "alt": "Retrato de una persona",
+      "answer": "Tom Cruise",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: tom_cruise.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "actores-actrices-036",
+      "type": "image",
+      "image": "/media/actores-actrices/asset-036.jpg",
+      "alt": "Retrato de una persona",
+      "answer": "Tom Hanks",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: tom_hanks.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "actores-actrices-037",
+      "type": "image",
+      "image": "/media/actores-actrices/asset-037.jpg",
+      "alt": "Retrato de una persona",
+      "answer": "Tom Holland",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: tom_holland.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "actores-actrices-038",
+      "type": "image",
+      "image": "/media/actores-actrices/asset-038.png",
+      "alt": "Retrato de una persona",
+      "answer": "Vin Diesel",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: vin_diesel.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "actores-actrices-039",
+      "type": "image",
+      "image": "/media/actores-actrices/asset-039.jpg",
+      "alt": "Retrato de una persona",
+      "answer": "Will Smith",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: will_smith.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "actores-actrices-040",
+      "type": "image",
+      "image": "/media/actores-actrices/asset-040.png",
+      "alt": "Retrato de una persona",
+      "answer": "Zendaya",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: zendaya.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    }
+  ]
 }

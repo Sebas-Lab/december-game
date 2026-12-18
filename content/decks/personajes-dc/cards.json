@@ -1,5 +1,1057 @@
 {
   "schemaVersion": 1,
   "id": "personajes-dc",
-  "cards": []
+  "version": 1,
+  "generator": null,
+  "cards": [
+    {
+      "id": "personajes-dc-001",
+      "type": "image",
+      "image": "/media/personajes-dc/asset-001.png",
+      "alt": "Ilustración de un personaje de DC",
+      "answer": "Alfred Pennyworth",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: alfred_pennyworth.png",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-dc-002",
+      "type": "image",
+      "image": "/media/personajes-dc/asset-002.png",
+      "alt": "Ilustración de un personaje de DC",
+      "answer": "Aqualad",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: aqualad.png",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-dc-003",
+      "type": "image",
+      "image": "/media/personajes-dc/asset-003.jpg",
+      "alt": "Ilustración de un personaje de DC",
+      "answer": "Aquaman",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: aquaman.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-dc-004",
+      "type": "image",
+      "image": "/media/personajes-dc/asset-004.jpg",
+      "alt": "Ilustración de un personaje de DC",
+      "answer": "Bane",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: bane.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-dc-005",
+      "type": "image",
+      "image": "/media/personajes-dc/asset-005.jpeg",
+      "alt": "Ilustración de un personaje de DC",
+      "answer": "Batgirl",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: batgirl.jpeg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-dc-006",
+      "type": "image",
+      "image": "/media/personajes-dc/asset-006.jpg",
+      "alt": "Ilustración de un personaje de DC",
+      "answer": "Batman",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: batman.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-dc-007",
+      "type": "image",
+      "image": "/media/personajes-dc/asset-007.jpg",
+      "alt": "Ilustración de un personaje de DC",
+      "answer": "Batwoman",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: batwoman.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-dc-008",
+      "type": "image",
+      "image": "/media/personajes-dc/asset-008.png",
+      "alt": "Ilustración de un personaje de DC",
+      "answer": "Beast Boy",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: beast_boy.png",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-dc-009",
+      "type": "image",
+      "image": "/media/personajes-dc/asset-009.jpg",
+      "alt": "Ilustración de un personaje de DC",
+      "answer": "Bizarro",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: bizarro.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-dc-010",
+      "type": "image",
+      "image": "/media/personajes-dc/asset-010.jpg",
+      "alt": "Ilustración de un personaje de DC",
+      "answer": "Black Adam",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: black_adam.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-dc-011",
+      "type": "image",
+      "image": "/media/personajes-dc/asset-011.jpg",
+      "alt": "Ilustración de un personaje de DC",
+      "answer": "Black Manta",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: black_manta.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-dc-012",
+      "type": "image",
+      "image": "/media/personajes-dc/asset-012.png",
+      "alt": "Ilustración de un personaje de DC",
+      "answer": "Black Mask",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: black_mask.png",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-dc-013",
+      "type": "image",
+      "image": "/media/personajes-dc/asset-013.jpeg",
+      "alt": "Ilustración de un personaje de DC",
+      "answer": "Blue Beetle",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: blue_beetle.jpeg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-dc-014",
+      "type": "image",
+      "image": "/media/personajes-dc/asset-014.jpg",
+      "alt": "Ilustración de un personaje de DC",
+      "answer": "Booster Gold",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: booster_gold.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-dc-015",
+      "type": "image",
+      "image": "/media/personajes-dc/asset-015.jpg",
+      "alt": "Ilustración de un personaje de DC",
+      "answer": "Brainiac",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: brainiac.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-dc-016",
+      "type": "image",
+      "image": "/media/personajes-dc/asset-016.png",
+      "alt": "Ilustración de un personaje de DC",
+      "answer": "Captain Cold",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: captain_cold.png",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-dc-017",
+      "type": "image",
+      "image": "/media/personajes-dc/asset-017.jpg",
+      "alt": "Ilustración de un personaje de DC",
+      "answer": "Catwoman",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: catwoman.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-dc-018",
+      "type": "image",
+      "image": "/media/personajes-dc/asset-018.png",
+      "alt": "Ilustración de un personaje de DC",
+      "answer": "Clayface",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: clayface.png",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-dc-019",
+      "type": "image",
+      "image": "/media/personajes-dc/asset-019.png",
+      "alt": "Ilustración de un personaje de DC",
+      "answer": "Comisario Gordon",
+      "acceptedAnswers": [
+        "James Gordon",
+        "Jim Gordon"
+      ],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: comisario_gordon.png",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-dc-020",
+      "type": "image",
+      "image": "/media/personajes-dc/asset-020.jpg",
+      "alt": "Ilustración de un personaje de DC",
+      "answer": "Cyborg",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: cyborg.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-dc-021",
+      "type": "image",
+      "image": "/media/personajes-dc/asset-021.jpg",
+      "alt": "Ilustración de un personaje de DC",
+      "answer": "Darkseid",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: darkseid.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-dc-022",
+      "type": "image",
+      "image": "/media/personajes-dc/asset-022.jpg",
+      "alt": "Ilustración de un personaje de DC",
+      "answer": "Deathstroke",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: deathstroke.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-dc-023",
+      "type": "image",
+      "image": "/media/personajes-dc/asset-023.png",
+      "alt": "Ilustración de un personaje de DC",
+      "answer": "Doctor Fate",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: doctor_fate.png",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-dc-024",
+      "type": "image",
+      "image": "/media/personajes-dc/asset-024.png",
+      "alt": "Ilustración de un personaje de DC",
+      "answer": "Donna Troy",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: donna_troy.png",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-dc-025",
+      "type": "image",
+      "image": "/media/personajes-dc/asset-025.jpg",
+      "alt": "Ilustración de un personaje de DC",
+      "answer": "Doomsday",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: doomsday.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-dc-026",
+      "type": "image",
+      "image": "/media/personajes-dc/asset-026.png",
+      "alt": "Ilustración de un personaje de DC",
+      "answer": "Etrigan",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: etrigan.png",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-dc-027",
+      "type": "image",
+      "image": "/media/personajes-dc/asset-027.jpg",
+      "alt": "Ilustración de un personaje de DC",
+      "answer": "Flash",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: flash.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-dc-028",
+      "type": "image",
+      "image": "/media/personajes-dc/asset-028.jpg",
+      "alt": "Ilustración de un personaje de DC",
+      "answer": "General Zod",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: general_zod.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-dc-029",
+      "type": "image",
+      "image": "/media/personajes-dc/asset-029.jpg",
+      "alt": "Ilustración de un personaje de DC",
+      "answer": "Gorilla Grodd",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: gorilla_grodd.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-dc-030",
+      "type": "image",
+      "image": "/media/personajes-dc/asset-030.jpg",
+      "alt": "Ilustración de un personaje de DC",
+      "answer": "Green Arrow",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: green_arrow.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-dc-031",
+      "type": "image",
+      "image": "/media/personajes-dc/asset-031.jpg",
+      "alt": "Ilustración de un personaje de DC",
+      "answer": "Green Lantern",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: green_lantern.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-dc-032",
+      "type": "image",
+      "image": "/media/personajes-dc/asset-032.jpg",
+      "alt": "Ilustración de un personaje de DC",
+      "answer": "Harley Quinn",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: harley_quinn.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-dc-033",
+      "type": "image",
+      "image": "/media/personajes-dc/asset-033.jpg",
+      "alt": "Ilustración de un personaje de DC",
+      "answer": "Hawkgirl",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: hawkgirl.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-dc-034",
+      "type": "image",
+      "image": "/media/personajes-dc/asset-034.jpg",
+      "alt": "Ilustración de un personaje de DC",
+      "answer": "Hawkman",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: hawkman.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-dc-035",
+      "type": "image",
+      "image": "/media/personajes-dc/asset-035.png",
+      "alt": "Ilustración de un personaje de DC",
+      "answer": "Heat Wave",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: heat_wave.png",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-dc-036",
+      "type": "image",
+      "image": "/media/personajes-dc/asset-036.jpg",
+      "alt": "Ilustración de un personaje de DC",
+      "answer": "Huntress",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: huntress.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-dc-037",
+      "type": "image",
+      "image": "/media/personajes-dc/asset-037.png",
+      "alt": "Ilustración de un personaje de DC",
+      "answer": "Hush",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: hush.png",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-dc-038",
+      "type": "image",
+      "image": "/media/personajes-dc/asset-038.jpg",
+      "alt": "Ilustración de un personaje de DC",
+      "answer": "John Constantine",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: john_constantine.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-dc-039",
+      "type": "image",
+      "image": "/media/personajes-dc/asset-039.jpg",
+      "alt": "Ilustración de un personaje de DC",
+      "answer": "Joker",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: joker.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-dc-040",
+      "type": "image",
+      "image": "/media/personajes-dc/asset-040.jpg",
+      "alt": "Ilustración de un personaje de DC",
+      "answer": "Killer Croc",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: killer_croc.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-dc-041",
+      "type": "image",
+      "image": "/media/personajes-dc/asset-041.jpg",
+      "alt": "Ilustración de un personaje de DC",
+      "answer": "Killer Frost",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: killer_frost.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-dc-042",
+      "type": "image",
+      "image": "/media/personajes-dc/asset-042.png",
+      "alt": "Ilustración de un personaje de DC",
+      "answer": "King Shark",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: king_shark.png",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-dc-043",
+      "type": "image",
+      "image": "/media/personajes-dc/asset-043.jpg",
+      "alt": "Ilustración de un personaje de DC",
+      "answer": "Lex Luthor",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: lex_luthor.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-dc-044",
+      "type": "image",
+      "image": "/media/personajes-dc/asset-044.jpg",
+      "alt": "Ilustración de un personaje de DC",
+      "answer": "Lobo",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: lobo.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-dc-045",
+      "type": "image",
+      "image": "/media/personajes-dc/asset-045.png",
+      "alt": "Ilustración de un personaje de DC",
+      "answer": "Lois Lane",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: lois_lane.png",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-dc-046",
+      "type": "image",
+      "image": "/media/personajes-dc/asset-046.png",
+      "alt": "Ilustración de un personaje de DC",
+      "answer": "Mad Hatter",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: mad_hatter.png",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-dc-047",
+      "type": "image",
+      "image": "/media/personajes-dc/asset-047.jpg",
+      "alt": "Ilustración de un personaje de DC",
+      "answer": "Martian Manhunter",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: martian_manhunter.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-dc-048",
+      "type": "image",
+      "image": "/media/personajes-dc/asset-048.jpg",
+      "alt": "Ilustración de un personaje de DC",
+      "answer": "Mera",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: mera.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-dc-049",
+      "type": "image",
+      "image": "/media/personajes-dc/asset-049.png",
+      "alt": "Ilustración de un personaje de DC",
+      "answer": "Metallo",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: metallo.png",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-dc-050",
+      "type": "image",
+      "image": "/media/personajes-dc/asset-050.png",
+      "alt": "Ilustración de un personaje de DC",
+      "answer": "Mr. Freeze",
+      "acceptedAnswers": [
+        "Mister Freeze"
+      ],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: mr_freeze.png",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-dc-051",
+      "type": "image",
+      "image": "/media/personajes-dc/asset-051.jpg",
+      "alt": "Ilustración de un personaje de DC",
+      "answer": "Mujer Maravilla",
+      "acceptedAnswers": [
+        "Wonder Woman"
+      ],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: mujer_maravilla.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-dc-052",
+      "type": "image",
+      "image": "/media/personajes-dc/asset-052.jpg",
+      "alt": "Ilustración de un personaje de DC",
+      "answer": "Nightwing",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: nightwing.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-dc-053",
+      "type": "image",
+      "image": "/media/personajes-dc/asset-053.jpg",
+      "alt": "Ilustración de un personaje de DC",
+      "answer": "Ocean Master",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: ocean_master.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-dc-054",
+      "type": "image",
+      "image": "/media/personajes-dc/asset-054.png",
+      "alt": "Ilustración de un personaje de DC",
+      "answer": "Parasite",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: parasite.png",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-dc-055",
+      "type": "image",
+      "image": "/media/personajes-dc/asset-055.jpg",
+      "alt": "Ilustración de un personaje de DC",
+      "answer": "Penguin",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: penguin.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-dc-056",
+      "type": "image",
+      "image": "/media/personajes-dc/asset-056.png",
+      "alt": "Ilustración de un personaje de DC",
+      "answer": "Plastic Man",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: plastic_man.png",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-dc-057",
+      "type": "image",
+      "image": "/media/personajes-dc/asset-057.jpg",
+      "alt": "Ilustración de un personaje de DC",
+      "answer": "Poison Ivy",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: poison Ivy.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-dc-058",
+      "type": "image",
+      "image": "/media/personajes-dc/asset-058.jpg",
+      "alt": "Ilustración de un personaje de DC",
+      "answer": "Ra's al Ghul",
+      "acceptedAnswers": [
+        "Ra’s al Ghul"
+      ],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: ra’s_a_ghul.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-dc-059",
+      "type": "image",
+      "image": "/media/personajes-dc/asset-059.jpg",
+      "alt": "Ilustración de un personaje de DC",
+      "answer": "Raven",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: raven.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-dc-060",
+      "type": "image",
+      "image": "/media/personajes-dc/asset-060.jpg",
+      "alt": "Ilustración de un personaje de DC",
+      "answer": "Red Hood",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: red_hood.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-dc-061",
+      "type": "image",
+      "image": "/media/personajes-dc/asset-061.jpg",
+      "alt": "Ilustración de un personaje de DC",
+      "answer": "Reverse Flash",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: reverse_flash.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-dc-062",
+      "type": "image",
+      "image": "/media/personajes-dc/asset-062.jpg",
+      "alt": "Ilustración de un personaje de DC",
+      "answer": "Riddler",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: riddler.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-dc-063",
+      "type": "image",
+      "image": "/media/personajes-dc/asset-063.jpg",
+      "alt": "Ilustración de un personaje de DC",
+      "answer": "Robin",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: robin.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-dc-064",
+      "type": "image",
+      "image": "/media/personajes-dc/asset-064.jpg",
+      "alt": "Ilustración de un personaje de DC",
+      "answer": "Scarecrow",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: scarecrow.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-dc-065",
+      "type": "image",
+      "image": "/media/personajes-dc/asset-065.jpg",
+      "alt": "Ilustración de un personaje de DC",
+      "answer": "Shazam",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: shazam.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-dc-066",
+      "type": "image",
+      "image": "/media/personajes-dc/asset-066.jpg",
+      "alt": "Ilustración de un personaje de DC",
+      "answer": "Sinestro",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: sinestro.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-dc-067",
+      "type": "image",
+      "image": "/media/personajes-dc/asset-067.jpg",
+      "alt": "Ilustración de un personaje de DC",
+      "answer": "Solomon Grundy",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: solomon_grundy.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-dc-068",
+      "type": "image",
+      "image": "/media/personajes-dc/asset-068.jpg",
+      "alt": "Ilustración de un personaje de DC",
+      "answer": "Starfire",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: starfire.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-dc-069",
+      "type": "image",
+      "image": "/media/personajes-dc/asset-069.png",
+      "alt": "Ilustración de un personaje de DC",
+      "answer": "Stargirl",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: stargirl.png",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-dc-070",
+      "type": "image",
+      "image": "/media/personajes-dc/asset-070.png",
+      "alt": "Ilustración de un personaje de DC",
+      "answer": "Static Shock",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: static_shock.png",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-dc-071",
+      "type": "image",
+      "image": "/media/personajes-dc/asset-071.jpg",
+      "alt": "Ilustración de un personaje de DC",
+      "answer": "Superboy",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: superboy.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-dc-072",
+      "type": "image",
+      "image": "/media/personajes-dc/asset-072.jpg",
+      "alt": "Ilustración de un personaje de DC",
+      "answer": "Supergirl",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: supergirl.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-dc-073",
+      "type": "image",
+      "image": "/media/personajes-dc/asset-073.jpg",
+      "alt": "Ilustración de un personaje de DC",
+      "answer": "Superman",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: superman.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-dc-074",
+      "type": "image",
+      "image": "/media/personajes-dc/asset-074.png",
+      "alt": "Ilustración de un personaje de DC",
+      "answer": "Swamp Thing",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: swamp_thing.png",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-dc-075",
+      "type": "image",
+      "image": "/media/personajes-dc/asset-075.png",
+      "alt": "Ilustración de un personaje de DC",
+      "answer": "Talia al Ghul",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: talia_al_ghul.png",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-dc-076",
+      "type": "image",
+      "image": "/media/personajes-dc/asset-076.png",
+      "alt": "Ilustración de un personaje de DC",
+      "answer": "Terra",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: terra.png",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-dc-077",
+      "type": "image",
+      "image": "/media/personajes-dc/asset-077.png",
+      "alt": "Ilustración de un personaje de DC",
+      "answer": "Trigon",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: trigon.png",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-dc-078",
+      "type": "image",
+      "image": "/media/personajes-dc/asset-078.jpg",
+      "alt": "Ilustración de un personaje de DC",
+      "answer": "Two Face",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: two_face.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-dc-079",
+      "type": "image",
+      "image": "/media/personajes-dc/asset-079.png",
+      "alt": "Ilustración de un personaje de DC",
+      "answer": "Vixen",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: vixen.png",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-dc-080",
+      "type": "image",
+      "image": "/media/personajes-dc/asset-080.jpg",
+      "alt": "Ilustración de un personaje de DC",
+      "answer": "Zatanna",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: zatanna.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    }
+  ]
 }

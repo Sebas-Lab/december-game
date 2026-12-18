@@ -35,7 +35,7 @@
           </svg>
         </div>
         <div class="section-heading">
-          <h1>Prepara el duelo</h1>
+          <h1 id="setup-title">Duelo con tiempo</h1>
         </div>
 
         <form id="setup-form">
@@ -76,6 +76,24 @@
           </div>
 
           <div class="setup-options">
+            <div class="game-mode-row">
+              <label class="field-label" for="game-mode">Modo de juego</label>
+              <select id="game-mode" name="gameMode" class="game-mode-select mode-native-select" tabindex="-1" aria-hidden="true">
+                <option value="duel" selected>1 vs 1</option>
+                <option value="free-for-all">Todos contra todos</option>
+                <option value="attempts">Por intentos</option>
+              </select>
+              <div class="mode-picker">
+                <button id="mode-picker-trigger" class="mode-picker-trigger" type="button" role="combobox" aria-haspopup="listbox" aria-expanded="false" aria-controls="mode-picker-listbox" aria-label="Modo de juego">
+                  <span id="mode-picker-value">1 vs 1</span><span class="mode-picker-caret" aria-hidden="true"></span>
+                </button>
+                <div id="mode-picker-listbox" class="mode-picker-listbox" role="listbox" aria-label="Opciones de modo" hidden>
+                  <div id="mode-option-duel" class="mode-picker-option" role="option" tabindex="-1" data-value="duel">1 vs 1</div>
+                  <div id="mode-option-free-for-all" class="mode-picker-option" role="option" tabindex="-1" data-value="free-for-all">Todos contra todos</div>
+                  <div id="mode-option-attempts" class="mode-picker-option" role="option" tabindex="-1" data-value="attempts">Por intentos</div>
+                </div>
+              </div>
+            </div>
             <div class="time-row">
               <label class="field-label" for="duration">Tiempo por jugador</label>
               <div class="time-widget">
@@ -92,6 +110,16 @@
                   <input id="duration-range" class="time-range" type="range" min="0" max="100" step="0.1" value="50" aria-label="Ajustar tiempo por jugador" />
                 </div>
               </div>
+            </div>
+            <div id="attempts-settings" class="attempts-settings" hidden>
+              <label class="attempt-setting" for="max-attempts">
+                <span>Intentos por turno</span>
+                <input id="max-attempts" name="maxAttempts" type="number" min="1" step="1" value="2" disabled inputmode="numeric" />
+              </label>
+              <label class="attempt-setting" for="points-to-win">
+                <span>Puntos para ganar</span>
+                <input id="points-to-win" name="pointsToWin" type="number" min="1" step="1" value="7" disabled inputmode="numeric" />
+              </label>
             </div>
             <div class="category-group">
               <div class="category-heading-row">
@@ -110,7 +138,7 @@
           </div>
 
           <p id="form-error" class="form-message" role="alert" hidden></p>
-          <button id="start-button" class="primary-button" type="submit" disabled><span>Empezar duelo</span><span class="start-arrow" aria-hidden="true">→</span></button>
+          <button id="start-button" class="primary-button" type="submit" disabled><span>Empezar partida</span><span class="start-arrow" aria-hidden="true">⟶</span></button>
         </form>
       </main>
 
@@ -120,11 +148,18 @@
           <p class="category-subtitle">
             <span id="summary-category">Personajes de Marvel</span>
           </p>
+          <p id="host-card-counter" class="host-card-counter" aria-live="polite" hidden>Restantes <strong id="host-card-progress">0/0</strong></p>
           <div id="host-answer-panel" class="host-answer-panel" hidden>
             <div class="host-answer-primary"><strong id="host-current-answer" aria-label="Respuesta correcta"></strong></div>
+            <section id="host-hymn-details" class="host-hymn-details" hidden aria-label="Respuesta del himno">
+              <span>Estrofa que deben adivinar</span><p id="host-hymn-stanza"></p>
+            </section>
+            <div id="host-answer-reference" class="host-answer-reference" hidden><span>Referencia bíblica</span><p id="host-reference-text"></p></div>
             <div class="host-answer-alternatives"><p id="host-accepted-answers" aria-label="Respuestas alternativas"></p></div>
           </div>
         </header>
+
+        <div id="host-countdown" class="countdown-overlay countdown-overlay-host" role="status" aria-live="assertive" hidden><strong>3</strong></div>
 
         <section class="host-scoreboard" aria-label="Marcador del duelo">
           <article id="host-player-one-card" class="host-player-row">
@@ -142,14 +177,50 @@
           </article>
         </section>
 
+        <section id="attempts-scoreboard" class="attempts-scoreboard" aria-label="Puntuación e intentos" hidden>
+          <p class="attempts-target"><span>Meta: </span><strong id="attempts-points-target">7</strong><span id="attempts-points-unit"> puntos</span></p>
+          <div class="attempts-players">
+            <article id="attempt-player-one-card" class="attempt-player-card">
+              <div class="attempt-player-heading">
+                <strong id="attempt-player-one-name" class="attempt-player-name"></strong>
+                <span id="attempt-player-one-active" class="attempt-active-badge" hidden>En turno</span>
+              </div>
+              <p class="attempt-player-score">Puntos <strong id="attempt-player-one-score">0</strong></p>
+              <div id="attempt-player-one-lives" class="attempt-lives" role="img" aria-label="Intentos restantes"></div>
+            </article>
+            <article id="attempt-player-two-card" class="attempt-player-card">
+              <div class="attempt-player-heading">
+                <strong id="attempt-player-two-name" class="attempt-player-name"></strong>
+                <span id="attempt-player-two-active" class="attempt-active-badge" hidden>En turno</span>
+              </div>
+              <p class="attempt-player-score">Puntos <strong id="attempt-player-two-score">0</strong></p>
+              <div id="attempt-player-two-lives" class="attempt-lives" role="img" aria-label="Intentos restantes"></div>
+            </article>
+          </div>
+        </section>
+
+        <section id="attempts-result" class="attempts-result" aria-live="polite" hidden>
+          <p class="attempts-result-kicker">Partida finalizada</p>
+          <h2><strong id="attempts-result-winner"></strong> ganó</h2>
+          <div class="attempts-final-scores">
+            <p><span id="attempts-result-player-one"></span><strong id="attempts-result-score-one">0</strong></p>
+            <p><span id="attempts-result-player-two"></span><strong id="attempts-result-score-two">0</strong></p>
+          </div>
+        </section>
+
         <p id="control-message" class="control-note" aria-live="polite"></p>
 
         <div id="control-buttons" class="control-buttons" aria-label="Controles del juego">
+          <button id="repeat-audio-button" class="action-button repeat-audio-button" type="button" hidden><span class="action-icon" aria-hidden="true">▶</span><span>Repetir audio</span></button>
+          <button id="retry-image-button" class="action-button retry-image-button" type="button" hidden><span class="action-icon" aria-hidden="true">↻</span><span>Reintentar imagen</span></button>
           <button id="correct-button" class="action-button correct-button" type="button"><span class="action-icon" aria-hidden="true">✓</span><span>Correcto</span></button>
-          <button id="pass-button" class="action-button pass-button" type="button"><span class="pass-icon" aria-hidden="true">››</span><span>Pasar</span></button>
+          <button id="wrong-button" class="action-button wrong-button" type="button" hidden><span class="action-icon" aria-hidden="true">✕</span><span>Fallo</span></button>
+          <button id="pass-button" class="action-button pass-button" type="button"><span class="pass-icon" aria-hidden="true">»</span><span>Pasar</span></button>
+          <button id="end-game-button" class="action-button end-game-button" type="button" hidden><span class="action-icon" aria-hidden="true">■</span><span>Finalizar partida</span></button>
         </div>
 
         <div id="new-game-actions" class="new-game-actions" hidden>
+          <button id="rematch-button" class="secondary-game-button" type="button" hidden>Jugar otra partida</button>
           <button id="new-game-button" class="primary-button" type="button">Configurar nueva partida</button>
         </div>
       </main>
@@ -250,6 +321,7 @@
     </div>
 
     <script src="/admin-card-list.js" defer></script>
+    <script src="/game-setup.js" defer></script>
     <script src="/host.js" defer></script>
   </body>
 </html>

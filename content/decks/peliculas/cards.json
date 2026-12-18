@@ -1,5 +1,1046 @@
 {
   "schemaVersion": 1,
   "id": "peliculas",
-  "cards": []
+  "cards": [
+    {
+      "id": "peliculas-001",
+      "type": "image",
+      "image": "/media/peliculas/asset-001.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Titanic",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: titanic.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "peliculas-002",
+      "type": "image",
+      "image": "/media/peliculas/asset-002.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Volver al futuro",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: volver_al_futuro.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "peliculas-003",
+      "type": "image",
+      "image": "/media/peliculas/asset-003.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "E.T.",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: et.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "peliculas-004",
+      "type": "image",
+      "image": "/media/peliculas/asset-004.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "El rey león",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: el_rey_leon.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "peliculas-005",
+      "type": "image",
+      "image": "/media/peliculas/asset-005.png",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Jurassic Park",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: jurassic_park.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "peliculas-006",
+      "type": "image",
+      "image": "/media/peliculas/asset-006.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Shrek",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: shrek.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "peliculas-007",
+      "type": "image",
+      "image": "/media/peliculas/asset-007.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Toy Story",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: toy_story.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "peliculas-008",
+      "type": "image",
+      "image": "/media/peliculas/asset-008.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Buscando a Nemo",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: buscando_a_nemo.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "peliculas-009",
+      "type": "image",
+      "image": "/media/peliculas/asset-009.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Coco",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: coco.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "peliculas-010",
+      "type": "image",
+      "image": "/media/peliculas/asset-010.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Frozen",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: frozen.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "peliculas-011",
+      "type": "image",
+      "image": "/media/peliculas/asset-011.jpeg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Mi villano favorito",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: mi_villano_favorito.jpeg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "peliculas-012",
+      "type": "image",
+      "image": "/media/peliculas/asset-012.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Intensamente",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: intensamente.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "peliculas-013",
+      "type": "image",
+      "image": "/media/peliculas/asset-013.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Encanto",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: encanto.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "peliculas-014",
+      "type": "image",
+      "image": "/media/peliculas/asset-014.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Kung Fu Panda",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: kungfu_panda.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "peliculas-015",
+      "type": "image",
+      "image": "/media/peliculas/asset-015.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Ratatouille",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: ratatouille.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "peliculas-016",
+      "type": "image",
+      "image": "/media/peliculas/asset-016.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Harry Potter",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: harry_potter.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "peliculas-017",
+      "type": "image",
+      "image": "/media/peliculas/asset-017.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "El señor de los anillos",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: el_señor_de_los_anillos.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "peliculas-018",
+      "type": "image",
+      "image": "/media/peliculas/asset-018.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Star Wars",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: starwars.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "peliculas-019",
+      "type": "image",
+      "image": "/media/peliculas/asset-019.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Matrix",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: matrix.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "peliculas-020",
+      "type": "image",
+      "image": "/media/peliculas/asset-020.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Karate Kid",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: karate_kid.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "peliculas-021",
+      "type": "image",
+      "image": "/media/peliculas/asset-021.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Terminator",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: terminator.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "peliculas-022",
+      "type": "image",
+      "image": "/media/peliculas/asset-022.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Cazafantasmas",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: cazafantasmas.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "peliculas-023",
+      "type": "image",
+      "image": "/media/peliculas/asset-023.png",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Piratas del Caribe",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: piratas_del_caribe.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "peliculas-024",
+      "type": "image",
+      "image": "/media/peliculas/asset-024.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Gladiador",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: gladiador.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "peliculas-025",
+      "type": "image",
+      "image": "/media/peliculas/asset-025.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "El diablo viste a la moda",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: diablo_viste_a_la_moda.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "peliculas-026",
+      "type": "image",
+      "image": "/media/peliculas/asset-026.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Forrest Gump",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: forrest_gump.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "peliculas-027",
+      "type": "image",
+      "image": "/media/peliculas/asset-027.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "El Padrino",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: el_padrino.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "peliculas-028",
+      "type": "image",
+      "image": "/media/peliculas/asset-028.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Jumanji",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: jumanji.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "peliculas-029",
+      "type": "image",
+      "image": "/media/peliculas/asset-029.png",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Rocky",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: rocky.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "peliculas-030",
+      "type": "image",
+      "image": "/media/peliculas/asset-030.png",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Hombres de negro",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: hombres_de_negro.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "peliculas-031",
+      "type": "image",
+      "image": "/media/peliculas/asset-031.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Top Gun",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: top_gun.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "peliculas-032",
+      "type": "image",
+      "image": "/media/peliculas/asset-032.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "La máscara",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: la_mascara.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "peliculas-033",
+      "type": "image",
+      "image": "/media/peliculas/asset-033.png",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Día de la Independencia",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: dia_de_la_independencia.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "peliculas-034",
+      "type": "image",
+      "image": "/media/peliculas/asset-034.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "El sexto sentido",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: sexto_sentido.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "peliculas-035",
+      "type": "image",
+      "image": "/media/peliculas/asset-035.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "The Greatest Showman",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: showman.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "peliculas-036",
+      "type": "image",
+      "image": "/media/peliculas/asset-036.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Avatar",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: avatar.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "peliculas-037",
+      "type": "image",
+      "image": "/media/peliculas/asset-037.jpeg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Barbie",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: barbie.jpeg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "peliculas-038",
+      "type": "image",
+      "image": "/media/peliculas/asset-038.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Spider-Man",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: spiderman.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "peliculas-039",
+      "type": "image",
+      "image": "/media/peliculas/asset-039.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "La bella y la bestia",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: la_bella_y_la_bestia.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "peliculas-040",
+      "type": "image",
+      "image": "/media/peliculas/asset-040.jpeg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Super Mario Bros. La película",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: mario.jpeg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "peliculas-041",
+      "type": "image",
+      "image": "/media/peliculas/asset-041.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Mi pobre angelito",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: mi_pobre_angelito.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "peliculas-042",
+      "type": "image",
+      "image": "/media/peliculas/asset-042.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Los increíbles",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: los_increibles.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "peliculas-043",
+      "type": "image",
+      "image": "/media/peliculas/asset-043.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Monsters, Inc.",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: monster_inc.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "peliculas-044",
+      "type": "image",
+      "image": "/media/peliculas/asset-044.png",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Up",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: up.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "peliculas-045",
+      "type": "image",
+      "image": "/media/peliculas/asset-045.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "WALL·E",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: wall-e.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "peliculas-046",
+      "type": "image",
+      "image": "/media/peliculas/asset-046.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Entrenando a mi dragón",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: entrenando_a_mi_dragon.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "peliculas-047",
+      "type": "image",
+      "image": "/media/peliculas/asset-047.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Madagascar",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: madagascar.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "peliculas-048",
+      "type": "image",
+      "image": "/media/peliculas/asset-048.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "La era de hielo",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: la_era_de_hielo.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "peliculas-049",
+      "type": "image",
+      "image": "/media/peliculas/asset-049.jpeg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "El extraño mundo de Jack",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: el_extraño_mundo_de_jack.jpeg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "peliculas-050",
+      "type": "image",
+      "image": "/media/peliculas/asset-050.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Mulan",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: mulan.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "peliculas-051",
+      "type": "image",
+      "image": "/media/peliculas/asset-051.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Aladdin",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: aladdin.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "peliculas-052",
+      "type": "image",
+      "image": "/media/peliculas/asset-052.png",
+      "alt": "Imagen de la tarjeta",
+      "answer": "El expreso polar",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: expreso_polar.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "peliculas-053",
+      "type": "image",
+      "image": "/media/peliculas/asset-053.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "La sirenita",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: sirenita.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "peliculas-054",
+      "type": "image",
+      "image": "/media/peliculas/asset-054.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Bambi",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: bambi.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "peliculas-055",
+      "type": "image",
+      "image": "/media/peliculas/asset-055.png",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Sherlock Holmes",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen nueva proporcionada por el usuario: sherlock_holmes.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "peliculas-056",
+      "type": "image",
+      "image": "/media/peliculas/asset-056.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Megalodon",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: megalodon.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "peliculas-057",
+      "type": "image",
+      "image": "/media/peliculas/asset-057.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Charlie y la fábrica de chocolate",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: charlie_y_la_fabrica_de_chocolate.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "peliculas-058",
+      "type": "image",
+      "image": "/media/peliculas/asset-058.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Todo poderoso",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: el_show_truman.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "peliculas-059",
+      "type": "image",
+      "image": "/media/peliculas/asset-059.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "En busca de la felicidad",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: en_busca_de_la_felicidad.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "peliculas-060",
+      "type": "image",
+      "image": "/media/peliculas/asset-060.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "El código Da Vinci",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: codigo_davinci.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "peliculas-061",
+      "type": "image",
+      "image": "/media/peliculas/asset-061.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Interstellar",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: interestellar.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "peliculas-062",
+      "type": "image",
+      "image": "/media/peliculas/asset-062.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "El Marciano",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: el_marciano.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "peliculas-063",
+      "type": "image",
+      "image": "/media/peliculas/asset-063.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "King Kong",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: king_kong.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "peliculas-064",
+      "type": "image",
+      "image": "/media/peliculas/asset-064.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Godzilla",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: godzilla.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "peliculas-065",
+      "type": "image",
+      "image": "/media/peliculas/asset-065.png",
+      "alt": "Imagen de la tarjeta",
+      "answer": "La momia",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: la_momia.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "peliculas-066",
+      "type": "image",
+      "image": "/media/peliculas/asset-066.png",
+      "alt": "Imagen de la tarjeta",
+      "answer": "El curioso caso de Benjamin Button",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: el_curioso_caso_de_benjamin_button.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "peliculas-067",
+      "type": "image",
+      "image": "/media/peliculas/asset-067.png",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Ben-Hur",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: benhur.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "peliculas-068",
+      "type": "image",
+      "image": "/media/peliculas/asset-068.jpeg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "El exorcista",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: exorcista.jpeg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "peliculas-069",
+      "type": "image",
+      "image": "/media/peliculas/asset-069.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "El Conjuro",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: el_conjuro.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "peliculas-070",
+      "type": "image",
+      "image": "/media/peliculas/asset-070.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Oppenheimer",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: oppenheimer.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "peliculas-071",
+      "type": "image",
+      "image": "/media/peliculas/asset-071.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Avengers",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: avengers.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "peliculas-072",
+      "type": "image",
+      "image": "/media/peliculas/asset-072.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "La Pasión de Cristo",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: pasion-de-cristo_8kye.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "peliculas-073",
+      "type": "image",
+      "image": "/media/peliculas/asset-073.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Minecraft",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: minecraft.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "peliculas-074",
+      "type": "image",
+      "image": "/media/peliculas/asset-074.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Gigantes de acero",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: gigantes_de_acero.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "peliculas-075",
+      "type": "image",
+      "image": "/media/peliculas/asset-075.png",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Todo en todas partes al mismo tiempo",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: todo_en_todas_partes_al_mismo_tiempo.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "peliculas-076",
+      "type": "image",
+      "image": "/media/peliculas/asset-076.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Resident Evil",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen nueva proporcionada por el usuario: resident_evil.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "peliculas-077",
+      "type": "image",
+      "image": "/media/peliculas/asset-077.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Uncharted",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: uncharted.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "peliculas-078",
+      "type": "image",
+      "image": "/media/peliculas/asset-078.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Alien",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: alien.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "peliculas-079",
+      "type": "image",
+      "image": "/media/peliculas/asset-079.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "John Wick",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: jhon_wick.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "peliculas-080",
+      "type": "image",
+      "image": "/media/peliculas/asset-080.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Rápidos y furiosos",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: rapidos_y_furiosos.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    }
+  ]
 }

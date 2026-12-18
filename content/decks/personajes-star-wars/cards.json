@@ -1,5 +1,530 @@
 {
   "schemaVersion": 1,
   "id": "personajes-star-wars",
-  "cards": []
+  "cards": [
+    {
+      "id": "personajes-star-wars-001",
+      "type": "image",
+      "image": "/media/personajes-star-wars/asset-001.jpeg",
+      "alt": "Imagen para identificar",
+      "answer": "Ahsoka Tano",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-star-wars-002",
+      "type": "image",
+      "image": "/media/personajes-star-wars/asset-002.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Anakin Skywalker",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-star-wars-003",
+      "type": "image",
+      "image": "/media/personajes-star-wars/asset-003.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "R2-D2",
+      "acceptedAnswers": [
+        "Arturito"
+      ],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-star-wars-004",
+      "type": "image",
+      "image": "/media/personajes-star-wars/asset-004.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "AT-AT",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-star-wars-005",
+      "type": "image",
+      "image": "/media/personajes-star-wars/asset-005.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "BB-8",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-star-wars-006",
+      "type": "image",
+      "image": "/media/personajes-star-wars/asset-006.png",
+      "alt": "Imagen para identificar",
+      "answer": "Boba Fett",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-star-wars-007",
+      "type": "image",
+      "image": "/media/personajes-star-wars/asset-007.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Casco de Darth Vader",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-star-wars-008",
+      "type": "image",
+      "image": "/media/personajes-star-wars/asset-008.png",
+      "alt": "Imagen para identificar",
+      "answer": "Casco mandaloriano",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-star-wars-009",
+      "type": "image",
+      "image": "/media/personajes-star-wars/asset-009.jpeg",
+      "alt": "Imagen para identificar",
+      "answer": "Caza TIE",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-star-wars-010",
+      "type": "image",
+      "image": "/media/personajes-star-wars/asset-010.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Caza X-wing",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-star-wars-011",
+      "type": "image",
+      "image": "/media/personajes-star-wars/asset-011.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Chewbacca",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-star-wars-012",
+      "type": "image",
+      "image": "/media/personajes-star-wars/asset-012.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "C-3PO",
+      "acceptedAnswers": [
+        "Citripio"
+      ],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-star-wars-013",
+      "type": "image",
+      "image": "/media/personajes-star-wars/asset-013.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Darth Maul",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-star-wars-014",
+      "type": "image",
+      "image": "/media/personajes-star-wars/asset-014.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Darth Vader",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-star-wars-015",
+      "type": "image",
+      "image": "/media/personajes-star-wars/asset-015.png",
+      "alt": "Imagen para identificar",
+      "answer": "Destructor estelar",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-star-wars-016",
+      "type": "image",
+      "image": "/media/personajes-star-wars/asset-016.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "El Mandaloriano",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-star-wars-017",
+      "type": "image",
+      "image": "/media/personajes-star-wars/asset-017.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Emperador Palpatine",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-star-wars-018",
+      "type": "image",
+      "image": "/media/personajes-star-wars/asset-018.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Estrella de la Muerte",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-star-wars-019",
+      "type": "image",
+      "image": "/media/personajes-star-wars/asset-019.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "General Grievous",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-star-wars-020",
+      "type": "image",
+      "image": "/media/personajes-star-wars/asset-020.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Grogu",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-star-wars-021",
+      "type": "image",
+      "image": "/media/personajes-star-wars/asset-021.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Halcón Milenario",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-star-wars-022",
+      "type": "image",
+      "image": "/media/personajes-star-wars/asset-022.jpeg",
+      "alt": "Imagen para identificar",
+      "answer": "Han Solo",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-star-wars-023",
+      "type": "image",
+      "image": "/media/personajes-star-wars/asset-023.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Hoth",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-star-wars-024",
+      "type": "image",
+      "image": "/media/personajes-star-wars/asset-024.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Jabba el Hutt",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-star-wars-025",
+      "type": "image",
+      "image": "/media/personajes-star-wars/asset-025.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Jawa",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-star-wars-026",
+      "type": "image",
+      "image": "/media/personajes-star-wars/asset-026.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Kylo Ren",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-star-wars-027",
+      "type": "image",
+      "image": "/media/personajes-star-wars/asset-027.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Lando Calrissian",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-star-wars-028",
+      "type": "image",
+      "image": "/media/personajes-star-wars/asset-028.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Leia Organa",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-star-wars-029",
+      "type": "image",
+      "image": "/media/personajes-star-wars/asset-029.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Luke Skywalker",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-star-wars-030",
+      "type": "image",
+      "image": "/media/personajes-star-wars/asset-030.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Mace Windu",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-star-wars-031",
+      "type": "image",
+      "image": "/media/personajes-star-wars/asset-031.jpeg",
+      "alt": "Imagen para identificar",
+      "answer": "Speeder",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-star-wars-032",
+      "type": "image",
+      "image": "/media/personajes-star-wars/asset-032.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Obi-Wan Kenobi",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-star-wars-033",
+      "type": "image",
+      "image": "/media/personajes-star-wars/asset-033.jpeg",
+      "alt": "Imagen para identificar",
+      "answer": "Bláster DL-44",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-star-wars-034",
+      "type": "image",
+      "image": "/media/personajes-star-wars/asset-034.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Podracer",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-star-wars-035",
+      "type": "image",
+      "image": "/media/personajes-star-wars/asset-035.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Rey",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-star-wars-036",
+      "type": "image",
+      "image": "/media/personajes-star-wars/asset-036.png",
+      "alt": "Imagen para identificar",
+      "answer": "Sable de luz",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-star-wars-037",
+      "type": "image",
+      "image": "/media/personajes-star-wars/asset-037.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Stormtrooper",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-star-wars-038",
+      "type": "image",
+      "image": "/media/personajes-star-wars/asset-038.jpeg",
+      "alt": "Imagen para identificar",
+      "answer": "Tatooine",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-star-wars-039",
+      "type": "image",
+      "image": "/media/personajes-star-wars/asset-039.jpeg",
+      "alt": "Imagen para identificar",
+      "answer": "Wicket",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-star-wars-040",
+      "type": "image",
+      "image": "/media/personajes-star-wars/asset-040.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Yoda",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    }
+  ]
 }

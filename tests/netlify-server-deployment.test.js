@@ -34,6 +34,7 @@ test("Netlify Server declara includedFiles relativos a su entrypoint sin empaque
   assert.match(entry, /"\.\.\/\.\.\/content\/catalog\.json"/);
   assert.match(entry, /"\.\.\/\.\.\/content\/\*\*\/\*\.json"/);
   assert.match(entry, /"\.\.\/\.\.\/sounds\/\*\.mp3"/);
+  assert.doesNotMatch(entry, /content\/decks\/.*\.mp3|audio\/\*\.mp3/i);
   assert.doesNotMatch(entry, /public\/media/);
 });
 
@@ -58,10 +59,17 @@ test("el paquete real de Netlify incluye JSON en la raíz esperada, excluye imá
 
   const entryPath = path.join(packageRoot, "netlify/server/index.mjs");
   assert.ok(fs.existsSync(entryPath), "Netlify entry is at the deployed archive path");
+  assert.ok(fs.existsSync(path.join(packageRoot, "public/game-setup.js")), "the host mode selector helper is included");
   assert.ok(fs.existsSync(path.join(packageRoot, "content/catalog.json")), "catalog is at the runtime root");
   assert.ok(fs.existsSync(path.join(packageRoot, "content/decks/pokemon-4ta-generacion/cards.json")), "deck JSON is included");
+  for (const id of ["libros-de-la-biblia", "hazanas-biblicas", "universo-biblico"]) {
+    assert.ok(fs.existsSync(path.join(packageRoot, `content/decks/${id}/cards.json`)), `${id} JSON is included in the server package`);
+    assert.equal(JSON.parse(fs.readFileSync(path.join(packageRoot, `content/decks/${id}/cards.json`), "utf8")).cards.length, 80);
+  }
   assert.ok(fs.existsSync(path.join(packageRoot, "sounds/wrong_answer.mp3")), "runtime audio is included");
   assert.equal(fs.existsSync(path.join(packageRoot, "content/decks/pokemon-4ta-generacion/asset-001.jpg")), false, "card images are not duplicated in the server package");
+  assert.equal(fs.existsSync(path.join(packageRoot, "content/decks/canciones/a_donde_vamos_a_parar.mp3")), false, "category clips are not duplicated in the server package");
+  assert.equal(fs.existsSync(path.join(packageRoot, "content/decks/sonidos-populares/among_us.mp3")), false, "popular-sound clips remain static only");
   assert.equal(fs.existsSync(path.join(packageRoot, "public/media")), false, "public media remains in static publishing only");
 
   const startAndProbe = `
@@ -76,11 +84,33 @@ test("el paquete real de Netlify incluye JSON en la raíz esperada, excluye imá
       assert.equal(catalogResponse.status, 200);
       const catalog = await catalogResponse.json();
       const category = catalog.categories.find((item) => item.id === "pokemon-4ta-generacion");
-      assert.equal(category?.totalCards, 40);
+      assert.equal(category?.totalCards, 80);
       assert.equal(category?.normalPlayable, true);
+      for (const [id, count] of [["letra-de-canciones", 60], ["sonidos-populares", 31]]) {
+        const audioDeck = catalog.categories.find((item) => item.id === id);
+        assert.equal(audioDeck?.totalCards, count);
+        assert.equal(audioDeck?.gameMode, "free-for-all");
+        assert.equal(audioDeck?.freeForAllPlayable, true, "el mazo sigue válido en el servidor sin incluir sus MP3");
+      }
+      const audioStart = await fetch(base + "/api/start", {
+        method: "POST", headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ category: "sonidos-populares", mode: "free-for-all", players: [], durationSeconds: 0 }),
+      });
+      assert.equal(audioStart.status, 200);
+      let audioPrivateState = await audioStart.json();
+      for (let attempt = 0; audioPrivateState.status === "countdown" && attempt < 100; attempt++) {
+        await new Promise((resolve) => setTimeout(resolve, 20));
+        audioPrivateState = await fetch(base + "/api/host/state").then((response) => response.json());
+      }
+      assert.equal(audioPrivateState.audioUrl.startsWith("/audio/sonidos-populares/track-"), true);
+      assert.equal(audioPrivateState.audioUrl.endsWith(".mp3"), true);
+      assert.ok(audioPrivateState.correctAnswer);
+      const audioPublicState = await fetch(base + "/api/state").then((response) => response.json());
+      assert.equal(audioPublicState.correctAnswer, undefined);
+      assert.equal(audioPublicState.audioArtist, undefined);
       const deckResponse = await fetch(base + "/api/host/decks/pokemon-4ta-generacion/cards");
       assert.equal(deckResponse.status, 200);
-      assert.equal((await deckResponse.json()).cards.length, 40);
+      assert.equal((await deckResponse.json()).cards.length, 80);
       const audioResponse = await fetch(base + "/sounds/wrong_answer.mp3");
       assert.equal(audioResponse.status, 200);
       assert.equal(audioResponse.headers.get("content-type"), "audio/mpeg");
@@ -94,7 +124,13 @@ test("el paquete real de Netlify incluye JSON en la raíz esperada, excluye imá
   `;
   const boot = spawnSync(process.execPath, ["--input-type=module", "-e", startAndProbe], {
     cwd: packageRoot,
-    env: { ...process.env, NETLIFY_SERVER_ENTRY: entryPath },
+    env: {
+      ...process.env,
+      PUBLIC_HOST_MODE: "true",
+      COUNTDOWN_STEP_MS: "1",
+      COUNTDOWN_LEAD_IN_MS: "0",
+      NETLIFY_SERVER_ENTRY: entryPath,
+    },
     encoding: "utf8",
     timeout: 30_000,
   });
@@ -112,6 +148,8 @@ test("el despliegue temporal publica el panel y conserva el juego solo en memori
     env: {
       ...process.env,
       PORT: String(port),
+      COUNTDOWN_STEP_MS: "1",
+      COUNTDOWN_LEAD_IN_MS: "0",
       PUBLIC_HOST_MODE: "true",
       PERSIST_DECK_USAGE: "false",
       NETLIFY_STATIC_MEDIA: "true",
@@ -155,6 +193,7 @@ test("el despliegue temporal publica el panel y conserva el juego solo en memori
     body: JSON.stringify({ players: ["Ada", "Rui"], category: "animales", mode: "normal", durationSeconds: 40 }),
   });
   assert.equal(start.status, 200, await start.text());
+  await sleep(20);
   const publicState = await fetch(`${baseUrl}/api/state`).then((response) => response.json());
   assert.equal(publicState.status, "playing");
   assert.equal(fs.existsSync(usagePath), false, "el modo temporal no crea deck-usage.json ni escribe el archivo configurado");
@@ -169,4 +208,5 @@ test("el staging de Netlify verifica todas las imágenes referenciadas sin gener
   assert.equal(result.status, 0, result.stderr || result.stdout);
   assert.match(result.stdout, /Comprobación de medios Netlify correcta/);
   assert.match(result.stdout, /Imágenes de tarjeta verificadas: \d+/);
+  assert.match(result.stdout, /Clips de audio verificados: 91/);
 });

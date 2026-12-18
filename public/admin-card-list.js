@@ -51,7 +51,12 @@
   function formatCardDetails(card) {
     const difficulty = { easy: "Fácil", medium: "Media", hard: "Difícil" }[card.difficulty] || "Sin nivel";
     const rows = [];
-    if (card.type === "text" && card.prompt) rows.push(["Enunciado", card.prompt]);
+    if (card.title) rows.push(["Título", card.title]);
+    if (card.type === "audio") {
+      rows.push(["Audio", card.audioFile || "Archivo pendiente"]);
+      if (card.title) rows.push(["Título", card.title]);
+      if (card.artist) rows.push(["Artista", card.artist]);
+    } else if (card.prompt) rows.push([card.type === "text" ? "Enunciado" : "Pista pública", card.prompt]);
     if (card.answer) rows.push(["Respuesta", card.answer]);
     if (card.acceptedAnswers?.length) rows.push(["También acepta", card.acceptedAnswers.join(" · ")]);
     rows.push(["Dificultad", difficulty]);

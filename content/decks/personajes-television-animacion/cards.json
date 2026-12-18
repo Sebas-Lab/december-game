@@ -1,0 +1,1108 @@
+{
+  "schemaVersion": 1,
+  "id": "personajes-television-animacion",
+  "version": 1,
+  "generator": null,
+  "cards": [
+    {
+      "id": "personajes-television-animacion-001",
+      "type": "image",
+      "image": "/media/personajes-television-animacion/asset-001.jpg",
+      "alt": "Ilustración de un personaje de televisión o animación",
+      "answer": "Aang",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: aang.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-television-animacion-002",
+      "type": "image",
+      "image": "/media/personajes-television-animacion/asset-002.png",
+      "alt": "Ilustración de un personaje de televisión o animación",
+      "answer": "Alex",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: alex.png",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-television-animacion-003",
+      "type": "image",
+      "image": "/media/personajes-television-animacion/asset-003.png",
+      "alt": "Ilustración de un personaje de televisión o animación",
+      "answer": "Alf",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: alf.png",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-television-animacion-004",
+      "type": "image",
+      "image": "/media/personajes-television-animacion/asset-004.png",
+      "alt": "Ilustración de un personaje de televisión o animación",
+      "answer": "Arenita Mejillas",
+      "acceptedAnswers": [
+        "Sandy Cheeks"
+      ],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: arenita_mejillas.png",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-television-animacion-005",
+      "type": "image",
+      "image": "/media/personajes-television-animacion/asset-005.jpg",
+      "alt": "Ilustración de un personaje de televisión o animación",
+      "answer": "Ben Tennyson",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: ben_tennyson.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-television-animacion-006",
+      "type": "image",
+      "image": "/media/personajes-television-animacion/asset-006.png",
+      "alt": "Ilustración de un personaje de televisión o animación",
+      "answer": "Bellota",
+      "acceptedAnswers": [
+        "Buttercup"
+      ],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: beyota.png",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-television-animacion-007",
+      "type": "image",
+      "image": "/media/personajes-television-animacion/asset-007.jpg",
+      "alt": "Ilustración de un personaje de televisión o animación",
+      "answer": "Bob Esponja",
+      "acceptedAnswers": [
+        "SpongeBob SquarePants"
+      ],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: bob_esponja.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-television-animacion-008",
+      "type": "image",
+      "image": "/media/personajes-television-animacion/asset-008.jpg",
+      "alt": "Ilustración de un personaje de televisión o animación",
+      "answer": "Botas",
+      "acceptedAnswers": [
+        "Boots"
+      ],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: botas.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-television-animacion-009",
+      "type": "image",
+      "image": "/media/personajes-television-animacion/asset-009.jpg",
+      "alt": "Ilustración de un personaje de televisión o animación",
+      "answer": "Bugs Bunny",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: bugs_bunny.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-television-animacion-010",
+      "type": "image",
+      "image": "/media/personajes-television-animacion/asset-010.jpg",
+      "alt": "Ilustración de un personaje de televisión o animación",
+      "answer": "Burbujas",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: burbujas.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-television-animacion-011",
+      "type": "image",
+      "image": "/media/personajes-television-animacion/asset-011.jpg",
+      "alt": "Ilustración de un personaje de televisión o animación",
+      "answer": "Burro",
+      "acceptedAnswers": [
+        "Donkey"
+      ],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: burro.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-television-animacion-012",
+      "type": "image",
+      "image": "/media/personajes-television-animacion/asset-012.png",
+      "alt": "Ilustración de un personaje de televisión o animación",
+      "answer": "Buzz Lightyear",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: buzz_lightyear.png",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-television-animacion-013",
+      "type": "image",
+      "image": "/media/personajes-television-animacion/asset-013.png",
+      "alt": "Ilustración de un personaje de televisión o animación",
+      "answer": "Calamardo",
+      "acceptedAnswers": [
+        "Squidward Tentacles"
+      ],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: calamardo.png",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-television-animacion-014",
+      "type": "image",
+      "image": "/media/personajes-television-animacion/asset-014.png",
+      "alt": "Ilustración de un personaje de televisión o animación",
+      "answer": "Chimuelo",
+      "acceptedAnswers": [
+        "Toothless"
+      ],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: chimuelo.png",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-television-animacion-015",
+      "type": "image",
+      "image": "/media/personajes-television-animacion/asset-015.png",
+      "alt": "Ilustración de un personaje de televisión o animación",
+      "answer": "Coraje, el perro cobarde",
+      "acceptedAnswers": [
+        "Courage the Cowardly Dog"
+      ],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: coraje_el_perro_cobarde.png",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-television-animacion-016",
+      "type": "image",
+      "image": "/media/personajes-television-animacion/asset-016.jpg",
+      "alt": "Ilustración de un personaje de televisión o animación",
+      "answer": "Cosmo y Wanda",
+      "acceptedAnswers": [
+        "Cosmo and Wanda"
+      ],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: cosmo_y_wanda.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-television-animacion-017",
+      "type": "image",
+      "image": "/media/personajes-television-animacion/asset-017.png",
+      "alt": "Ilustración de un personaje de televisión o animación",
+      "answer": "Darwin",
+      "acceptedAnswers": [
+        "Darwin Watterson"
+      ],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: darwin.png",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-television-animacion-018",
+      "type": "image",
+      "image": "/media/personajes-television-animacion/asset-018.jpg",
+      "alt": "Ilustración de un personaje de televisión o animación",
+      "answer": "Dexter",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: dexter.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-television-animacion-019",
+      "type": "image",
+      "image": "/media/personajes-television-animacion/asset-019.jpg",
+      "alt": "Ilustración de un personaje de televisión o animación",
+      "answer": "Don Cangrejo",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: don_cangrejo.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-television-animacion-020",
+      "type": "image",
+      "image": "/media/personajes-television-animacion/asset-020.jpg",
+      "alt": "Ilustración de un personaje de televisión o animación",
+      "answer": "Don Ramón",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: don_ramón.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-television-animacion-021",
+      "type": "image",
+      "image": "/media/personajes-television-animacion/asset-021.jpg",
+      "alt": "Ilustración de un personaje de televisión o animación",
+      "answer": "Doña Florinda",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: doña_florinda.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-television-animacion-022",
+      "type": "image",
+      "image": "/media/personajes-television-animacion/asset-022.jpg",
+      "alt": "Ilustración de un personaje de televisión o animación",
+      "answer": "Dora la Exploradora",
+      "acceptedAnswers": [
+        "Dora Márquez"
+      ],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: dora_la_exploradora.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-television-animacion-023",
+      "type": "image",
+      "image": "/media/personajes-television-animacion/asset-023.png",
+      "alt": "Ilustración de un personaje de televisión o animación",
+      "answer": "Dory",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: dory.png",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-television-animacion-024",
+      "type": "image",
+      "image": "/media/personajes-television-animacion/asset-024.png",
+      "alt": "Ilustración de un personaje de televisión o animación",
+      "answer": "Drake y Josh",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: drake_y_josh.png",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-television-animacion-025",
+      "type": "image",
+      "image": "/media/personajes-television-animacion/asset-025.png",
+      "alt": "Ilustración de un personaje de televisión o animación",
+      "answer": "El Chapulín Colorado",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: el_chapulín_colorado.png",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-television-animacion-026",
+      "type": "image",
+      "image": "/media/personajes-television-animacion/asset-026.jpg",
+      "alt": "Ilustración de un personaje de televisión o animación",
+      "answer": "El Chavo del 8",
+      "acceptedAnswers": [
+        "El Chavo"
+      ],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: el_chavo_del_8.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-television-animacion-027",
+      "type": "image",
+      "image": "/media/personajes-television-animacion/asset-027.png",
+      "alt": "Ilustración de un personaje de televisión o animación",
+      "answer": "Elsa",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: elsa.png",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-television-animacion-028",
+      "type": "image",
+      "image": "/media/personajes-television-animacion/asset-028.png",
+      "alt": "Ilustración de un personaje de televisión o animación",
+      "answer": "Finn",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: finn.png",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-television-animacion-029",
+      "type": "image",
+      "image": "/media/personajes-television-animacion/asset-029.png",
+      "alt": "Ilustración de un personaje de televisión o animación",
+      "answer": "Fiona",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: fiona.png",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-television-animacion-030",
+      "type": "image",
+      "image": "/media/personajes-television-animacion/asset-030.png",
+      "alt": "Ilustración de un personaje de televisión o animación",
+      "answer": "Furia",
+      "acceptedAnswers": [
+        "Anger"
+      ],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: furia.png",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-television-animacion-031",
+      "type": "image",
+      "image": "/media/personajes-television-animacion/asset-031.png",
+      "alt": "Ilustración de un personaje de televisión o animación",
+      "answer": "Garnet",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: garnet.png",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-television-animacion-032",
+      "type": "image",
+      "image": "/media/personajes-television-animacion/asset-032.png",
+      "alt": "Ilustración de un personaje de televisión o animación",
+      "answer": "Gato con Botas",
+      "acceptedAnswers": [
+        "Puss in Boots"
+      ],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: gato_con_botas.png",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-television-animacion-033",
+      "type": "image",
+      "image": "/media/personajes-television-animacion/asset-033.png",
+      "alt": "Ilustración de un personaje de televisión o animación",
+      "answer": "Goofy",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: goofy.png",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-television-animacion-034",
+      "type": "image",
+      "image": "/media/personajes-television-animacion/asset-034.png",
+      "alt": "Ilustración de un personaje de televisión o animación",
+      "answer": "Gumball",
+      "acceptedAnswers": [
+        "Gumball Watterson"
+      ],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: gumball.png",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-television-animacion-035",
+      "type": "image",
+      "image": "/media/personajes-television-animacion/asset-035.png",
+      "alt": "Ilustración de un personaje de televisión o animación",
+      "answer": "Gwen Tennyson",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: gwen_tennyson.png",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-television-animacion-036",
+      "type": "image",
+      "image": "/media/personajes-television-animacion/asset-036.png",
+      "alt": "Ilustración de un personaje de televisión o animación",
+      "answer": "Jake",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: jake.png",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-television-animacion-037",
+      "type": "image",
+      "image": "/media/personajes-television-animacion/asset-037.png",
+      "alt": "Ilustración de un personaje de televisión o animación",
+      "answer": "Jessie",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: jessie.png",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-television-animacion-038",
+      "type": "image",
+      "image": "/media/personajes-television-animacion/asset-038.png",
+      "alt": "Ilustración de un personaje de televisión o animación",
+      "answer": "Jimmy Neutrón",
+      "acceptedAnswers": [
+        "Jimmy Neutron"
+      ],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: jimmy_neutrón.png",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-television-animacion-039",
+      "type": "image",
+      "image": "/media/personajes-television-animacion/asset-039.jpg",
+      "alt": "Ilustración de un personaje de televisión o animación",
+      "answer": "Johnny Bravo",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: johnny_bravo.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-television-animacion-040",
+      "type": "image",
+      "image": "/media/personajes-television-animacion/asset-040.jpg",
+      "alt": "Ilustración de un personaje de televisión o animación",
+      "answer": "Katara",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: katara.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-television-animacion-041",
+      "type": "image",
+      "image": "/media/personajes-television-animacion/asset-041.jpg",
+      "alt": "Ilustración de un personaje de televisión o animación",
+      "answer": "La Chilindrina",
+      "acceptedAnswers": [
+        "Chilindrina"
+      ],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: la_chilindrina.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-television-animacion-042",
+      "type": "image",
+      "image": "/media/personajes-television-animacion/asset-042.png",
+      "alt": "Ilustración de un personaje de televisión o animación",
+      "answer": "Megan",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: megan.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-television-animacion-043",
+      "type": "image",
+      "image": "/media/personajes-television-animacion/asset-043.jpg",
+      "alt": "Ilustración de un personaje de televisión o animación",
+      "answer": "Merlina Addams",
+      "acceptedAnswers": [
+        "Wednesday Addams"
+      ],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: merlina_addams.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-television-animacion-044",
+      "type": "image",
+      "image": "/media/personajes-television-animacion/asset-044.png",
+      "alt": "Ilustración de un personaje de televisión o animación",
+      "answer": "Mickey Mouse",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: mickey_mouse.png",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-television-animacion-045",
+      "type": "image",
+      "image": "/media/personajes-television-animacion/asset-045.jpg",
+      "alt": "Ilustración de un personaje de televisión o animación",
+      "answer": "Mike Wazowski",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: mike_wazowski.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-television-animacion-046",
+      "type": "image",
+      "image": "/media/personajes-television-animacion/asset-046.jpg",
+      "alt": "Ilustración de un personaje de televisión o animación",
+      "answer": "Minnie Mouse",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: minnie_mouse.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-television-animacion-047",
+      "type": "image",
+      "image": "/media/personajes-television-animacion/asset-047.jpg",
+      "alt": "Ilustración de un personaje de televisión o animación",
+      "answer": "Mr Bean",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: mr_bean.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-television-animacion-048",
+      "type": "image",
+      "image": "/media/personajes-television-animacion/asset-048.png",
+      "alt": "Ilustración de un personaje de televisión o animación",
+      "answer": "Nemo",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: nemo.png",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-television-animacion-049",
+      "type": "image",
+      "image": "/media/personajes-television-animacion/asset-049.jpg",
+      "alt": "Ilustración de un personaje de televisión o animación",
+      "answer": "Pato Donald",
+      "acceptedAnswers": [
+        "Donald Duck"
+      ],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: pato_donald.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-television-animacion-050",
+      "type": "image",
+      "image": "/media/personajes-television-animacion/asset-050.jpg",
+      "alt": "Ilustración de un personaje de televisión o animación",
+      "answer": "Pato Lucas",
+      "acceptedAnswers": [
+        "Daffy Duck"
+      ],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: pato_lucas.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-television-animacion-051",
+      "type": "image",
+      "image": "/media/personajes-television-animacion/asset-051.jpg",
+      "alt": "Ilustración de un personaje de televisión o animación",
+      "answer": "Patricio Estrella",
+      "acceptedAnswers": [
+        "Patrick Star"
+      ],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: patricio_estrella.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-television-animacion-052",
+      "type": "image",
+      "image": "/media/personajes-television-animacion/asset-052.jpg",
+      "alt": "Ilustración de un personaje de televisión o animación",
+      "answer": "Piolín",
+      "acceptedAnswers": [
+        "Tweety"
+      ],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: piolín.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-television-animacion-053",
+      "type": "image",
+      "image": "/media/personajes-television-animacion/asset-053.png",
+      "alt": "Ilustración de un personaje de televisión o animación",
+      "answer": "Plankton",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: plankton.png",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-television-animacion-054",
+      "type": "image",
+      "image": "/media/personajes-television-animacion/asset-054.png",
+      "alt": "Ilustración de un personaje de televisión o animación",
+      "answer": "Pluto",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: pluto.png",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-television-animacion-055",
+      "type": "image",
+      "image": "/media/personajes-television-animacion/asset-055.jpg",
+      "alt": "Ilustración de un personaje de televisión o animación",
+      "answer": "Po",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: po.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-television-animacion-056",
+      "type": "image",
+      "image": "/media/personajes-television-animacion/asset-056.png",
+      "alt": "Ilustración de un personaje de televisión o animación",
+      "answer": "Popeye",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: popeye.png",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-television-animacion-057",
+      "type": "image",
+      "image": "/media/personajes-television-animacion/asset-057.jpg",
+      "alt": "Ilustración de un personaje de televisión o animación",
+      "answer": "Profesor Jirafales",
+      "acceptedAnswers": [
+        "Professor Jirafales"
+      ],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: profesor_jirafales.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-television-animacion-058",
+      "type": "image",
+      "image": "/media/personajes-television-animacion/asset-058.jpg",
+      "alt": "Ilustración de un personaje de televisión o animación",
+      "answer": "Quico",
+      "acceptedAnswers": [
+        "Kiko"
+      ],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: quico.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-television-animacion-059",
+      "type": "image",
+      "image": "/media/personajes-television-animacion/asset-059.jpg",
+      "alt": "Ilustración de un personaje de televisión o animación",
+      "answer": "Rapunzel",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: rapunzel.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-television-animacion-060",
+      "type": "image",
+      "image": "/media/personajes-television-animacion/asset-060.jpg",
+      "alt": "Ilustración de un personaje de televisión o animación",
+      "answer": "Rayo McQueen",
+      "acceptedAnswers": [
+        "Lightning McQueen"
+      ],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: rayo_mcQueen.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-television-animacion-061",
+      "type": "image",
+      "image": "/media/personajes-television-animacion/asset-061.jpg",
+      "alt": "Ilustración de un personaje de televisión o animación",
+      "answer": "Rey Julien",
+      "acceptedAnswers": [
+        "King Julien"
+      ],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: rey_julien.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-television-animacion-062",
+      "type": "image",
+      "image": "/media/personajes-television-animacion/asset-062.png",
+      "alt": "Ilustración de un personaje de televisión o animación",
+      "answer": "Sabrina Spellman",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: sabrina_spellman.png",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-television-animacion-063",
+      "type": "image",
+      "image": "/media/personajes-television-animacion/asset-063.jpg",
+      "alt": "Ilustración de un personaje de televisión o animación",
+      "answer": "Samurai Jack",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: samurai_jack.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-television-animacion-064",
+      "type": "image",
+      "image": "/media/personajes-television-animacion/asset-064.png",
+      "alt": "Ilustración de un personaje de televisión o animación",
+      "answer": "Scooby-Doo y Shaggy",
+      "acceptedAnswers": [
+        "Scooby-Doo and Shaggy"
+      ],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: scooby_doo_y_shaggy.png",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-television-animacion-065",
+      "type": "image",
+      "image": "/media/personajes-television-animacion/asset-065.jpg",
+      "alt": "Ilustración de un personaje de televisión o animación",
+      "answer": "Señor Barriga",
+      "acceptedAnswers": [
+        "Mr. Barriga"
+      ],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: señor_barriga.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-television-animacion-066",
+      "type": "image",
+      "image": "/media/personajes-television-animacion/asset-066.jpg",
+      "alt": "Ilustración de un personaje de televisión o animación",
+      "answer": "Sheldon Cooper",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: sheldon_cooper.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-television-animacion-067",
+      "type": "image",
+      "image": "/media/personajes-television-animacion/asset-067.png",
+      "alt": "Ilustración de un personaje de televisión o animación",
+      "answer": "Shifu",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: shifu.png",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-television-animacion-068",
+      "type": "image",
+      "image": "/media/personajes-television-animacion/asset-068.png",
+      "alt": "Ilustración de un personaje de televisión o animación",
+      "answer": "Silvestre",
+      "acceptedAnswers": [
+        "Sylvester"
+      ],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: silvestre.png",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-television-animacion-069",
+      "type": "image",
+      "image": "/media/personajes-television-animacion/asset-069.jpg",
+      "alt": "Ilustración de un personaje de televisión o animación",
+      "answer": "Snoopy",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: snoopy.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-television-animacion-070",
+      "type": "image",
+      "image": "/media/personajes-television-animacion/asset-070.png",
+      "alt": "Ilustración de un personaje de televisión o animación",
+      "answer": "Steven Universe",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: steven_universe.png",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-television-animacion-071",
+      "type": "image",
+      "image": "/media/personajes-television-animacion/asset-071.png",
+      "alt": "Ilustración de un personaje de televisión o animación",
+      "answer": "Stitch",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: stitch.png",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-television-animacion-072",
+      "type": "image",
+      "image": "/media/personajes-television-animacion/asset-072.jpg",
+      "alt": "Ilustración de un personaje de televisión o animación",
+      "answer": "Sulley",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: sulley.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-television-animacion-073",
+      "type": "image",
+      "image": "/media/personajes-television-animacion/asset-073.png",
+      "alt": "Ilustración de un personaje de televisión o animación",
+      "answer": "Tai Lung",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: tai_lungpng.png",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-television-animacion-074",
+      "type": "image",
+      "image": "/media/personajes-television-animacion/asset-074.jpg",
+      "alt": "Ilustración de un personaje de televisión o animación",
+      "answer": "Tigresa",
+      "acceptedAnswers": [
+        "Tigress"
+      ],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: tigresa.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-television-animacion-075",
+      "type": "image",
+      "image": "/media/personajes-television-animacion/asset-075.jpg",
+      "alt": "Ilustración de un personaje de televisión o animación",
+      "answer": "Timmy Turner",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: timmy_turner.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-television-animacion-076",
+      "type": "image",
+      "image": "/media/personajes-television-animacion/asset-076.jpg",
+      "alt": "Ilustración de un personaje de televisión o animación",
+      "answer": "Tom y Jerry",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: tom_y_jerry.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-television-animacion-077",
+      "type": "image",
+      "image": "/media/personajes-television-animacion/asset-077.png",
+      "alt": "Ilustración de un personaje de televisión o animación",
+      "answer": "Toph",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: Toph.png",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-television-animacion-078",
+      "type": "image",
+      "image": "/media/personajes-television-animacion/asset-078.png",
+      "alt": "Ilustración de un personaje de televisión o animación",
+      "answer": "Vilgax",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: vilgax.png",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-television-animacion-079",
+      "type": "image",
+      "image": "/media/personajes-television-animacion/asset-079.png",
+      "alt": "Ilustración de un personaje de televisión o animación",
+      "answer": "Woody",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: woody.png",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-television-animacion-080",
+      "type": "image",
+      "image": "/media/personajes-television-animacion/asset-080.jpeg",
+      "alt": "Ilustración de un personaje de televisión o animación",
+      "answer": "Zuko",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: Zuko.jpeg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    }
+  ]
+}

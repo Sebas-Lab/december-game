@@ -1,0 +1,530 @@
+{
+  "schemaVersion": 1,
+  "id": "universo-resident",
+  "cards": [
+    {
+      "id": "universo-resident-001",
+      "type": "image",
+      "image": "/media/universo-resident/asset-001.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Ada Wong",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-resident-002",
+      "type": "image",
+      "image": "/media/universo-resident/asset-002.png",
+      "alt": "Imagen para identificar",
+      "answer": "Aerosol de primeros auxilios",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-resident-003",
+      "type": "image",
+      "image": "/media/universo-resident/asset-003.png",
+      "alt": "Imagen para identificar",
+      "answer": "Albert Wesker",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-resident-004",
+      "type": "image",
+      "image": "/media/universo-resident/asset-004.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Ashley Graham",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-resident-005",
+      "type": "image",
+      "image": "/media/universo-resident/asset-005.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Barry Burton",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-resident-006",
+      "type": "image",
+      "image": "/media/universo-resident/asset-006.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Carlos Oliveira",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-resident-007",
+      "type": "image",
+      "image": "/media/universo-resident/asset-007.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Casa de los Baker",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-resident-008",
+      "type": "image",
+      "image": "/media/universo-resident/asset-008.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Castillo Dimitrescu",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-resident-009",
+      "type": "image",
+      "image": "/media/universo-resident/asset-009.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Cerberus",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-resident-010",
+      "type": "image",
+      "image": "/media/universo-resident/asset-010.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Chris Redfield",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-resident-011",
+      "type": "image",
+      "image": "/media/universo-resident/asset-011.png",
+      "alt": "Imagen para identificar",
+      "answer": "Cinta de tinta",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-resident-012",
+      "type": "image",
+      "image": "/media/universo-resident/asset-012.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Claire Redfield",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-resident-013",
+      "type": "image",
+      "image": "/media/universo-resident/asset-013.png",
+      "alt": "Imagen para identificar",
+      "answer": "Comisaría de Raccoon City",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-resident-014",
+      "type": "image",
+      "image": "/media/universo-resident/asset-014.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "El Gigante",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-resident-015",
+      "type": "image",
+      "image": "/media/universo-resident/asset-015.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "El hombre de la motosierra",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-resident-016",
+      "type": "image",
+      "image": "/media/universo-resident/asset-016.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "El mercader",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-resident-017",
+      "type": "image",
+      "image": "/media/universo-resident/asset-017.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Ethan Winters",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-resident-018",
+      "type": "image",
+      "image": "/media/universo-resident/asset-018.png",
+      "alt": "Imagen para identificar",
+      "answer": "Hierba verde",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-resident-019",
+      "type": "image",
+      "image": "/media/universo-resident/asset-019.png",
+      "alt": "Imagen para identificar",
+      "answer": "HUNK",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-resident-020",
+      "type": "image",
+      "image": "/media/universo-resident/asset-020.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Hunter",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-resident-021",
+      "type": "image",
+      "image": "/media/universo-resident/asset-021.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Jack Baker",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-resident-022",
+      "type": "image",
+      "image": "/media/universo-resident/asset-022.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Jack Krauser",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-resident-023",
+      "type": "image",
+      "image": "/media/universo-resident/asset-023.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Jill Valentine",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-resident-024",
+      "type": "image",
+      "image": "/media/universo-resident/asset-024.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Lady Dimitrescu",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-resident-025",
+      "type": "image",
+      "image": "/media/universo-resident/asset-025.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Leon S. Kennedy",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-resident-026",
+      "type": "image",
+      "image": "/media/universo-resident/asset-026.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Licker",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-resident-027",
+      "type": "image",
+      "image": "/media/universo-resident/asset-027.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Luis Sera",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-resident-028",
+      "type": "image",
+      "image": "/media/universo-resident/asset-028.jpeg",
+      "alt": "Imagen para identificar",
+      "answer": "Mansión Spencer",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-resident-029",
+      "type": "image",
+      "image": "/media/universo-resident/asset-029.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Máquina de escribir",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-resident-030",
+      "type": "image",
+      "image": "/media/universo-resident/asset-030.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Mia Winters",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-resident-031",
+      "type": "image",
+      "image": "/media/universo-resident/asset-031.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Madre Miranda",
+      "acceptedAnswers": [
+        "Mother Miranda"
+      ],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-resident-032",
+      "type": "image",
+      "image": "/media/universo-resident/asset-032.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Mr. X",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-resident-033",
+      "type": "image",
+      "image": "/media/universo-resident/asset-033.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Nemesis",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-resident-034",
+      "type": "image",
+      "image": "/media/universo-resident/asset-034.jpeg",
+      "alt": "Imagen para identificar",
+      "answer": "Nikolai Zinoviev",
+      "acceptedAnswers": [
+        "Nicholai Ginovaef"
+      ],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-resident-035",
+      "type": "image",
+      "image": "/media/universo-resident/asset-035.png",
+      "alt": "Imagen para identificar",
+      "answer": "Pueblo",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-resident-036",
+      "type": "image",
+      "image": "/media/universo-resident/asset-036.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Raccoon City",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-resident-037",
+      "type": "image",
+      "image": "/media/universo-resident/asset-037.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Ramón Salazar",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-resident-038",
+      "type": "image",
+      "image": "/media/universo-resident/asset-038.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Rebecca Chambers",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-resident-039",
+      "type": "image",
+      "image": "/media/universo-resident/asset-039.jpeg",
+      "alt": "Imagen para identificar",
+      "answer": "Sherry Birkin",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-resident-040",
+      "type": "image",
+      "image": "/media/universo-resident/asset-040.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Umbrella",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    }
+  ]
+}

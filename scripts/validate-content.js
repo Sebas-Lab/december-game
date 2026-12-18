@@ -14,7 +14,7 @@ for (const category of content.categories) {
   const deck = content.decksById.get(category.id);
   if (deck && category.pilotAllowed && deck.cards.length < (category.targetCards || content.catalog.targetCards)) {
     pilot.push(`${category.name}: ${deck.cards.length}/${category.targetCards || content.catalog.targetCards}`);
-  } else if (!deck || deck.cards.length === 0) {
+  } else if (category.activationPending || !deck || deck.cards.length === 0) {
     planned.push(category.name);
   }
 }

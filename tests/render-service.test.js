@@ -27,6 +27,8 @@ async function startRenderModeServer(t) {
     env: {
       ...process.env,
       PORT: String(port),
+      COUNTDOWN_STEP_MS: "1",
+      COUNTDOWN_LEAD_IN_MS: "0",
       PUBLIC_HOST_MODE: "true",
       PERSIST_DECK_USAGE: "false",
       DECK_USAGE_FILE: usagePath,
@@ -98,29 +100,99 @@ test("Render: las rutas, APIs, mazos, medios y audio funcionan con host público
   const hostPage = await fetch(`${baseUrl}/host`);
   assert.equal(hostPage.status, 200, "el host es público en esta configuración");
   assert.match(await hostPage.text(), /<title>Juego diciembre<\/title>/);
-  for (const route of ["/styles.css", "/screen.js", "/host.js", "/admin-card-list.js", "/favicon.png"]) {
+  for (const route of ["/styles.css", "/screen.js", "/host.js", "/admin-card-list.js", "/game-setup.js", "/favicon.png"]) {
     assert.equal((await fetch(`${baseUrl}${route}`)).status, 200, `${route} se sirve`);
   }
 
   const decksResponse = await fetch(`${baseUrl}/api/decks`);
   assert.equal(decksResponse.status, 200);
   const decks = await decksResponse.json();
-  assert.equal(decks.categories.length, 61);
+  assert.equal(decks.categories.length, 54);
   const firstGeneration = decks.categories.find(category => category.id === "pokemon-1ra-generacion");
-  assert.equal(firstGeneration?.name, "Pokémon 1ra generación");
+  assert.equal(firstGeneration?.name, "Pokémon 1.ª generación");
   const fourthGeneration = decks.categories.find(category => category.id === "pokemon-4ta-generacion");
-  assert.equal(fourthGeneration?.name, "Pokémon 4ta generación");
+  assert.equal(fourthGeneration?.name, "Pokémon 4.ª generación");
   assert.equal(fourthGeneration?.readiness, "ready");
-  assert.equal(fourthGeneration?.totalCards, 40);
-  assert.equal(fourthGeneration?.availableCards, 40);
+  assert.equal(fourthGeneration?.targetCards, 80);
+  assert.equal(fourthGeneration?.totalCards, 80);
+  assert.equal(fourthGeneration?.availableCards, 80);
   assert.equal(fourthGeneration?.normalPlayable, true);
   assert.equal(fourthGeneration?.testPlayable, false);
+  const marvelCategory = decks.categories.find(item => item.id === "personajes-marvel");
+  assert.equal(marvelCategory?.targetCards, 80);
+  assert.equal(marvelCategory?.totalCards, 80);
+  assert.equal(marvelCategory?.readiness, "ready");
+  assert.equal(marvelCategory?.normalPlayable, true);
+  assert.equal(marvelCategory?.testPlayable, false);
+  const seriesCategory = decks.categories.find(item => item.id === "series");
+  assert.equal(seriesCategory?.targetCards, 80);
+  assert.equal(seriesCategory?.totalCards, 80);
+  assert.equal(seriesCategory?.readiness, "ready");
+  assert.equal(seriesCategory?.normalPlayable, true);
+  assert.equal((await fetch(`${baseUrl}/api/host/decks/series/cards`).then(response => response.json())).cards.length, 80);
+  const expertCategory = decks.categories.find(item => item.id === "pokemon-experto");
+  assert.equal(expertCategory?.targetCards, 50);
+  assert.equal(expertCategory?.totalCards, 50);
+  assert.equal(expertCategory?.availableCards, 50);
+  assert.equal(expertCategory?.readiness, "ready");
+  assert.equal(expertCategory?.normalPlayable, true);
+  assert.equal(expertCategory?.difficultyMode, "fixed");
+  assert.equal(expertCategory?.shuffleFixed, true);
+  assert.equal((await fetch(`${baseUrl}/api/host/decks/pokemon-experto/cards`).then(response => response.json())).cards.length, 50);
+  const actorsCategory = decks.categories.find(item => item.id === "actores-actrices");
+  assert.equal(actorsCategory?.targetCards, 40);
+  assert.equal(actorsCategory?.totalCards, 40);
+  assert.equal(actorsCategory?.normalPlayable, true);
+  assert.equal(actorsCategory?.difficultyMode, "fixed");
+  assert.equal((await fetch(`${baseUrl}/api/host/decks/actores-actrices/cards`).then(response => response.json())).cards.length, 40);
+  const residentCategory = decks.categories.find(item => item.id === "universo-resident");
+  assert.equal(residentCategory?.name, "Universo Resident Evil");
+  assert.equal(residentCategory?.readiness, "ready");
+  assert.equal(residentCategory?.totalCards, 40);
+  assert.equal(residentCategory?.normalPlayable, true);
+  const residentResponse = await fetch(`${baseUrl}/api/host/decks/universo-resident/cards`);
+  assert.equal(residentResponse.status, 200);
+  assert.equal((await residentResponse.json()).cards.length, 40);
+
+  const soundsCategory = decks.categories.find(item => item.id === "sonidos-populares");
+  assert.equal(soundsCategory?.name, "Sonidos Populares");
+  assert.equal(soundsCategory?.section, "Música");
+  assert.equal(soundsCategory?.readiness, "ready");
+  assert.equal(soundsCategory?.activationPending, false);
+  assert.equal(soundsCategory?.gameMode, "free-for-all");
+  assert.equal(soundsCategory?.normalPlayable, false);
+  assert.equal(soundsCategory?.testPlayable, false);
+  assert.equal(soundsCategory?.freeForAllPlayable, true);
+  assert.equal(soundsCategory?.totalCards, 31);
+  const soundsResponse = await fetch(`${baseUrl}/api/host/decks/sonidos-populares/cards`);
+  assert.equal(soundsResponse.status, 200);
+  const soundCards = (await soundsResponse.json()).cards;
+  assert.equal(soundCards.length, 31);
+  assert.ok(soundCards.every(card => card.type === "audio" && card.audioFile && card.answer));
+
+  const marioCategory = decks.categories.find(item => item.id === "mario-bros");
+  assert.equal(marioCategory?.name, "Universo Mario Bros");
+  assert.equal(marioCategory?.section, "Universos");
+  assert.equal(marioCategory?.readiness, "ready");
+  assert.equal(marioCategory?.normalPlayable, true);
+  assert.equal(marioCategory?.totalCards, 60);
+  const marioResponse = await fetch(`${baseUrl}/api/host/decks/mario-bros/cards`);
+  assert.equal(marioResponse.status, 200);
+  assert.equal((await marioResponse.json()).cards.length, 60);
   const fourthGenerationDeck = await fetch(`${baseUrl}/api/host/decks/pokemon-4ta-generacion/cards`).then(response => response.json());
-  assert.equal(fourthGenerationDeck.cards.length, 40);
+  assert.equal(fourthGenerationDeck.cards.length, 80);
   assert.equal((await fetch(`${baseUrl}/api/host/state`)).status, 200);
   const deckCardsResponse = await fetch(`${baseUrl}/api/host/decks/animales/cards`);
   assert.equal(deckCardsResponse.status, 200);
   const deckCards = await deckCardsResponse.json();
+
+  const wrongModeStart = await fetch(`${baseUrl}/api/start`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ players: ["Ada", "Rui"], category: "sonidos-populares", mode: "normal", durationSeconds: 40 }),
+  });
+  assert.equal(wrongModeStart.status, 409, "el modo Normal no puede iniciar un mazo reservado para audio");
+  assert.match((await wrongModeStart.json()).error, /Todos contra todos/i);
 
   const start = await fetch(`${baseUrl}/api/start`, {
     method: "POST",
@@ -128,6 +200,7 @@ test("Render: las rutas, APIs, mazos, medios y audio funcionan con host público
     body: JSON.stringify({ players: ["Ada", "Rui"], category: "animales", mode: "normal", durationSeconds: 40 }),
   });
   assert.equal(start.status, 200, await start.text());
+  await sleep(20);
   const publicState = await fetch(`${baseUrl}/api/state`).then((response) => response.json());
   const hostState = await fetch(`${baseUrl}/api/host/state`).then((response) => response.json());
   assert.equal(publicState.status, "playing");

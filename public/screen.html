@@ -34,29 +34,62 @@
         </div>
         <img id="round-image" class="round-image" src="" alt="Imagen de la ronda" hidden />
         <p id="text-prompt" class="text-prompt" hidden></p>
+        <section id="audio-stage" class="audio-stage" aria-label="Clip de audio" hidden>
+          <div class="audio-wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <p id="audio-stage-label" class="audio-stage-label">Escucha el clip</p>
+          <p id="audio-stage-answer" class="audio-stage-answer" aria-live="polite" hidden></p>
+          <button id="enable-audio-clip" class="audio-enable-button" type="button" hidden>Toca para habilitar el audio</button>
+        </section>
+      </section>
+      <section id="public-reveal" class="public-reveal" aria-live="assertive" hidden>
+        <span>Respuesta</span>
+        <strong id="public-reveal-text"></strong>
       </section>
 
       <section class="scoreboard" aria-label="Nombres, tiempos y respuesta">
         <article id="player-one-card" class="player-card player-card-left">
           <strong id="player-one-name" class="player-name">—</strong>
           <div class="timer"><strong id="player-one-time">45</strong><span class="timer-unit">s</span></div>
+          <div id="player-one-attempt-info" class="screen-attempt-info" hidden>
+            <div class="screen-player-score"><strong id="player-one-score">0</strong><span>PTS</span></div>
+            <div id="player-one-lives" class="screen-attempt-lives" role="img" aria-label="Intentos restantes del jugador 1"></div>
+            <span id="player-one-turn" class="screen-active-turn" hidden>EN TURNO</span>
+          </div>
         </article>
 
         <div class="answer-zone" aria-live="polite">
+          <div id="attempts-goal" class="attempts-goal" hidden>Meta <strong id="attempts-goal-value">7</strong> PTS</div>
           <strong id="revealed-answer" class="answer-value">&nbsp;</strong>
         </div>
 
         <article id="player-two-card" class="player-card player-card-right">
           <div class="timer"><strong id="player-two-time">45</strong><span class="timer-unit">s</span></div>
           <strong id="player-two-name" class="player-name">—</strong>
+          <div id="player-two-attempt-info" class="screen-attempt-info" hidden>
+            <div class="screen-player-score"><strong id="player-two-score">0</strong><span>PTS</span></div>
+            <div id="player-two-lives" class="screen-attempt-lives" role="img" aria-label="Intentos restantes del jugador 2"></div>
+            <span id="player-two-turn" class="screen-active-turn" hidden>EN TURNO</span>
+          </div>
         </article>
       </section>
     </main>
 
     <main id="closing-view" class="closing-view" aria-live="polite" hidden>
-      <p>Duelo <span>finalizado</span></p>
+      <p id="closing-message">Duelo <span>finalizado</span></p>
+      <section id="closing-attempt-result" class="closing-attempt-result" aria-label="Resultado final" hidden>
+        <h2><strong id="closing-winner"></strong> ganó</h2>
+        <div class="closing-score-label">Puntuación final</div>
+        <div class="closing-final-scores">
+          <div><span id="closing-player-one-name"></span><strong id="closing-player-one-score">0</strong></div>
+          <div><span id="closing-player-two-name"></span><strong id="closing-player-two-score">0</strong></div>
+        </div>
+      </section>
     </main>
 
+    <div id="screen-countdown" class="countdown-overlay" role="status" aria-live="assertive" hidden>
+      <strong id="screen-countdown-value">3</strong>
+      <button id="enable-audio" class="countdown-audio-help" type="button" hidden>Toca para habilitar el sonido</button>
+    </div>
     <script src="/screen.js" defer></script>
   </body>
 </html>

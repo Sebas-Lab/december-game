@@ -1,5 +1,1176 @@
 {
   "schemaVersion": 1,
   "id": "videojuegos",
-  "cards": []
+  "cards": [
+    {
+      "id": "videojuegos-001",
+      "type": "image",
+      "image": "/media/videojuegos/asset-001.jpg",
+      "alt": "Imagen de un videojuego",
+      "answer": "Minecraft",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: minecraft.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-002",
+      "type": "image",
+      "image": "/media/videojuegos/asset-002.jpg",
+      "alt": "Imagen de un videojuego",
+      "answer": "Fortnite",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: fornite.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-003",
+      "type": "image",
+      "image": "/media/videojuegos/asset-003.jpg",
+      "alt": "Imagen de un videojuego",
+      "answer": "Grand Theft Auto",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: GTA.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-004",
+      "type": "image",
+      "image": "/media/videojuegos/asset-004.png",
+      "alt": "Imagen de un videojuego",
+      "answer": "Super Mario Bros.",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: mario.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-005",
+      "type": "image",
+      "image": "/media/videojuegos/asset-005.jpg",
+      "alt": "Imagen de un videojuego",
+      "answer": "Pac-Man",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: pacman.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-006",
+      "type": "image",
+      "image": "/media/videojuegos/asset-006.jpg",
+      "alt": "Imagen de un videojuego",
+      "answer": "Tetris",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: tetris.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-007",
+      "type": "image",
+      "image": "/media/videojuegos/asset-007.jpg",
+      "alt": "Imagen de un videojuego",
+      "answer": "Sonic the Hedgehog",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: sonic.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-008",
+      "type": "image",
+      "image": "/media/videojuegos/asset-008.jpg",
+      "alt": "Imagen de un videojuego",
+      "answer": "The Legend of Zelda",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: the_legend_of_zelda.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-009",
+      "type": "image",
+      "image": "/media/videojuegos/asset-009.jpg",
+      "alt": "Imagen de un videojuego",
+      "answer": "Roblox",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: roblox.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-010",
+      "type": "image",
+      "image": "/media/videojuegos/asset-010.jpg",
+      "alt": "Imagen de un videojuego",
+      "answer": "Among Us",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: among_us.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-011",
+      "type": "image",
+      "image": "/media/videojuegos/asset-011.jpg",
+      "alt": "Imagen de un videojuego",
+      "answer": "Angry Birds",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: angry_birds.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-012",
+      "type": "image",
+      "image": "/media/videojuegos/asset-012.jpeg",
+      "alt": "Imagen de un videojuego",
+      "answer": "Candy Crush",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: candy_crush.jpeg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-013",
+      "type": "image",
+      "image": "/media/videojuegos/asset-013.png",
+      "alt": "Imagen de un videojuego",
+      "answer": "Clash of Clans",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: clash_of_clans.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-014",
+      "type": "image",
+      "image": "/media/videojuegos/asset-014.jpg",
+      "alt": "Imagen de un videojuego",
+      "answer": "Call of Duty",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: call_of_duty.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-015",
+      "type": "image",
+      "image": "/media/videojuegos/asset-015.jpg",
+      "alt": "Imagen de un videojuego",
+      "answer": "FIFA",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: fifa.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-016",
+      "type": "image",
+      "image": "/media/videojuegos/asset-016.jpg",
+      "alt": "Imagen de un videojuego",
+      "answer": "Street Fighter",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: street_fighter.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-017",
+      "type": "image",
+      "image": "/media/videojuegos/asset-017.jpg",
+      "alt": "Imagen de un videojuego",
+      "answer": "Tekken",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: tekken.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-018",
+      "type": "image",
+      "image": "/media/videojuegos/asset-018.jpg",
+      "alt": "Imagen de un videojuego",
+      "answer": "Need for Speed",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: neef_for_speed.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-019",
+      "type": "image",
+      "image": "/media/videojuegos/asset-019.jpg",
+      "alt": "Imagen de un videojuego",
+      "answer": "League of Legends",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: league_of_legends.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-020",
+      "type": "image",
+      "image": "/media/videojuegos/asset-020.jpg",
+      "alt": "Imagen de un videojuego",
+      "answer": "World of Warcraft",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: wow.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-021",
+      "type": "image",
+      "image": "/media/videojuegos/asset-021.jpg",
+      "alt": "Imagen de un videojuego",
+      "answer": "Counter-Strike",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: count_strike.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-022",
+      "type": "image",
+      "image": "/media/videojuegos/asset-022.jpg",
+      "alt": "Imagen de un videojuego",
+      "answer": "Halo",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: halo.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-023",
+      "type": "image",
+      "image": "/media/videojuegos/asset-023.jpg",
+      "alt": "Imagen de un videojuego",
+      "answer": "God of War",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: god_of_war.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-024",
+      "type": "image",
+      "image": "/media/videojuegos/asset-024.jpg",
+      "alt": "Imagen de un videojuego",
+      "answer": "Red Dead Redemption",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: red_dead_redemption.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-025",
+      "type": "image",
+      "image": "/media/videojuegos/asset-025.jpg",
+      "alt": "Imagen de un videojuego",
+      "answer": "Resident Evil",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: resident_evil.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-026",
+      "type": "image",
+      "image": "/media/videojuegos/asset-026.jpg",
+      "alt": "Imagen de un videojuego",
+      "answer": "Five Nights at Freddy’s",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: five_nights_at_freddys.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-027",
+      "type": "image",
+      "image": "/media/videojuegos/asset-027.jpg",
+      "alt": "Imagen de un videojuego",
+      "answer": "Animal Crossing",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: animal_crossing.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-028",
+      "type": "image",
+      "image": "/media/videojuegos/asset-028.jpg",
+      "alt": "Imagen de un videojuego",
+      "answer": "Rocket League",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: rocket_league.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-029",
+      "type": "image",
+      "image": "/media/videojuegos/asset-029.jpg",
+      "alt": "Imagen de un videojuego",
+      "answer": "Fall Guys",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: fall_guys.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-030",
+      "type": "image",
+      "image": "/media/videojuegos/asset-030.jpg",
+      "alt": "Imagen de un videojuego",
+      "answer": "Plants vs. Zombies",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: plants_vs_zombies.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-031",
+      "type": "image",
+      "image": "/media/videojuegos/asset-031.jpg",
+      "alt": "Imagen de un videojuego",
+      "answer": "Super Smash Bros.",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: super_smash_bros.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-032",
+      "type": "image",
+      "image": "/media/videojuegos/asset-032.jpg",
+      "alt": "Imagen de un videojuego",
+      "answer": "Elden Ring",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: elden_ring.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-033",
+      "type": "image",
+      "image": "/media/videojuegos/asset-033.jpg",
+      "alt": "Imagen de un videojuego",
+      "answer": "Sekiro",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: sekiro.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-034",
+      "type": "image",
+      "image": "/media/videojuegos/asset-034.png",
+      "alt": "Imagen de un videojuego",
+      "answer": "Cyberpunk",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: cyber_punk.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-035",
+      "type": "image",
+      "image": "/media/videojuegos/asset-035.jpg",
+      "alt": "Imagen de un videojuego",
+      "answer": "The Sims",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: sims.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-036",
+      "type": "image",
+      "image": "/media/videojuegos/asset-036.jpg",
+      "alt": "Imagen de un videojuego",
+      "answer": "Just Dance",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: just_dance.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-037",
+      "type": "image",
+      "image": "/media/videojuegos/asset-037.jpg",
+      "alt": "Imagen de un videojuego",
+      "answer": "Shellshock Live",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: shellshock_live.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-038",
+      "type": "image",
+      "image": "/media/videojuegos/asset-038.jpg",
+      "alt": "Imagen de un videojuego",
+      "answer": "Supermarket Simulator",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: supermarket_simulator.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-039",
+      "type": "image",
+      "image": "/media/videojuegos/asset-039.jpeg",
+      "alt": "Imagen de un videojuego",
+      "answer": "Bombanana",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: bombanana.jpeg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-040",
+      "type": "image",
+      "image": "/media/videojuegos/asset-040.jpg",
+      "alt": "Imagen de un videojuego",
+      "answer": "The Last of Us",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: the_last_of_us.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-041",
+      "type": "image",
+      "image": "/media/videojuegos/asset-041.jpg",
+      "alt": "Imagen de un videojuego",
+      "answer": "Uncharted",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: uncharted.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-042",
+      "type": "image",
+      "image": "/media/videojuegos/asset-042.jpg",
+      "alt": "Imagen de un videojuego",
+      "answer": "Tomb Raider",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: tom_rider.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-043",
+      "type": "image",
+      "image": "/media/videojuegos/asset-043.jpg",
+      "alt": "Imagen de un videojuego",
+      "answer": "Assassin's Creed",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: assasins_creed.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-044",
+      "type": "image",
+      "image": "/media/videojuegos/asset-044.jpg",
+      "alt": "Imagen de un videojuego",
+      "answer": "Far Cry",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: far_cry.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-045",
+      "type": "image",
+      "image": "/media/videojuegos/asset-045.jpg",
+      "alt": "Imagen de un videojuego",
+      "answer": "Horizon",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: horizon.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-046",
+      "type": "image",
+      "image": "/media/videojuegos/asset-046.jpg",
+      "alt": "Imagen de un videojuego",
+      "answer": "Ghost of Tsushima",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: ghost_of_tsushima.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-047",
+      "type": "image",
+      "image": "/media/videojuegos/asset-047.jpg",
+      "alt": "Imagen de un videojuego",
+      "answer": "The Witcher",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: the_witcher.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-048",
+      "type": "image",
+      "image": "/media/videojuegos/asset-048.jpg",
+      "alt": "Imagen de un videojuego",
+      "answer": "Príncipe de Persia",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: principe_de_persia.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-049",
+      "type": "image",
+      "image": "/media/videojuegos/asset-049.jpg",
+      "alt": "Imagen de un videojuego",
+      "answer": "Metal Gear Solid",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: metal_gear_solid.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-050",
+      "type": "image",
+      "image": "/media/videojuegos/asset-050.jpg",
+      "alt": "Imagen de un videojuego",
+      "answer": "Hitman",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: hitman.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-051",
+      "type": "image",
+      "image": "/media/videojuegos/asset-051.jpg",
+      "alt": "Imagen de un videojuego",
+      "answer": "Days Gone",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: days_gone.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-052",
+      "type": "image",
+      "image": "/media/videojuegos/asset-052.jpg",
+      "alt": "Imagen de un videojuego",
+      "answer": "Stray",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: stray.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-053",
+      "type": "image",
+      "image": "/media/videojuegos/asset-053.jpg",
+      "alt": "Imagen de un videojuego",
+      "answer": "Pummel Party",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: pummel_party.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-054",
+      "type": "image",
+      "image": "/media/videojuegos/asset-054.jpg",
+      "alt": "Imagen de un videojuego",
+      "answer": "It Takes Two",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: it_takes_two.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-055",
+      "type": "image",
+      "image": "/media/videojuegos/asset-055.jpg",
+      "alt": "Imagen de un videojuego",
+      "answer": "A Way Out",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: a_way_out.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-056",
+      "type": "image",
+      "image": "/media/videojuegos/asset-056.jpg",
+      "alt": "Imagen de un videojuego",
+      "answer": "Overcooked",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: overcooked.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-057",
+      "type": "image",
+      "image": "/media/videojuegos/asset-057.jpg",
+      "alt": "Imagen de un videojuego",
+      "answer": "Gang Beasts",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: gang_beast.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-058",
+      "type": "image",
+      "image": "/media/videojuegos/asset-058.jpeg",
+      "alt": "Imagen de un videojuego",
+      "answer": "Human: Fall Flat",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: human_fall_flat.jpeg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-059",
+      "type": "image",
+      "image": "/media/videojuegos/asset-059.jpg",
+      "alt": "Imagen de un videojuego",
+      "answer": "Party Animals",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: party_animals.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-060",
+      "type": "image",
+      "image": "/media/videojuegos/asset-060.jpg",
+      "alt": "Imagen de un videojuego",
+      "answer": "Keep Talking and Nobody Explodes",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: keep_talking_and_nobody_explodes.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-061",
+      "type": "image",
+      "image": "/media/videojuegos/asset-061.jpg",
+      "alt": "Imagen de un videojuego",
+      "answer": "Portal",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: portal.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-062",
+      "type": "image",
+      "image": "/media/videojuegos/asset-062.jpg",
+      "alt": "Imagen de un videojuego",
+      "answer": "Left 4 Dead 2",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: left_4_dead_2.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-063",
+      "type": "image",
+      "image": "/media/videojuegos/asset-063.jpg",
+      "alt": "Imagen de un videojuego",
+      "answer": "Phasmophobia",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: phasmofobia.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-064",
+      "type": "image",
+      "image": "/media/videojuegos/asset-064.jpg",
+      "alt": "Imagen de un videojuego",
+      "answer": "Cuphead",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: cup_head.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-065",
+      "type": "image",
+      "image": "/media/videojuegos/asset-065.jpg",
+      "alt": "Imagen de un videojuego",
+      "answer": "Sea of Thieves",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: sea_of_thieves.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-066",
+      "type": "image",
+      "image": "/media/videojuegos/asset-066.jpg",
+      "alt": "Imagen de un videojuego",
+      "answer": "Unravel Two",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: unravel_two.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-067",
+      "type": "image",
+      "image": "/media/videojuegos/asset-067.jpeg",
+      "alt": "Imagen de un videojuego",
+      "answer": "Expedition 33",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: expedition_33.jpeg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-068",
+      "type": "image",
+      "image": "/media/videojuegos/asset-068.jpg",
+      "alt": "Imagen de un videojuego",
+      "answer": "Hollow Knight",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: hollow_knight.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-069",
+      "type": "image",
+      "image": "/media/videojuegos/asset-069.jpg",
+      "alt": "Imagen de un videojuego",
+      "answer": "Little Nightmares",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: little_nightmares.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-070",
+      "type": "image",
+      "image": "/media/videojuegos/asset-070.jpg",
+      "alt": "Imagen de un videojuego",
+      "answer": "Limbo",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: limbo.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-071",
+      "type": "image",
+      "image": "/media/videojuegos/asset-071.png",
+      "alt": "Imagen de un videojuego",
+      "answer": "Parasite Eve",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: inside.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-072",
+      "type": "image",
+      "image": "/media/videojuegos/asset-072.jpg",
+      "alt": "Imagen de un videojuego",
+      "answer": "Celeste",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: celeste.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-073",
+      "type": "image",
+      "image": "/media/videojuegos/asset-073.jpg",
+      "alt": "Imagen de un videojuego",
+      "answer": "Dark Souls",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: dark_souls.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-074",
+      "type": "image",
+      "image": "/media/videojuegos/asset-074.jpg",
+      "alt": "Imagen de un videojuego",
+      "answer": "Titan Souls",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: titan_soulds.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-075",
+      "type": "image",
+      "image": "/media/videojuegos/asset-075.jpg",
+      "alt": "Imagen de un videojuego",
+      "answer": "Space Invaders",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: space_invaders.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-076",
+      "type": "image",
+      "image": "/media/videojuegos/asset-076.jpg",
+      "alt": "Imagen de un videojuego",
+      "answer": "Crash Team Racing",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: crash_team_racing.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-077",
+      "type": "image",
+      "image": "/media/videojuegos/asset-077.jpg",
+      "alt": "Imagen de un videojuego",
+      "answer": "Buscaminas",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: busca_minas.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-078",
+      "type": "image",
+      "image": "/media/videojuegos/asset-078.jpg",
+      "alt": "Imagen de un videojuego",
+      "answer": "Combat Arms",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: combat_arms.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-079",
+      "type": "image",
+      "image": "/media/videojuegos/asset-079.png",
+      "alt": "Imagen de un videojuego",
+      "answer": "Superhot",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: superhot.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-080",
+      "type": "image",
+      "image": "/media/videojuegos/asset-080.jpg",
+      "alt": "Imagen de un videojuego",
+      "answer": "Soul Reaver",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: soul_reaver.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-081",
+      "type": "image",
+      "image": "/media/videojuegos/asset-081.jpg",
+      "alt": "Imagen de un videojuego",
+      "answer": "War Thunder",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: war_thunder.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-082",
+      "type": "image",
+      "image": "/media/videojuegos/asset-082.png",
+      "alt": "Imagen de un videojuego",
+      "answer": "Heroes & Generals",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: heroes_and_generals.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-083",
+      "type": "image",
+      "image": "/media/videojuegos/asset-083.png",
+      "alt": "Imagen de un videojuego",
+      "answer": "Escape from Tarkov",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: tarkov.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-084",
+      "type": "image",
+      "image": "/media/videojuegos/asset-084.jpg",
+      "alt": "Imagen de un videojuego",
+      "answer": "Peak",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: peak.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-085",
+      "type": "image",
+      "image": "/media/videojuegos/asset-085.png",
+      "alt": "Imagen de un videojuego",
+      "answer": "Brawlhalla",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: brawlhalla.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-086",
+      "type": "image",
+      "image": "/media/videojuegos/asset-086.jpg",
+      "alt": "Imagen de un videojuego",
+      "answer": "SpeedRunners",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: speed_runners.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-087",
+      "type": "image",
+      "image": "/media/videojuegos/asset-087.jpg",
+      "alt": "Imagen de un videojuego",
+      "answer": "Fenix Rage",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: fenix_rage.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-088",
+      "type": "image",
+      "image": "/media/videojuegos/asset-088.jpg",
+      "alt": "Imagen de un videojuego",
+      "answer": "Pico Park",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: pico_park.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-089",
+      "type": "image",
+      "image": "/media/videojuegos/asset-089.jpg",
+      "alt": "Imagen de un videojuego",
+      "answer": "Robocraft",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: robocraft.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "videojuegos-090",
+      "type": "image",
+      "image": "/media/videojuegos/asset-090.jpg",
+      "alt": "Imagen de un videojuego",
+      "answer": "Secret Neighbor",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: secret_neighbor.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    }
+  ]
 }

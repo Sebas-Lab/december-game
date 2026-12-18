@@ -1,5 +1,1068 @@
 {
   "schemaVersion": 1,
   "id": "series",
-  "cards": []
+  "version": 1,
+  "generator": null,
+  "cards": [
+    {
+      "id": "series-001",
+      "type": "image",
+      "image": "/media/series/asset-001.jpg",
+      "alt": "Imagen de una serie o anime",
+      "answer": "Astro Boy",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: astro_boy.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "series-002",
+      "type": "image",
+      "image": "/media/series/asset-002.jpeg",
+      "alt": "Imagen de una serie o anime",
+      "answer": "Ataque de los Titanes",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: ataque_de_los_titanes.jpeg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "series-003",
+      "type": "image",
+      "image": "/media/series/asset-003.jpg",
+      "alt": "Imagen de una serie o anime",
+      "answer": "Better Call Saul",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: better_call_saul.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "series-004",
+      "type": "image",
+      "image": "/media/series/asset-004.png",
+      "alt": "Imagen de una serie o anime",
+      "answer": "Beyblade",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: bey_blade.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "series-005",
+      "type": "image",
+      "image": "/media/series/asset-005.png",
+      "alt": "Imagen de una serie o anime",
+      "answer": "Black Clover",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: black_clover.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "series-006",
+      "type": "image",
+      "image": "/media/series/asset-006.jpg",
+      "alt": "Imagen de una serie o anime",
+      "answer": "Black Mirror",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: black_mirror.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "series-007",
+      "type": "image",
+      "image": "/media/series/asset-007.jpg",
+      "alt": "Imagen de una serie o anime",
+      "answer": "Bleach",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: bleach.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "series-008",
+      "type": "image",
+      "image": "/media/series/asset-008.jpg",
+      "alt": "Imagen de una serie o anime",
+      "answer": "Breaking Bad",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: breaking_bad.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "series-009",
+      "type": "image",
+      "image": "/media/series/asset-009.jpg",
+      "alt": "Imagen de una serie o anime",
+      "answer": "Brooklyn Nine-Nine",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: brooklyn_nine_nine.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "series-010",
+      "type": "image",
+      "image": "/media/series/asset-010.png",
+      "alt": "Imagen de una serie o anime",
+      "answer": "Los Caballeros del Zodiaco",
+      "acceptedAnswers": [
+        "Saint Seiya"
+      ],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: caballeros_del_zodiaco.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "series-011",
+      "type": "image",
+      "image": "/media/series/asset-011.jpg",
+      "alt": "Imagen de una serie o anime",
+      "answer": "Chainsaw Man",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: chainsaw_man.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "series-012",
+      "type": "image",
+      "image": "/media/series/asset-012.jpg",
+      "alt": "Imagen de una serie o anime",
+      "answer": "Cobra Kai",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: cobra_kai.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "series-013",
+      "type": "image",
+      "image": "/media/series/asset-013.png",
+      "alt": "Imagen de una serie o anime",
+      "answer": "Cowboy Bebop",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: cowboybebop.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "series-014",
+      "type": "image",
+      "image": "/media/series/asset-014.jpg",
+      "alt": "Imagen de una serie o anime",
+      "answer": "CSI",
+      "acceptedAnswers": [
+        "CSI: Crime Scene Investigation"
+      ],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: csi.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "series-015",
+      "type": "image",
+      "image": "/media/series/asset-015.jpg",
+      "alt": "Imagen de una serie o anime",
+      "answer": "Death Note",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: death_note.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "series-016",
+      "type": "image",
+      "image": "/media/series/asset-016.jpg",
+      "alt": "Imagen de una serie o anime",
+      "answer": "Demon Slayer",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: demon_slayer.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "series-017",
+      "type": "image",
+      "image": "/media/series/asset-017.jpg",
+      "alt": "Imagen de una serie o anime",
+      "answer": "Dexter",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: dexter.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "series-018",
+      "type": "image",
+      "image": "/media/series/asset-018.png",
+      "alt": "Imagen de una serie o anime",
+      "answer": "Digimon",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: digimon.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "series-019",
+      "type": "image",
+      "image": "/media/series/asset-019.jpg",
+      "alt": "Imagen de una serie o anime",
+      "answer": "Doraemon",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: doraemon.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "series-020",
+      "type": "image",
+      "image": "/media/series/asset-020.jpg",
+      "alt": "Imagen de una serie o anime",
+      "answer": "Dr. House",
+      "acceptedAnswers": [
+        "House M.D."
+      ],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: dr_house.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "series-021",
+      "type": "image",
+      "image": "/media/series/asset-021.jpg",
+      "alt": "Imagen de una serie o anime",
+      "answer": "Dragon Ball Z",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: dragon_ball_z.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "series-022",
+      "type": "image",
+      "image": "/media/series/asset-022.jpg",
+      "alt": "Imagen de una serie o anime",
+      "answer": "El Chapulín Colorado",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: el_chapulín_olorado.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "series-023",
+      "type": "image",
+      "image": "/media/series/asset-023.png",
+      "alt": "Imagen de una serie o anime",
+      "answer": "El Chavo del 8",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: el_chavo_del_8.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "series-024",
+      "type": "image",
+      "image": "/media/series/asset-024.png",
+      "alt": "Imagen de una serie o anime",
+      "answer": "El juego del calamar",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: el_juego_del_calamar.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "series-025",
+      "type": "image",
+      "image": "/media/series/asset-025.jpg",
+      "alt": "Imagen de una serie o anime",
+      "answer": "Expedientes X",
+      "acceptedAnswers": [
+        "The X-Files"
+      ],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: expendientes_x.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "series-026",
+      "type": "image",
+      "image": "/media/series/asset-026.png",
+      "alt": "Imagen de una serie o anime",
+      "answer": "La Familia P. Luche",
+      "acceptedAnswers": [
+        "La Familia Peluche"
+      ],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: familia_peluche.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "series-027",
+      "type": "image",
+      "image": "/media/series/asset-027.png",
+      "alt": "Imagen de una serie o anime",
+      "answer": "Friends",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: friends.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "series-028",
+      "type": "image",
+      "image": "/media/series/asset-028.jpg",
+      "alt": "Imagen de una serie o anime",
+      "answer": "Fullmetal Alchemist",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: fullmetal_alchemist.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "series-029",
+      "type": "image",
+      "image": "/media/series/asset-029.jpg",
+      "alt": "Imagen de una serie o anime",
+      "answer": "Game of Thrones",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: game_of_thrones.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "series-030",
+      "type": "image",
+      "image": "/media/series/asset-030.jpg",
+      "alt": "Imagen de una serie o anime",
+      "answer": "Grey's Anatomy",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: grey's_anatomy.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "series-031",
+      "type": "image",
+      "image": "/media/series/asset-031.png",
+      "alt": "Imagen de una serie o anime",
+      "answer": "Heidi",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: heidi.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "series-032",
+      "type": "image",
+      "image": "/media/series/asset-032.jpg",
+      "alt": "Imagen de una serie o anime",
+      "answer": "How I Met Your Mother",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: how_i_met_your_mother.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "series-033",
+      "type": "image",
+      "image": "/media/series/asset-033.jpg",
+      "alt": "Imagen de una serie o anime",
+      "answer": "Inuyasha",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: inuyasha.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "series-034",
+      "type": "image",
+      "image": "/media/series/asset-034.jpg",
+      "alt": "Imagen de una serie o anime",
+      "answer": "Jujutsu Kaisen",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: jujutsu_kaisen.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "series-035",
+      "type": "image",
+      "image": "/media/series/asset-035.jpg",
+      "alt": "Imagen de una serie o anime",
+      "answer": "Kurochan",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: kurochan.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "series-036",
+      "type": "image",
+      "image": "/media/series/asset-036.png",
+      "alt": "Imagen de una serie o anime",
+      "answer": "La casa de papel",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: la_casa_de_papel.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "series-037",
+      "type": "image",
+      "image": "/media/series/asset-037.png",
+      "alt": "Imagen de una serie o anime",
+      "answer": "La rosa de Guadalupe",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: la_rosa_de_guadalupe.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "series-038",
+      "type": "image",
+      "image": "/media/series/asset-038.jpg",
+      "alt": "Imagen de una serie o anime",
+      "answer": "La ley de los audaces",
+      "acceptedAnswers": [
+        "Suits"
+      ],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: ley_de_los_audaces.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "series-039",
+      "type": "image",
+      "image": "/media/series/asset-039.jpg",
+      "alt": "Imagen de una serie o anime",
+      "answer": "Loki",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: loki.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "series-040",
+      "type": "image",
+      "image": "/media/series/asset-040.jpg",
+      "alt": "Imagen de una serie o anime",
+      "answer": "Los Simpson",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: los_simpson.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "series-041",
+      "type": "image",
+      "image": "/media/series/asset-041.jpg",
+      "alt": "Imagen de una serie o anime",
+      "answer": "Lost",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: lost.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "series-042",
+      "type": "image",
+      "image": "/media/series/asset-042.jpg",
+      "alt": "Imagen de una serie o anime",
+      "answer": "Lucifer",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: lucifer.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "series-043",
+      "type": "image",
+      "image": "/media/series/asset-043.png",
+      "alt": "Imagen de una serie o anime",
+      "answer": "Malcolm el de en medio",
+      "acceptedAnswers": [
+        "Malcolm in the Middle"
+      ],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: malcolm_el_de_en_medio.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "series-044",
+      "type": "image",
+      "image": "/media/series/asset-044.png",
+      "alt": "Imagen de una serie o anime",
+      "answer": "Mazinger Z",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: mazinger_z.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "series-045",
+      "type": "image",
+      "image": "/media/series/asset-045.jpg",
+      "alt": "Imagen de una serie o anime",
+      "answer": "Merlina",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: merlina.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "series-046",
+      "type": "image",
+      "image": "/media/series/asset-046.jpg",
+      "alt": "Imagen de una serie o anime",
+      "answer": "Modern Family",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: modern_family.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "series-047",
+      "type": "image",
+      "image": "/media/series/asset-047.jpg",
+      "alt": "Imagen de una serie o anime",
+      "answer": "Monk",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: monk.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "series-048",
+      "type": "image",
+      "image": "/media/series/asset-048.jpg",
+      "alt": "Imagen de una serie o anime",
+      "answer": "My Hero Academia",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: my_hero_academia.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "series-049",
+      "type": "image",
+      "image": "/media/series/asset-049.jpg",
+      "alt": "Imagen de una serie o anime",
+      "answer": "Naruto",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: naruto.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "series-050",
+      "type": "image",
+      "image": "/media/series/asset-050.jpg",
+      "alt": "Imagen de una serie o anime",
+      "answer": "One Piece",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: one_piece.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "series-051",
+      "type": "image",
+      "image": "/media/series/asset-051.png",
+      "alt": "Imagen de una serie o anime",
+      "answer": "One-Punch Man",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: one_punch_man.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "series-052",
+      "type": "image",
+      "image": "/media/series/asset-052.png",
+      "alt": "Imagen de una serie o anime",
+      "answer": "Pasión de Gavilanes",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: pasion_de_gavilanes.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "series-053",
+      "type": "image",
+      "image": "/media/series/asset-053.jpg",
+      "alt": "Imagen de una serie o anime",
+      "answer": "Peaky Blinders",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: peaky_blinders.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "series-054",
+      "type": "image",
+      "image": "/media/series/asset-054.jpeg",
+      "alt": "Imagen de una serie o anime",
+      "answer": "Pokémon",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: pokemon.jpeg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "series-055",
+      "type": "image",
+      "image": "/media/series/asset-055.jpg",
+      "alt": "Imagen de una serie o anime",
+      "answer": "Prison Break",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: prison_break.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "series-056",
+      "type": "image",
+      "image": "/media/series/asset-056.png",
+      "alt": "Imagen de una serie o anime",
+      "answer": "Ranma ½",
+      "acceptedAnswers": [
+        "Ranma 1/2"
+      ],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: ranma_y_medio.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "series-057",
+      "type": "image",
+      "image": "/media/series/asset-057.jpg",
+      "alt": "Imagen de una serie o anime",
+      "answer": "Rebelde",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: rebelde.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "series-058",
+      "type": "image",
+      "image": "/media/series/asset-058.jpg",
+      "alt": "Imagen de una serie o anime",
+      "answer": "Sailor Moon",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: sailor_moon.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "series-059",
+      "type": "image",
+      "image": "/media/series/asset-059.jpg",
+      "alt": "Imagen de una serie o anime",
+      "answer": "Sherlock",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: sherlock.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "series-060",
+      "type": "image",
+      "image": "/media/series/asset-060.png",
+      "alt": "Imagen de una serie o anime",
+      "answer": "Smallville",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: smallville.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "series-061",
+      "type": "image",
+      "image": "/media/series/asset-061.jpg",
+      "alt": "Imagen de una serie o anime",
+      "answer": "Spy × Family",
+      "acceptedAnswers": [
+        "Spy x Family"
+      ],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: spy_familiy.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "series-062",
+      "type": "image",
+      "image": "/media/series/asset-062.jpg",
+      "alt": "Imagen de una serie o anime",
+      "answer": "Stranger Things",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: stranger_things.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "series-063",
+      "type": "image",
+      "image": "/media/series/asset-063.png",
+      "alt": "Imagen de una serie o anime",
+      "answer": "Supercampeones",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: supercampeones.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "series-064",
+      "type": "image",
+      "image": "/media/series/asset-064.jpg",
+      "alt": "Imagen de una serie o anime",
+      "answer": "The Big Bang Theory",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: the_big_bang_theory.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "series-065",
+      "type": "image",
+      "image": "/media/series/asset-065.jpg",
+      "alt": "Imagen de una serie o anime",
+      "answer": "The Boys",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: the_boys.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "series-066",
+      "type": "image",
+      "image": "/media/series/asset-066.jpg",
+      "alt": "Imagen de una serie o anime",
+      "answer": "The Crown",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: the_crown.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "series-067",
+      "type": "image",
+      "image": "/media/series/asset-067.jpg",
+      "alt": "Imagen de una serie o anime",
+      "answer": "The Good Doctor",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: the_good_doctor.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "series-068",
+      "type": "image",
+      "image": "/media/series/asset-068.jpeg",
+      "alt": "Imagen de una serie o anime",
+      "answer": "The Last of Us",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: the_last_of_us.jpeg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "series-069",
+      "type": "image",
+      "image": "/media/series/asset-069.jpg",
+      "alt": "Imagen de una serie o anime",
+      "answer": "The Mandalorian",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: the_mandalorian.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "series-070",
+      "type": "image",
+      "image": "/media/series/asset-070.jpg",
+      "alt": "Imagen de una serie o anime",
+      "answer": "The Office",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: the_office.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "series-071",
+      "type": "image",
+      "image": "/media/series/asset-071.jpg",
+      "alt": "Imagen de una serie o anime",
+      "answer": "The Umbrella Academy",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: the_umbrella_academy.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "series-072",
+      "type": "image",
+      "image": "/media/series/asset-072.jpg",
+      "alt": "Imagen de una serie o anime",
+      "answer": "The Walking Dead",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: the_walking_dead.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "series-073",
+      "type": "image",
+      "image": "/media/series/asset-073.png",
+      "alt": "Imagen de una serie o anime",
+      "answer": "The Witcher",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: the_witcher.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "series-074",
+      "type": "image",
+      "image": "/media/series/asset-074.jpg",
+      "alt": "Imagen de una serie o anime",
+      "answer": "Tokyo Ghoul",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: tokyo_ghoul.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "series-075",
+      "type": "image",
+      "image": "/media/series/asset-075.jpg",
+      "alt": "Imagen de una serie o anime",
+      "answer": "Vecinos",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: vecinos.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "series-076",
+      "type": "image",
+      "image": "/media/series/asset-076.jpg",
+      "alt": "Imagen de una serie o anime",
+      "answer": "Vikings",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: vikings.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "series-077",
+      "type": "image",
+      "image": "/media/series/asset-077.png",
+      "alt": "Imagen de una serie o anime",
+      "answer": "Yo soy Betty, la fea",
+      "acceptedAnswers": [
+        "Betty la fea"
+      ],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: yo_soy_betty_la_fea.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "series-078",
+      "type": "image",
+      "image": "/media/series/asset-078.jpg",
+      "alt": "Imagen de una serie o anime",
+      "answer": "You",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: you.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "series-079",
+      "type": "image",
+      "image": "/media/series/asset-079.jpg",
+      "alt": "Imagen de una serie o anime",
+      "answer": "Yu-Gi-Oh!",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: yu_gi_oh.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "series-080",
+      "type": "image",
+      "image": "/media/series/asset-080.png",
+      "alt": "Imagen de una serie o anime",
+      "answer": "Zatch Bell",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: zatch_bell.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    }
+  ]
 }

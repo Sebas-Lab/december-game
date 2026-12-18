@@ -1,0 +1,528 @@
+{
+  "schemaVersion": 1,
+  "id": "juguetes",
+  "version": 2,
+  "generator": null,
+  "cards": [
+    {
+      "id": "juguetes-001",
+      "type": "image",
+      "image": "/media/juguetes/asset-001.png",
+      "alt": "Imagen de un deporte",
+      "answer": "Atletismo",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como atletismo.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "juguetes-002",
+      "type": "image",
+      "image": "/media/juguetes/asset-002.png",
+      "alt": "Imagen de un deporte",
+      "answer": "Bádminton",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como bádminton.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "juguetes-003",
+      "type": "image",
+      "image": "/media/juguetes/asset-003.png",
+      "alt": "Imagen de un deporte",
+      "answer": "Baloncesto",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como baloncesto.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "juguetes-004",
+      "type": "image",
+      "image": "/media/juguetes/asset-004.png",
+      "alt": "Imagen de un deporte",
+      "answer": "Balonmano",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como balonmano.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "juguetes-005",
+      "type": "image",
+      "image": "/media/juguetes/asset-005.png",
+      "alt": "Imagen de un deporte",
+      "answer": "Béisbol",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como béisbol.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "juguetes-006",
+      "type": "image",
+      "image": "/media/juguetes/asset-006.png",
+      "alt": "Imagen de un deporte",
+      "answer": "Boliche",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como boliche.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "juguetes-007",
+      "type": "image",
+      "image": "/media/juguetes/asset-007.png",
+      "alt": "Imagen de un deporte",
+      "answer": "Boxeo",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como boxeo.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "juguetes-008",
+      "type": "image",
+      "image": "/media/juguetes/asset-008.png",
+      "alt": "Imagen de un deporte",
+      "answer": "Buceo deportivo",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como buceo_deportivo.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "juguetes-009",
+      "type": "image",
+      "image": "/media/juguetes/asset-009.png",
+      "alt": "Imagen de un deporte",
+      "answer": "Ciclismo",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como ciclismo.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "juguetes-010",
+      "type": "image",
+      "image": "/media/juguetes/asset-010.png",
+      "alt": "Imagen de un deporte",
+      "answer": "Clavados",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como clavados.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "juguetes-011",
+      "type": "image",
+      "image": "/media/juguetes/asset-011.png",
+      "alt": "Imagen de un deporte",
+      "answer": "Críquet",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como críquet.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "juguetes-012",
+      "type": "image",
+      "image": "/media/juguetes/asset-012.png",
+      "alt": "Imagen de un deporte",
+      "answer": "Curling",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como curling.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "juguetes-013",
+      "type": "image",
+      "image": "/media/juguetes/asset-013.png",
+      "alt": "Imagen de un deporte",
+      "answer": "Equitación",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como equitación.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "juguetes-014",
+      "type": "image",
+      "image": "/media/juguetes/asset-014.png",
+      "alt": "Imagen de un deporte",
+      "answer": "Escalada deportiva",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como escalada_deportiva.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "juguetes-015",
+      "type": "image",
+      "image": "/media/juguetes/asset-015.png",
+      "alt": "Imagen de un deporte",
+      "answer": "Esquí alpino",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como esquí_alpino.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "juguetes-016",
+      "type": "image",
+      "image": "/media/juguetes/asset-016.png",
+      "alt": "Imagen de un deporte",
+      "answer": "Fórmula 1",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como formula_1.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "juguetes-017",
+      "type": "image",
+      "image": "/media/juguetes/asset-017.png",
+      "alt": "Imagen de un deporte",
+      "answer": "Fútbol",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como fútbol.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "juguetes-018",
+      "type": "image",
+      "image": "/media/juguetes/asset-018.png",
+      "alt": "Imagen de un deporte",
+      "answer": "Fútbol americano",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como fútbol_americano.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "juguetes-019",
+      "type": "image",
+      "image": "/media/juguetes/asset-019.png",
+      "alt": "Imagen de un deporte",
+      "answer": "Gimnasia artística",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como gimnasia_artística.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "juguetes-020",
+      "type": "image",
+      "image": "/media/juguetes/asset-020.png",
+      "alt": "Imagen de un deporte",
+      "answer": "Golf",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como golf.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "juguetes-021",
+      "type": "image",
+      "image": "/media/juguetes/asset-021.png",
+      "alt": "Imagen de un deporte",
+      "answer": "Hockey sobre hielo",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como hockey_sobre_hielo.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "juguetes-022",
+      "type": "image",
+      "image": "/media/juguetes/asset-022.png",
+      "alt": "Imagen de un deporte",
+      "answer": "Judo",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como judo.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "juguetes-023",
+      "type": "image",
+      "image": "/media/juguetes/asset-023.png",
+      "alt": "Imagen de un deporte",
+      "answer": "Kayak",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como kayak.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "juguetes-024",
+      "type": "image",
+      "image": "/media/juguetes/asset-024.png",
+      "alt": "Imagen de un deporte",
+      "answer": "Levantamiento de pesas",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como levantamiento_de_pesas.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "juguetes-025",
+      "type": "image",
+      "image": "/media/juguetes/asset-025.png",
+      "alt": "Imagen de un deporte",
+      "answer": "Motocross",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como motocross.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "juguetes-026",
+      "type": "image",
+      "image": "/media/juguetes/asset-026.png",
+      "alt": "Imagen de un deporte",
+      "answer": "Natación",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como natación.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "juguetes-027",
+      "type": "image",
+      "image": "/media/juguetes/asset-027.png",
+      "alt": "Imagen de un deporte",
+      "answer": "Pádel",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como pádel.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "juguetes-028",
+      "type": "image",
+      "image": "/media/juguetes/asset-028.png",
+      "alt": "Imagen de un deporte",
+      "answer": "Parapente",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como parapente.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "juguetes-029",
+      "type": "image",
+      "image": "/media/juguetes/asset-029.png",
+      "alt": "Imagen de un deporte",
+      "answer": "Patinaje sobre hielo",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como patinaje_sobre_hielo.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "juguetes-030",
+      "type": "image",
+      "image": "/media/juguetes/asset-030.png",
+      "alt": "Imagen de un deporte",
+      "answer": "Remo",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como remo.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "juguetes-031",
+      "type": "image",
+      "image": "/media/juguetes/asset-031.png",
+      "alt": "Imagen de un deporte",
+      "answer": "Rugby",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como rugby.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "juguetes-032",
+      "type": "image",
+      "image": "/media/juguetes/asset-032.png",
+      "alt": "Imagen de un deporte",
+      "answer": "Skateboarding",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como skateboarding.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "juguetes-033",
+      "type": "image",
+      "image": "/media/juguetes/asset-033.png",
+      "alt": "Imagen de un deporte",
+      "answer": "Snowboard",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como snowboard.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "juguetes-034",
+      "type": "image",
+      "image": "/media/juguetes/asset-034.png",
+      "alt": "Imagen de un deporte",
+      "answer": "Sumo",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como sumo.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "juguetes-035",
+      "type": "image",
+      "image": "/media/juguetes/asset-035.png",
+      "alt": "Imagen de un deporte",
+      "answer": "Surf",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como surf.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "juguetes-036",
+      "type": "image",
+      "image": "/media/juguetes/asset-036.png",
+      "alt": "Imagen de un deporte",
+      "answer": "Tenis",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como tenis.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "juguetes-037",
+      "type": "image",
+      "image": "/media/juguetes/asset-037.png",
+      "alt": "Imagen de un deporte",
+      "answer": "Tenis de mesa",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como tenis_de_mesa.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "juguetes-038",
+      "type": "image",
+      "image": "/media/juguetes/asset-038.png",
+      "alt": "Imagen de un deporte",
+      "answer": "Vela",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como vela.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "juguetes-039",
+      "type": "image",
+      "image": "/media/juguetes/asset-039.png",
+      "alt": "Imagen de un deporte",
+      "answer": "Voleibol",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como voleibol.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "juguetes-040",
+      "type": "image",
+      "image": "/media/juguetes/asset-040.png",
+      "alt": "Imagen de un deporte",
+      "answer": "Waterpolo",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como waterpolo.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    }
+  ]
+}

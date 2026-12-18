@@ -1,5 +1,528 @@
 {
   "schemaVersion": 1,
   "id": "mitologia",
-  "cards": []
+  "version": 2,
+  "generator": null,
+  "cards": [
+    {
+      "id": "mitologia-001",
+      "type": "image",
+      "image": "/media/mitologia/asset-001.png",
+      "alt": "Imagen de una criatura mitológica",
+      "answer": "Ahuízotl",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como ahuízotl.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "mitologia-002",
+      "type": "image",
+      "image": "/media/mitologia/asset-002.png",
+      "alt": "Imagen de una criatura mitológica",
+      "answer": "Amaru",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como amaru.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "mitologia-003",
+      "type": "image",
+      "image": "/media/mitologia/asset-003.png",
+      "alt": "Imagen de una criatura mitológica",
+      "answer": "Ammit",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como ammit.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "mitologia-004",
+      "type": "image",
+      "image": "/media/mitologia/asset-004.png",
+      "alt": "Imagen de una criatura mitológica",
+      "answer": "Anfisbena",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como anfisbena.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "mitologia-005",
+      "type": "image",
+      "image": "/media/mitologia/asset-005.png",
+      "alt": "Imagen de una criatura mitológica",
+      "answer": "Apofis",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como apofis.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "mitologia-006",
+      "type": "image",
+      "image": "/media/mitologia/asset-006.png",
+      "alt": "Imagen de una criatura mitológica",
+      "answer": "Ave del trueno",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como ave_del_trueno.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "mitologia-007",
+      "type": "image",
+      "image": "/media/mitologia/asset-007.png",
+      "alt": "Imagen de una criatura mitológica",
+      "answer": "Bake-danuki",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como bake-danuki.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "mitologia-008",
+      "type": "image",
+      "image": "/media/mitologia/asset-008.png",
+      "alt": "Imagen de una criatura mitológica",
+      "answer": "Baku",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como baku.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "mitologia-009",
+      "type": "image",
+      "image": "/media/mitologia/asset-009.png",
+      "alt": "Imagen de una criatura mitológica",
+      "answer": "Bakunawa",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como bakunawa.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "mitologia-010",
+      "type": "image",
+      "image": "/media/mitologia/asset-010.png",
+      "alt": "Imagen de una criatura mitológica",
+      "answer": "Basilisco",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como basilisco.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "mitologia-011",
+      "type": "image",
+      "image": "/media/mitologia/asset-011.png",
+      "alt": "Imagen de una criatura mitológica",
+      "answer": "Cerbero",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como cerbero.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "mitologia-012",
+      "type": "image",
+      "image": "/media/mitologia/asset-012.png",
+      "alt": "Imagen de una criatura mitológica",
+      "answer": "Chupacabras",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como chupacabras.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "mitologia-013",
+      "type": "image",
+      "image": "/media/mitologia/asset-013.png",
+      "alt": "Imagen de una criatura mitológica",
+      "answer": "Cipactli",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como cipactli.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "mitologia-014",
+      "type": "image",
+      "image": "/media/mitologia/asset-014.png",
+      "alt": "Imagen de una criatura mitológica",
+      "answer": "Cocatriz",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como cocatriz.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "mitologia-015",
+      "type": "image",
+      "image": "/media/mitologia/asset-015.png",
+      "alt": "Imagen de una criatura mitológica",
+      "answer": "Dragón",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como dragón.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "mitologia-016",
+      "type": "image",
+      "image": "/media/mitologia/asset-016.png",
+      "alt": "Imagen de una criatura mitológica",
+      "answer": "Escila",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como escila.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "mitologia-017",
+      "type": "image",
+      "image": "/media/mitologia/asset-017.png",
+      "alt": "Imagen de una criatura mitológica",
+      "answer": "Fénix",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como fénix.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "mitologia-018",
+      "type": "image",
+      "image": "/media/mitologia/asset-018.png",
+      "alt": "Imagen de una criatura mitológica",
+      "answer": "Fenrir",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como fenrir.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "mitologia-019",
+      "type": "image",
+      "image": "/media/mitologia/asset-019.png",
+      "alt": "Imagen de una criatura mitológica",
+      "answer": "Grifo",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como grifo.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "mitologia-020",
+      "type": "image",
+      "image": "/media/mitologia/asset-020.png",
+      "alt": "Imagen de una criatura mitológica",
+      "answer": "Hidra de lerna",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como hidra_de_lerna.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "mitologia-021",
+      "type": "image",
+      "image": "/media/mitologia/asset-021.png",
+      "alt": "Imagen de una criatura mitológica",
+      "answer": "Hipocampo",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como hipocampo.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "mitologia-022",
+      "type": "image",
+      "image": "/media/mitologia/asset-022.png",
+      "alt": "Imagen de una criatura mitológica",
+      "answer": "Hipogrifo",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como hipogrifo.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "mitologia-023",
+      "type": "image",
+      "image": "/media/mitologia/asset-023.png",
+      "alt": "Imagen de una criatura mitológica",
+      "answer": "Jörmungandr",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como jörmungandr.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "mitologia-024",
+      "type": "image",
+      "image": "/media/mitologia/asset-024.png",
+      "alt": "Imagen de una criatura mitológica",
+      "answer": "Kitsune",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como kitsune.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "mitologia-025",
+      "type": "image",
+      "image": "/media/mitologia/asset-025.png",
+      "alt": "Imagen de una criatura mitológica",
+      "answer": "Kraken",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como kraken.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "mitologia-026",
+      "type": "image",
+      "image": "/media/mitologia/asset-026.png",
+      "alt": "Imagen de una criatura mitológica",
+      "answer": "León de nemea",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como león_de_nemea.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "mitologia-027",
+      "type": "image",
+      "image": "/media/mitologia/asset-027.png",
+      "alt": "Imagen de una criatura mitológica",
+      "answer": "Leviatán",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como leviatán.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "mitologia-028",
+      "type": "image",
+      "image": "/media/mitologia/asset-028.png",
+      "alt": "Imagen de una criatura mitológica",
+      "answer": "Makara",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como makara.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "mitologia-029",
+      "type": "image",
+      "image": "/media/mitologia/asset-029.png",
+      "alt": "Imagen de una criatura mitológica",
+      "answer": "Monstruo del lago ness",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como monstruo_del_lago_ness.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "mitologia-030",
+      "type": "image",
+      "image": "/media/mitologia/asset-030.png",
+      "alt": "Imagen de una criatura mitológica",
+      "answer": "Nian",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como nian.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "mitologia-031",
+      "type": "image",
+      "image": "/media/mitologia/asset-031.png",
+      "alt": "Imagen de una criatura mitológica",
+      "answer": "Nue",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como nue.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "mitologia-032",
+      "type": "image",
+      "image": "/media/mitologia/asset-032.png",
+      "alt": "Imagen de una criatura mitológica",
+      "answer": "Pegaso",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como pegaso.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "mitologia-033",
+      "type": "image",
+      "image": "/media/mitologia/asset-033.png",
+      "alt": "Imagen de una criatura mitológica",
+      "answer": "Qilin",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como qilin.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "mitologia-034",
+      "type": "image",
+      "image": "/media/mitologia/asset-034.png",
+      "alt": "Imagen de una criatura mitológica",
+      "answer": "Quimera",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como quimera.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "mitologia-035",
+      "type": "image",
+      "image": "/media/mitologia/asset-035.png",
+      "alt": "Imagen de una criatura mitológica",
+      "answer": "Roc",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como roc.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "mitologia-036",
+      "type": "image",
+      "image": "/media/mitologia/asset-036.png",
+      "alt": "Imagen de una criatura mitológica",
+      "answer": "Simurgh",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como simurgh.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "mitologia-037",
+      "type": "image",
+      "image": "/media/mitologia/asset-037.png",
+      "alt": "Imagen de una criatura mitológica",
+      "answer": "Sleipnir",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como sleipnir.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "mitologia-038",
+      "type": "image",
+      "image": "/media/mitologia/asset-038.png",
+      "alt": "Imagen de una criatura mitológica",
+      "answer": "Tarasca",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como tarasca.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "mitologia-039",
+      "type": "image",
+      "image": "/media/mitologia/asset-039.png",
+      "alt": "Imagen de una criatura mitológica",
+      "answer": "Unicornio",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como unicornio.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "mitologia-040",
+      "type": "image",
+      "image": "/media/mitologia/asset-040.png",
+      "alt": "Imagen de una criatura mitológica",
+      "answer": "Yamata no orochi",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como yamata_no_orochi.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    }
+  ]
 }

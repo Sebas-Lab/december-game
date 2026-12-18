@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "personajes-marvel",
-  "version": 2,
+  "version": 3,
   "generator": null,
   "cards": [
     {
@@ -624,6 +624,541 @@
       ],
       "source": {
         "origin": "Imagen local suministrada para el lote Marvel",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-marvel-041",
+      "type": "image",
+      "image": "/media/personajes-marvel/asset-041.jpg",
+      "alt": "Ilustración de un personaje de Marvel",
+      "answer": "Abominación",
+      "acceptedAnswers": [
+        "Abomination"
+      ],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: abominación.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-marvel-042",
+      "type": "image",
+      "image": "/media/personajes-marvel/asset-042.jpg",
+      "alt": "Ilustración de un personaje de Marvel",
+      "answer": "Adam Warlock",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: adam_warlock.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-marvel-043",
+      "type": "image",
+      "image": "/media/personajes-marvel/asset-043.jpg",
+      "alt": "Ilustración de un personaje de Marvel",
+      "answer": "Blade",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: blade.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-marvel-044",
+      "type": "image",
+      "image": "/media/personajes-marvel/asset-044.jpg",
+      "alt": "Ilustración de un personaje de Marvel",
+      "answer": "Cable",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: cable.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-marvel-045",
+      "type": "image",
+      "image": "/media/personajes-marvel/asset-045.jpg",
+      "alt": "Ilustración de un personaje de Marvel",
+      "answer": "Carnage",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: carnage.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-marvel-046",
+      "type": "image",
+      "image": "/media/personajes-marvel/asset-046.jpg",
+      "alt": "Ilustración de un personaje de Marvel",
+      "answer": "Colossus",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: colossus.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-marvel-047",
+      "type": "image",
+      "image": "/media/personajes-marvel/asset-047.jpg",
+      "alt": "Ilustración de un personaje de Marvel",
+      "answer": "Domino",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: domino.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-marvel-048",
+      "type": "image",
+      "image": "/media/personajes-marvel/asset-048.jpg",
+      "alt": "Ilustración de un personaje de Marvel",
+      "answer": "Drax",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: drax.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-marvel-049",
+      "type": "image",
+      "image": "/media/personajes-marvel/asset-049.jpg",
+      "alt": "Ilustración de un personaje de Marvel",
+      "answer": "Electro",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: electro.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-marvel-050",
+      "type": "image",
+      "image": "/media/personajes-marvel/asset-050.jpg",
+      "alt": "Ilustración de un personaje de Marvel",
+      "answer": "Gambito",
+      "acceptedAnswers": [
+        "Gambit"
+      ],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: gambito.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-marvel-051",
+      "type": "image",
+      "image": "/media/personajes-marvel/asset-051.jpg",
+      "alt": "Ilustración de un personaje de Marvel",
+      "answer": "Gamora",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: gamora.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-marvel-052",
+      "type": "image",
+      "image": "/media/personajes-marvel/asset-052.png",
+      "alt": "Ilustración de un personaje de Marvel",
+      "answer": "Hela",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: hela.png",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-marvel-053",
+      "type": "image",
+      "image": "/media/personajes-marvel/asset-053.jpg",
+      "alt": "Ilustración de un personaje de Marvel",
+      "answer": "Juggernaut",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: juggernaut.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-marvel-054",
+      "type": "image",
+      "image": "/media/personajes-marvel/asset-054.jpg",
+      "alt": "Ilustración de un personaje de Marvel",
+      "answer": "Kang el Conquistador",
+      "acceptedAnswers": [
+        "Kang the Conqueror"
+      ],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: kang_el_conquistador.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-marvel-055",
+      "type": "image",
+      "image": "/media/personajes-marvel/asset-055.png",
+      "alt": "Ilustración de un personaje de Marvel",
+      "answer": "Killmonger",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: killmonger.png",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-marvel-056",
+      "type": "image",
+      "image": "/media/personajes-marvel/asset-056.jpg",
+      "alt": "Ilustración de un personaje de Marvel",
+      "answer": "Kraven el Cazador",
+      "acceptedAnswers": [
+        "Kraven the Hunter"
+      ],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: kraven_el_cazador.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-marvel-057",
+      "type": "image",
+      "image": "/media/personajes-marvel/asset-057.jpg",
+      "alt": "Ilustración de un personaje de Marvel",
+      "answer": "La Mole",
+      "acceptedAnswers": [
+        "The Thing",
+        "Ben Grimm"
+      ],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: la_mole.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-marvel-058",
+      "type": "image",
+      "image": "/media/personajes-marvel/asset-058.jpg",
+      "alt": "Ilustración de un personaje de Marvel",
+      "answer": "Lizard",
+      "acceptedAnswers": [
+        "The Lizard"
+      ],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: lizard.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-marvel-059",
+      "type": "image",
+      "image": "/media/personajes-marvel/asset-059.png",
+      "alt": "Ilustración de un personaje de Marvel",
+      "answer": "Mantis",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: mantis.png",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-marvel-060",
+      "type": "image",
+      "image": "/media/personajes-marvel/asset-060.jpg",
+      "alt": "Ilustración de un personaje de Marvel",
+      "answer": "Moon Knight",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: moon_knight.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-marvel-061",
+      "type": "image",
+      "image": "/media/personajes-marvel/asset-061.jpg",
+      "alt": "Ilustración de un personaje de Marvel",
+      "answer": "Ms. Marvel",
+      "acceptedAnswers": [
+        "Miss Marvel"
+      ],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: ms._marvel.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-marvel-062",
+      "type": "image",
+      "image": "/media/personajes-marvel/asset-062.jpg",
+      "alt": "Ilustración de un personaje de Marvel",
+      "answer": "Mysterio",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: mysterio.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-marvel-063",
+      "type": "image",
+      "image": "/media/personajes-marvel/asset-063.jpg",
+      "alt": "Ilustración de un personaje de Marvel",
+      "answer": "Mystique",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: mystique.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-marvel-064",
+      "type": "image",
+      "image": "/media/personajes-marvel/asset-064.jpg",
+      "alt": "Ilustración de un personaje de Marvel",
+      "answer": "Namor",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: namor.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-marvel-065",
+      "type": "image",
+      "image": "/media/personajes-marvel/asset-065.jpg",
+      "alt": "Ilustración de un personaje de Marvel",
+      "answer": "Nebula",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: nebula.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-marvel-066",
+      "type": "image",
+      "image": "/media/personajes-marvel/asset-066.png",
+      "alt": "Ilustración de un personaje de Marvel",
+      "answer": "Nightcrawler",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: nightcrawler.png",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-marvel-067",
+      "type": "image",
+      "image": "/media/personajes-marvel/asset-067.jpg",
+      "alt": "Ilustración de un personaje de Marvel",
+      "answer": "Nova",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: nova.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-marvel-068",
+      "type": "image",
+      "image": "/media/personajes-marvel/asset-068.jpg",
+      "alt": "Ilustración de un personaje de Marvel",
+      "answer": "Punisher",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: punisher.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-marvel-069",
+      "type": "image",
+      "image": "/media/personajes-marvel/asset-069.jpg",
+      "alt": "Ilustración de un personaje de Marvel",
+      "answer": "Quicksilver",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: quicksilver.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-marvel-070",
+      "type": "image",
+      "image": "/media/personajes-marvel/asset-070.png",
+      "alt": "Ilustración de un personaje de Marvel",
+      "answer": "Red Skull",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: red_skull.png",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-marvel-071",
+      "type": "image",
+      "image": "/media/personajes-marvel/asset-071.jpg",
+      "alt": "Ilustración de un personaje de Marvel",
+      "answer": "Rhino",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: rhino.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-marvel-072",
+      "type": "image",
+      "image": "/media/personajes-marvel/asset-072.jpg",
+      "alt": "Ilustración de un personaje de Marvel",
+      "answer": "Rogue",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: rogue.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-marvel-073",
+      "type": "image",
+      "image": "/media/personajes-marvel/asset-073.jpg",
+      "alt": "Ilustración de un personaje de Marvel",
+      "answer": "Sandman",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: sandman.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-marvel-074",
+      "type": "image",
+      "image": "/media/personajes-marvel/asset-074.jpg",
+      "alt": "Ilustración de un personaje de Marvel",
+      "answer": "Shang Chi",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: shang_chi.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-marvel-075",
+      "type": "image",
+      "image": "/media/personajes-marvel/asset-075.png",
+      "alt": "Ilustración de un personaje de Marvel",
+      "answer": "She Hulk",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: she_hulk.png",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-marvel-076",
+      "type": "image",
+      "image": "/media/personajes-marvel/asset-076.png",
+      "alt": "Ilustración de un personaje de Marvel",
+      "answer": "Shocker",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: shocker.png",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-marvel-077",
+      "type": "image",
+      "image": "/media/personajes-marvel/asset-077.jpg",
+      "alt": "Ilustración de un personaje de Marvel",
+      "answer": "Valkyrie",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: valkyrie.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-marvel-078",
+      "type": "image",
+      "image": "/media/personajes-marvel/asset-078.png",
+      "alt": "Ilustración de un personaje de Marvel",
+      "answer": "Vulture",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: vulture.png",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-marvel-079",
+      "type": "image",
+      "image": "/media/personajes-marvel/asset-079.jpg",
+      "alt": "Ilustración de un personaje de Marvel",
+      "answer": "Wasp",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: wasp.jpg",
+        "author": null,
+        "license": "No indicada; verificar antes de publicar"
+      }
+    },
+    {
+      "id": "personajes-marvel-080",
+      "type": "image",
+      "image": "/media/personajes-marvel/asset-080.png",
+      "alt": "Ilustración de un personaje de Marvel",
+      "answer": "Yondu",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: yondu.png",
         "author": null,
         "license": "No indicada; verificar antes de publicar"
       }

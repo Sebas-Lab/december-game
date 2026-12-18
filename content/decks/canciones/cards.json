@@ -1,0 +1,486 @@
+{
+  "schemaVersion": 1,
+  "id": "letra-de-canciones",
+  "cards": [
+    {
+      "id": "canciones-001",
+      "type": "audio",
+      "audioFile": "a_donde_vamos_a_parar.mp3",
+      "title": "A dónde vamos a parar",
+      "answer": "A dónde vamos a parar — Marco Antonio Solís",
+      "artist": "Marco Antonio Solís"
+    },
+    {
+      "id": "canciones-002",
+      "type": "audio",
+      "audioFile": "a_puro_dolor_son_by_four.mp3",
+      "title": "A puro dolor",
+      "artist": "Son By Four",
+      "answer": "A puro dolor — Son By Four"
+    },
+    {
+      "id": "canciones-003",
+      "type": "audio",
+      "audioFile": "ahora_te_puedes_marchar_luis_miguel.mp3",
+      "title": "Ahora te puedes marchar",
+      "artist": "Luis Miguel",
+      "answer": "Ahora te puedes marchar — Luis Miguel"
+    },
+    {
+      "id": "canciones-004",
+      "type": "audio",
+      "audioFile": "amor_del_bueno_reyli_barba.mp3",
+      "title": "Amor del bueno",
+      "artist": "Reyli Barba",
+      "answer": "Amor del bueno — Reyli Barba"
+    },
+    {
+      "id": "canciones-005",
+      "type": "audio",
+      "audioFile": "avispas_juan_luis_guerra.mp3",
+      "title": "Avispas",
+      "artist": "Juan Luis Guerra",
+      "answer": "Avispas — Juan Luis Guerra"
+    },
+    {
+      "id": "canciones-006",
+      "type": "audio",
+      "audioFile": "ay_amor_miryam_hernandez.mp3",
+      "title": "Ay amor",
+      "artist": "Myriam Hernández",
+      "answer": "Ay amor — Myriam Hernández"
+    },
+    {
+      "id": "canciones-007",
+      "type": "audio",
+      "audioFile": "bendita_tu_luz_mana.mp3",
+      "title": "Bendita tu luz",
+      "artist": "Maná",
+      "answer": "Bendita tu luz — Maná"
+    },
+    {
+      "id": "canciones-008",
+      "type": "audio",
+      "audioFile": "como_fui_a_enamorarme_de_ti_los_bukis.mp3",
+      "title": "Como fui a enamorarme de ti",
+      "artist": "Los Bukis",
+      "answer": "Como fui a enamorarme de ti — Los Bukis"
+    },
+    {
+      "id": "canciones-009",
+      "type": "audio",
+      "audioFile": "como_te_extraño_mi_amor_leo_dan.mp3",
+      "title": "Como te extraño mi amor",
+      "artist": "Leo Dan",
+      "answer": "Como te extraño mi amor — Leo Dan"
+    },
+    {
+      "id": "canciones-010",
+      "type": "audio",
+      "audioFile": "el_problema_ricardo_arjona.mp3",
+      "title": "El problema",
+      "artist": "Ricardo Arjona",
+      "answer": "El problema — Ricardo Arjona"
+    },
+    {
+      "id": "canciones-011",
+      "type": "audio",
+      "audioFile": "entra_en_mi_vida_sin_bandera.mp3",
+      "title": "Entra en mi vida",
+      "artist": "Sin Bandera",
+      "answer": "Entra en mi vida — Sin Bandera"
+    },
+    {
+      "id": "canciones-012",
+      "type": "audio",
+      "audioFile": "estos_celos_vicente_fernandez.mp3",
+      "title": "Estos celos",
+      "artist": "Vicente Fernández",
+      "answer": "Estos celos — Vicente Fernández"
+    },
+    {
+      "id": "canciones-013",
+      "type": "audio",
+      "audioFile": "fuiste_un_trozo_de_hielo_chayanne.mp3",
+      "title": "Fuiste un trozo de hielo en la escarcha",
+      "artist": "Chayanne",
+      "answer": "Fuiste un trozo de hielo en la escarcha — Chayanne"
+    },
+    {
+      "id": "canciones-014",
+      "type": "audio",
+      "audioFile": "gata_bajo_la_lluvia_rocio_durcal.mp3",
+      "title": "Gata bajo la lluvia",
+      "artist": "Rocío Dúrcal",
+      "answer": "Gata bajo la lluvia — Rocío Dúrcal"
+    },
+    {
+      "id": "canciones-015",
+      "type": "audio",
+      "audioFile": "gavilan_o_paloma_jose_jose.mp3",
+      "title": "Gavilán o paloma",
+      "artist": "José José",
+      "answer": "Gavilán o paloma — José José"
+    },
+    {
+      "id": "canciones-016",
+      "type": "audio",
+      "audioFile": "intocable_aleks_syntek.mp3",
+      "title": "Intocable",
+      "artist": "Aleks Syntek",
+      "answer": "Intocable — Aleks Syntek"
+    },
+    {
+      "id": "canciones-017",
+      "type": "audio",
+      "audioFile": "kilometros_sin_bandera.mp3",
+      "title": "Kilómetros",
+      "artist": "Sin Bandera",
+      "answer": "Kilómetros — Sin Bandera"
+    },
+    {
+      "id": "canciones-018",
+      "type": "audio",
+      "audioFile": "la_chica_del_humo_emmanuel.mp3",
+      "title": "La chica del humo",
+      "artist": "Emmanuel",
+      "answer": "La chica del humo — Emmanuel"
+    },
+    {
+      "id": "canciones-019",
+      "type": "audio",
+      "audioFile": "la_cosa_mas_bella_eros_ramazzotti.mp3",
+      "title": "La cosa más bella",
+      "artist": "Eros Ramazzotti",
+      "answer": "La cosa más bella — Eros Ramazzotti"
+    },
+    {
+      "id": "canciones-020",
+      "type": "audio",
+      "audioFile": "lo_que_un_dia_fue_no_sera_jose_jose.mp3",
+      "title": "Lo que un día fue no será",
+      "artist": "José José",
+      "answer": "Lo que un día fue no será — José José"
+    },
+    {
+      "id": "canciones-021",
+      "type": "audio",
+      "audioFile": "maracas_joan_sebastian_alberto_vazquez.mp3",
+      "title": "Maracas",
+      "artist": "Joan Sebastian y Alberto Vázquez",
+      "answer": "Maracas — Joan Sebastian y Alberto Vázquez"
+    },
+    {
+      "id": "canciones-022",
+      "type": "audio",
+      "audioFile": "matalas_alejandro_fernandez.mp3",
+      "title": "Mátalas",
+      "artist": "Alejandro Fernández",
+      "answer": "Mátalas — Alejandro Fernández"
+    },
+    {
+      "id": "canciones-023",
+      "type": "audio",
+      "audioFile": "me_dedique_a_perderte_alejandro_fernandez.mp3",
+      "title": "Me dediqué a perderte",
+      "artist": "Alejandro Fernández",
+      "answer": "Me dediqué a perderte — Alejandro Fernández"
+    },
+    {
+      "id": "canciones-024",
+      "type": "audio",
+      "audioFile": "me_gustas_joan_sebastian.mp3",
+      "title": "Me gustas",
+      "artist": "Joan Sebastian",
+      "answer": "Me gustas — Joan Sebastian"
+    },
+    {
+      "id": "canciones-025",
+      "type": "audio",
+      "audioFile": "me_va_a_extrañar_ricardo_montaner.mp3",
+      "title": "Me va a extrañar",
+      "artist": "Ricardo Montaner",
+      "answer": "Me va a extrañar — Ricardo Montaner"
+    },
+    {
+      "id": "canciones-026",
+      "type": "audio",
+      "audioFile": "mi_eterno_amor_secreto_marco_antonio_solis.mp3",
+      "title": "Mi eterno amor secreto",
+      "artist": "Marco Antonio Solís",
+      "answer": "Mi eterno amor secreto — Marco Antonio Solís"
+    },
+    {
+      "id": "canciones-027",
+      "type": "audio",
+      "audioFile": "mi_historia_entre_tus_dedos_gianluca_grigani.mp3",
+      "title": "Mi historia entre tus dedos",
+      "artist": "Gianluca Grignani",
+      "answer": "Mi historia entre tus dedos — Gianluca Grignani"
+    },
+    {
+      "id": "canciones-028",
+      "type": "audio",
+      "audioFile": "miedo_pepe_aguilar.mp3",
+      "title": "Miedo",
+      "artist": "Pepe Aguilar",
+      "answer": "Miedo — Pepe Aguilar"
+    },
+    {
+      "id": "canciones-029",
+      "type": "audio",
+      "audioFile": "mujeres_ricardo_arjona.mp3",
+      "title": "Mujeres",
+      "artist": "Ricardo Arjona",
+      "answer": "Mujeres — Ricardo Arjona"
+    },
+    {
+      "id": "canciones-030",
+      "type": "audio",
+      "audioFile": "navidad_sin_ti_los_bukis.mp3",
+      "title": "Navidad sin ti",
+      "artist": "Los Bukis",
+      "answer": "Navidad sin ti — Los Bukis"
+    },
+    {
+      "id": "canciones-031",
+      "type": "audio",
+      "audioFile": "necesito_decirte_conjunto_primavera.mp3",
+      "title": "Necesito decirte",
+      "artist": "Conjunto Primavera",
+      "answer": "Necesito decirte — Conjunto Primavera"
+    },
+    {
+      "id": "canciones-032",
+      "type": "audio",
+      "audioFile": "no_me_doy_por_vencido_luis_fonsi.mp3",
+      "title": "No me doy por vencido",
+      "artist": "Luis Fonsi",
+      "answer": "No me doy por vencido — Luis Fonsi"
+    },
+    {
+      "id": "canciones-033",
+      "type": "audio",
+      "audioFile": "noviembre_sin_ti_reik.mp3",
+      "title": "Noviembre sin ti",
+      "artist": "Reik",
+      "answer": "Noviembre sin ti — Reik"
+    },
+    {
+      "id": "canciones-034",
+      "type": "audio",
+      "audioFile": "oiga_joan_sebastian.mp3",
+      "title": "Oiga",
+      "artist": "Joan Sebastian",
+      "answer": "Oiga — Joan Sebastian"
+    },
+    {
+      "id": "canciones-035",
+      "type": "audio",
+      "audioFile": "pideme_la_luna_leo_dan.mp3",
+      "title": "Pídeme la luna",
+      "artist": "Leo Dan",
+      "answer": "Pídeme la luna — Leo Dan"
+    },
+    {
+      "id": "canciones-036",
+      "type": "audio",
+      "audioFile": "que_voy_a_hacer_con_mi_amor_alejandro_fernandez.mp3",
+      "title": "Qué voy a hacer con mi amor",
+      "artist": "Alejandro Fernández",
+      "answer": "Qué voy a hacer con mi amor — Alejandro Fernández"
+    },
+    {
+      "id": "canciones-037",
+      "type": "audio",
+      "audioFile": "querida_juan_gabriel.mp3",
+      "title": "Querida",
+      "artist": "Juan Gabriel",
+      "answer": "Querida — Juan Gabriel"
+    },
+    {
+      "id": "canciones-038",
+      "type": "audio",
+      "audioFile": "quieres_ser_mi_amante_camilo_sesto.mp3",
+      "title": "¿Quieres ser mi amante?",
+      "artist": "Camilo Sesto",
+      "answer": "¿Quieres ser mi amante? — Camilo Sesto"
+    },
+    {
+      "id": "canciones-039",
+      "type": "audio",
+      "audioFile": "rosas_oreja_de_van_gogh.mp3",
+      "title": "Rosas",
+      "artist": "La Oreja de Van Gogh",
+      "answer": "Rosas — La Oreja de Van Gogh"
+    },
+    {
+      "id": "canciones-040",
+      "type": "audio",
+      "audioFile": "sabes_reik.mp3",
+      "title": "Sabes",
+      "artist": "Reik",
+      "answer": "Sabes — Reik"
+    },
+    {
+      "id": "canciones-041",
+      "type": "audio",
+      "audioFile": "sentada_aqui_en_mi_alma_chayanne.mp3",
+      "title": "Sentada aquí en mi alma",
+      "artist": "Chayanne",
+      "answer": "Sentada aquí en mi alma — Chayanne"
+    },
+    {
+      "id": "canciones-042",
+      "type": "audio",
+      "audioFile": "sera_ricardo_montaner.mp3",
+      "title": "Será",
+      "artist": "Ricardo Montaner",
+      "answer": "Será — Ricardo Montaner"
+    },
+    {
+      "id": "canciones-043",
+      "type": "audio",
+      "audioFile": "simplemente_amigos_ana_gabriel.mp3",
+      "title": "Simplemente amigos",
+      "artist": "Ana Gabriel",
+      "answer": "Simplemente amigos — Ana Gabriel"
+    },
+    {
+      "id": "canciones-044",
+      "type": "audio",
+      "audioFile": "sin_lado_izquierdo_marco_antonio_solis.mp3",
+      "title": "Sin lado izquierdo",
+      "artist": "Marco Antonio Solís",
+      "answer": "Sin lado izquierdo — Marco Antonio Solís"
+    },
+    {
+      "id": "canciones-045",
+      "type": "audio",
+      "audioFile": "solo_con_un_beso_ricardo_montaner.mp3",
+      "title": "Solo con un beso",
+      "artist": "Ricardo Montaner",
+      "answer": "Solo con un beso — Ricardo Montaner"
+    },
+    {
+      "id": "canciones-046",
+      "type": "audio",
+      "audioFile": "tan_enamorados_ricardo_montaner.mp3",
+      "title": "Tan enamorados",
+      "artist": "Ricardo Montaner",
+      "answer": "Tan enamorados — Ricardo Montaner"
+    },
+    {
+      "id": "canciones-047",
+      "type": "audio",
+      "audioFile": "tanto_la_queria_andy_lucas.mp3",
+      "title": "Tanto la quería",
+      "artist": "Andy y Lucas",
+      "answer": "Tanto la quería — Andy y Lucas"
+    },
+    {
+      "id": "canciones-048",
+      "type": "audio",
+      "audioFile": "tatuajes_joan_sebastian.mp3",
+      "title": "Tatuajes",
+      "artist": "Joan Sebastian",
+      "answer": "Tatuajes — Joan Sebastian"
+    },
+    {
+      "id": "canciones-049",
+      "type": "audio",
+      "audioFile": "te_pareces_tanto_a_el_miryam_hernandez.mp3",
+      "title": "Te pareces tanto a él",
+      "artist": "Myriam Hernández",
+      "answer": "Te pareces tanto a él — Myriam Hernández"
+    },
+    {
+      "id": "canciones-050",
+      "type": "audio",
+      "audioFile": "tiempo_de_valz_chayanne.mp3",
+      "title": "Tiempo de vals",
+      "artist": "Chayanne",
+      "answer": "Tiempo de vals — Chayanne"
+    },
+    {
+      "id": "canciones-051",
+      "type": "audio",
+      "audioFile": "tu_sin_mi_dread_mar.mp3",
+      "title": "Tú sin mí",
+      "artist": "Dread Mar I",
+      "answer": "Tú sin mí — Dread Mar I"
+    },
+    {
+      "id": "canciones-052",
+      "type": "audio",
+      "audioFile": "un_idiota_joan_sebastian.mp3",
+      "title": "Un idiota",
+      "artist": "Joan Sebastian",
+      "answer": "Un idiota — Joan Sebastian"
+    },
+    {
+      "id": "canciones-053",
+      "type": "audio",
+      "audioFile": "un_millon_de_primaveras_vicente_fernandes.mp3",
+      "title": "Un millón de primaveras",
+      "artist": "Vicente Fernández",
+      "answer": "Un millón de primaveras — Vicente Fernández"
+    },
+    {
+      "id": "canciones-054",
+      "type": "audio",
+      "audioFile": "un_porciento_grupo_frontera.mp3",
+      "title": "Un porciento",
+      "artist": "Grupo Frontera",
+      "answer": "Un porciento — Grupo Frontera"
+    },
+    {
+      "id": "canciones-055",
+      "type": "audio",
+      "audioFile": "volver_a_nacer_chayanne.mp3",
+      "title": "Volver a nacer",
+      "artist": "Chayanne",
+      "answer": "Volver a nacer — Chayanne"
+    },
+    {
+      "id": "canciones-056",
+      "type": "audio",
+      "audioFile": "y_ahora_te_vas_los_bukis.mp3",
+      "title": "Y ahora te vas",
+      "artist": "Los Bukis",
+      "answer": "Y ahora te vas — Los Bukis"
+    },
+    {
+      "id": "canciones-057",
+      "type": "audio",
+      "audioFile": "y_como_es_el_jose_luis_perales.mp3",
+      "title": "¿Y cómo es él?",
+      "artist": "José Luis Perales",
+      "answer": "¿Y cómo es él? — José Luis Perales"
+    },
+    {
+      "id": "canciones-058",
+      "type": "audio",
+      "audioFile": "yo_no_naci_para_amar_juan_gabriel.mp3",
+      "title": "Yo no nací para amar",
+      "artist": "Juan Gabriel",
+      "answer": "Yo no nací para amar — Juan Gabriel"
+    },
+    {
+      "id": "canciones-059",
+      "type": "audio",
+      "audioFile": "yo_quisiera_reik.mp3",
+      "title": "Yo quisiera",
+      "artist": "Reik",
+      "answer": "Yo quisiera — Reik"
+    },
+    {
+      "id": "canciones-060",
+      "type": "audio",
+      "audioFile": "yo_te_amo_chayanne.mp3",
+      "title": "Yo te amo",
+      "artist": "Chayanne",
+      "answer": "Yo te amo — Chayanne"
+    }
+  ]
+}

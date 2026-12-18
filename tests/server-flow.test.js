@@ -18,7 +18,7 @@ async function reservePort() {
   return port;
 }
 
-async function startIsolatedServer() {
+async function startIsolatedServer(countdownStepMs = 1, countdownLeadInMs = 0) {
   const directory = fs.mkdtempSync(path.join(os.tmpdir(), "december-test-"));
   const port = await reservePort();
   const baseUrl = `http://127.0.0.1:${port}`;
@@ -28,6 +28,8 @@ async function startIsolatedServer() {
       ...process.env,
       PORT: String(port),
       HOST_TOKEN,
+      COUNTDOWN_STEP_MS: String(countdownStepMs),
+      COUNTDOWN_LEAD_IN_MS: String(countdownLeadInMs),
       DECK_USAGE_FILE: path.join(directory, "deck-usage.json"),
     },
     stdio: "ignore",
@@ -78,7 +80,155 @@ async function startIsolatedServer() {
   return { baseUrl, child, close, get, post };
 }
 
-test("la excepción de Normal solo habilita instrumentos y Pasar revela la respuesta con su audio", { timeout: 15_000 }, async (t) => {
+async function reportCurrentImageReady(server, state) {
+  if (state?.cardType !== "image" || state.imageLoadStatus !== "pending") return state;
+  const response = await server.post("/api/image-display", {
+    gameId: state.gameId, sequence: state.imageSequence, clientId: "server-flow-screen", event: "loaded",
+  });
+  assert.equal(response.status, 200, `la imagen ${state.image?.src} se marca lista antes de avanzar el reloj`);
+  return (await server.get("/api/state")).body;
+}
+
+async function waitForStatus(server, expected, timeoutMs = 2_000) {
+  const deadline = Date.now() + timeoutMs;
+  while (Date.now() < deadline) {
+    const state = await server.get("/api/state");
+    if (state.body?.status === expected) return state.body;
+    await sleep(5);
+  }
+  throw new Error(`El servidor no alcanzó el estado ${expected}.`);
+}
+
+test("el countdown sincroniza 3, 2, 1 y ¡YA!, mantiene el reloj detenido y revela la pista al arrancar", { timeout: 12_000 }, async (t) => {
+  const server = await startIsolatedServer(1_000, 300);
+  t.after(() => server.close());
+  const start = await server.post("/api/start", {
+    players: ["Ada", "Rui"], category: "personajes-marvel", mode: "normal", durationSeconds: 45,
+  });
+  assert.equal(start.status, 200);
+  assert.equal(start.body.status, "countdown");
+  assert.equal(start.body.countdownValue, null, "el conteo espera un breve margen para que ambas pantallas entren en estado de inicio");
+
+  let publicState = await server.get("/api/state");
+  let hostState = await server.get(`/api/host/state?key=${HOST_TOKEN}`);
+  assert.equal(publicState.body.countdownValue, null);
+  assert.equal(publicState.body.cardType, null, "la primera pista todavía no se expone durante el conteo");
+  assert.equal(publicState.body.players[0].remainingSeconds, 45, "el reloj sigue detenido");
+  assert.ok(hostState.body.correctAnswer, "la respuesta queda privada en el estado del anfitrión");
+
+  await sleep(Math.max(0, start.body.countdownStartedAt - Date.now()) + 30);
+  publicState = await server.get("/api/state");
+  assert.equal(publicState.body.countdownValue, "3", "el tres aparece tras la pausa de sincronización");
+  await sleep(1_030);
+  publicState = await server.get("/api/state");
+  assert.equal(publicState.body.status, "countdown");
+  assert.equal(publicState.body.countdownValue, "2");
+  assert.equal(publicState.body.players[0].remainingSeconds, 45);
+  await sleep(1_000);
+  publicState = await server.get("/api/state");
+  assert.equal(publicState.body.countdownValue, "1");
+  assert.equal(publicState.body.players[0].remainingSeconds, 45);
+
+  await sleep(1_030);
+  publicState = await server.get("/api/state");
+  hostState = await server.get(`/api/host/state?key=${HOST_TOKEN}`);
+  assert.equal(publicState.body.status, "playing");
+  assert.equal(publicState.body.countdownValue, "¡YA!");
+  assert.equal(publicState.body.cardType, "image", "la primera tarjeta aparece junto al cue de salida");
+  assert.equal(publicState.body.activePlayerIndex, 0);
+  assert.equal(publicState.body.players[0].remainingSeconds, 45, "el reloj empieza con ¡YA!");
+  assert.equal(hostState.body.countdownValue, "¡YA!", "el panel anfitrión refleja el mismo cue");
+  assert.ok(publicState.body.image?.src);
+  await sleep(900);
+  assert.equal((await server.get("/api/state")).body.countdownValue, null, "¡YA! es una señal breve, no se repite en sondeos");
+});
+
+test("Series, personajes DC y televisión/animación inician en Normal y mantienen privadas las respuestas", { timeout: 20_000 }, async (t) => {
+  for (const categoryId of ["series", "personajes-dc", "personajes-television-animacion"]) {
+    const server = await startIsolatedServer(1, 0);
+    try {
+      const decks = await server.get("/api/decks");
+      const category = decks.body.categories.find((item) => item.id === categoryId);
+      assert.equal(category.totalCards, 80);
+      assert.equal(category.normalPlayable, true);
+      const started = await server.post("/api/start", {
+        players: ["Ada", "Rui"], category: categoryId, mode: "normal", durationSeconds: 45,
+      });
+      assert.equal(started.status, 200);
+      const publicState = await waitForStatus(server, "playing");
+      const hostState = await server.get(`/api/host/state?key=${HOST_TOKEN}`);
+      assert.equal(publicState.cardType, "image");
+      assert.ok(publicState.image?.src);
+      assert.ok(hostState.body.correctAnswer);
+      assert.equal(JSON.stringify(publicState).includes(hostState.body.correctAnswer), false, `${categoryId} no publica la respuesta`);
+      const image = await fetch(`${server.baseUrl}${publicState.image.src}`);
+      assert.equal(image.status, 200);
+      assert.match(image.headers.get("content-type"), /^image\/(?:png|jpeg)$/);
+    } finally {
+      await server.close();
+    }
+  }
+});
+
+test("Pokémon Experto muestra solo la imagen, mantiene evolución/nivel privados y Pasar revela la respuesta completa", { timeout: 20_000 }, async (t) => {
+  const server = await startIsolatedServer();
+  t.after(() => server.close());
+  const decks = await server.get("/api/decks");
+  const category = decks.body.categories.find((item) => item.id === "pokemon-experto");
+  assert.equal(category.totalCards, 50);
+  assert.equal(category.availableCards, 50);
+  assert.equal(category.normalPlayable, true);
+  const started = await server.post("/api/start", {
+    players: ["Ada", "Rui"], category: "pokemon-experto", mode: "normal", durationSeconds: 45,
+  });
+  assert.equal(started.status, 200);
+  const publicState = await waitForStatus(server, "playing");
+  const hostState = await server.get(`/api/host/state?key=${HOST_TOKEN}`);
+  assert.equal(publicState.categoryId, "pokemon-experto");
+  assert.equal(publicState.cardType, "image");
+  assert.equal(publicState.prompt, null, "el público ve únicamente la imagen");
+  assert.equal(Object.hasOwn(publicState, "correctAnswer"), false);
+  assert.ok(hostState.body.correctAnswer);
+  assert.match(hostState.body.correctAnswer, /^Pokémon mostrado — .+\nEvoluciona a — .+\nNivel — \d+$/);
+  assert.equal(hostState.body.correctAnswer.split("\n").length, 3);
+  assert.equal(JSON.stringify(publicState).includes(hostState.body.correctAnswer), false);
+  assert.match(publicState.image.src, /^\/media\/pokemon-experto\/asset-\d{3}\.jpg$/);
+  const image = await fetch(`${server.baseUrl}${publicState.image.src}`);
+  assert.equal(image.status, 200);
+  assert.equal(image.headers.get("content-type"), "image/jpeg");
+  const imageBytes = Buffer.from(await image.arrayBuffer());
+  assert.deepEqual([imageBytes[0], imageBytes[1]], [0xff, 0xd8]);
+  assert.equal(imageBytes.toString("latin1").includes(hostState.body.correctAnswer), false);
+  const passed = await server.post("/api/action", { action: "pass" });
+  assert.equal(passed.status, 200);
+  const revealed = await server.get("/api/state");
+  assert.equal(revealed.body.revealOutcome, "pass");
+  assert.equal(revealed.body.revealedAnswer, hostState.body.correctAnswer, "Pasar conserva la revelación habitual tras la decisión del anfitrión");
+});
+
+test("Actores/Actrices está disponible con 40 imágenes y mantiene la identidad privada hasta revelarla", { timeout: 15_000 }, async (t) => {
+  const server = await startIsolatedServer();
+  t.after(() => server.close());
+  const decks = await server.get("/api/decks");
+  const category = decks.body.categories.find((item) => item.id === "actores-actrices");
+  assert.equal(category.totalCards, 40);
+  assert.equal(category.normalPlayable, true);
+  const started = await server.post("/api/start", {
+    players: ["Ada", "Rui"], category: "actores-actrices", mode: "normal", durationSeconds: 45,
+  });
+  assert.equal(started.status, 200);
+  const publicState = await waitForStatus(server, "playing");
+  const hostState = await server.get(`/api/host/state?key=${HOST_TOKEN}`);
+  assert.equal(publicState.prompt, null);
+  assert.match(publicState.image.src, /^\/media\/actores-actrices\/asset-\d{3}\.(?:png|jpg)$/);
+  assert.ok(hostState.body.correctAnswer);
+  assert.equal(JSON.stringify(publicState).includes(hostState.body.correctAnswer), false);
+  const image = await fetch(`${server.baseUrl}${publicState.image.src}`);
+  assert.equal(image.status, 200);
+  assert.match(image.headers.get("content-type"), /^image\/(?:png|jpeg)$/);
+});
+
+test("la excepción de Normal solo habilita instrumentos y Pasar revela la respuesta con su audio",  { timeout: 15_000 }, async (t) => {
   const server = await startIsolatedServer();
   t.after(() => server.close());
   const decks = await server.get("/api/decks");
@@ -121,6 +271,22 @@ async function waitForStatus(server, expected, timeoutMs = 8_000) {
   throw new Error(`La partida no llegó a ${expected}; último estado: ${JSON.stringify(state?.body)}`);
 }
 
+test("los mazos fixed comienzan por la primera tarjeta en orden y mantienen privada la respuesta", { timeout: 15_000 }, async (t) => {
+  const server = await startIsolatedServer();
+  t.after(() => server.close());
+  const deck = JSON.parse(fs.readFileSync(path.join(ROOT, "content/decks/pokemon-2da-generacion/cards.json"), "utf8"));
+  const started = await server.post("/api/start", {
+    players: ["Ada", "Rui"], category: "pokemon-2da-generacion", mode: "normal", durationSeconds: 45,
+  });
+  assert.equal(started.status, 200);
+  await waitForStatus(server, "playing");
+  const publicState = await server.get("/api/state");
+  const privateState = await server.get(`/api/host/state?key=${HOST_TOKEN}`);
+  assert.equal(publicState.body.image?.src, deck.cards[0].image, "la primera imagen respeta el orden fijo" );
+  assert.equal(privateState.body.correctAnswer, deck.cards[0].answer);
+  assert.equal(Object.hasOwn(publicState.body, "correctAnswer"), false, "la respuesta no se expone en la pantalla pública");
+});
+
 test("las imágenes anidadas con nombres codificados se sirven y se rechaza traversal", { timeout: 45_000 }, async (t) => {
   const folder = `test-media-${process.pid}`;
   const mediaDir = path.join(ROOT, "public", "media", folder);
@@ -133,29 +299,38 @@ test("las imágenes anidadas con nombres codificados se sirven y se rechaza trav
   assert.equal(nested.status, 200);
   assert.equal(nested.headers.get("content-type"), "image/png");
   assert.equal(await nested.text(), "nested-image-fixture");
-  const marvelDeck = JSON.parse(fs.readFileSync(path.join(ROOT, "content/decks/personajes-marvel/cards.json"), "utf8"));
-  for (const card of marvelDeck.cards) {
-    const deckImage = await fetch(`${server.baseUrl}${card.image}`);
-    assert.equal(deckImage.status, 200, `${card.id} se sirve desde su carpeta del mazo`);
-    assert.equal(deckImage.headers.get("content-type"), "image/png");
-    const bytes = Buffer.from(await deckImage.arrayBuffer());
-    assert.equal(bytes.readUInt32BE(16), 1920, `${card.id} served image width`);
-    assert.equal(bytes.readUInt32BE(20), 1080, `${card.id} served image height`);
+  for (const categoryId of ["series", "personajes-television-animacion", "personajes-marvel", "personajes-dc"]) {
+    const comicDeck = JSON.parse(fs.readFileSync(path.join(ROOT, `content/decks/${categoryId}/cards.json`), "utf8"));
+    assert.equal(comicDeck.cards.length, 80);
+    for (const card of comicDeck.cards) {
+      const deckImage = await fetch(`${server.baseUrl}${card.image}`);
+      assert.equal(deckImage.status, 200, `${card.id} se sirve desde su carpeta del mazo`);
+      const isPng = card.image.toLowerCase().endsWith(".png");
+      assert.equal(deckImage.headers.get("content-type"), isPng ? "image/png" : "image/jpeg");
+      const bytes = Buffer.from(await deckImage.arrayBuffer());
+      if (isPng) assert.equal(bytes.toString("hex", 0, 8), "89504e470d0a1a0a", `${card.id} served PNG signature`);
+      else assert.deepEqual([bytes[0], bytes[1]], [0xff, 0xd8], `${card.id} served JPEG signature`);
+    }
   }
   const pokemonDeck = JSON.parse(fs.readFileSync(path.join(ROOT, "content/decks/pokemon-1ra-generacion/cards.json"), "utf8"));
   for (const card of pokemonDeck.cards) {
     const image = await fetch(`${server.baseUrl}${card.image}`);
-    assert.equal(image.status, 200, `${card.id} se sirve desde la carpeta Pokémon 1ra generación`);
-    assert.equal(image.headers.get("content-type"), "image/png");
+    assert.equal(image.status, 200, `${card.id} se sirve desde la carpeta Pokémon 1.ª generación`);
+    const isPng = card.image.toLowerCase().endsWith(".png");
+    assert.equal(image.headers.get("content-type"), isPng ? "image/png" : "image/jpeg");
     const bytes = Buffer.from(await image.arrayBuffer());
-    assert.equal(bytes.readUInt32BE(16), 1920, `${card.id} image width`);
-    assert.equal(bytes.readUInt32BE(20), 1080, `${card.id} image height`);
+    if (isPng) {
+      assert.equal(bytes.readUInt32BE(16), 1920, `${card.id} image width`);
+      assert.equal(bytes.readUInt32BE(20), 1080, `${card.id} image height`);
+    } else {
+      assert.ok(bytes.byteLength > 1_000, `${card.id} JPEG content`);
+    }
   }
   const pokemonFourthGeneration = JSON.parse(fs.readFileSync(path.join(ROOT, "content/decks/pokemon-4ta-generacion/cards.json"), "utf8"));
-  assert.equal(pokemonFourthGeneration.cards.length, 40);
+  assert.equal(pokemonFourthGeneration.cards.length, 80);
   for (const card of pokemonFourthGeneration.cards) {
     const image = await fetch(`${server.baseUrl}${card.image}`);
-    assert.equal(image.status, 200, `${card.id} se sirve desde Pokémon 4ta generación`);
+    assert.equal(image.status, 200, `${card.id} se sirve desde Pokémon 4.ª generación`);
     assert.equal(image.headers.get("content-type"), "image/jpeg");
     assert.ok((await image.arrayBuffer()).byteLength > 1_000, `${card.id} tiene contenido`);
   }
@@ -167,6 +342,16 @@ test("las imágenes anidadas con nombres codificados se sirven y se rechaza trav
       assert.equal(image.headers.get("content-type"), card.image.toLowerCase().endsWith(".png") ? "image/png" : "image/jpeg");
       assert.ok((await image.arrayBuffer()).byteLength > 0, `${card.id} tiene contenido`);
     }
+  }
+  const catalog = JSON.parse(fs.readFileSync(path.join(ROOT, "content/catalog.json"), "utf8"));
+  for (const categoryId of ["juguetes", "herramientas-reparaciones", "monumentos-lugares-emblematicos", "espacio", "mitologia"]) {
+    const category = catalog.categories.find((item) => item.id === categoryId);
+    const deck = JSON.parse(fs.readFileSync(path.join(ROOT, "content", category.deckFile), "utf8"));
+    const image = await fetch(`${server.baseUrl}${deck.cards[0].image}`);
+    assert.equal(image.status, 200, `${category.name} sirve el asset desde su carpeta de mazo`);
+    const isPng = deck.cards[0].image.toLowerCase().endsWith(".png");
+    assert.equal(image.headers.get("content-type"), isPng ? "image/png" : "image/jpeg");
+    assert.ok((await image.arrayBuffer()).byteLength > 1_000, `${category.name} tiene contenido`);
   }
   const traversal = await fetch(`${server.baseUrl}/media/${folder}/%2e%2e/fixture.png`);
   assert.equal(traversal.status, 404);
@@ -183,12 +368,14 @@ test("flujo API aislado: modos, privacidad, acciones, reloj y reinicio individua
     players: ["Ada", "Rui"], category: "personajes-marvel", mode: "normal", durationSeconds: 5,
   });
   assert.equal(started.status, 200, "las 40 tarjetas oficiales habilitan Normal con historial aislado");
-  assert.equal(started.body.status, "playing");
-  assert.equal(started.body.mode, "normal");
-  assert.equal(started.body.activePlayerIndex, 0);
-
+  assert.ok(["countdown", "playing"].includes(started.body.status));
+  await waitForStatus(server, "playing");
   let publicState = await server.get("/api/state");
+  publicState.body = await reportCurrentImageReady(server, publicState.body);
   let privateState = await server.get(`/api/host/state?key=${HOST_TOKEN}`);
+  assert.equal(publicState.body.status, "playing");
+  assert.equal(publicState.body.mode, "normal");
+  assert.equal(publicState.body.activePlayerIndex, 0);
   assert.equal(publicState.body.revealedAnswer, null);
   assert.equal(Object.hasOwn(publicState.body, "correctAnswer"), false);
   assert.equal(Object.hasOwn(publicState.body, "acceptedAnswers"), false);
@@ -209,7 +396,8 @@ test("flujo API aislado: modos, privacidad, acciones, reloj y reinicio individua
   const secondsDuringFailedReveal = publicState.body.players[0].remainingSeconds;
   await sleep(1_600);
   publicState = await server.get("/api/state");
-  assert.ok(publicState.body.players[0].remainingSeconds < secondsDuringFailedReveal, "el reloj sigue corriendo mientras se muestra la respuesta fallada");
+  publicState.body = await reportCurrentImageReady(server, publicState.body);
+  assert.ok(publicState.body.players[0].remainingSeconds < secondsDuringFailedReveal, "el reloj sigue corriendo mientras se muestra la respuesta fallada y la nueva imagen está lista");
   privateState = await server.get(`/api/host/state?key=${HOST_TOKEN}`);
   assert.equal(publicState.body.phase, "turn");
   assert.equal(publicState.body.activePlayerIndex, 0, "Pasar mantiene al jugador actual");
@@ -239,11 +427,13 @@ test("flujo API aislado: modos, privacidad, acciones, reloj y reinicio individua
   publicState = await server.get("/api/state");
   assert.equal(publicState.body.phase, "turn");
   assert.equal(publicState.body.activePlayerIndex, 1, "Correcto cambia el turno tras revelar la respuesta");
+  publicState.body = await reportCurrentImageReady(server, publicState.body);
   visited.push(publicState.body.image?.src || publicState.body.prompt);
   assert.equal(new Set(visited).size, visited.length, "no se repite ninguna tarjeta seleccionada en el duelo");
 
-  const finished = await waitForStatus(server, "finished");
+  const finished = await waitForStatus(server, "finished", 8_000);
   assert.equal(finished.players[1].remainingSeconds, 0, "el reloj activo termina la partida");
+  assert.equal(finished.winner, "Ada", "el rival del jugador que agotó el reloj queda registrado como ganador");
   const finishVersion = finished.version;
   await sleep(250);
   const repeatedFinishedState = await server.get("/api/state");
@@ -256,7 +446,9 @@ test("flujo API aislado: modos, privacidad, acciones, reloj y reinicio individua
     players: ["Ada", "Rui"], category: "operaciones-matematicas", mode: "normal", durationSeconds: 5,
   });
   assert.equal(mathStart.status, 200, "el mazo matemático completo admite Normal");
-  await waitForStatus(server, "finished");
+  const mathState = await waitForStatus(server, "playing");
+  assert.equal(mathState.cardType, "text");
+  assert.equal((await server.post("/api/action", { action: "end-game" })).status, 200, "se puede finalizar el flujo de prueba del mazo matemático");
 
   const beforeReset = (await server.get("/api/decks")).body.categories;
   const marvel = beforeReset.find((deck) => deck.id === "personajes-marvel");

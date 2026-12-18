@@ -1,5 +1,1046 @@
 {
   "schemaVersion": 1,
   "id": "empresas-cadenas-comida",
-  "cards": []
+  "cards": [
+    {
+      "id": "empresas-cadenas-comida-001",
+      "type": "image",
+      "image": "/media/empresas-cadenas-comida/asset-001.png",
+      "alt": "Símbolo de una marca de alimentos o bebidas",
+      "answer": "McDonald's",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: macdonalds.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "empresas-cadenas-comida-002",
+      "type": "image",
+      "image": "/media/empresas-cadenas-comida/asset-002.png",
+      "alt": "Símbolo de una marca de alimentos o bebidas",
+      "answer": "Starbucks",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: starbucks.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "empresas-cadenas-comida-003",
+      "type": "image",
+      "image": "/media/empresas-cadenas-comida/asset-003.png",
+      "alt": "Símbolo de una marca de alimentos o bebidas",
+      "answer": "Taco Bell",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: taco_bell.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "empresas-cadenas-comida-004",
+      "type": "image",
+      "image": "/media/empresas-cadenas-comida/asset-004.png",
+      "alt": "Símbolo de una marca de alimentos o bebidas",
+      "answer": "Domino's",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: dominos.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "empresas-cadenas-comida-005",
+      "type": "image",
+      "image": "/media/empresas-cadenas-comida/asset-005.png",
+      "alt": "Símbolo de una marca de alimentos o bebidas",
+      "answer": "Red Bull",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: redbull.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "empresas-cadenas-comida-006",
+      "type": "image",
+      "image": "/media/empresas-cadenas-comida/asset-006.png",
+      "alt": "Símbolo de una marca de alimentos o bebidas",
+      "answer": "Pringles",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: pringles.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "empresas-cadenas-comida-007",
+      "type": "image",
+      "image": "/media/empresas-cadenas-comida/asset-007.png",
+      "alt": "Símbolo de una marca de alimentos o bebidas",
+      "answer": "Subway",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: subway.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "empresas-cadenas-comida-008",
+      "type": "image",
+      "image": "/media/empresas-cadenas-comida/asset-008.png",
+      "alt": "Símbolo de una marca de alimentos o bebidas",
+      "answer": "Chili's",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: chillis.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "empresas-cadenas-comida-009",
+      "type": "image",
+      "image": "/media/empresas-cadenas-comida/asset-009.png",
+      "alt": "Símbolo de una marca de alimentos o bebidas",
+      "answer": "Quaker",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: quaker.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "empresas-cadenas-comida-010",
+      "type": "image",
+      "image": "/media/empresas-cadenas-comida/asset-010.png",
+      "alt": "Símbolo de una marca de alimentos o bebidas",
+      "answer": "Popeyes",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: popeyes.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "empresas-cadenas-comida-011",
+      "type": "image",
+      "image": "/media/empresas-cadenas-comida/asset-011.png",
+      "alt": "Símbolo de una marca de alimentos o bebidas",
+      "answer": "Pizza Hut",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: pizza_hut.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "empresas-cadenas-comida-012",
+      "type": "image",
+      "image": "/media/empresas-cadenas-comida/asset-012.png",
+      "alt": "Símbolo de una marca de alimentos o bebidas",
+      "answer": "Pepsi",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: pepsi.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "empresas-cadenas-comida-013",
+      "type": "image",
+      "image": "/media/empresas-cadenas-comida/asset-013.png",
+      "alt": "Símbolo de una marca de alimentos o bebidas",
+      "answer": "M&M's",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: m&ms.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "empresas-cadenas-comida-014",
+      "type": "image",
+      "image": "/media/empresas-cadenas-comida/asset-014.png",
+      "alt": "Símbolo de una marca de alimentos o bebidas",
+      "answer": "KFC",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: kfc.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "empresas-cadenas-comida-015",
+      "type": "image",
+      "image": "/media/empresas-cadenas-comida/asset-015.png",
+      "alt": "Símbolo de una marca de alimentos o bebidas",
+      "answer": "Imperial",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: imperial.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "empresas-cadenas-comida-016",
+      "type": "image",
+      "image": "/media/empresas-cadenas-comida/asset-016.png",
+      "alt": "Símbolo de una marca de alimentos o bebidas",
+      "answer": "Dos Pinos",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: dos_pinos.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "empresas-cadenas-comida-017",
+      "type": "image",
+      "image": "/media/empresas-cadenas-comida/asset-017.png",
+      "alt": "Símbolo de una marca de alimentos o bebidas",
+      "answer": "Heineken",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: heineken.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "empresas-cadenas-comida-018",
+      "type": "image",
+      "image": "/media/empresas-cadenas-comida/asset-018.png",
+      "alt": "Símbolo de una marca de alimentos o bebidas",
+      "answer": "Oreo",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: oreo.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "empresas-cadenas-comida-019",
+      "type": "image",
+      "image": "/media/empresas-cadenas-comida/asset-019.png",
+      "alt": "Símbolo de una marca de alimentos o bebidas",
+      "answer": "Coca-Cola",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: coca_cola.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "empresas-cadenas-comida-020",
+      "type": "image",
+      "image": "/media/empresas-cadenas-comida/asset-020.png",
+      "alt": "Símbolo de una marca de alimentos o bebidas",
+      "answer": "Sprite",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: sprite.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "empresas-cadenas-comida-021",
+      "type": "image",
+      "image": "/media/empresas-cadenas-comida/asset-021.png",
+      "alt": "Símbolo de una marca de alimentos o bebidas",
+      "answer": "Fanta",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: fanta.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "empresas-cadenas-comida-022",
+      "type": "image",
+      "image": "/media/empresas-cadenas-comida/asset-022.png",
+      "alt": "Símbolo de una marca de alimentos o bebidas",
+      "answer": "Dr Pepper",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: dr_pepper.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "empresas-cadenas-comida-023",
+      "type": "image",
+      "image": "/media/empresas-cadenas-comida/asset-023.png",
+      "alt": "Símbolo de una marca de alimentos o bebidas",
+      "answer": "Gatorade",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: gatorade.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "empresas-cadenas-comida-024",
+      "type": "image",
+      "image": "/media/empresas-cadenas-comida/asset-024.png",
+      "alt": "Símbolo de una marca de alimentos o bebidas",
+      "answer": "Monster Energy",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: monster.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "empresas-cadenas-comida-025",
+      "type": "image",
+      "image": "/media/empresas-cadenas-comida/asset-025.png",
+      "alt": "Símbolo de una marca de alimentos o bebidas",
+      "answer": "Doritos",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: doritos.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "empresas-cadenas-comida-026",
+      "type": "image",
+      "image": "/media/empresas-cadenas-comida/asset-026.png",
+      "alt": "Símbolo de una marca de alimentos o bebidas",
+      "answer": "Lay's",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: lays.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "empresas-cadenas-comida-027",
+      "type": "image",
+      "image": "/media/empresas-cadenas-comida/asset-027.png",
+      "alt": "Símbolo de una marca de alimentos o bebidas",
+      "answer": "Cheetos",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: cheetos.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "empresas-cadenas-comida-028",
+      "type": "image",
+      "image": "/media/empresas-cadenas-comida/asset-028.png",
+      "alt": "Símbolo de una marca de alimentos o bebidas",
+      "answer": "Ruffles",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: ruffles.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "empresas-cadenas-comida-029",
+      "type": "image",
+      "image": "/media/empresas-cadenas-comida/asset-029.png",
+      "alt": "Símbolo de una marca de alimentos o bebidas",
+      "answer": "Skittles",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: skittles.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "empresas-cadenas-comida-030",
+      "type": "image",
+      "image": "/media/empresas-cadenas-comida/asset-030.png",
+      "alt": "Símbolo de una marca de alimentos o bebidas",
+      "answer": "Reese's",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: reeses.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "empresas-cadenas-comida-031",
+      "type": "image",
+      "image": "/media/empresas-cadenas-comida/asset-031.png",
+      "alt": "Símbolo de una marca de alimentos o bebidas",
+      "answer": "Hershey's",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: hersheys.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "empresas-cadenas-comida-032",
+      "type": "image",
+      "image": "/media/empresas-cadenas-comida/asset-032.png",
+      "alt": "Símbolo de una marca de alimentos o bebidas",
+      "answer": "Snickers",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: snickers.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "empresas-cadenas-comida-033",
+      "type": "image",
+      "image": "/media/empresas-cadenas-comida/asset-033.png",
+      "alt": "Símbolo de una marca de alimentos o bebidas",
+      "answer": "Twix",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: twix.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "empresas-cadenas-comida-034",
+      "type": "image",
+      "image": "/media/empresas-cadenas-comida/asset-034.png",
+      "alt": "Símbolo de una marca de alimentos o bebidas",
+      "answer": "Kit Kat",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: kit_kat.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "empresas-cadenas-comida-035",
+      "type": "image",
+      "image": "/media/empresas-cadenas-comida/asset-035.png",
+      "alt": "Símbolo de una marca de alimentos o bebidas",
+      "answer": "Ferrero Rocher",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: ferrero_roche.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "empresas-cadenas-comida-036",
+      "type": "image",
+      "image": "/media/empresas-cadenas-comida/asset-036.png",
+      "alt": "Símbolo de una marca de alimentos o bebidas",
+      "answer": "Kinder",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: kinder.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "empresas-cadenas-comida-037",
+      "type": "image",
+      "image": "/media/empresas-cadenas-comida/asset-037.png",
+      "alt": "Símbolo de una marca de alimentos o bebidas",
+      "answer": "Ritz",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: ritz.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "empresas-cadenas-comida-038",
+      "type": "image",
+      "image": "/media/empresas-cadenas-comida/asset-038.png",
+      "alt": "Símbolo de una marca de alimentos o bebidas",
+      "answer": "Nutella",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: nutella.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "empresas-cadenas-comida-039",
+      "type": "image",
+      "image": "/media/empresas-cadenas-comida/asset-039.png",
+      "alt": "Símbolo de una marca de alimentos o bebidas",
+      "answer": "Froot Loops",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: froot_loops.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "empresas-cadenas-comida-040",
+      "type": "image",
+      "image": "/media/empresas-cadenas-comida/asset-040.png",
+      "alt": "Símbolo de una marca de alimentos o bebidas",
+      "answer": "Heinz",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: heinz.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "empresas-cadenas-comida-041",
+      "type": "image",
+      "image": "/media/empresas-cadenas-comida/asset-041.png",
+      "alt": "Símbolo de una marca de alimentos o bebidas",
+      "answer": "Hellmann's",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: hellmans.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "empresas-cadenas-comida-042",
+      "type": "image",
+      "image": "/media/empresas-cadenas-comida/asset-042.png",
+      "alt": "Símbolo de una marca de alimentos o bebidas",
+      "answer": "Kraft",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: kraft.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "empresas-cadenas-comida-043",
+      "type": "image",
+      "image": "/media/empresas-cadenas-comida/asset-043.png",
+      "alt": "Símbolo de una marca de alimentos o bebidas",
+      "answer": "Campbell's",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: campbells.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "empresas-cadenas-comida-044",
+      "type": "image",
+      "image": "/media/empresas-cadenas-comida/asset-044.png",
+      "alt": "Símbolo de una marca de alimentos o bebidas",
+      "answer": "Maggi",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: maggi.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "empresas-cadenas-comida-045",
+      "type": "image",
+      "image": "/media/empresas-cadenas-comida/asset-045.png",
+      "alt": "Símbolo de una marca de alimentos o bebidas",
+      "answer": "Nestlé",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: nestle.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "empresas-cadenas-comida-046",
+      "type": "image",
+      "image": "/media/empresas-cadenas-comida/asset-046.png",
+      "alt": "Símbolo de una marca de alimentos o bebidas",
+      "answer": "Bimbo",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: bimbo.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "empresas-cadenas-comida-047",
+      "type": "image",
+      "image": "/media/empresas-cadenas-comida/asset-047.png",
+      "alt": "Símbolo de una marca de alimentos o bebidas",
+      "answer": "Wendy's",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: wendys.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "empresas-cadenas-comida-048",
+      "type": "image",
+      "image": "/media/empresas-cadenas-comida/asset-048.png",
+      "alt": "Símbolo de una marca de alimentos o bebidas",
+      "answer": "Little Caesars",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: little_ceasers.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "empresas-cadenas-comida-049",
+      "type": "image",
+      "image": "/media/empresas-cadenas-comida/asset-049.png",
+      "alt": "Símbolo de una marca de alimentos o bebidas",
+      "answer": "Dunkin'",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: dunkins.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "empresas-cadenas-comida-050",
+      "type": "image",
+      "image": "/media/empresas-cadenas-comida/asset-050.png",
+      "alt": "Símbolo de una marca de alimentos o bebidas",
+      "answer": "Krispy Kreme",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: krispy_kreme.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "empresas-cadenas-comida-051",
+      "type": "image",
+      "image": "/media/empresas-cadenas-comida/asset-051.png",
+      "alt": "Símbolo de una marca de alimentos o bebidas",
+      "answer": "Baskin-Robbins",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: baskin_robbins.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "empresas-cadenas-comida-052",
+      "type": "image",
+      "image": "/media/empresas-cadenas-comida/asset-052.png",
+      "alt": "Símbolo de una marca de alimentos o bebidas",
+      "answer": "Denny's",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: dennys.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "empresas-cadenas-comida-053",
+      "type": "image",
+      "image": "/media/empresas-cadenas-comida/asset-053.png",
+      "alt": "Símbolo de una marca de alimentos o bebidas",
+      "answer": "Chipotle",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: chipotle.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "empresas-cadenas-comida-054",
+      "type": "image",
+      "image": "/media/empresas-cadenas-comida/asset-054.png",
+      "alt": "Símbolo de una marca de alimentos o bebidas",
+      "answer": "Carl's Jr.",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: carls_jr.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "empresas-cadenas-comida-055",
+      "type": "image",
+      "image": "/media/empresas-cadenas-comida/asset-055.png",
+      "alt": "Símbolo de una marca de alimentos o bebidas",
+      "answer": "Papa John's",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: papa_johns.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "empresas-cadenas-comida-056",
+      "type": "image",
+      "image": "/media/empresas-cadenas-comida/asset-056.png",
+      "alt": "Símbolo de una marca de alimentos o bebidas",
+      "answer": "Kellogg's",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: kelloggs.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "empresas-cadenas-comida-057",
+      "type": "image",
+      "image": "/media/empresas-cadenas-comida/asset-057.png",
+      "alt": "Símbolo de una marca de alimentos o bebidas",
+      "answer": "Burger King",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: burger_king.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "empresas-cadenas-comida-058",
+      "type": "image",
+      "image": "/media/empresas-cadenas-comida/asset-058.png",
+      "alt": "Símbolo de una marca de alimentos o bebidas",
+      "answer": "7UP",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: 7up.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "empresas-cadenas-comida-059",
+      "type": "image",
+      "image": "/media/empresas-cadenas-comida/asset-059.png",
+      "alt": "Símbolo de una marca de alimentos o bebidas",
+      "answer": "Powerade",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: powerade.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "empresas-cadenas-comida-060",
+      "type": "image",
+      "image": "/media/empresas-cadenas-comida/asset-060.png",
+      "alt": "Símbolo de una marca de alimentos o bebidas",
+      "answer": "Tropical",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: tropical.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "empresas-cadenas-comida-061",
+      "type": "image",
+      "image": "/media/empresas-cadenas-comida/asset-061.png",
+      "alt": "Símbolo de una marca de alimentos o bebidas",
+      "answer": "Arizona",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: arizona.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "empresas-cadenas-comida-062",
+      "type": "image",
+      "image": "/media/empresas-cadenas-comida/asset-062.png",
+      "alt": "Símbolo de una marca de alimentos o bebidas",
+      "answer": "Nescafé",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: nescafe.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "empresas-cadenas-comida-063",
+      "type": "image",
+      "image": "/media/empresas-cadenas-comida/asset-063.png",
+      "alt": "Símbolo de una marca de alimentos o bebidas",
+      "answer": "Gallito",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: gallito.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "empresas-cadenas-comida-064",
+      "type": "image",
+      "image": "/media/empresas-cadenas-comida/asset-064.png",
+      "alt": "Símbolo de una marca de alimentos o bebidas",
+      "answer": "Tosty",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: tosty.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "empresas-cadenas-comida-065",
+      "type": "image",
+      "image": "/media/empresas-cadenas-comida/asset-065.png",
+      "alt": "Símbolo de una marca de alimentos o bebidas",
+      "answer": "Pipasa",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: pipasa.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "empresas-cadenas-comida-066",
+      "type": "image",
+      "image": "/media/empresas-cadenas-comida/asset-066.png",
+      "alt": "Símbolo de una marca de alimentos o bebidas",
+      "answer": "Tío Pelón",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: tio_pelon.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "empresas-cadenas-comida-067",
+      "type": "image",
+      "image": "/media/empresas-cadenas-comida/asset-067.png",
+      "alt": "Símbolo de una marca de alimentos o bebidas",
+      "answer": "Suli",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: suli.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "empresas-cadenas-comida-068",
+      "type": "image",
+      "image": "/media/empresas-cadenas-comida/asset-068.png",
+      "alt": "Símbolo de una marca de alimentos o bebidas",
+      "answer": "Musmanni",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: musmani.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "empresas-cadenas-comida-069",
+      "type": "image",
+      "image": "/media/empresas-cadenas-comida/asset-069.png",
+      "alt": "Símbolo de una marca de alimentos o bebidas",
+      "answer": "Spoon",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: spoon.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "empresas-cadenas-comida-070",
+      "type": "image",
+      "image": "/media/empresas-cadenas-comida/asset-070.png",
+      "alt": "Símbolo de una marca de alimentos o bebidas",
+      "answer": "Cinta Azul",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: cinta_azul.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "empresas-cadenas-comida-071",
+      "type": "image",
+      "image": "/media/empresas-cadenas-comida/asset-071.png",
+      "alt": "Símbolo de una marca de alimentos o bebidas",
+      "answer": "Jack's",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: jacks.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "empresas-cadenas-comida-072",
+      "type": "image",
+      "image": "/media/empresas-cadenas-comida/asset-072.png",
+      "alt": "Símbolo de una marca de alimentos o bebidas",
+      "answer": "Yummies",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: yummies.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "empresas-cadenas-comida-073",
+      "type": "image",
+      "image": "/media/empresas-cadenas-comida/asset-073.png",
+      "alt": "Símbolo de una marca de alimentos o bebidas",
+      "answer": "Rosti",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: rosti.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "empresas-cadenas-comida-074",
+      "type": "image",
+      "image": "/media/empresas-cadenas-comida/asset-074.png",
+      "alt": "Símbolo de una marca de alimentos o bebidas",
+      "answer": "Cosechas",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: cosechas.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "empresas-cadenas-comida-075",
+      "type": "image",
+      "image": "/media/empresas-cadenas-comida/asset-075.png",
+      "alt": "Símbolo de una marca de alimentos o bebidas",
+      "answer": "Roma",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: roma.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "empresas-cadenas-comida-076",
+      "type": "image",
+      "image": "/media/empresas-cadenas-comida/asset-076.png",
+      "alt": "Símbolo de una marca de alimentos o bebidas",
+      "answer": "Numar",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: numar.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "empresas-cadenas-comida-077",
+      "type": "image",
+      "image": "/media/empresas-cadenas-comida/asset-077.png",
+      "alt": "Símbolo de una marca de alimentos o bebidas",
+      "answer": "Café Britt",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: cafe_britt.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "empresas-cadenas-comida-078",
+      "type": "image",
+      "image": "/media/empresas-cadenas-comida/asset-078.png",
+      "alt": "Símbolo de una marca de alimentos o bebidas",
+      "answer": "Tesoro del Mar",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: tesoro_del_mar.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "empresas-cadenas-comida-079",
+      "type": "image",
+      "image": "/media/empresas-cadenas-comida/asset-079.png",
+      "alt": "Símbolo de una marca de alimentos o bebidas",
+      "answer": "Café 1820",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: cafe_1820.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "empresas-cadenas-comida-080",
+      "type": "image",
+      "image": "/media/empresas-cadenas-comida/asset-080.png",
+      "alt": "Símbolo de una marca de alimentos o bebidas",
+      "answer": "Lisano",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: lisano.png",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    }
+  ]
 }

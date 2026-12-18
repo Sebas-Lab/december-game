@@ -4,9 +4,9 @@ const fs = require("node:fs");
 const path = require("node:path");
 
 const ROOT = path.resolve(__dirname, "..");
-const DECKS = ["marcas-carros", "comidas", "dispositivos-tecnologicos", "electrodomesticos", "objetos-hogar", "personas-influyentes", "partes-items-carro", "animales", "verduras-vegetales", "personajes-harry-potter", "dragon-ball-z", "consolas"];
+const DECKS = ["marcas-carros", "dispositivos-tecnologicos", "electrodomesticos", "objetos-hogar", "personas-influyentes", "partes-items-carro", "animales", "verduras-vegetales", "personajes-harry-potter", "dragon-ball-z", "consolas"];
 
-test("Los doce mazos visuales integrados tienen 40 imágenes neutrales listas para Normal", () => {
+test("Los once mazos visuales integrados activos tienen 40 imágenes neutrales listas para Normal", () => {
   const catalog = JSON.parse(fs.readFileSync(path.join(ROOT, "content/catalog.json"), "utf8"));
 
   for (const id of DECKS) {
@@ -46,7 +46,7 @@ test("Los doce mazos visuales integrados tienen 40 imágenes neutrales listas pa
       const bytes = fs.readFileSync(imagePath);
       if (/\.png$/i.test(filename)) {
         assert.equal(bytes.toString("hex", 0, 8), "89504e470d0a1a0a", `${id}/${filename} PNG signature`);
-        if (["marcas-carros", "comidas", "dispositivos-tecnologicos", "electrodomesticos", "objetos-hogar", "personas-influyentes", "animales", "consolas"].includes(id)) {
+        if (["marcas-carros", "dispositivos-tecnologicos", "electrodomesticos", "objetos-hogar", "personas-influyentes", "animales", "consolas"].includes(id)) {
           assert.deepEqual([bytes.readUInt32BE(16), bytes.readUInt32BE(20)], [1920, 1080], `${id}/${filename} dimensions`);
         }
         if (id === "partes-items-carro") {
@@ -64,8 +64,8 @@ test("Los doce mazos visuales integrados tienen 40 imágenes neutrales listas pa
     assert.equal((sources.match(/^\| `(?:asset-\d{3}\.(?:png|jpe?g)|shared-asset-\d{3}\.png)`/gm) || []).length, 40);
   }
 
-  assert.equal(catalog.categories.find(item => item.id === "personajes-harry-potter").name, "Mundo de Harry Potter");
-  assert.equal(catalog.categories.find(item => item.id === "dragon-ball-z").name, "Mundo de Dragon Ball");
+  assert.equal(catalog.categories.find(item => item.id === "personajes-harry-potter").name, "Universo Harry Potter");
+  assert.equal(catalog.categories.find(item => item.id === "dragon-ball-z").name, "Universo Dragon Ball");
   assert.equal(catalog.categories.find(item => item.id === "dragon-ball-z").scope, "Incluye personajes, lugares, técnicas y objetos de Dragon Ball Z; excluye Dragon Ball Super.");
   const vegetables = JSON.parse(fs.readFileSync(path.join(ROOT, "content/decks/verduras-vegetales/cards.json"), "utf8"));
   assert.equal(vegetables.cards[9].answer, "Aguacate");

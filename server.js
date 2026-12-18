@@ -4,7 +4,7 @@ const path = require("node:path");
 const os = require("node:os");
 const { randomBytes, timingSafeEqual } = require("node:crypto");
 const { CONTENT_DIR, PUBLIC_DIR, SOUNDS_DIR, loadContent, resolveVerseCard } = require("./lib/content");
-const { cardsAtCurrentDifficulty, isDeckPlayable } = require("./lib/game-rules");
+const { cardsAtCurrentDifficulty, isDeckPlayable, shuffledCardsByDifficulty } = require("./lib/game-rules");
 
 const PORT = Number(process.env.PORT) || 3000;
 const PUBLIC_HOST_MODE = process.env.PUBLIC_HOST_MODE === "true";
@@ -13,12 +13,29 @@ const HOST_TOKEN = process.env.HOST_TOKEN || randomBytes(18).toString("hex");
 const USAGE_FILE = PERSIST_DECK_USAGE
   ? path.resolve(process.env.DECK_USAGE_FILE || path.join(__dirname, "data", "deck-usage.json"))
   : null;
-const ANSWER_REVEAL_MS = 800;
+const ANSWER_REVEAL_MS = Math.max(1, Number(process.env.ANSWER_REVEAL_MS) || 800);
 const PASS_REVEAL_MS = 1_500;
+const HYMNS_REVEAL_MS = Math.max(1, Number(process.env.HYMNS_REVEAL_MS) || 3_000);
+const MIN_AUDIO_LISTEN_MS = 3_000;
+const DEFAULT_MAX_ATTEMPTS = 2;
+const DEFAULT_POINTS_TO_WIN = 7;
+const GAME_MODES = new Set(["duel", "free-for-all", "attempts"]);
+const COUNTDOWN_STEP_MS = Math.max(1, Number(process.env.COUNTDOWN_STEP_MS) || 1_000);
+const configuredCountdownLeadIn = Number(process.env.COUNTDOWN_LEAD_IN_MS);
+const COUNTDOWN_LEAD_IN_MS = Number.isFinite(configuredCountdownLeadIn) && configuredCountdownLeadIn >= 0 ? configuredCountdownLeadIn : 300;
+const COUNTDOWN_DURATION_MS = COUNTDOWN_STEP_MS * 3;
+const START_CUE_MS = Math.min(800, COUNTDOWN_STEP_MS);
 const MEDIA_ROUTE = /^\/media\/(?:[a-zA-Z0-9_-]|%[0-9a-f]{2})+(?:\/(?:[a-zA-Z0-9_-]|%[0-9a-f]{2})+)*\.(?:jpe?g|png|webp)$/i;
+const AUDIO_ROUTE = /^\/audio\/([a-z0-9]+(?:-[a-z0-9]+)*)\/track-(\d{3})\.mp3$/i;
 const content = loadContent();
 
 for (const error of content.errors) console.error(`[contenido] ${error}`);
+
+function numericInput(value) {
+  if (typeof value === "number") return value;
+  if (typeof value === "string" && value.trim()) return Number(value);
+  return Number.NaN;
+}
 
 function hasHostAccess(req, url) {
   if (PUBLIC_HOST_MODE) return true;
@@ -50,6 +67,27 @@ function readUsageStore() {
 }
 
 let usedCardIdsByCategory = readUsageStore();
+const shuffledCardOrderByCategory = new Map();
+const previousShuffleOrderByCategory = new Map();
+const preparedShuffleByCategory = new Set();
+
+function prepareCategoryShuffle(category) {
+  const deck = content.decksById.get(category.id);
+  if (!deck) return;
+  const used = usedSetFor(category.id);
+  const available = deck.cards.filter((card) => !used.has(card.id));
+  const previousOrder = previousShuffleOrderByCategory.get(category.id) || shuffledCardOrderByCategory.get(category.id) || [];
+  const order = shuffledCardsByDifficulty(available, {
+    difficultyMode: category.difficultyMode,
+    progressionStyle: category.progressionStyle || "stepped",
+    allowUnratedTail: Boolean(category.allowUnratedTail),
+    shuffleFixed: Boolean(category.shuffleFixed),
+    previousOrder,
+  }).map((card) => card.id);
+  shuffledCardOrderByCategory.set(category.id, order);
+  previousShuffleOrderByCategory.set(category.id, order);
+  preparedShuffleByCategory.add(category.id);
+}
 
 function persistUsageStore() {
   if (!PERSIST_DECK_USAGE) return;
@@ -90,12 +128,18 @@ function categorySummary(category) {
   const minimumNormalCards = category.minimumNormalCards ?? content.catalog.minimumNormalCards ?? 40;
   const invalid = content.invalidCategoryIds.has(category.id);
   const pilotOnly = Boolean(category.pilotOnly);
-  const normalPlayable = isDeckPlayable(category, { availableCards, minimumNormalCards, invalid, mode: "normal" });
-  const testPlayable = isDeckPlayable(category, { availableCards, minimumNormalCards, invalid, mode: "test" });
+  const activationPending = Boolean(category.activationPending);
+  const freeForAllPlayable = !activationPending && category.gameMode === "free-for-all" && !invalid && totalCards >= targetCards && availableCards > 0;
+  const normalPlayable = !activationPending && category.gameMode !== "free-for-all" && isDeckPlayable(category, { availableCards, minimumNormalCards, invalid, mode: "normal" });
+  const testPlayable = !activationPending && category.gameMode !== "free-for-all" && isDeckPlayable(category, { availableCards, minimumNormalCards, invalid, mode: "test" });
+  const availableForGameModes = !activationPending && !invalid && availableCards > 0
+    && (totalCards >= targetCards || normalPlayable || testPlayable || freeForAllPlayable);
   let readiness = "planned";
   if (invalid) readiness = "invalid";
+  else if (activationPending) readiness = "planned";
   else if (totalCards > 0 && availableCards === 0) readiness = "exhausted";
   else if (totalCards === 0) readiness = "planned";
+  else if (freeForAllPlayable) readiness = "ready";
   else if (pilotOnly || (availableCards < minimumNormalCards && category.pilotAllowed)) readiness = "pilot";
   else if (availableCards >= minimumNormalCards && totalCards >= targetCards) readiness = "ready";
   else if (availableCards >= minimumNormalCards) readiness = "partial";
@@ -104,10 +148,15 @@ function categorySummary(category) {
     id: category.id,
     name: category.name,
     mode: category.mode,
+    gameMode: category.gameMode || null,
+    legacyGameMode: category.gameMode || null,
+    supportedGameModes: availableForGameModes ? [...GAME_MODES] : [],
     difficultyMode: category.difficultyMode,
     progressionStyle: category.progressionStyle || "stepped",
+    shuffleFixed: Boolean(category.shuffleFixed),
     supportsEra: Boolean(category.supportsEra),
     scope: category.scope || null,
+    section: category.section || null,
     targetCards,
     minimumNormalCards,
     totalCards,
@@ -116,8 +165,11 @@ function categorySummary(category) {
     readiness,
     pilotAllowed: Boolean(category.pilotAllowed),
     pilotOnly,
+    activationPending,
     normalPlayable,
     testPlayable,
+    freeForAllPlayable,
+    availableForGameModes,
   };
 }
 
@@ -138,9 +190,18 @@ function selectAvailableCard(category) {
     usedCount,
     difficultyMode: category.difficultyMode,
     progressionStyle: category.progressionStyle || "stepped",
+    allowUnratedTail: Boolean(category.allowUnratedTail),
   });
 
-  const card = available[Math.floor(Math.random() * available.length)];
+  const order = shuffledCardOrderByCategory.get(category.id);
+  const eligibleIds = new Set(available.map((card) => card.id));
+  let card = order?.length
+    ? available.find((candidate) => candidate.id === order.find((cardId) => eligibleIds.has(cardId)))
+    : null;
+  if (!card) {
+    const index = Math.floor(Math.random() * available.length);
+    card = available[index];
+  }
   used.add(card.id);
   try {
     persistUsageStore();
@@ -151,14 +212,26 @@ function selectAvailableCard(category) {
   return card;
 }
 
+function selectNextFreeForAllCard(category) {
+  if (!category || content.invalidCategoryIds.has(category.id)) return null;
+  return selectAvailableCard(category);
+}
+
 function resolveCard(categoryId, cardId) {
   const card = cardsFor(categoryId).find((candidate) => candidate.id === cardId);
   if (!card) return null;
   if (card.sourceId) {
-    const resolved = resolveVerseCard(card, content.sourcesById);
+    const category = content.categoriesById.get(categoryId);
+    const resolved = resolveVerseCard(card, content.sourcesById, { answerScope: category?.answerScope || null });
     return resolved ? { ...card, ...resolved } : null;
   }
   return { ...card, acceptedAnswers: Array.isArray(card.acceptedAnswers) ? card.acceptedAnswers : [] };
+}
+
+function publicAudioUrl(categoryId, card) {
+  if (card?.type !== "audio") return null;
+  const trackIndex = cardsFor(categoryId).findIndex((candidate) => candidate.id === card.id);
+  return trackIndex >= 0 ? `/audio/${categoryId}/track-${String(trackIndex + 1).padStart(3, "0")}.mp3` : null;
 }
 
 function createWaitingState(version = 0) {
@@ -166,9 +239,22 @@ function createWaitingState(version = 0) {
     status: "waiting",
     version,
     categoryId: null,
-    mode: null,
+    gameMode: null,
+    legacyMode: null,
+    maxAttempts: null,
+    pointsToWin: null,
+    winner: null,
     gameId: null,
     currentCardId: null,
+    imageSequence: 0,
+    imageLoadStatus: null,
+    audioPlaySequence: 0,
+    audioPlaybackStatus: null,
+    audioPlaybackStartedAt: null,
+    audioPlaybackEndedAt: null,
+    audioPlaybackId: null,
+    audioPlaybackClientId: null,
+    audioPlaybackClientStartedAt: null,
     durationSeconds: 40,
     players: [
       { name: "", remainingMs: 40_000 },
@@ -184,6 +270,21 @@ function createWaitingState(version = 0) {
 }
 
 let gameState = createWaitingState();
+const actionResponseCache = new Map();
+
+function resetImageLoad(card) {
+  gameState.imageSequence = (gameState.imageSequence || 0) + 1;
+  gameState.imageLoadStatus = card?.type === "image" ? "pending" : null;
+}
+
+function resetAudioPlayback(card) {
+  gameState.audioPlaybackStatus = card?.type === "audio" ? "pending" : null;
+  gameState.audioPlaybackStartedAt = null;
+  gameState.audioPlaybackEndedAt = null;
+  gameState.audioPlaybackId = null;
+  gameState.audioPlaybackClientId = null;
+  gameState.audioPlaybackClientStartedAt = null;
+}
 
 function visibleSeconds(remainingMs) {
   return Math.max(0, Math.ceil(remainingMs / 1_000));
@@ -192,6 +293,7 @@ function visibleSeconds(remainingMs) {
 function exhaustCurrentDeck() {
   gameState.status = "deck_exhausted";
   gameState.currentCardId = null;
+  resetImageLoad(null);
   gameState.revealedAnswer = null;
   gameState.revealOutcome = null;
   gameState.revealUntil = null;
@@ -201,7 +303,50 @@ function exhaustCurrentDeck() {
 }
 
 function updateGame(now = Date.now()) {
+  if (gameState.status === "countdown") {
+    if (now - gameState.countdownStartedAt >= COUNTDOWN_DURATION_MS) {
+      gameState.status = "playing";
+      gameState.countdownCueUntil = now + START_CUE_MS;
+      const firstCard = resolveCard(gameState.categoryId, gameState.currentCardId);
+      gameState.lastClockAt = gameState.gameMode === "duel" && ["audio", "image"].includes(firstCard?.type) ? null : now;
+      gameState.version++;
+    }
+    return;
+  }
   if (gameState.status !== "playing") return;
+
+  if (gameState.gameMode === "free-for-all") {
+    if (gameState.revealUntil !== null && now >= gameState.revealUntil) {
+      let nextCard;
+      try {
+        nextCard = selectNextFreeForAllCard(content.categoriesById.get(gameState.categoryId), gameState.currentCardId);
+      } catch (error) {
+        console.error(`[mazo] No se pudo guardar el uso de una tarjeta: ${error.message}`);
+        gameState.status = "storage_error";
+        gameState.currentCardId = null;
+        gameState.revealedAnswer = null;
+        gameState.revealOutcome = null;
+        gameState.revealUntil = null;
+        gameState.lastClockAt = null;
+        gameState.version++;
+        return;
+      }
+      if (!nextCard) {
+        exhaustCurrentDeck();
+        return;
+      }
+      gameState.currentCardId = nextCard.id;
+      resetImageLoad(nextCard);
+      gameState.audioPlaySequence++;
+      resetAudioPlayback(nextCard);
+      gameState.revealedAnswer = null;
+      gameState.revealOutcome = null;
+      gameState.revealUntil = null;
+      gameState.advanceTurnAfterReveal = false;
+      gameState.version++;
+    }
+    return;
+  }
 
   if (gameState.revealUntil !== null) {
     const failedReveal = gameState.revealOutcome === "pass";
@@ -214,6 +359,7 @@ function updateGame(now = Date.now()) {
       const currentSeconds = visibleSeconds(player.remainingMs);
       if (player.remainingMs === 0) {
         gameState.status = "finished";
+        gameState.winner = gameState.players[1 - gameState.activePlayerIndex]?.name || null;
         gameState.revealedAnswer = null;
         gameState.revealOutcome = null;
         gameState.revealUntil = null;
@@ -226,6 +372,17 @@ function updateGame(now = Date.now()) {
     }
 
     if (now >= gameState.revealUntil) {
+      if (gameState.gameMode === "attempts" && gameState.winner) {
+        gameState.status = "finished";
+        gameState.currentCardId = null;
+        gameState.revealedAnswer = null;
+        gameState.revealOutcome = null;
+        gameState.revealUntil = null;
+        gameState.advanceTurnAfterReveal = false;
+        gameState.lastClockAt = null;
+        gameState.version++;
+        return;
+      }
       let nextCard;
       try {
         nextCard = selectAvailableCard(content.categoriesById.get(gameState.categoryId));
@@ -251,13 +408,38 @@ function updateGame(now = Date.now()) {
       gameState.revealOutcome = null;
       gameState.revealUntil = null;
       gameState.advanceTurnAfterReveal = false;
-      if (advanceTurn) gameState.activePlayerIndex = 1 - gameState.activePlayerIndex;
+      if (advanceTurn) {
+        gameState.activePlayerIndex = 1 - gameState.activePlayerIndex;
+        if (gameState.gameMode === "attempts") {
+          gameState.players[gameState.activePlayerIndex].attemptsRemaining = gameState.maxAttempts;
+        }
+      }
       gameState.currentCardId = nextCard.id;
-      if (revealOutcome !== "pass" || gameState.lastClockAt === null) gameState.lastClockAt = now;
+      resetImageLoad(nextCard);
+      if (nextCard.type === "audio") gameState.audioPlaySequence++;
+      resetAudioPlayback(nextCard);
+      gameState.lastClockAt = gameState.gameMode === "duel" && !["audio", "image"].includes(nextCard.type)
+        ? (revealOutcome !== "pass" || gameState.lastClockAt === null ? now : gameState.lastClockAt)
+        : null;
       gameState.version++;
     }
     return;
   }
+
+  if (gameState.gameMode === "duel" && resolveCard(gameState.categoryId, gameState.currentCardId)?.type === "audio") {
+    if (gameState.audioPlaybackStatus === "ended"
+      && gameState.audioPlaybackStartedAt !== null
+      && now - gameState.audioPlaybackStartedAt >= MIN_AUDIO_LISTEN_MS) {
+      gameState.audioPlaybackStatus = "complete";
+      gameState.lastClockAt = now;
+      gameState.version++;
+    }
+    if (gameState.audioPlaybackStatus !== "complete") return;
+  }
+
+  if (gameState.gameMode !== "duel") return;
+  const currentCard = resolveCard(gameState.categoryId, gameState.currentCardId);
+  if (currentCard?.type === "image" && gameState.imageLoadStatus !== "ready") return;
 
   if (gameState.lastClockAt === null) {
     gameState.lastClockAt = now;
@@ -273,6 +455,7 @@ function updateGame(now = Date.now()) {
 
   if (player.remainingMs === 0) {
     gameState.status = "finished";
+    gameState.winner = gameState.players[1 - gameState.activePlayerIndex]?.name || null;
     gameState.revealedAnswer = null;
     gameState.revealOutcome = null;
     gameState.revealUntil = null;
@@ -287,12 +470,20 @@ function updateGame(now = Date.now()) {
 function publicState() {
   updateGame();
   const category = gameState.categoryId ? content.categoriesById.get(gameState.categoryId) : null;
-  const resolvedCard = gameState.currentCardId ? resolveCard(gameState.categoryId, gameState.currentCardId) : null;
+  const now = Date.now();
+  const canShowCard = gameState.status === "playing";
+  const resolvedCard = canShowCard && gameState.currentCardId ? resolveCard(gameState.categoryId, gameState.currentCardId) : null;
+  const audioListening = gameState.gameMode === "duel" && resolvedCard?.type === "audio"
+    && gameState.audioPlaybackStatus !== "complete";
   const phase = gameState.status === "playing"
-    ? (gameState.revealUntil === null ? "turn" : "revealing")
+    ? (gameState.revealUntil !== null ? "revealing" : audioListening ? "listening" : "turn")
     : gameState.status;
+  const countdownValue = gameState.status === "countdown"
+    ? now < gameState.countdownStartedAt ? null : String(Math.max(1, 3 - Math.floor((now - gameState.countdownStartedAt) / COUNTDOWN_STEP_MS)))
+    : gameState.status === "playing" && gameState.countdownCueUntil > now ? "¡YA!" : null;
   const isImage = resolvedCard?.type === "image";
   const isText = resolvedCard?.type === "text";
+  const audioUrl = publicAudioUrl(gameState.categoryId, resolvedCard);
 
   return {
     status: gameState.status,
@@ -300,18 +491,31 @@ function publicState() {
     version: gameState.version,
     categoryId: gameState.categoryId,
     category: category?.name || "",
-    mode: gameState.mode,
+    gameMode: gameState.gameMode,
+    mode: gameState.legacyMode,
+    maxAttempts: gameState.maxAttempts,
+    pointsToWin: gameState.pointsToWin,
+    winner: gameState.winner,
     gameId: gameState.gameId,
+    countdownStartedAt: gameState.countdownStartedAt || null,
+    countdownValue,
     durationSeconds: gameState.durationSeconds,
     players: gameState.players.map((player) => ({
       name: player.name,
-      remainingSeconds: visibleSeconds(player.remainingMs),
+      remainingSeconds: Number.isFinite(player.remainingMs) ? visibleSeconds(player.remainingMs) : null,
+      score: gameState.gameMode === "attempts" ? player.score : null,
+      attemptsRemaining: gameState.gameMode === "attempts" ? player.attemptsRemaining : null,
     })),
     activePlayerIndex: gameState.activePlayerIndex,
     cardType: resolvedCard?.type || null,
-    prompt: isText ? resolvedCard.prompt : null,
+    audioUrl,
+    audioPlaySequence: audioUrl ? gameState.audioPlaySequence : null,
+    audioPlaybackStatus: audioUrl ? gameState.audioPlaybackStatus : null,
+    imageSequence: isImage ? gameState.imageSequence : null,
+    imageLoadStatus: isImage ? gameState.imageLoadStatus : null,
+    prompt: isText || category?.imagePromptPublic ? resolvedCard?.prompt || null : null,
     image: isImage ? { src: resolvedCard.image, alt: resolvedCard.alt || "Imagen de la tarjeta" } : null,
-    // La respuesta solo se publica durante la breve fase posterior a Correcto.
+    // La respuesta solo se publica durante la breve fase posterior a una resolución.
     revealedAnswer: phase === "revealing" ? gameState.revealedAnswer : null,
     revealOutcome: phase === "revealing" ? gameState.revealOutcome : null,
   };
@@ -320,10 +524,18 @@ function publicState() {
 function privateHostState() {
   const state = publicState();
   const card = gameState.currentCardId ? resolveCard(gameState.categoryId, gameState.currentCardId) : null;
+  const category = gameState.categoryId ? content.categoriesById.get(gameState.categoryId) : null;
+  const deckProgress = category ? categorySummary(category) : { usedCards: 0, totalCards: 0 };
   return {
     ...state,
+    cardsUsed: deckProgress.usedCards,
+    totalCards: deckProgress.totalCards,
     correctAnswer: card?.answer || null,
+    audioTitle: card?.type === "audio" ? card.title || null : null,
+    audioArtist: card?.type === "audio" ? card.artist || null : null,
     acceptedAnswers: Array.isArray(card?.acceptedAnswers) ? card.acceptedAnswers : [],
+    answerReference: card?.reference || null,
+    hymnContinuation: gameState.categoryId === "himnos-coros-estrofa" ? card?.answer || null : null,
   };
 }
 
@@ -436,8 +648,13 @@ const server = http.createServer(async (req, res) => {
         image: card.image || null,
         alt: card.alt || null,
         prompt: card.prompt || null,
+        audioFile: card.audioFile || null,
+        title: card.title || null,
+        artist: card.artist || null,
+        metadataNeedsReview: Boolean(card.metadataNeedsReview),
         answer: card.answer,
         acceptedAnswers: Array.isArray(card.acceptedAnswers) ? card.acceptedAnswers : [],
+        reference: card.reference || null,
         difficulty: card.difficulty || null,
         year: card.year ?? null,
         yearContext: card.yearContext || null,
@@ -459,7 +676,7 @@ const server = http.createServer(async (req, res) => {
       sendJson(res, 403, { error: "Acceso al panel no autorizado." });
       return;
     }
-    if (gameState.status === "playing") {
+    if (["playing", "countdown"].includes(gameState.status)) {
       sendJson(res, 409, { error: "No se puede reiniciar un mazo durante una partida activa." });
       return;
     }
@@ -473,7 +690,7 @@ const server = http.createServer(async (req, res) => {
 
     try {
       const payload = await readJson(req);
-      if (gameState.status === "playing") {
+      if (["playing", "countdown"].includes(gameState.status)) {
         sendJson(res, 409, { error: "La partida se activó; no se reinició el mazo." });
         return;
       }
@@ -495,6 +712,7 @@ const server = http.createServer(async (req, res) => {
         usedCardIdsByCategory.set(categoryId, previousUsage);
         throw error;
       }
+      prepareCategoryShuffle(category);
       sendJson(res, 200, { reset: true, category: categorySummary(category) });
     } catch (error) {
       sendJson(res, 500, { error: error.message || "No se pudo guardar el reinicio del mazo." });
@@ -518,62 +736,121 @@ const server = http.createServer(async (req, res) => {
         ? payload.players.map((name) => String(name || "").trim())
         : [];
       const categoryId = String(payload.category || "");
-      const mode = String(payload.mode || "");
-      const durationSeconds = Number(payload.durationSeconds);
+      const hasExplicitGameMode = Object.hasOwn(payload, "gameMode");
+      let gameMode;
+      let legacyMode;
+      if (hasExplicitGameMode) {
+        if (typeof payload.gameMode !== "string" || !GAME_MODES.has(payload.gameMode)) {
+          sendJson(res, 400, { error: "Selecciona gameMode: duel, free-for-all o attempts." });
+          return;
+        }
+        gameMode = payload.gameMode;
+        legacyMode = gameMode === "duel" ? "normal" : gameMode;
+      } else {
+        legacyMode = String(payload.mode || "");
+        if (!["normal", "test", "free-for-all"].includes(legacyMode)) {
+          sendJson(res, 400, { error: "Indica gameMode o un modo de inicio compatible: normal, test o free-for-all." });
+          return;
+        }
+        gameMode = legacyMode === "free-for-all" ? "free-for-all" : "duel";
+      }
+
+      const durationSeconds = numericInput(payload.durationSeconds);
+      const maxAttempts = gameMode === "attempts"
+        ? (payload.maxAttempts === undefined ? DEFAULT_MAX_ATTEMPTS : numericInput(payload.maxAttempts))
+        : null;
+      const pointsToWin = gameMode === "attempts"
+        ? (payload.pointsToWin === undefined ? DEFAULT_POINTS_TO_WIN : numericInput(payload.pointsToWin))
+        : null;
       const category = content.categoriesById.get(categoryId);
       const summary = category ? categorySummary(category) : null;
+      const hasTwoPlayers = gameMode !== "free-for-all";
 
-      if (names.length !== 2 || names.some((name) => !name || name.length > 40)) {
+      if (hasTwoPlayers && (names.length !== 2 || names.some((name) => !name || name.length > 40))) {
         sendJson(res, 400, { error: "Escribe los nombres de los dos jugadores (máximo 40 caracteres)." });
         return;
       }
-      if (!Number.isInteger(durationSeconds) || durationSeconds < 5 || durationSeconds > 600) {
+      if (gameMode === "duel" && (!Number.isInteger(durationSeconds) || durationSeconds < 5 || durationSeconds > 600)) {
         sendJson(res, 400, { error: "El tiempo debe ser un número entero entre 5 y 600 segundos." });
         return;
       }
-      if (!["normal", "test"].includes(mode)) {
-        sendJson(res, 400, { error: "Selecciona una partida normal o el modo de prueba del anfitrión." });
+      if (gameMode === "attempts" && (!Number.isInteger(maxAttempts) || maxAttempts < 1)) {
+        sendJson(res, 400, { error: "Los intentos máximos deben ser un entero positivo." });
         return;
       }
-      const modeAllowed = mode === "normal" ? summary?.normalPlayable : summary?.testPlayable;
+      if (gameMode === "attempts" && (!Number.isInteger(pointsToWin) || pointsToWin < 1)) {
+        sendJson(res, 400, { error: "Los puntos para ganar deben ser un entero positivo." });
+        return;
+      }
+
+      const legacyPlayable = legacyMode === "free-for-all"
+        ? summary?.gameMode === "free-for-all" && summary?.freeForAllPlayable
+        : legacyMode === "normal" ? summary?.normalPlayable : summary?.testPlayable;
+      const modeAllowed = hasExplicitGameMode ? summary?.availableForGameModes : legacyPlayable;
       if (!category || !modeAllowed) {
         let reason;
         if (!summary) reason = "Esta categoría todavía no tiene un mazo disponible.";
         else if (summary.readiness === "invalid") reason = "El mazo tiene errores de validación y no se puede iniciar.";
-        else if (mode === "normal" && summary.pilotOnly) {
+        else if (summary.activationPending) reason = "Esta categoría está pendiente de activar su modo compatible.";
+        else if (!hasExplicitGameMode && legacyMode === "free-for-all" && summary.gameMode !== "free-for-all") reason = "Esta categoría no admite Todos contra todos en el modo de compatibilidad.";
+        else if (!hasExplicitGameMode && legacyMode !== "free-for-all" && summary.gameMode === "free-for-all") reason = "Esta categoría debe iniciarse con gameMode explícito o en Todos contra todos.";
+        else if (summary.readiness === "exhausted") reason = "El mazo está agotado. No se reinició automáticamente; usa Ver mazos para decidir qué hacer.";
+        else if (!hasExplicitGameMode && legacyMode === "normal" && summary.pilotOnly) {
           const missing = Math.max(0, summary.minimumNormalCards - summary.availableCards);
           reason = `Este mazo piloto tiene ${summary.availableCards} disponibles; faltan ${missing} para Normal. Selecciona Modo de prueba.`;
-        } else if (mode === "normal") {
+        } else if (!hasExplicitGameMode && legacyMode === "normal") {
           const missing = Math.max(0, summary.minimumNormalCards - summary.availableCards);
           reason = `Quedan ${summary.availableCards} tarjetas disponibles; faltan ${missing} para el mínimo normal de ${summary.minimumNormalCards}.`;
-        } else if (summary.readiness === "exhausted") reason = "El mazo está agotado. No se reinició automáticamente; usa Ver mazos para decidir qué hacer.";
-        else reason = "Esta categoría no está habilitada para el modo de prueba del anfitrión.";
+        } else reason = "Esta categoría todavía no tiene tarjetas disponibles para iniciar.";
         sendJson(res, 409, { error: reason });
         return;
       }
 
+      if (!preparedShuffleByCategory.has(categoryId)) prepareCategoryShuffle(category);
       const firstCard = selectAvailableCard(category);
       if (!firstCard) {
         sendJson(res, 409, { error: "El mazo se agotó antes de iniciar. No se reinició automáticamente." });
         return;
       }
+      preparedShuffleByCategory.delete(categoryId);
       const now = Date.now();
       gameState = {
-        status: "playing",
+        status: "countdown",
         version: gameState.version + 1,
         categoryId,
-        mode,
+        gameMode,
+        legacyMode,
+        maxAttempts,
+        pointsToWin,
+        winner: null,
         gameId: randomBytes(12).toString("hex"),
         currentCardId: firstCard.id,
-        durationSeconds,
-        players: names.map((name) => ({ name, remainingMs: durationSeconds * 1_000 })),
+        imageSequence: firstCard.type === "image" ? 1 : 0,
+        imageLoadStatus: firstCard.type === "image" ? "pending" : null,
+        audioPlaySequence: firstCard.type === "audio" ? 1 : 0,
+        audioPlaybackStatus: firstCard.type === "audio" ? "pending" : null,
+        audioPlaybackStartedAt: null,
+        audioPlaybackEndedAt: null,
+        audioPlaybackId: null,
+        audioPlaybackClientId: null,
+        audioPlaybackClientStartedAt: null,
+        countdownStartedAt: now + COUNTDOWN_LEAD_IN_MS,
+        countdownCueUntil: null,
+        durationSeconds: gameMode === "duel" ? durationSeconds : 0,
+        players: gameMode === "free-for-all" ? [] : names.map((name) => ({
+          name,
+          remainingMs: gameMode === "duel" ? durationSeconds * 1_000 : null,
+          score: 0,
+          attemptsRemaining: gameMode === "attempts" ? maxAttempts : null,
+        })),
         activePlayerIndex: 0,
         revealedAnswer: null,
         revealOutcome: null,
         revealUntil: null,
         advanceTurnAfterReveal: false,
-        lastClockAt: now,
+        lastClockAt: null,
       };
+      actionResponseCache.clear();
       sendJson(res, 200, privateHostState());
     } catch (error) {
       sendJson(res, 500, { error: error.message || "No se pudo iniciar la partida." });
@@ -592,8 +869,160 @@ const server = http.createServer(async (req, res) => {
     }
 
     gameState = createWaitingState(gameState.version + 1);
+    actionResponseCache.clear();
     // Preparar otra partida nunca reinicia las tarjetas usadas de ninguna categoría.
     sendJson(res, 200, publicState());
+    return;
+  }
+
+  if (req.method === "POST" && url.pathname === "/api/audio-playback") {
+    try {
+      const payload = await readJson(req);
+      if (!GAME_MODES.has(gameState.gameMode) || typeof payload.gameId !== "string"
+        || !Number.isInteger(payload.sequence) || typeof payload.clientId !== "string" || !payload.clientId
+        || typeof payload.playbackId !== "string" || !payload.playbackId
+        || !Number.isSafeInteger(payload.playbackStartedAt) || payload.playbackStartedAt < 1
+        || !["started", "ended", "error"].includes(payload.event)) {
+        sendJson(res, 400, { accepted: false, error: "Evento de reproducción inválido." });
+        return;
+      }
+
+      const now = Date.now();
+      updateGame(now);
+      const card = resolveCard(gameState.categoryId, gameState.currentCardId);
+      const matchesCurrentPlayback = gameState.status === "playing"
+        && payload.gameId === gameState.gameId
+        && payload.sequence === gameState.audioPlaySequence
+        && card?.type === "audio";
+      if (!matchesCurrentPlayback) {
+        sendJson(res, 409, { accepted: false, error: "La reproducción ya no corresponde a la tarjeta actual." });
+        return;
+      }
+
+      let accepted = true;
+      if (payload.event === "started") {
+        const sameScreen = gameState.audioPlaybackClientId === payload.clientId;
+        const isNewPlayback = gameState.audioPlaybackId !== payload.playbackId
+          || gameState.audioPlaybackClientStartedAt !== payload.playbackStartedAt;
+        const staleStart = sameScreen && Number.isSafeInteger(gameState.audioPlaybackClientStartedAt)
+          && payload.playbackStartedAt < gameState.audioPlaybackClientStartedAt;
+        if (gameState.audioPlaybackStatus === "complete" || staleStart) {
+          accepted = false;
+        } else if (gameState.audioPlaybackStatus === "playing" && !sameScreen) {
+          // Solo una pestaña pública controla la escucha de este audio a la vez.
+          accepted = false;
+        } else if (gameState.audioPlaybackStatus === "playing" && !isNewPlayback) {
+          // El mismo play() puede confirmarse más de una vez sin reiniciar la escucha.
+        } else if (gameState.audioPlaybackStatus === "pending" || gameState.audioPlaybackStatus === "error"
+          || sameScreen && isNewPlayback) {
+          gameState.audioPlaybackStatus = "playing";
+          gameState.audioPlaybackStartedAt = now;
+          gameState.audioPlaybackEndedAt = null;
+          gameState.audioPlaybackId = payload.playbackId;
+          gameState.audioPlaybackClientId = payload.clientId;
+          gameState.audioPlaybackClientStartedAt = payload.playbackStartedAt;
+          gameState.lastClockAt = null;
+          gameState.version++;
+        } else {
+          accepted = false;
+        }
+      } else if (payload.event === "ended") {
+        const ownsPlayback = gameState.audioPlaybackClientId === payload.clientId
+          && gameState.audioPlaybackId === payload.playbackId
+          && gameState.audioPlaybackClientStartedAt === payload.playbackStartedAt;
+        if (gameState.audioPlaybackStatus === "playing" && ownsPlayback) {
+          gameState.audioPlaybackStatus = gameState.gameMode === "duel" ? "ended" : "complete";
+          gameState.audioPlaybackEndedAt = now;
+          gameState.version++;
+        } else if (!((gameState.audioPlaybackStatus === "ended" || gameState.audioPlaybackStatus === "complete") && ownsPlayback)) {
+          accepted = false;
+        }
+      } else {
+        const ownsPlayback = gameState.audioPlaybackClientId === payload.clientId
+          && gameState.audioPlaybackId === payload.playbackId
+          && gameState.audioPlaybackClientStartedAt === payload.playbackStartedAt;
+        if (gameState.audioPlaybackStatus === "pending") {
+          gameState.audioPlaybackStatus = "error";
+          gameState.audioPlaybackStartedAt = null;
+          gameState.audioPlaybackEndedAt = null;
+          gameState.audioPlaybackId = payload.playbackId;
+          gameState.audioPlaybackClientId = payload.clientId;
+          gameState.audioPlaybackClientStartedAt = payload.playbackStartedAt;
+          gameState.lastClockAt = null;
+          gameState.version++;
+        } else if (gameState.audioPlaybackStatus === "error" && ownsPlayback) {
+          // Repetir el mismo aviso de error no crea nuevas transiciones.
+        } else if (gameState.audioPlaybackStatus === "playing" && ownsPlayback) {
+          gameState.audioPlaybackStatus = "error";
+          gameState.audioPlaybackEndedAt = null;
+          gameState.lastClockAt = null;
+          gameState.version++;
+        } else if (gameState.audioPlaybackStatus !== "error" || !ownsPlayback) {
+          accepted = false;
+        }
+      }
+
+      sendJson(res, 200, {
+        accepted,
+        gameId: gameState.gameId,
+        sequence: gameState.audioPlaySequence,
+        audioPlaybackStatus: gameState.audioPlaybackStatus,
+        state: publicState(),
+      });
+    } catch (error) {
+      sendJson(res, 500, { accepted: false, error: error.message || "No se pudo sincronizar la reproducción." });
+    }
+    return;
+  }
+
+  if (req.method === "POST" && url.pathname === "/api/image-display") {
+    try {
+      const payload = await readJson(req);
+      if (typeof payload.gameId !== "string" || !Number.isSafeInteger(payload.sequence) || payload.sequence < 1
+        || typeof payload.clientId !== "string" || !payload.clientId
+        || !["loading", "loaded", "error"].includes(payload.event)) {
+        sendJson(res, 400, { accepted: false, error: "Evento de imagen inválido." });
+        return;
+      }
+
+      const now = Date.now();
+      updateGame(now);
+      const card = resolveCard(gameState.categoryId, gameState.currentCardId);
+      if (gameState.status !== "playing" || payload.gameId !== gameState.gameId
+        || payload.sequence !== gameState.imageSequence || card?.type !== "image") {
+        sendJson(res, 409, { accepted: false, error: "La imagen ya no corresponde a la tarjeta actual." });
+        return;
+      }
+
+      let accepted = true;
+      if (payload.event === "loading") {
+        if (gameState.imageLoadStatus !== "pending") {
+          gameState.imageLoadStatus = "pending";
+          if (gameState.gameMode === "duel") gameState.lastClockAt = null;
+          gameState.version++;
+        }
+      } else if (payload.event === "loaded") {
+        if (gameState.imageLoadStatus !== "ready") {
+          gameState.imageLoadStatus = "ready";
+          if (gameState.gameMode === "duel" && gameState.revealUntil === null) gameState.lastClockAt = now;
+          gameState.version++;
+        }
+      } else if (gameState.imageLoadStatus !== "error") {
+        gameState.imageLoadStatus = "error";
+        if (gameState.gameMode === "duel") gameState.lastClockAt = null;
+        gameState.version++;
+      }
+
+      sendJson(res, 200, {
+        accepted,
+        gameId: gameState.gameId,
+        sequence: gameState.imageSequence,
+        imageLoadStatus: gameState.imageLoadStatus,
+        state: publicState(),
+      });
+    } catch (error) {
+      sendJson(res, 500, { accepted: false, error: error.message || "No se pudo sincronizar la imagen." });
+    }
     return;
   }
 
@@ -604,50 +1033,161 @@ const server = http.createServer(async (req, res) => {
     }
     try {
       const payload = await readJson(req);
+      const actionId = payload.actionId;
+      if (actionId !== undefined && (typeof actionId !== "string" || !actionId || actionId.length > 128)) {
+        sendJson(res, 400, { error: "actionId debe ser un identificador de texto de hasta 128 caracteres." });
+        return;
+      }
+      const needsActionId = (gameState.gameMode === "attempts" && ["wrong", "incorrect", "pass"].includes(payload.action))
+        || (gameState.gameMode === "free-for-all" && payload.action === "pass");
+      if (needsActionId && !actionId) {
+        sendJson(res, 400, { error: "Esta acción requiere actionId para evitar aplicar un reintento dos veces." });
+        return;
+      }
+      if (actionId && actionResponseCache.has(actionId)) {
+        sendJson(res, 200, actionResponseCache.get(actionId));
+        return;
+      }
+      const reply = (status, body) => {
+        if (status === 200 && actionId) {
+          if (actionResponseCache.size >= 256) actionResponseCache.delete(actionResponseCache.keys().next().value);
+          actionResponseCache.set(actionId, body);
+        }
+        sendJson(res, status, body);
+      };
       const now = Date.now();
       updateGame(now);
+      if (payload.action === "end-game" && ["playing", "countdown"].includes(gameState.status)) {
+        gameState.status = "finished";
+        gameState.currentCardId = null;
+        gameState.winner = null;
+        resetImageLoad(null);
+        resetAudioPlayback(null);
+        gameState.revealedAnswer = null;
+        gameState.revealOutcome = null;
+        gameState.revealUntil = null;
+        gameState.advanceTurnAfterReveal = false;
+        gameState.lastClockAt = null;
+        gameState.version++;
+        reply(200, privateHostState());
+        return;
+      }
       if (gameState.status !== "playing") {
         const message = gameState.status === "deck_exhausted"
           ? "El mazo se agotó. No se reinició automáticamente."
-          : "El duelo ya terminó.";
-        sendJson(res, 409, { error: message });
+          : "La partida ya terminó.";
+        reply(409, { error: message });
         return;
       }
       if (gameState.revealUntil !== null) {
-        sendJson(res, 409, { error: "Espera a que termine de mostrarse la respuesta." });
+        reply(409, { error: "Espera a que termine de mostrarse la respuesta." });
+        return;
+      }
+      if (payload.action === "pass" && gameState.gameMode === "attempts") {
+        reply(409, { error: "En Por intentos no se puede pasar; acierta o agota los intentos para cambiar de turno." });
+        return;
+      }
+      if (payload.action === "repeat-audio") {
+        if (!publicAudioUrl(gameState.categoryId, resolveCard(gameState.categoryId, gameState.currentCardId))) {
+          reply(409, { error: "Solo se puede repetir el audio de una tarjeta activa." });
+          return;
+        }
+        gameState.audioPlaySequence++;
+        resetAudioPlayback(resolveCard(gameState.categoryId, gameState.currentCardId));
+        if (gameState.gameMode === "duel") gameState.lastClockAt = null;
+        gameState.version++;
+        reply(200, privateHostState());
+        return;
+      }
+      if (payload.action === "retry-image") {
+        const card = resolveCard(gameState.categoryId, gameState.currentCardId);
+        if (card?.type !== "image" || gameState.imageLoadStatus !== "error") {
+          reply(409, { error: "Solo se puede reintentar una imagen que no se pudo cargar." });
+          return;
+        }
+        resetImageLoad(card);
+        if (gameState.gameMode === "duel") gameState.lastClockAt = null;
+        gameState.version++;
+        reply(200, privateHostState());
+        return;
+      }
+      if (payload.action === "wrong" || payload.action === "incorrect") {
+        if (gameState.gameMode !== "attempts") {
+          reply(409, { error: "Registrar un fallo solo está disponible en Por intentos." });
+          return;
+        }
+        const activePlayer = gameState.players[gameState.activePlayerIndex];
+        if (!activePlayer || activePlayer.attemptsRemaining < 1) {
+          reply(409, { error: "El jugador activo no tiene intentos disponibles." });
+          return;
+        }
+        let nextCard = null;
+        if (activePlayer.attemptsRemaining === 1) {
+          try {
+            nextCard = selectAvailableCard(content.categoriesById.get(gameState.categoryId));
+          } catch (error) {
+            reply(500, { error: error.message || "No se pudo guardar el uso de la tarjeta." });
+            return;
+          }
+        }
+        activePlayer.attemptsRemaining--;
+        if (activePlayer.attemptsRemaining === 0) {
+          if (!nextCard) {
+            exhaustCurrentDeck();
+            reply(200, privateHostState());
+            return;
+          }
+          gameState.activePlayerIndex = 1 - gameState.activePlayerIndex;
+          gameState.players[gameState.activePlayerIndex].attemptsRemaining = gameState.maxAttempts;
+          gameState.currentCardId = nextCard.id;
+          resetImageLoad(nextCard);
+          if (nextCard.type === "audio") gameState.audioPlaySequence++;
+          resetAudioPlayback(nextCard);
+        }
+        gameState.version++;
+        reply(200, privateHostState());
         return;
       }
       if (payload.action === "pass") {
         const card = resolveCard(gameState.categoryId, gameState.currentCardId);
         if (!card) {
-          sendJson(res, 500, { error: "No se pudo resolver la respuesta de esta tarjeta." });
+          reply(500, { error: "No se pudo resolver la respuesta de esta tarjeta." });
           return;
         }
         gameState.revealedAnswer = card.answer;
         gameState.revealOutcome = "pass";
-        gameState.revealUntil = now + PASS_REVEAL_MS;
+        const revealDuration = gameState.categoryId === "himnos-coros-estrofa"
+          ? HYMNS_REVEAL_MS
+          : gameState.gameMode === "free-for-all" ? ANSWER_REVEAL_MS : PASS_REVEAL_MS;
+        gameState.revealUntil = now + revealDuration;
         gameState.advanceTurnAfterReveal = false;
-        gameState.lastClockAt = now;
+        gameState.lastClockAt = gameState.gameMode === "duel" ? now : null;
         gameState.version++;
-        sendJson(res, 200, privateHostState());
+        reply(200, privateHostState());
         return;
       }
       if (payload.action === "correct") {
         const card = resolveCard(gameState.categoryId, gameState.currentCardId);
         if (!card) {
-          sendJson(res, 500, { error: "No se pudo resolver la respuesta de esta tarjeta." });
+          reply(500, { error: "No se pudo resolver la respuesta de esta tarjeta." });
           return;
         }
         gameState.revealedAnswer = card.answer;
         gameState.revealOutcome = "correct";
-        gameState.revealUntil = now + ANSWER_REVEAL_MS;
-        gameState.advanceTurnAfterReveal = true;
+        gameState.revealUntil = now + (gameState.categoryId === "himnos-coros-estrofa" ? HYMNS_REVEAL_MS : ANSWER_REVEAL_MS);
+        if (gameState.gameMode === "attempts") {
+          const activePlayer = gameState.players[gameState.activePlayerIndex];
+          activePlayer.score++;
+          if (activePlayer.score >= gameState.pointsToWin) gameState.winner = activePlayer.name;
+        }
+        gameState.advanceTurnAfterReveal = gameState.gameMode === "duel"
+          || (gameState.gameMode === "attempts" && !gameState.winner);
         gameState.lastClockAt = null;
         gameState.version++;
-        sendJson(res, 200, privateHostState());
+        reply(200, privateHostState());
         return;
       }
-      sendJson(res, 400, { error: "Acción no reconocida." });
+      reply(400, { error: "Acción no reconocida." });
     } catch (error) {
       sendJson(res, 500, { error: error.message || "No se pudo procesar la acción." });
     }
@@ -667,7 +1207,7 @@ const server = http.createServer(async (req, res) => {
     serveFile(res, path.join(PUBLIC_DIR, "host.html"));
     return;
   }
-  if (req.method === "GET" && ["/styles.css", "/screen.js", "/host.js", "/admin-card-list.js", "/favicon.png"].includes(url.pathname)) {
+  if (req.method === "GET" && ["/styles.css", "/screen.js", "/host.js", "/admin-card-list.js", "/game-setup.js", "/favicon.png"].includes(url.pathname)) {
     serveFile(res, path.join(PUBLIC_DIR, url.pathname.slice(1)));
     return;
   }
@@ -686,10 +1226,29 @@ const server = http.createServer(async (req, res) => {
       return;
     }
     const publicImagePath = path.resolve(PUBLIC_DIR, "media", ...mediaPath);
-    const deckImagePath = mediaPath.length > 1
-      ? path.resolve(CONTENT_DIR, "decks", ...mediaPath)
+    const deckCategory = mediaPath.length > 1 ? content.categoriesById.get(mediaPath[0]) : null;
+    const deckDirectory = deckCategory?.deckFile
+      ? path.dirname(path.resolve(CONTENT_DIR, deckCategory.deckFile))
+      : mediaPath.length > 1 ? path.resolve(CONTENT_DIR, "decks", mediaPath[0]) : null;
+    const deckImagePath = deckDirectory && mediaPath.length > 1
+      ? path.resolve(deckDirectory, ...mediaPath.slice(1))
       : null;
     serveFile(res, deckImagePath && fs.existsSync(deckImagePath) ? deckImagePath : publicImagePath);
+    return;
+  }
+  if (req.method === "GET" && AUDIO_ROUTE.test(url.pathname)) {
+    const [, categoryId, track] = url.pathname.match(AUDIO_ROUTE);
+    const category = content.categoriesById.get(categoryId);
+    const card = cardsFor(categoryId)[Number(track) - 1];
+    const audioPath = category?.deckFile && card?.type === "audio" && card.audioFile
+      ? path.resolve(path.dirname(path.resolve(CONTENT_DIR, category.deckFile)), card.audioFile)
+      : null;
+    if (!audioPath || !fs.existsSync(audioPath) || !fs.statSync(audioPath).isFile()) {
+      res.writeHead(404, { "Content-Type": "text/plain; charset=utf-8" });
+      res.end("No encontrado");
+      return;
+    }
+    serveFile(res, audioPath);
     return;
   }
   if (req.method === "GET" && /^\/sounds\/(?:duel_song|correct_answer|wrong_answer|end_round)\.mp3$/i.test(url.pathname)) {

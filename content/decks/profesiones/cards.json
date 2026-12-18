@@ -1,0 +1,528 @@
+{
+  "schemaVersion": 1,
+  "id": "herramientas-reparaciones",
+  "version": 2,
+  "generator": null,
+  "cards": [
+    {
+      "id": "herramientas-reparaciones-001",
+      "type": "image",
+      "image": "/media/herramientas-reparaciones/asset-001.png",
+      "alt": "Imagen de una profesión",
+      "answer": "Agricultor",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como agricultor.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "herramientas-reparaciones-002",
+      "type": "image",
+      "image": "/media/herramientas-reparaciones/asset-002.png",
+      "alt": "Imagen de una profesión",
+      "answer": "Albañil",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como albañil.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "herramientas-reparaciones-003",
+      "type": "image",
+      "image": "/media/herramientas-reparaciones/asset-003.png",
+      "alt": "Imagen de una profesión",
+      "answer": "Apicultor",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como apicultor.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "herramientas-reparaciones-004",
+      "type": "image",
+      "image": "/media/herramientas-reparaciones/asset-004.png",
+      "alt": "Imagen de una profesión",
+      "answer": "Arquitecto",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como arquitecto.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "herramientas-reparaciones-005",
+      "type": "image",
+      "image": "/media/herramientas-reparaciones/asset-005.png",
+      "alt": "Imagen de una profesión",
+      "answer": "Astronauta",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como astronauta.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "herramientas-reparaciones-006",
+      "type": "image",
+      "image": "/media/herramientas-reparaciones/asset-006.png",
+      "alt": "Imagen de una profesión",
+      "answer": "Bailarín de ballet",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como bailarín_de_ballet.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "herramientas-reparaciones-007",
+      "type": "image",
+      "image": "/media/herramientas-reparaciones/asset-007.png",
+      "alt": "Imagen de una profesión",
+      "answer": "Barrendero",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como barrendero.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "herramientas-reparaciones-008",
+      "type": "image",
+      "image": "/media/herramientas-reparaciones/asset-008.png",
+      "alt": "Imagen de una profesión",
+      "answer": "Bombero",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como bombero.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "herramientas-reparaciones-009",
+      "type": "image",
+      "image": "/media/herramientas-reparaciones/asset-009.png",
+      "alt": "Imagen de una profesión",
+      "answer": "Carpintero",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como carpintero.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "herramientas-reparaciones-010",
+      "type": "image",
+      "image": "/media/herramientas-reparaciones/asset-010.png",
+      "alt": "Imagen de una profesión",
+      "answer": "Cartero",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como cartero.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "herramientas-reparaciones-011",
+      "type": "image",
+      "image": "/media/herramientas-reparaciones/asset-011.png",
+      "alt": "Imagen de una profesión",
+      "answer": "Chef",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como chef.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "herramientas-reparaciones-012",
+      "type": "image",
+      "image": "/media/herramientas-reparaciones/asset-012.png",
+      "alt": "Imagen de una profesión",
+      "answer": "Científico",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como científico.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "herramientas-reparaciones-013",
+      "type": "image",
+      "image": "/media/herramientas-reparaciones/asset-013.png",
+      "alt": "Imagen de una profesión",
+      "answer": "Dentista",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como dentista.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "herramientas-reparaciones-014",
+      "type": "image",
+      "image": "/media/herramientas-reparaciones/asset-014.png",
+      "alt": "Imagen de una profesión",
+      "answer": "Electricista",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como electricista.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "herramientas-reparaciones-015",
+      "type": "image",
+      "image": "/media/herramientas-reparaciones/asset-015.png",
+      "alt": "Imagen de una profesión",
+      "answer": "Enfermero",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como enfermero.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "herramientas-reparaciones-016",
+      "type": "image",
+      "image": "/media/herramientas-reparaciones/asset-016.png",
+      "alt": "Imagen de una profesión",
+      "answer": "Florista",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como florista.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "herramientas-reparaciones-017",
+      "type": "image",
+      "image": "/media/herramientas-reparaciones/asset-017.png",
+      "alt": "Imagen de una profesión",
+      "answer": "Fotógrafo",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como fotógrafo.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "herramientas-reparaciones-018",
+      "type": "image",
+      "image": "/media/herramientas-reparaciones/asset-018.png",
+      "alt": "Imagen de una profesión",
+      "answer": "Guardaparques",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como guardaparques.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "herramientas-reparaciones-019",
+      "type": "image",
+      "image": "/media/herramientas-reparaciones/asset-019.png",
+      "alt": "Imagen de una profesión",
+      "answer": "Jardinero",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como jardinero.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "herramientas-reparaciones-020",
+      "type": "image",
+      "image": "/media/herramientas-reparaciones/asset-020.png",
+      "alt": "Imagen de una profesión",
+      "answer": "Juez",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como juez.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "herramientas-reparaciones-021",
+      "type": "image",
+      "image": "/media/herramientas-reparaciones/asset-021.png",
+      "alt": "Imagen de una profesión",
+      "answer": "Maquinista de tren",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como maquinista_de_tren.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "herramientas-reparaciones-022",
+      "type": "image",
+      "image": "/media/herramientas-reparaciones/asset-022.png",
+      "alt": "Imagen de una profesión",
+      "answer": "Marinero",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como marinero.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "herramientas-reparaciones-023",
+      "type": "image",
+      "image": "/media/herramientas-reparaciones/asset-023.png",
+      "alt": "Imagen de una profesión",
+      "answer": "Mecánico",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como mecánico.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "herramientas-reparaciones-024",
+      "type": "image",
+      "image": "/media/herramientas-reparaciones/asset-024.png",
+      "alt": "Imagen de una profesión",
+      "answer": "Médico",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como médico.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "herramientas-reparaciones-025",
+      "type": "image",
+      "image": "/media/herramientas-reparaciones/asset-025.png",
+      "alt": "Imagen de una profesión",
+      "answer": "Mesero",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como mesero.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "herramientas-reparaciones-026",
+      "type": "image",
+      "image": "/media/herramientas-reparaciones/asset-026.png",
+      "alt": "Imagen de una profesión",
+      "answer": "Panadero",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como panadero.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "herramientas-reparaciones-027",
+      "type": "image",
+      "image": "/media/herramientas-reparaciones/asset-027.png",
+      "alt": "Imagen de una profesión",
+      "answer": "Peluquero",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como peluquero.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "herramientas-reparaciones-028",
+      "type": "image",
+      "image": "/media/herramientas-reparaciones/asset-028.png",
+      "alt": "Imagen de una profesión",
+      "answer": "Periodista",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como periodista.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "herramientas-reparaciones-029",
+      "type": "image",
+      "image": "/media/herramientas-reparaciones/asset-029.png",
+      "alt": "Imagen de una profesión",
+      "answer": "Pescador",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como pescador.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "herramientas-reparaciones-030",
+      "type": "image",
+      "image": "/media/herramientas-reparaciones/asset-030.png",
+      "alt": "Imagen de una profesión",
+      "answer": "Piloto de avión",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como piloto_de_avión.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "herramientas-reparaciones-031",
+      "type": "image",
+      "image": "/media/herramientas-reparaciones/asset-031.png",
+      "alt": "Imagen de una profesión",
+      "answer": "Pintor artístico",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como pintor_artístico.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "herramientas-reparaciones-032",
+      "type": "image",
+      "image": "/media/herramientas-reparaciones/asset-032.png",
+      "alt": "Imagen de una profesión",
+      "answer": "Policía",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como policía.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "herramientas-reparaciones-033",
+      "type": "image",
+      "image": "/media/herramientas-reparaciones/asset-033.png",
+      "alt": "Imagen de una profesión",
+      "answer": "Profesor",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como profesor.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "herramientas-reparaciones-034",
+      "type": "image",
+      "image": "/media/herramientas-reparaciones/asset-034.png",
+      "alt": "Imagen de una profesión",
+      "answer": "Recolector de basura",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como recolector_de_basura.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "herramientas-reparaciones-035",
+      "type": "image",
+      "image": "/media/herramientas-reparaciones/asset-035.png",
+      "alt": "Imagen de una profesión",
+      "answer": "Salvavidas",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como salvavidas.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "herramientas-reparaciones-036",
+      "type": "image",
+      "image": "/media/herramientas-reparaciones/asset-036.png",
+      "alt": "Imagen de una profesión",
+      "answer": "Sastre",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como sastre.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "herramientas-reparaciones-037",
+      "type": "image",
+      "image": "/media/herramientas-reparaciones/asset-037.png",
+      "alt": "Imagen de una profesión",
+      "answer": "Soldador",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como soldador.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "herramientas-reparaciones-038",
+      "type": "image",
+      "image": "/media/herramientas-reparaciones/asset-038.png",
+      "alt": "Imagen de una profesión",
+      "answer": "Taxista",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como taxista.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "herramientas-reparaciones-039",
+      "type": "image",
+      "image": "/media/herramientas-reparaciones/asset-039.png",
+      "alt": "Imagen de una profesión",
+      "answer": "Veterinario",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como veterinario.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "herramientas-reparaciones-040",
+      "type": "image",
+      "image": "/media/herramientas-reparaciones/asset-040.png",
+      "alt": "Imagen de una profesión",
+      "answer": "Zapatero",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como zapatero.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-# Procedencia y licencias — Mundo de Harry Potter
+# Procedencia y licencias — Universo de Harry Potter
 
 Este mazo tiene 40 imágenes con rutas neutrales `asset-NNN.ext` para que los nombres públicos no revelen respuestas.
 

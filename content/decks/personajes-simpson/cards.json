@@ -1,5 +1,526 @@
 {
   "schemaVersion": 1,
   "id": "personajes-simpson",
-  "cards": []
+  "cards": [
+    {
+      "id": "personajes-simpson-001",
+      "type": "image",
+      "image": "/media/personajes-simpson/asset-001.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Abraham Simpson",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-simpson-002",
+      "type": "image",
+      "image": "/media/personajes-simpson/asset-002.png",
+      "alt": "Imagen para identificar",
+      "answer": "Alcalde Joe Quimby",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-simpson-003",
+      "type": "image",
+      "image": "/media/personajes-simpson/asset-003.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Apu Nahasapeemapetilon",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-simpson-004",
+      "type": "image",
+      "image": "/media/personajes-simpson/asset-004.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Barney Gumble",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-simpson-005",
+      "type": "image",
+      "image": "/media/personajes-simpson/asset-005.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Bart Simpson",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-simpson-006",
+      "type": "image",
+      "image": "/media/personajes-simpson/asset-006.png",
+      "alt": "Imagen para identificar",
+      "answer": "Bob Patiño",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-simpson-007",
+      "type": "image",
+      "image": "/media/personajes-simpson/asset-007.png",
+      "alt": "Imagen para identificar",
+      "answer": "Carl Carlson",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-simpson-008",
+      "type": "image",
+      "image": "/media/personajes-simpson/asset-008.png",
+      "alt": "Imagen para identificar",
+      "answer": "Cletus Spuckler",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-simpson-009",
+      "type": "image",
+      "image": "/media/personajes-simpson/asset-009.png",
+      "alt": "Imagen para identificar",
+      "answer": "Disco Stu",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-simpson-010",
+      "type": "image",
+      "image": "/media/personajes-simpson/asset-010.png",
+      "alt": "Imagen para identificar",
+      "answer": "Dr. Julius Hibbert",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-simpson-011",
+      "type": "image",
+      "image": "/media/personajes-simpson/asset-011.png",
+      "alt": "Imagen para identificar",
+      "answer": "Dr. Nick Riviera",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-simpson-012",
+      "type": "image",
+      "image": "/media/personajes-simpson/asset-012.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Duffman",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-simpson-013",
+      "type": "image",
+      "image": "/media/personajes-simpson/asset-013.png",
+      "alt": "Imagen para identificar",
+      "answer": "Edna Krabappel",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-simpson-014",
+      "type": "image",
+      "image": "/media/personajes-simpson/asset-014.png",
+      "alt": "Imagen para identificar",
+      "answer": "Profesor Frink",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-simpson-015",
+      "type": "image",
+      "image": "/media/personajes-simpson/asset-015.png",
+      "alt": "Imagen para identificar",
+      "answer": "Frank Grimes",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-simpson-016",
+      "type": "image",
+      "image": "/media/personajes-simpson/asset-016.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Homero Simpson",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-simpson-017",
+      "type": "image",
+      "image": "/media/personajes-simpson/asset-017.png",
+      "alt": "Imagen para identificar",
+      "answer": "Jefe Gorgory",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-simpson-018",
+      "type": "image",
+      "image": "/media/personajes-simpson/asset-018.png",
+      "alt": "Imagen para identificar",
+      "answer": "Jimbo Jones",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-simpson-019",
+      "type": "image",
+      "image": "/media/personajes-simpson/asset-019.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Kent Brockman",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-simpson-020",
+      "type": "image",
+      "image": "/media/personajes-simpson/asset-020.png",
+      "alt": "Imagen para identificar",
+      "answer": "Krusty el Payaso",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-simpson-021",
+      "type": "image",
+      "image": "/media/personajes-simpson/asset-021.png",
+      "alt": "Imagen para identificar",
+      "answer": "Lenny Leonard",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-simpson-022",
+      "type": "image",
+      "image": "/media/personajes-simpson/asset-022.png",
+      "alt": "Imagen para identificar",
+      "answer": "Lisa Simpson",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-simpson-023",
+      "type": "image",
+      "image": "/media/personajes-simpson/asset-023.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Maggie Simpson",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-simpson-024",
+      "type": "image",
+      "image": "/media/personajes-simpson/asset-024.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Marge Simpson",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-simpson-025",
+      "type": "image",
+      "image": "/media/personajes-simpson/asset-025.png",
+      "alt": "Imagen para identificar",
+      "answer": "Martin Prince",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-simpson-026",
+      "type": "image",
+      "image": "/media/personajes-simpson/asset-026.png",
+      "alt": "Imagen para identificar",
+      "answer": "Mel Patiño",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-simpson-027",
+      "type": "image",
+      "image": "/media/personajes-simpson/asset-027.png",
+      "alt": "Imagen para identificar",
+      "answer": "Milhouse Van Houten",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-simpson-028",
+      "type": "image",
+      "image": "/media/personajes-simpson/asset-028.png",
+      "alt": "Imagen para identificar",
+      "answer": "Moe Szyslak",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-simpson-029",
+      "type": "image",
+      "image": "/media/personajes-simpson/asset-029.png",
+      "alt": "Imagen para identificar",
+      "answer": "Ned Flanders",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-simpson-030",
+      "type": "image",
+      "image": "/media/personajes-simpson/asset-030.png",
+      "alt": "Imagen para identificar",
+      "answer": "Nelson Muntz",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-simpson-031",
+      "type": "image",
+      "image": "/media/personajes-simpson/asset-031.png",
+      "alt": "Imagen para identificar",
+      "answer": "Otto Mann",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-simpson-032",
+      "type": "image",
+      "image": "/media/personajes-simpson/asset-032.png",
+      "alt": "Imagen para identificar",
+      "answer": "Patty Bouvier",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-simpson-033",
+      "type": "image",
+      "image": "/media/personajes-simpson/asset-033.png",
+      "alt": "Imagen para identificar",
+      "answer": "Ralph Wiggum",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-simpson-034",
+      "type": "image",
+      "image": "/media/personajes-simpson/asset-034.png",
+      "alt": "Imagen para identificar",
+      "answer": "Reverendo Lovejoy",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-simpson-035",
+      "type": "image",
+      "image": "/media/personajes-simpson/asset-035.png",
+      "alt": "Imagen para identificar",
+      "answer": "Seymour Skinner",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-simpson-036",
+      "type": "image",
+      "image": "/media/personajes-simpson/asset-036.png",
+      "alt": "Imagen para identificar",
+      "answer": "Waylon Smithers",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-simpson-037",
+      "type": "image",
+      "image": "/media/personajes-simpson/asset-037.png",
+      "alt": "Imagen para identificar",
+      "answer": "Sr. Burns",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-simpson-038",
+      "type": "image",
+      "image": "/media/personajes-simpson/asset-038.png",
+      "alt": "Imagen para identificar",
+      "answer": "Tony el Gordo",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-simpson-039",
+      "type": "image",
+      "image": "/media/personajes-simpson/asset-039.png",
+      "alt": "Imagen para identificar",
+      "answer": "Troy McClure",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "personajes-simpson-040",
+      "type": "image",
+      "image": "/media/personajes-simpson/asset-040.png",
+      "alt": "Imagen para identificar",
+      "answer": "Jardinero Willie",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado fuera de la carpeta pública.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    }
+  ]
 }

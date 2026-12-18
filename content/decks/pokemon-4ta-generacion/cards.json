@@ -7,13 +7,13 @@
       "type": "image",
       "difficulty": "easy",
       "image": "/media/pokemon-4ta-generacion/asset-001.jpg",
-      "alt": "Ilustración de un Pokémon de cuarta generación",
+      "alt": "Imagen de un Pokémon",
       "answer": "Shinx",
       "acceptedAnswers": [],
       "source": {
-        "origin": "Archivo proporcionado por el usuario: 403shinx1920x1080.jpg",
+        "origin": "Archivo local proporcionado: shinx.jpg",
         "author": null,
-        "license": "No indicada; derechos de redistribución pendientes de verificación"
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
@@ -21,13 +21,13 @@
       "type": "image",
       "difficulty": "easy",
       "image": "/media/pokemon-4ta-generacion/asset-002.jpg",
-      "alt": "Ilustración de un Pokémon de cuarta generación",
+      "alt": "Imagen de un Pokémon",
       "answer": "Luxio",
       "acceptedAnswers": [],
       "source": {
-        "origin": "Archivo proporcionado por el usuario: 404luxio1920x1080.jpg",
+        "origin": "Archivo local proporcionado: luxio.jpg",
         "author": null,
-        "license": "No indicada; derechos de redistribución pendientes de verificación"
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
@@ -35,13 +35,13 @@
       "type": "image",
       "difficulty": "easy",
       "image": "/media/pokemon-4ta-generacion/asset-003.jpg",
-      "alt": "Ilustración de un Pokémon de cuarta generación",
+      "alt": "Imagen de un Pokémon",
       "answer": "Rampardos",
       "acceptedAnswers": [],
       "source": {
-        "origin": "Archivo proporcionado por el usuario: 409rampardos1920x1080.jpg",
+        "origin": "Archivo local proporcionado: rampardos.jpg",
         "author": null,
-        "license": "No indicada; derechos de redistribución pendientes de verificación"
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
@@ -49,13 +49,13 @@
       "type": "image",
       "difficulty": "easy",
       "image": "/media/pokemon-4ta-generacion/asset-004.jpg",
-      "alt": "Ilustración de un Pokémon de cuarta generación",
+      "alt": "Imagen de un Pokémon",
       "answer": "Shieldon",
       "acceptedAnswers": [],
       "source": {
-        "origin": "Archivo proporcionado por el usuario: 410shieldon1920x1080.jpg",
+        "origin": "Archivo local proporcionado: shieldon.jpg",
         "author": null,
-        "license": "No indicada; derechos de redistribución pendientes de verificación"
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
@@ -63,13 +63,13 @@
       "type": "image",
       "difficulty": "medium",
       "image": "/media/pokemon-4ta-generacion/asset-005.jpg",
-      "alt": "Ilustración de un Pokémon de cuarta generación",
+      "alt": "Imagen de un Pokémon",
       "answer": "Bastiodon",
       "acceptedAnswers": [],
       "source": {
-        "origin": "Archivo proporcionado por el usuario: 411bastiodon1920x1080.jpg",
+        "origin": "Archivo local proporcionado: bastiodon.jpg",
         "author": null,
-        "license": "No indicada; derechos de redistribución pendientes de verificación"
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
@@ -77,13 +77,13 @@
       "type": "image",
       "difficulty": "hard",
       "image": "/media/pokemon-4ta-generacion/asset-006.jpg",
-      "alt": "Ilustración de un Pokémon de cuarta generación",
+      "alt": "Imagen de un Pokémon",
       "answer": "Wormadam (Sandy Cloak)",
       "acceptedAnswers": [],
       "source": {
-        "origin": "Archivo proporcionado por el usuario: 413wormadam-sandy1920x1080.jpg",
+        "origin": "Archivo local proporcionado: wormadam-sandy.jpg",
         "author": null,
-        "license": "No indicada; derechos de redistribución pendientes de verificación"
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
@@ -91,13 +91,13 @@
       "type": "image",
       "difficulty": "medium",
       "image": "/media/pokemon-4ta-generacion/asset-007.jpg",
-      "alt": "Ilustración de un Pokémon de cuarta generación",
+      "alt": "Imagen de un Pokémon",
       "answer": "Mothim",
       "acceptedAnswers": [],
       "source": {
-        "origin": "Archivo proporcionado por el usuario: 414mothim1920x1080.jpg",
+        "origin": "Archivo local proporcionado: mothim.jpg",
         "author": null,
-        "license": "No indicada; derechos de redistribución pendientes de verificación"
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
@@ -105,13 +105,13 @@
       "type": "image",
       "difficulty": "easy",
       "image": "/media/pokemon-4ta-generacion/asset-008.jpg",
-      "alt": "Ilustración de un Pokémon de cuarta generación",
+      "alt": "Imagen de un Pokémon",
       "answer": "Combee",
       "acceptedAnswers": [],
       "source": {
-        "origin": "Archivo proporcionado por el usuario: 415combee1920x1080.jpg",
+        "origin": "Archivo local proporcionado: combee.jpg",
         "author": null,
-        "license": "No indicada; derechos de redistribución pendientes de verificación"
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
@@ -119,13 +119,13 @@
       "type": "image",
       "difficulty": "medium",
       "image": "/media/pokemon-4ta-generacion/asset-009.jpg",
-      "alt": "Ilustración de un Pokémon de cuarta generación",
+      "alt": "Imagen de un Pokémon",
       "answer": "Shellos (East Sea)",
       "acceptedAnswers": [],
       "source": {
-        "origin": "Archivo proporcionado por el usuario: 422shellos-e1920x1080.jpg",
+        "origin": "Archivo local proporcionado: shellos-e.jpg",
         "author": null,
-        "license": "No indicada; derechos de redistribución pendientes de verificación"
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
@@ -133,13 +133,13 @@
       "type": "image",
       "difficulty": "medium",
       "image": "/media/pokemon-4ta-generacion/asset-010.jpg",
-      "alt": "Ilustración de un Pokémon de cuarta generación",
+      "alt": "Imagen de un Pokémon",
       "answer": "Gastrodon (West Sea)",
       "acceptedAnswers": [],
       "source": {
-        "origin": "Archivo proporcionado por el usuario: 423gastrodon-w1920x1080.jpg",
+        "origin": "Archivo local proporcionado: gastrodon-w.jpg",
         "author": null,
-        "license": "No indicada; derechos de redistribución pendientes de verificación"
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
@@ -147,13 +147,13 @@
       "type": "image",
       "difficulty": "medium",
       "image": "/media/pokemon-4ta-generacion/asset-011.jpg",
-      "alt": "Ilustración de un Pokémon de cuarta generación",
+      "alt": "Imagen de un Pokémon",
       "answer": "Ambipom",
       "acceptedAnswers": [],
       "source": {
-        "origin": "Archivo proporcionado por el usuario: 424ambipom1920x1080.jpg",
+        "origin": "Archivo local proporcionado: ambipom.jpg",
         "author": null,
-        "license": "No indicada; derechos de redistribución pendientes de verificación"
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
@@ -161,13 +161,13 @@
       "type": "image",
       "difficulty": "easy",
       "image": "/media/pokemon-4ta-generacion/asset-012.jpg",
-      "alt": "Ilustración de un Pokémon de cuarta generación",
+      "alt": "Imagen de un Pokémon",
       "answer": "Drifloon",
       "acceptedAnswers": [],
       "source": {
-        "origin": "Archivo proporcionado por el usuario: 425drifloon1920x1080.jpg",
+        "origin": "Archivo local proporcionado: drifloon.jpg",
         "author": null,
-        "license": "No indicada; derechos de redistribución pendientes de verificación"
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
@@ -175,13 +175,13 @@
       "type": "image",
       "difficulty": "medium",
       "image": "/media/pokemon-4ta-generacion/asset-013.jpg",
-      "alt": "Ilustración de un Pokémon de cuarta generación",
+      "alt": "Imagen de un Pokémon",
       "answer": "Stunky",
       "acceptedAnswers": [],
       "source": {
-        "origin": "Archivo proporcionado por el usuario: 434stunky1920x1080.jpg",
+        "origin": "Archivo local proporcionado: stunky.jpg",
         "author": null,
-        "license": "No indicada; derechos de redistribución pendientes de verificación"
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
@@ -189,13 +189,13 @@
       "type": "image",
       "difficulty": "hard",
       "image": "/media/pokemon-4ta-generacion/asset-014.jpg",
-      "alt": "Ilustración de un Pokémon de cuarta generación",
+      "alt": "Imagen de un Pokémon",
       "answer": "Skuntank",
       "acceptedAnswers": [],
       "source": {
-        "origin": "Archivo proporcionado por el usuario: 435skuntank1920x1080.jpg",
+        "origin": "Archivo local proporcionado: skuntank.jpg",
         "author": null,
-        "license": "No indicada; derechos de redistribución pendientes de verificación"
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
@@ -203,13 +203,13 @@
       "type": "image",
       "difficulty": "medium",
       "image": "/media/pokemon-4ta-generacion/asset-015.jpg",
-      "alt": "Ilustración de un Pokémon de cuarta generación",
+      "alt": "Imagen de un Pokémon",
       "answer": "Bronzor",
       "acceptedAnswers": [],
       "source": {
-        "origin": "Archivo proporcionado por el usuario: 436bronzor1920x1080.jpg",
+        "origin": "Archivo local proporcionado: bronzor.jpg",
         "author": null,
-        "license": "No indicada; derechos de redistribución pendientes de verificación"
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
@@ -217,13 +217,13 @@
       "type": "image",
       "difficulty": "hard",
       "image": "/media/pokemon-4ta-generacion/asset-016.jpg",
-      "alt": "Ilustración de un Pokémon de cuarta generación",
+      "alt": "Imagen de un Pokémon",
       "answer": "Bonsly",
       "acceptedAnswers": [],
       "source": {
-        "origin": "Archivo proporcionado por el usuario: 438bonsly1920x1080.jpg",
+        "origin": "Archivo local proporcionado: bonsly.jpg",
         "author": null,
-        "license": "No indicada; derechos de redistribución pendientes de verificación"
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
@@ -231,13 +231,13 @@
       "type": "image",
       "difficulty": "medium",
       "image": "/media/pokemon-4ta-generacion/asset-017.jpg",
-      "alt": "Ilustración de un Pokémon de cuarta generación",
+      "alt": "Imagen de un Pokémon",
       "answer": "Chatot",
       "acceptedAnswers": [],
       "source": {
-        "origin": "Archivo proporcionado por el usuario: 441chatot1920x1080.jpg",
+        "origin": "Archivo local proporcionado: chatot.jpg",
         "author": null,
-        "license": "No indicada; derechos de redistribución pendientes de verificación"
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
@@ -245,13 +245,13 @@
       "type": "image",
       "difficulty": "hard",
       "image": "/media/pokemon-4ta-generacion/asset-018.jpg",
-      "alt": "Ilustración de un Pokémon de cuarta generación",
+      "alt": "Imagen de un Pokémon",
       "answer": "Spiritomb",
       "acceptedAnswers": [],
       "source": {
-        "origin": "Archivo proporcionado por el usuario: 442spiritomb1920x1080.jpg",
+        "origin": "Archivo local proporcionado: spiritomb.jpg",
         "author": null,
-        "license": "No indicada; derechos de redistribución pendientes de verificación"
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
@@ -259,13 +259,13 @@
       "type": "image",
       "difficulty": "easy",
       "image": "/media/pokemon-4ta-generacion/asset-019.jpg",
-      "alt": "Ilustración de un Pokémon de cuarta generación",
+      "alt": "Imagen de un Pokémon",
       "answer": "Gible",
       "acceptedAnswers": [],
       "source": {
-        "origin": "Archivo proporcionado por el usuario: 443gible1920x1080.jpg",
+        "origin": "Archivo local proporcionado: gible.jpg",
         "author": null,
-        "license": "No indicada; derechos de redistribución pendientes de verificación"
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
@@ -273,13 +273,13 @@
       "type": "image",
       "difficulty": "medium",
       "image": "/media/pokemon-4ta-generacion/asset-020.jpg",
-      "alt": "Ilustración de un Pokémon de cuarta generación",
+      "alt": "Imagen de un Pokémon",
       "answer": "Gabite",
       "acceptedAnswers": [],
       "source": {
-        "origin": "Archivo proporcionado por el usuario: 444gabite1920x1080.jpg",
+        "origin": "Archivo local proporcionado: gabite.jpg",
         "author": null,
-        "license": "No indicada; derechos de redistribución pendientes de verificación"
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
@@ -287,13 +287,13 @@
       "type": "image",
       "difficulty": "easy",
       "image": "/media/pokemon-4ta-generacion/asset-021.jpg",
-      "alt": "Ilustración de un Pokémon de cuarta generación",
+      "alt": "Imagen de un Pokémon",
       "answer": "Munchlax",
       "acceptedAnswers": [],
       "source": {
-        "origin": "Archivo proporcionado por el usuario: 446munchlax1920x1080.jpg",
+        "origin": "Archivo local proporcionado: munchlax.jpg",
         "author": null,
-        "license": "No indicada; derechos de redistribución pendientes de verificación"
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
@@ -301,13 +301,13 @@
       "type": "image",
       "difficulty": "easy",
       "image": "/media/pokemon-4ta-generacion/asset-022.jpg",
-      "alt": "Ilustración de un Pokémon de cuarta generación",
+      "alt": "Imagen de un Pokémon",
       "answer": "Croagunk",
       "acceptedAnswers": [],
       "source": {
-        "origin": "Archivo proporcionado por el usuario: 453croagunk1920x1080.jpg",
+        "origin": "Archivo local proporcionado: croagunk.jpg",
         "author": null,
-        "license": "No indicada; derechos de redistribución pendientes de verificación"
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
@@ -315,13 +315,13 @@
       "type": "image",
       "difficulty": "medium",
       "image": "/media/pokemon-4ta-generacion/asset-023.jpg",
-      "alt": "Ilustración de un Pokémon de cuarta generación",
+      "alt": "Imagen de un Pokémon",
       "answer": "Toxicroak",
       "acceptedAnswers": [],
       "source": {
-        "origin": "Archivo proporcionado por el usuario: 454toxicroak1920x1080.jpg",
+        "origin": "Archivo local proporcionado: toxicroak.jpg",
         "author": null,
-        "license": "No indicada; derechos de redistribución pendientes de verificación"
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
@@ -329,13 +329,13 @@
       "type": "image",
       "difficulty": "hard",
       "image": "/media/pokemon-4ta-generacion/asset-024.jpg",
-      "alt": "Ilustración de un Pokémon de cuarta generación",
+      "alt": "Imagen de un Pokémon",
       "answer": "Carnivine",
       "acceptedAnswers": [],
       "source": {
-        "origin": "Archivo proporcionado por el usuario: 455carnivine1920x1080.jpg",
+        "origin": "Archivo local proporcionado: carnivine.jpg",
         "author": null,
-        "license": "No indicada; derechos de redistribución pendientes de verificación"
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
@@ -343,13 +343,13 @@
       "type": "image",
       "difficulty": "medium",
       "image": "/media/pokemon-4ta-generacion/asset-025.jpg",
-      "alt": "Ilustración de un Pokémon de cuarta generación",
+      "alt": "Imagen de un Pokémon",
       "answer": "Finneon",
       "acceptedAnswers": [],
       "source": {
-        "origin": "Archivo proporcionado por el usuario: 456finneon1920x1080.jpg",
+        "origin": "Archivo local proporcionado: finneon.jpg",
         "author": null,
-        "license": "No indicada; derechos de redistribución pendientes de verificación"
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
@@ -357,13 +357,13 @@
       "type": "image",
       "difficulty": "medium",
       "image": "/media/pokemon-4ta-generacion/asset-026.jpg",
-      "alt": "Ilustración de un Pokémon de cuarta generación",
+      "alt": "Imagen de un Pokémon",
       "answer": "Lumineon",
       "acceptedAnswers": [],
       "source": {
-        "origin": "Archivo proporcionado por el usuario: 457lumineon1920x1080.jpg",
+        "origin": "Archivo local proporcionado: lumineon.jpg",
         "author": null,
-        "license": "No indicada; derechos de redistribución pendientes de verificación"
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
@@ -371,13 +371,13 @@
       "type": "image",
       "difficulty": "hard",
       "image": "/media/pokemon-4ta-generacion/asset-027.jpg",
-      "alt": "Ilustración de un Pokémon de cuarta generación",
+      "alt": "Imagen de un Pokémon",
       "answer": "Mantyke",
       "acceptedAnswers": [],
       "source": {
-        "origin": "Archivo proporcionado por el usuario: 458mantyke1920x1080.jpg",
+        "origin": "Archivo local proporcionado: mantyke.jpg",
         "author": null,
-        "license": "No indicada; derechos de redistribución pendientes de verificación"
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
@@ -385,13 +385,13 @@
       "type": "image",
       "difficulty": "medium",
       "image": "/media/pokemon-4ta-generacion/asset-028.jpg",
-      "alt": "Ilustración de un Pokémon de cuarta generación",
+      "alt": "Imagen de un Pokémon",
       "answer": "Snover",
       "acceptedAnswers": [],
       "source": {
-        "origin": "Archivo proporcionado por el usuario: 459snover1920x1080.jpg",
+        "origin": "Archivo local proporcionado: snover.jpg",
         "author": null,
-        "license": "No indicada; derechos de redistribución pendientes de verificación"
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
@@ -399,13 +399,13 @@
       "type": "image",
       "difficulty": "easy",
       "image": "/media/pokemon-4ta-generacion/asset-029.jpg",
-      "alt": "Ilustración de un Pokémon de cuarta generación",
+      "alt": "Imagen de un Pokémon",
       "answer": "Weavile",
       "acceptedAnswers": [],
       "source": {
-        "origin": "Archivo proporcionado por el usuario: 461weavile1920x1080.jpg",
+        "origin": "Archivo local proporcionado: weavile.jpg",
         "author": null,
-        "license": "No indicada; derechos de redistribución pendientes de verificación"
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
@@ -413,13 +413,13 @@
       "type": "image",
       "difficulty": "medium",
       "image": "/media/pokemon-4ta-generacion/asset-030.jpg",
-      "alt": "Ilustración de un Pokémon de cuarta generación",
+      "alt": "Imagen de un Pokémon",
       "answer": "Magnezone",
       "acceptedAnswers": [],
       "source": {
-        "origin": "Archivo proporcionado por el usuario: 462magnezone1920x1080.jpg",
+        "origin": "Archivo local proporcionado: magnezone.jpg",
         "author": null,
-        "license": "No indicada; derechos de redistribución pendientes de verificación"
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
@@ -427,13 +427,13 @@
       "type": "image",
       "difficulty": "medium",
       "image": "/media/pokemon-4ta-generacion/asset-031.jpg",
-      "alt": "Ilustración de un Pokémon de cuarta generación",
+      "alt": "Imagen de un Pokémon",
       "answer": "Lickilicky",
       "acceptedAnswers": [],
       "source": {
-        "origin": "Archivo proporcionado por el usuario: 463lickilicky1920x1080.jpg",
+        "origin": "Archivo local proporcionado: lickilicky.jpg",
         "author": null,
-        "license": "No indicada; derechos de redistribución pendientes de verificación"
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
@@ -441,13 +441,13 @@
       "type": "image",
       "difficulty": "medium",
       "image": "/media/pokemon-4ta-generacion/asset-032.jpg",
-      "alt": "Ilustración de un Pokémon de cuarta generación",
+      "alt": "Imagen de un Pokémon",
       "answer": "Tangrowth",
       "acceptedAnswers": [],
       "source": {
-        "origin": "Archivo proporcionado por el usuario: 465tangrowth1920x1080.jpg",
+        "origin": "Archivo local proporcionado: tangrowth.jpg",
         "author": null,
-        "license": "No indicada; derechos de redistribución pendientes de verificación"
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
@@ -455,13 +455,13 @@
       "type": "image",
       "difficulty": "medium",
       "image": "/media/pokemon-4ta-generacion/asset-033.jpg",
-      "alt": "Ilustración de un Pokémon de cuarta generación",
+      "alt": "Imagen de un Pokémon",
       "answer": "Yanmega",
       "acceptedAnswers": [],
       "source": {
-        "origin": "Archivo proporcionado por el usuario: 469yanmega1920x1080.jpg",
+        "origin": "Archivo local proporcionado: yanmega.jpg",
         "author": null,
-        "license": "No indicada; derechos de redistribución pendientes de verificación"
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     },
     {
@@ -469,7 +469,7 @@
       "type": "image",
       "difficulty": "hard",
       "image": "/media/pokemon-4ta-generacion/asset-034.jpg",
-      "alt": "Ilustración de un Pokémon de cuarta generación",
+      "alt": "Imagen de un Pokémon",
       "answer": "Uxie",
       "acceptedAnswers": [],
       "source": {
@@ -483,7 +483,7 @@
       "type": "image",
       "difficulty": "medium",
       "image": "/media/pokemon-4ta-generacion/asset-035.jpg",
-      "alt": "Ilustración de un Pokémon de cuarta generación",
+      "alt": "Imagen de un Pokémon",
       "answer": "Mesprit",
       "acceptedAnswers": [],
       "source": {
@@ -497,7 +497,7 @@
       "type": "image",
       "difficulty": "medium",
       "image": "/media/pokemon-4ta-generacion/asset-036.jpg",
-      "alt": "Ilustración de un Pokémon de cuarta generación",
+      "alt": "Imagen de un Pokémon",
       "answer": "Azelf",
       "acceptedAnswers": [],
       "source": {
@@ -511,7 +511,7 @@
       "type": "image",
       "difficulty": "easy",
       "image": "/media/pokemon-4ta-generacion/asset-037.jpg",
-      "alt": "Ilustración de un Pokémon de cuarta generación",
+      "alt": "Imagen de un Pokémon",
       "answer": "Dialga",
       "acceptedAnswers": [],
       "source": {
@@ -525,7 +525,7 @@
       "type": "image",
       "difficulty": "easy",
       "image": "/media/pokemon-4ta-generacion/asset-038.jpg",
-      "alt": "Ilustración de un Pokémon de cuarta generación",
+      "alt": "Imagen de un Pokémon",
       "answer": "Palkia",
       "acceptedAnswers": [],
       "source": {
@@ -539,7 +539,7 @@
       "type": "image",
       "difficulty": "medium",
       "image": "/media/pokemon-4ta-generacion/asset-039.jpg",
-      "alt": "Ilustración de un Pokémon de cuarta generación",
+      "alt": "Imagen de un Pokémon",
       "answer": "Heatran",
       "acceptedAnswers": [],
       "source": {
@@ -553,13 +553,533 @@
       "type": "image",
       "difficulty": "hard",
       "image": "/media/pokemon-4ta-generacion/asset-040.jpg",
-      "alt": "Ilustración de un Pokémon de cuarta generación",
+      "alt": "Imagen de un Pokémon",
       "answer": "Regigigas",
       "acceptedAnswers": [],
       "source": {
-        "origin": "Archivo proporcionado por el usuario: 486regigigas1920x1080.jpg",
+        "origin": "Archivo local proporcionado: regigigas.jpg",
         "author": null,
-        "license": "No indicada; derechos de redistribución pendientes de verificación"
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-4ta-generacion-041",
+      "type": "image",
+      "image": "/media/pokemon-4ta-generacion/asset-041.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Starly",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: starly.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-4ta-generacion-042",
+      "type": "image",
+      "image": "/media/pokemon-4ta-generacion/asset-042.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Staravia",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: staravia.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-4ta-generacion-043",
+      "type": "image",
+      "image": "/media/pokemon-4ta-generacion/asset-043.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Staraptor",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: staraptor.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-4ta-generacion-044",
+      "type": "image",
+      "image": "/media/pokemon-4ta-generacion/asset-044.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Kricketot",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: kricketot.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-4ta-generacion-045",
+      "type": "image",
+      "image": "/media/pokemon-4ta-generacion/asset-045.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Kricketune",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: kricketune.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-4ta-generacion-046",
+      "type": "image",
+      "image": "/media/pokemon-4ta-generacion/asset-046.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Luxray",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: luxray.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-4ta-generacion-047",
+      "type": "image",
+      "image": "/media/pokemon-4ta-generacion/asset-047.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Budew",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: budew.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-4ta-generacion-048",
+      "type": "image",
+      "image": "/media/pokemon-4ta-generacion/asset-048.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Roserade",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: roserade.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-4ta-generacion-049",
+      "type": "image",
+      "image": "/media/pokemon-4ta-generacion/asset-049.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Cranidos",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: cranidos.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-4ta-generacion-050",
+      "type": "image",
+      "image": "/media/pokemon-4ta-generacion/asset-050.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Burmy (Sandy Cloak)",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: burmy-sandy.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-4ta-generacion-051",
+      "type": "image",
+      "image": "/media/pokemon-4ta-generacion/asset-051.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Vespiquen",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: vespiquen.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-4ta-generacion-052",
+      "type": "image",
+      "image": "/media/pokemon-4ta-generacion/asset-052.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Pachirisu",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: pachirisu.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-4ta-generacion-053",
+      "type": "image",
+      "image": "/media/pokemon-4ta-generacion/asset-053.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Buizel",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: buizel.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-4ta-generacion-054",
+      "type": "image",
+      "image": "/media/pokemon-4ta-generacion/asset-054.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Floatzel",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: floatzel.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-4ta-generacion-055",
+      "type": "image",
+      "image": "/media/pokemon-4ta-generacion/asset-055.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Cherubi",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: cherubi.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-4ta-generacion-056",
+      "type": "image",
+      "image": "/media/pokemon-4ta-generacion/asset-056.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Cherrim (Overcast)",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: cherrim-overcast.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-4ta-generacion-057",
+      "type": "image",
+      "image": "/media/pokemon-4ta-generacion/asset-057.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Drifblim",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: drifblim.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-4ta-generacion-058",
+      "type": "image",
+      "image": "/media/pokemon-4ta-generacion/asset-058.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Buneary",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: buneary.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-4ta-generacion-059",
+      "type": "image",
+      "image": "/media/pokemon-4ta-generacion/asset-059.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Lopunny",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: lopunny.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-4ta-generacion-060",
+      "type": "image",
+      "image": "/media/pokemon-4ta-generacion/asset-060.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Mismagius",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: mismagius.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-4ta-generacion-061",
+      "type": "image",
+      "image": "/media/pokemon-4ta-generacion/asset-061.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Honchkrow",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: honchkrow.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-4ta-generacion-062",
+      "type": "image",
+      "image": "/media/pokemon-4ta-generacion/asset-062.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Glameow",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: glameow.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-4ta-generacion-063",
+      "type": "image",
+      "image": "/media/pokemon-4ta-generacion/asset-063.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Purugly",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: purugly.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-4ta-generacion-064",
+      "type": "image",
+      "image": "/media/pokemon-4ta-generacion/asset-064.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Chingling",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: chingling.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-4ta-generacion-065",
+      "type": "image",
+      "image": "/media/pokemon-4ta-generacion/asset-065.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Mime Jr.",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: mimejr.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-4ta-generacion-066",
+      "type": "image",
+      "image": "/media/pokemon-4ta-generacion/asset-066.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Happiny",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: happiny.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-4ta-generacion-067",
+      "type": "image",
+      "image": "/media/pokemon-4ta-generacion/asset-067.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Garchomp",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: garchomp.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-4ta-generacion-068",
+      "type": "image",
+      "image": "/media/pokemon-4ta-generacion/asset-068.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Hippopotas",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: hippopotas-m.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-4ta-generacion-069",
+      "type": "image",
+      "image": "/media/pokemon-4ta-generacion/asset-069.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Hippowdon",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: hippowdon-m.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-4ta-generacion-070",
+      "type": "image",
+      "image": "/media/pokemon-4ta-generacion/asset-070.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Skorupi",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: skorupi.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-4ta-generacion-071",
+      "type": "image",
+      "image": "/media/pokemon-4ta-generacion/asset-071.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Drapion",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: drapion.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-4ta-generacion-072",
+      "type": "image",
+      "image": "/media/pokemon-4ta-generacion/asset-072.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Abomasnow",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: abomasnow.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-4ta-generacion-073",
+      "type": "image",
+      "image": "/media/pokemon-4ta-generacion/asset-073.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Rhyperior",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: rhyperior.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-4ta-generacion-074",
+      "type": "image",
+      "image": "/media/pokemon-4ta-generacion/asset-074.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Electivire",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: electivire.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-4ta-generacion-075",
+      "type": "image",
+      "image": "/media/pokemon-4ta-generacion/asset-075.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Magmortar",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: magmortar.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-4ta-generacion-076",
+      "type": "image",
+      "image": "/media/pokemon-4ta-generacion/asset-076.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Togekiss",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: togekiss.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-4ta-generacion-077",
+      "type": "image",
+      "image": "/media/pokemon-4ta-generacion/asset-077.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Leafeon",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: leafeon.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-4ta-generacion-078",
+      "type": "image",
+      "image": "/media/pokemon-4ta-generacion/asset-078.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Glaceon",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: glaceon.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-4ta-generacion-079",
+      "type": "image",
+      "image": "/media/pokemon-4ta-generacion/asset-079.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Gliscor",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: gliscor.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-4ta-generacion-080",
+      "type": "image",
+      "image": "/media/pokemon-4ta-generacion/asset-080.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Mamoswine",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: mamoswine.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
       }
     }
   ]

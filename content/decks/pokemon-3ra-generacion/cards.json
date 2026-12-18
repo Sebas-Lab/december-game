@@ -1,0 +1,1046 @@
+{
+  "schemaVersion": 1,
+  "id": "pokemon-3ra-generacion",
+  "cards": [
+    {
+      "id": "pokemon-3ra-generacion-001",
+      "type": "image",
+      "image": "/media/pokemon-3ra-generacion/asset-001.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Poochyena",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: poochyena.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-3ra-generacion-002",
+      "type": "image",
+      "image": "/media/pokemon-3ra-generacion/asset-002.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Mightyena",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: mightyena.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-3ra-generacion-003",
+      "type": "image",
+      "image": "/media/pokemon-3ra-generacion/asset-003.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Zigzagoon",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: zigzagoon.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-3ra-generacion-004",
+      "type": "image",
+      "image": "/media/pokemon-3ra-generacion/asset-004.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Linoone",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: linoone.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-3ra-generacion-005",
+      "type": "image",
+      "image": "/media/pokemon-3ra-generacion/asset-005.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Silcoon",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: silcoon.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-3ra-generacion-006",
+      "type": "image",
+      "image": "/media/pokemon-3ra-generacion/asset-006.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Cascoon",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: cascoon.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-3ra-generacion-007",
+      "type": "image",
+      "image": "/media/pokemon-3ra-generacion/asset-007.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Taillow",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: taillow.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-3ra-generacion-008",
+      "type": "image",
+      "image": "/media/pokemon-3ra-generacion/asset-008.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Swellow",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: swellow.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-3ra-generacion-009",
+      "type": "image",
+      "image": "/media/pokemon-3ra-generacion/asset-009.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Wingull",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: wingull.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-3ra-generacion-010",
+      "type": "image",
+      "image": "/media/pokemon-3ra-generacion/asset-010.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Pelipper",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: pelipper.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-3ra-generacion-011",
+      "type": "image",
+      "image": "/media/pokemon-3ra-generacion/asset-011.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Surskit",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: surskit.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-3ra-generacion-012",
+      "type": "image",
+      "image": "/media/pokemon-3ra-generacion/asset-012.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Masquerain",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: masquerain.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-3ra-generacion-013",
+      "type": "image",
+      "image": "/media/pokemon-3ra-generacion/asset-013.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Nincada",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: nincada.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-3ra-generacion-014",
+      "type": "image",
+      "image": "/media/pokemon-3ra-generacion/asset-014.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Ninjask",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: ninjask.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-3ra-generacion-015",
+      "type": "image",
+      "image": "/media/pokemon-3ra-generacion/asset-015.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Shedinja",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: shedinja.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-3ra-generacion-016",
+      "type": "image",
+      "image": "/media/pokemon-3ra-generacion/asset-016.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Whismur",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: whismur.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-3ra-generacion-017",
+      "type": "image",
+      "image": "/media/pokemon-3ra-generacion/asset-017.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Loudred",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: loudred.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-3ra-generacion-018",
+      "type": "image",
+      "image": "/media/pokemon-3ra-generacion/asset-018.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Azurill",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: azurill.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-3ra-generacion-019",
+      "type": "image",
+      "image": "/media/pokemon-3ra-generacion/asset-019.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Nosepass",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: nosepass.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-3ra-generacion-020",
+      "type": "image",
+      "image": "/media/pokemon-3ra-generacion/asset-020.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Delcatty",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: delcatty.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-3ra-generacion-021",
+      "type": "image",
+      "image": "/media/pokemon-3ra-generacion/asset-021.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Meditite",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: meditite.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-3ra-generacion-022",
+      "type": "image",
+      "image": "/media/pokemon-3ra-generacion/asset-022.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Medicham",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: medicham.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-3ra-generacion-023",
+      "type": "image",
+      "image": "/media/pokemon-3ra-generacion/asset-023.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Minun",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: minun.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-3ra-generacion-024",
+      "type": "image",
+      "image": "/media/pokemon-3ra-generacion/asset-024.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Volbeat",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: volbeat.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-3ra-generacion-025",
+      "type": "image",
+      "image": "/media/pokemon-3ra-generacion/asset-025.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Illumise",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: illumise.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-3ra-generacion-026",
+      "type": "image",
+      "image": "/media/pokemon-3ra-generacion/asset-026.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Roselia",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: roselia.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-3ra-generacion-027",
+      "type": "image",
+      "image": "/media/pokemon-3ra-generacion/asset-027.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Gulpin",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: gulpin.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-3ra-generacion-028",
+      "type": "image",
+      "image": "/media/pokemon-3ra-generacion/asset-028.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Swalot",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: swalot.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-3ra-generacion-029",
+      "type": "image",
+      "image": "/media/pokemon-3ra-generacion/asset-029.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Numel",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: numel.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-3ra-generacion-030",
+      "type": "image",
+      "image": "/media/pokemon-3ra-generacion/asset-030.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Camerupt",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: camerupt.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-3ra-generacion-031",
+      "type": "image",
+      "image": "/media/pokemon-3ra-generacion/asset-031.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Torkoal",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: torkoal.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-3ra-generacion-032",
+      "type": "image",
+      "image": "/media/pokemon-3ra-generacion/asset-032.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Spoink",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: spoink.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-3ra-generacion-033",
+      "type": "image",
+      "image": "/media/pokemon-3ra-generacion/asset-033.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Grumpig",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: grumpig.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-3ra-generacion-034",
+      "type": "image",
+      "image": "/media/pokemon-3ra-generacion/asset-034.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Spinda",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: spinda.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-3ra-generacion-035",
+      "type": "image",
+      "image": "/media/pokemon-3ra-generacion/asset-035.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Cacnea",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: cacnea.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-3ra-generacion-036",
+      "type": "image",
+      "image": "/media/pokemon-3ra-generacion/asset-036.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Cacturne",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: cacturne.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-3ra-generacion-037",
+      "type": "image",
+      "image": "/media/pokemon-3ra-generacion/asset-037.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Altaria",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: altaria.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-3ra-generacion-038",
+      "type": "image",
+      "image": "/media/pokemon-3ra-generacion/asset-038.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Zangoose",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: zangoose.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-3ra-generacion-039",
+      "type": "image",
+      "image": "/media/pokemon-3ra-generacion/asset-039.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Seviper",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: seviper.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-3ra-generacion-040",
+      "type": "image",
+      "image": "/media/pokemon-3ra-generacion/asset-040.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Lunatone",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: lunatone.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-3ra-generacion-041",
+      "type": "image",
+      "image": "/media/pokemon-3ra-generacion/asset-041.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Solrock",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: solrock.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-3ra-generacion-042",
+      "type": "image",
+      "image": "/media/pokemon-3ra-generacion/asset-042.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Barboach",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: barboach.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-3ra-generacion-043",
+      "type": "image",
+      "image": "/media/pokemon-3ra-generacion/asset-043.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Whiscash",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: whiscash.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-3ra-generacion-044",
+      "type": "image",
+      "image": "/media/pokemon-3ra-generacion/asset-044.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Corphish",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: corphish.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-3ra-generacion-045",
+      "type": "image",
+      "image": "/media/pokemon-3ra-generacion/asset-045.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Crawdaunt",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: crawdaunt.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-3ra-generacion-046",
+      "type": "image",
+      "image": "/media/pokemon-3ra-generacion/asset-046.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Baltoy",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: baltoy.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-3ra-generacion-047",
+      "type": "image",
+      "image": "/media/pokemon-3ra-generacion/asset-047.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Claydol",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: claydol.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-3ra-generacion-048",
+      "type": "image",
+      "image": "/media/pokemon-3ra-generacion/asset-048.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Lileep",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: lileep.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-3ra-generacion-049",
+      "type": "image",
+      "image": "/media/pokemon-3ra-generacion/asset-049.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Cradily",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: cradily.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-3ra-generacion-050",
+      "type": "image",
+      "image": "/media/pokemon-3ra-generacion/asset-050.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Anorith",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: anorith.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-3ra-generacion-051",
+      "type": "image",
+      "image": "/media/pokemon-3ra-generacion/asset-051.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Armaldo",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: armaldo.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-3ra-generacion-052",
+      "type": "image",
+      "image": "/media/pokemon-3ra-generacion/asset-052.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Feebas",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: feebas.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-3ra-generacion-053",
+      "type": "image",
+      "image": "/media/pokemon-3ra-generacion/asset-053.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Milotic",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: milotic.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-3ra-generacion-054",
+      "type": "image",
+      "image": "/media/pokemon-3ra-generacion/asset-054.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Castform",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: castform-n.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-3ra-generacion-055",
+      "type": "image",
+      "image": "/media/pokemon-3ra-generacion/asset-055.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Kecleon",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: kecleon.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-3ra-generacion-056",
+      "type": "image",
+      "image": "/media/pokemon-3ra-generacion/asset-056.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Shuppet",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: shuppet.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-3ra-generacion-057",
+      "type": "image",
+      "image": "/media/pokemon-3ra-generacion/asset-057.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Banette",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: banette.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-3ra-generacion-058",
+      "type": "image",
+      "image": "/media/pokemon-3ra-generacion/asset-058.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Duskull",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: duskull.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-3ra-generacion-059",
+      "type": "image",
+      "image": "/media/pokemon-3ra-generacion/asset-059.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Dusclops",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: dusclops.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-3ra-generacion-060",
+      "type": "image",
+      "image": "/media/pokemon-3ra-generacion/asset-060.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Tropius",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: tropius.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-3ra-generacion-061",
+      "type": "image",
+      "image": "/media/pokemon-3ra-generacion/asset-061.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Chimecho",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: chimecho.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-3ra-generacion-062",
+      "type": "image",
+      "image": "/media/pokemon-3ra-generacion/asset-062.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Absol",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: absol.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-3ra-generacion-063",
+      "type": "image",
+      "image": "/media/pokemon-3ra-generacion/asset-063.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Wynaut",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: wynaut.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-3ra-generacion-064",
+      "type": "image",
+      "image": "/media/pokemon-3ra-generacion/asset-064.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Snorunt",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: snorunt.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-3ra-generacion-065",
+      "type": "image",
+      "image": "/media/pokemon-3ra-generacion/asset-065.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Glalie",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: glalie.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-3ra-generacion-066",
+      "type": "image",
+      "image": "/media/pokemon-3ra-generacion/asset-066.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Spheal",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: spheal.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-3ra-generacion-067",
+      "type": "image",
+      "image": "/media/pokemon-3ra-generacion/asset-067.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Sealeo",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: sealeo.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-3ra-generacion-068",
+      "type": "image",
+      "image": "/media/pokemon-3ra-generacion/asset-068.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Walrein",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: walrein.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-3ra-generacion-069",
+      "type": "image",
+      "image": "/media/pokemon-3ra-generacion/asset-069.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Clamperl",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: clamperl.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-3ra-generacion-070",
+      "type": "image",
+      "image": "/media/pokemon-3ra-generacion/asset-070.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Huntail",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: huntail.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-3ra-generacion-071",
+      "type": "image",
+      "image": "/media/pokemon-3ra-generacion/asset-071.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Gorebyss",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: gorebyss.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-3ra-generacion-072",
+      "type": "image",
+      "image": "/media/pokemon-3ra-generacion/asset-072.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Relicanth",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: relicanth.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-3ra-generacion-073",
+      "type": "image",
+      "image": "/media/pokemon-3ra-generacion/asset-073.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Luvdisc",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: luvdisc.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-3ra-generacion-074",
+      "type": "image",
+      "image": "/media/pokemon-3ra-generacion/asset-074.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Bagon",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: bagon.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-3ra-generacion-075",
+      "type": "image",
+      "image": "/media/pokemon-3ra-generacion/asset-075.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Shelgon",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: shelgon.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-3ra-generacion-076",
+      "type": "image",
+      "image": "/media/pokemon-3ra-generacion/asset-076.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Salamence",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: salamence.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-3ra-generacion-077",
+      "type": "image",
+      "image": "/media/pokemon-3ra-generacion/asset-077.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Beldum",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: beldum.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-3ra-generacion-078",
+      "type": "image",
+      "image": "/media/pokemon-3ra-generacion/asset-078.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Metang",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: metang.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-3ra-generacion-079",
+      "type": "image",
+      "image": "/media/pokemon-3ra-generacion/asset-079.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Metagross",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: metagross.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "pokemon-3ra-generacion-080",
+      "type": "image",
+      "image": "/media/pokemon-3ra-generacion/asset-080.jpg",
+      "alt": "Imagen de la tarjeta",
+      "answer": "Regirock",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado: regirock.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    }
+  ]
+}

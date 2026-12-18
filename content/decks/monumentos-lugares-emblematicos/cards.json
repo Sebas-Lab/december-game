@@ -1,5 +1,528 @@
 {
   "schemaVersion": 1,
   "id": "monumentos-lugares-emblematicos",
-  "cards": []
+  "version": 2,
+  "generator": null,
+  "cards": [
+    {
+      "id": "monumentos-lugares-emblematicos-001",
+      "type": "image",
+      "image": "/media/monumentos-lugares-emblematicos/asset-001.jpg",
+      "alt": "Imagen de un monumento o lugar emblemático",
+      "answer": "Alhambra",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como alhambra.jpg.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "monumentos-lugares-emblematicos-002",
+      "type": "image",
+      "image": "/media/monumentos-lugares-emblematicos/asset-002.jpeg",
+      "alt": "Imagen de un monumento o lugar emblemático",
+      "answer": "Arco del Triunfo",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como arco_del_triunfo.jpeg.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "monumentos-lugares-emblematicos-003",
+      "type": "image",
+      "image": "/media/monumentos-lugares-emblematicos/asset-003.jpg",
+      "alt": "Imagen de un monumento o lugar emblemático",
+      "answer": "Basílica de San Pedro",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como basilica.jpg.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "monumentos-lugares-emblematicos-004",
+      "type": "image",
+      "image": "/media/monumentos-lugares-emblematicos/asset-004.jpg",
+      "alt": "Imagen de un monumento o lugar emblemático",
+      "answer": "Big Ben",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como big_ben.jpg.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "monumentos-lugares-emblematicos-005",
+      "type": "image",
+      "image": "/media/monumentos-lugares-emblematicos/asset-005.jpg",
+      "alt": "Imagen de un monumento o lugar emblemático",
+      "answer": "Burj Khalifa",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como burj_khalifa.jpg.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "monumentos-lugares-emblematicos-006",
+      "type": "image",
+      "image": "/media/monumentos-lugares-emblematicos/asset-006.jpg",
+      "alt": "Imagen de un monumento o lugar emblemático",
+      "answer": "Cataratas del Iguazú",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como cataratas_del_iguazú.jpg.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "monumentos-lugares-emblematicos-007",
+      "type": "image",
+      "image": "/media/monumentos-lugares-emblematicos/asset-007.jpg",
+      "alt": "Imagen de un monumento o lugar emblemático",
+      "answer": "Cataratas del Niágara",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como cataratas_del_niágara.jpg.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "monumentos-lugares-emblematicos-008",
+      "type": "image",
+      "image": "/media/monumentos-lugares-emblematicos/asset-008.jpeg",
+      "alt": "Imagen de un monumento o lugar emblemático",
+      "answer": "Catedral de San Basilio",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como catedral_de_san_basilio.jpeg.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "monumentos-lugares-emblematicos-009",
+      "type": "image",
+      "image": "/media/monumentos-lugares-emblematicos/asset-009.jpg",
+      "alt": "Imagen de un monumento o lugar emblemático",
+      "answer": "Chichén Itzá",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como chichén_itzá.jpg.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "monumentos-lugares-emblematicos-010",
+      "type": "image",
+      "image": "/media/monumentos-lugares-emblematicos/asset-010.jpg",
+      "alt": "Imagen de un monumento o lugar emblemático",
+      "answer": "Coliseo romano",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como coliseo_romano.jpg.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "monumentos-lugares-emblematicos-011",
+      "type": "image",
+      "image": "/media/monumentos-lugares-emblematicos/asset-011.jpg",
+      "alt": "Imagen de un monumento o lugar emblemático",
+      "answer": "Cristo Redentor",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como cristo_redentor.jpg.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "monumentos-lugares-emblematicos-012",
+      "type": "image",
+      "image": "/media/monumentos-lugares-emblematicos/asset-012.jpg",
+      "alt": "Imagen de un monumento o lugar emblemático",
+      "answer": "Empire State Building",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como empire_state.jpg.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "monumentos-lugares-emblematicos-013",
+      "type": "image",
+      "image": "/media/monumentos-lugares-emblematicos/asset-013.jpg",
+      "alt": "Imagen de un monumento o lugar emblemático",
+      "answer": "Estatua de la Libertad",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como estatua_de_la_libertad.jpg.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "monumentos-lugares-emblematicos-014",
+      "type": "image",
+      "image": "/media/monumentos-lugares-emblematicos/asset-014.jpeg",
+      "alt": "Imagen de un monumento o lugar emblemático",
+      "answer": "Gran Cañón",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como gran_cañón.jpeg.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "monumentos-lugares-emblematicos-015",
+      "type": "image",
+      "image": "/media/monumentos-lugares-emblematicos/asset-015.jpg",
+      "alt": "Imagen de un monumento o lugar emblemático",
+      "answer": "Gran Esfinge de Giza",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como gran_esfinge_de_giza.jpg.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "monumentos-lugares-emblematicos-016",
+      "type": "image",
+      "image": "/media/monumentos-lugares-emblematicos/asset-016.jpg",
+      "alt": "Imagen de un monumento o lugar emblemático",
+      "answer": "Gran Muralla China",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como gran_muralla_china.jpg.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "monumentos-lugares-emblematicos-017",
+      "type": "image",
+      "image": "/media/monumentos-lugares-emblematicos/asset-017.jpg",
+      "alt": "Imagen de un monumento o lugar emblemático",
+      "answer": "Letrero de Hollywood",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como letrero_de_hollywood.jpg.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "monumentos-lugares-emblematicos-018",
+      "type": "image",
+      "image": "/media/monumentos-lugares-emblematicos/asset-018.jpeg",
+      "alt": "Imagen de un monumento o lugar emblemático",
+      "answer": "Machu Picchu",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como machu_picchu.jpeg.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "monumentos-lugares-emblematicos-019",
+      "type": "image",
+      "image": "/media/monumentos-lugares-emblematicos/asset-019.jpg",
+      "alt": "Imagen de un monumento o lugar emblemático",
+      "answer": "Moáis de la Isla de Pascua",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como moáis_de_isla_de_pascua.jpg.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "monumentos-lugares-emblematicos-020",
+      "type": "image",
+      "image": "/media/monumentos-lugares-emblematicos/asset-020.jpg",
+      "alt": "Imagen de un monumento o lugar emblemático",
+      "answer": "Monte Everest",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como monte_everest.jpg.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "monumentos-lugares-emblematicos-021",
+      "type": "image",
+      "image": "/media/monumentos-lugares-emblematicos/asset-021.jpg",
+      "alt": "Imagen de un monumento o lugar emblemático",
+      "answer": "Monte Fuji",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como monte_fuji.jpg.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "monumentos-lugares-emblematicos-022",
+      "type": "image",
+      "image": "/media/monumentos-lugares-emblematicos/asset-022.jpg",
+      "alt": "Imagen de un monumento o lugar emblemático",
+      "answer": "Monte Rushmore",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como monte_rushmore.jpg.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "monumentos-lugares-emblematicos-023",
+      "type": "image",
+      "image": "/media/monumentos-lugares-emblematicos/asset-023.jpg",
+      "alt": "Imagen de un monumento o lugar emblemático",
+      "answer": "Ópera de Sídney",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como opera_de_sídney.jpg.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "monumentos-lugares-emblematicos-024",
+      "type": "image",
+      "image": "/media/monumentos-lugares-emblematicos/asset-024.jpg",
+      "alt": "Imagen de un monumento o lugar emblemático",
+      "answer": "Palacio de Buckingham",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como palacio_de_buckingham.jpg.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "monumentos-lugares-emblematicos-025",
+      "type": "image",
+      "image": "/media/monumentos-lugares-emblematicos/asset-025.jpg",
+      "alt": "Imagen de un monumento o lugar emblemático",
+      "answer": "Partenón de Atenas",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como partenón_de_atenas.jpg.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "monumentos-lugares-emblematicos-026",
+      "type": "image",
+      "image": "/media/monumentos-lugares-emblematicos/asset-026.jpg",
+      "alt": "Imagen de un monumento o lugar emblemático",
+      "answer": "Petra",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como petra.jpg.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "monumentos-lugares-emblematicos-027",
+      "type": "image",
+      "image": "/media/monumentos-lugares-emblematicos/asset-027.jpg",
+      "alt": "Imagen de un monumento o lugar emblemático",
+      "answer": "Pirámide del Louvre",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como pirámide_del_louvre.jpg.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "monumentos-lugares-emblematicos-028",
+      "type": "image",
+      "image": "/media/monumentos-lugares-emblematicos/asset-028.jpg",
+      "alt": "Imagen de un monumento o lugar emblemático",
+      "answer": "Pirámides de Giza",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como pirámides_de_giza.jpg.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "monumentos-lugares-emblematicos-029",
+      "type": "image",
+      "image": "/media/monumentos-lugares-emblematicos/asset-029.jpg",
+      "alt": "Imagen de un monumento o lugar emblemático",
+      "answer": "Puente de Brooklyn",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como puente_de_brooklyn.jpg.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "monumentos-lugares-emblematicos-030",
+      "type": "image",
+      "image": "/media/monumentos-lugares-emblematicos/asset-030.jpg",
+      "alt": "Imagen de un monumento o lugar emblemático",
+      "answer": "Puente Golden Gate",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como puente_golden_gate.jpg.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "monumentos-lugares-emblematicos-031",
+      "type": "image",
+      "image": "/media/monumentos-lugares-emblematicos/asset-031.jpg",
+      "alt": "Imagen de un monumento o lugar emblemático",
+      "answer": "Puerta de Brandeburgo",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como puerta_de_brandeburgo.jpg.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "monumentos-lugares-emblematicos-032",
+      "type": "image",
+      "image": "/media/monumentos-lugares-emblematicos/asset-032.jpg",
+      "alt": "Imagen de un monumento o lugar emblemático",
+      "answer": "Sagrada Familia",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como sagrada_familia.jpg.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "monumentos-lugares-emblematicos-033",
+      "type": "image",
+      "image": "/media/monumentos-lugares-emblematicos/asset-033.jpg",
+      "alt": "Imagen de un monumento o lugar emblemático",
+      "answer": "Stonehenge",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como stonehenge.jpg.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "monumentos-lugares-emblematicos-034",
+      "type": "image",
+      "image": "/media/monumentos-lugares-emblematicos/asset-034.jpg",
+      "alt": "Imagen de un monumento o lugar emblemático",
+      "answer": "Taj mahal",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como taj_mahal.jpg.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "monumentos-lugares-emblematicos-035",
+      "type": "image",
+      "image": "/media/monumentos-lugares-emblematicos/asset-035.jpg",
+      "alt": "Imagen de un monumento o lugar emblemático",
+      "answer": "Templo de Angkor Wat",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como templo_de_angkor_wat.jpg.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "monumentos-lugares-emblematicos-036",
+      "type": "image",
+      "image": "/media/monumentos-lugares-emblematicos/asset-036.jpg",
+      "alt": "Imagen de un monumento o lugar emblemático",
+      "answer": "Torre de Pisa",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como torre_de_pisa.jpg.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "monumentos-lugares-emblematicos-037",
+      "type": "image",
+      "image": "/media/monumentos-lugares-emblematicos/asset-037.jpg",
+      "alt": "Imagen de un monumento o lugar emblemático",
+      "answer": "Torre Eiffel",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como torre_eiffel.jpg.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "monumentos-lugares-emblematicos-038",
+      "type": "image",
+      "image": "/media/monumentos-lugares-emblematicos/asset-038.jpg",
+      "alt": "Imagen de un monumento o lugar emblemático",
+      "answer": "Torres Petronas",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como torres_petronas.jpg.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "monumentos-lugares-emblematicos-039",
+      "type": "image",
+      "image": "/media/monumentos-lugares-emblematicos/asset-039.jpg",
+      "alt": "Imagen de un monumento o lugar emblemático",
+      "answer": "Tower Bridge",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como tower_bridge.jpg.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "monumentos-lugares-emblematicos-040",
+      "type": "image",
+      "image": "/media/monumentos-lugares-emblematicos/asset-040.jpg",
+      "alt": "Imagen de un monumento o lugar emblemático",
+      "answer": "Volcán Arenal",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como volcán_arenal.jpg.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    }
+  ]
 }

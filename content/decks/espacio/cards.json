@@ -1,5 +1,528 @@
 {
   "schemaVersion": 1,
   "id": "espacio",
-  "cards": []
+  "version": 2,
+  "generator": null,
+  "cards": [
+    {
+      "id": "espacio-001",
+      "type": "image",
+      "image": "/media/espacio/asset-001.png",
+      "alt": "Imagen de un elemento espacial",
+      "answer": "Agujero negro",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como agujero_negro.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "espacio-002",
+      "type": "image",
+      "image": "/media/espacio/asset-002.png",
+      "alt": "Imagen de un elemento espacial",
+      "answer": "Asteroide",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como asteroide.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "espacio-003",
+      "type": "image",
+      "image": "/media/espacio/asset-003.png",
+      "alt": "Imagen de un elemento espacial",
+      "answer": "Astronauta",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como astronauta.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "espacio-004",
+      "type": "image",
+      "image": "/media/espacio/asset-004.png",
+      "alt": "Imagen de un elemento espacial",
+      "answer": "Aurora boreal",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como aurora_boreal.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "espacio-005",
+      "type": "image",
+      "image": "/media/espacio/asset-005.png",
+      "alt": "Imagen de un elemento espacial",
+      "answer": "Bandera estadounidense en la luna",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como bandera_estadounidense_en_la_luna.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "espacio-006",
+      "type": "image",
+      "image": "/media/espacio/asset-006.png",
+      "alt": "Imagen de un elemento espacial",
+      "answer": "Cohete espacial",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como cohete_espacial.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "espacio-007",
+      "type": "image",
+      "image": "/media/espacio/asset-007.png",
+      "alt": "Imagen de un elemento espacial",
+      "answer": "Cometa",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como cometa.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "espacio-008",
+      "type": "image",
+      "image": "/media/espacio/asset-008.png",
+      "alt": "Imagen de un elemento espacial",
+      "answer": "Constelación de orión",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como constelación_de_orión.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "espacio-009",
+      "type": "image",
+      "image": "/media/espacio/asset-009.png",
+      "alt": "Imagen de un elemento espacial",
+      "answer": "Eclipse lunar",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como eclipse_lunar.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "espacio-010",
+      "type": "image",
+      "image": "/media/espacio/asset-010.png",
+      "alt": "Imagen de un elemento espacial",
+      "answer": "Eclipse solar",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como eclipse_solar.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "espacio-011",
+      "type": "image",
+      "image": "/media/espacio/asset-011.png",
+      "alt": "Imagen de un elemento espacial",
+      "answer": "Estación espacial internacional",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como estación_espacial_internacional.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "espacio-012",
+      "type": "image",
+      "image": "/media/espacio/asset-012.png",
+      "alt": "Imagen de un elemento espacial",
+      "answer": "Estrella de neutrones",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como estrella_de_neutrones.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "espacio-013",
+      "type": "image",
+      "image": "/media/espacio/asset-013.png",
+      "alt": "Imagen de un elemento espacial",
+      "answer": "Estrella fugaz",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como estrella_fugaz.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "espacio-014",
+      "type": "image",
+      "image": "/media/espacio/asset-014.png",
+      "alt": "Imagen de un elemento espacial",
+      "answer": "Galaxia de andrómeda",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como galaxia_de_andrómeda.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "espacio-015",
+      "type": "image",
+      "image": "/media/espacio/asset-015.png",
+      "alt": "Imagen de un elemento espacial",
+      "answer": "Huellas en la luna",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como huellas_en_la_luna.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "espacio-016",
+      "type": "image",
+      "image": "/media/espacio/asset-016.png",
+      "alt": "Imagen de un elemento espacial",
+      "answer": "Júpiter",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como júpiter.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "espacio-017",
+      "type": "image",
+      "image": "/media/espacio/asset-017.png",
+      "alt": "Imagen de un elemento espacial",
+      "answer": "Lluvia de meteoros",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como lluvia_de_meteoros.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "espacio-018",
+      "type": "image",
+      "image": "/media/espacio/asset-018.png",
+      "alt": "Imagen de un elemento espacial",
+      "answer": "Luna",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como luna.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "espacio-019",
+      "type": "image",
+      "image": "/media/espacio/asset-019.png",
+      "alt": "Imagen de un elemento espacial",
+      "answer": "Marte",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como marte.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "espacio-020",
+      "type": "image",
+      "image": "/media/espacio/asset-020.png",
+      "alt": "Imagen de un elemento espacial",
+      "answer": "Mercurio",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como mercurio.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "espacio-021",
+      "type": "image",
+      "image": "/media/espacio/asset-021.png",
+      "alt": "Imagen de un elemento espacial",
+      "answer": "Meteorito",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como meteorito.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "espacio-022",
+      "type": "image",
+      "image": "/media/espacio/asset-022.png",
+      "alt": "Imagen de un elemento espacial",
+      "answer": "Módulo lunar apolo",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como módulo_lunar_apolo.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "espacio-023",
+      "type": "image",
+      "image": "/media/espacio/asset-023.png",
+      "alt": "Imagen de un elemento espacial",
+      "answer": "Nebulosa",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como nebulosa.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "espacio-024",
+      "type": "image",
+      "image": "/media/espacio/asset-024.png",
+      "alt": "Imagen de un elemento espacial",
+      "answer": "Neptuno",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como neptuno.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "espacio-025",
+      "type": "image",
+      "image": "/media/espacio/asset-025.png",
+      "alt": "Imagen de un elemento espacial",
+      "answer": "Osa mayor",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como osa_mayor.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "espacio-026",
+      "type": "image",
+      "image": "/media/espacio/asset-026.png",
+      "alt": "Imagen de un elemento espacial",
+      "answer": "Plutón",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como plutón.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "espacio-027",
+      "type": "image",
+      "image": "/media/espacio/asset-027.png",
+      "alt": "Imagen de un elemento espacial",
+      "answer": "Rover marciano",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como rover_marciano.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "espacio-028",
+      "type": "image",
+      "image": "/media/espacio/asset-028.png",
+      "alt": "Imagen de un elemento espacial",
+      "answer": "Satélite artificial",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como satélite_artificial.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "espacio-029",
+      "type": "image",
+      "image": "/media/espacio/asset-029.png",
+      "alt": "Imagen de un elemento espacial",
+      "answer": "Saturno",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como saturno.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "espacio-030",
+      "type": "image",
+      "image": "/media/espacio/asset-030.png",
+      "alt": "Imagen de un elemento espacial",
+      "answer": "Sistema solar",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como sistema_solar.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "espacio-031",
+      "type": "image",
+      "image": "/media/espacio/asset-031.png",
+      "alt": "Imagen de un elemento espacial",
+      "answer": "Sol",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como sol.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "espacio-032",
+      "type": "image",
+      "image": "/media/espacio/asset-032.png",
+      "alt": "Imagen de un elemento espacial",
+      "answer": "Sonda espacial voyager",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como sonda_espacial_voyager.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "espacio-033",
+      "type": "image",
+      "image": "/media/espacio/asset-033.png",
+      "alt": "Imagen de un elemento espacial",
+      "answer": "Supernova",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como supernova.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "espacio-034",
+      "type": "image",
+      "image": "/media/espacio/asset-034.png",
+      "alt": "Imagen de un elemento espacial",
+      "answer": "Telescopio espacial hubble",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como telescopio_espacial_hubble.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "espacio-035",
+      "type": "image",
+      "image": "/media/espacio/asset-035.png",
+      "alt": "Imagen de un elemento espacial",
+      "answer": "Telescopio james webb",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como telescopio_james_webb.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "espacio-036",
+      "type": "image",
+      "image": "/media/espacio/asset-036.png",
+      "alt": "Imagen de un elemento espacial",
+      "answer": "Tierra",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como tierra.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "espacio-037",
+      "type": "image",
+      "image": "/media/espacio/asset-037.png",
+      "alt": "Imagen de un elemento espacial",
+      "answer": "Transbordador espacial",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como transbordador_espacial.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "espacio-038",
+      "type": "image",
+      "image": "/media/espacio/asset-038.png",
+      "alt": "Imagen de un elemento espacial",
+      "answer": "Urano",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como urano.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "espacio-039",
+      "type": "image",
+      "image": "/media/espacio/asset-039.png",
+      "alt": "Imagen de un elemento espacial",
+      "answer": "Venus",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como venus.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    },
+    {
+      "id": "espacio-040",
+      "type": "image",
+      "image": "/media/espacio/asset-040.png",
+      "alt": "Imagen de un elemento espacial",
+      "answer": "Vía láctea",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario; original archivado como vía_láctea.png.",
+        "author": null,
+        "license": "No indicada; permisos de uso y redistribución por verificar."
+      }
+    }
+  ]
 }

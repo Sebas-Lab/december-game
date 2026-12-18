@@ -13,7 +13,9 @@ if (faviconBytes.toString("hex", 0, 8) !== "89504e470d0a1a0a" || faviconBytes.re
   throw new Error("public/favicon.png debe ser un PNG válido de 128 × 128 px.");
 }
 const copiedImages = new Set();
+const copiedAudios = new Set();
 let copiedBytes = 0;
+let copiedAudioBytes = 0;
 
 function decodedRouteParts(image, categoryId) {
   if (typeof image !== "string" || !image.startsWith("/media/")) {
@@ -26,7 +28,32 @@ function decodedRouteParts(image, categoryId) {
   return parts;
 }
 
-function copyImage(category, image) {
+function copyAudio(category, card, deckDirectory, trackNumber) {
+  if (typeof card.audioFile !== "string" || card.audioFile !== path.basename(card.audioFile) || !/\.mp3$/i.test(card.audioFile)) {
+    throw new Error(`${category.id}/${card.id}: se requiere un audio MP3 local con nombre de archivo seguro.`);
+  }
+  const source = path.resolve(deckDirectory, card.audioFile);
+  const relative = path.relative(deckDirectory, source);
+  if (relative.startsWith("..") || path.isAbsolute(relative) || !fs.existsSync(source) || !fs.statSync(source).isFile()) {
+    throw new Error(`${category.id}/${card.id}: no se encontró el audio ${card.audioFile}.`);
+  }
+  const track = String(trackNumber).padStart(3, "0");
+  const destination = path.resolve(PUBLISH_DIR, "audio", category.id, `track-${track}.mp3`);
+  const destinationRelative = path.relative(path.join(PUBLISH_DIR, "audio"), destination);
+  if (destinationRelative.startsWith("..") || path.isAbsolute(destinationRelative)) {
+    throw new Error(`${category.id}/${card.id}: el destino del audio queda fuera del directorio publicado.`);
+  }
+  if (copiedAudios.has(destination)) throw new Error(`${category.id}/${card.id}: ruta de audio publicada duplicada.`);
+  const sourceSize = fs.statSync(source).size;
+  if (!CHECK_ONLY) {
+    fs.mkdirSync(path.dirname(destination), { recursive: true });
+    fs.copyFileSync(source, destination);
+  }
+  copiedAudios.add(destination);
+  copiedAudioBytes += sourceSize;
+}
+
+function copyImage(category, image, deckDirectory) {
   const parts = decodedRouteParts(image, category.id);
   const isDeckImage = parts.length > 1;
   if (isDeckImage && parts[0] !== category.id) {
@@ -34,10 +61,10 @@ function copyImage(category, image) {
   }
 
   const source = isDeckImage
-    ? path.resolve(CONTENT_DIR, "decks", category.id, ...parts.slice(1))
+    ? path.resolve(deckDirectory, ...parts.slice(1))
     : path.resolve(PUBLIC_DIR, "media", ...parts);
   const expectedRoot = isDeckImage
-    ? path.resolve(CONTENT_DIR, "decks", category.id)
+    ? deckDirectory
     : path.resolve(PUBLIC_DIR, "media");
   const relative = path.relative(expectedRoot, source);
   if (relative.startsWith("..") || path.isAbsolute(relative) || !fs.existsSync(source) || !fs.statSync(source).isFile()) {
@@ -74,8 +101,9 @@ for (const category of catalog.categories) {
     throw new Error(`${category.id}: deckFile queda fuera de content/.`);
   }
   const deck = JSON.parse(fs.readFileSync(deckPath, "utf8"));
-  for (const card of deck.cards || []) {
-    if (card.type === "image" || card.image) copyImage(category, card.image);
+  for (const [index, card] of (deck.cards || []).entries()) {
+    if (card.type === "image" || card.image) copyImage(category, card.image, path.dirname(deckPath));
+    if (card.type === "audio") copyAudio(category, card, path.dirname(deckPath), index + 1);
   }
 }
 
@@ -84,3 +112,5 @@ console.log(CHECK_ONLY
   : `Sitio Netlify preparado: ${path.relative(ROOT_DIR, PUBLISH_DIR)}`);
 console.log(`Imágenes de tarjeta ${CHECK_ONLY ? "verificadas" : "copiadas/verificadas"}: ${copiedImages.size}`);
 console.log(`Tamaño de imágenes de tarjeta: ${(copiedBytes / 1024 / 1024).toFixed(1)} MiB`);
+console.log(`Clips de audio ${CHECK_ONLY ? "verificados" : "copiados/verificados"}: ${copiedAudios.size}`);
+console.log(`Tamaño de clips de audio: ${(copiedAudioBytes / 1024 / 1024).toFixed(1)} MiB`);

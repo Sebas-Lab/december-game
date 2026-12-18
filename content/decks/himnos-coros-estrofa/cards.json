@@ -1,5 +1,286 @@
 {
   "schemaVersion": 1,
   "id": "himnos-coros-estrofa",
-  "cards": []
+  "cards": [
+    {
+      "id": "himnos-coros-estrofa-001",
+      "type": "text",
+      "title": "Iglesia de Cristo",
+      "prompt": "Conserva de Cristo la antorcha de luz,\nY sigue alumbrando con fe y con tesón;\n________________________\n________________________\n_______?",
+      "answer": "Enseña a las gentes que Cristo en la cruz,\nMurió para darles paz, gozo y perdón."
+    },
+    {
+      "id": "himnos-coros-estrofa-002",
+      "type": "text",
+      "title": "Canta oh buen Cristiano",
+      "prompt": "Él sostendrá tu mano,\nHasta la vejez.\n¿Sabes que al diablo invitas,\n________________________\n________________________\n________________________\n_______?",
+      "answer": "Cuando medroso estás?\nDios quitará tus cuitas,\nSi cantando vas."
+    },
+    {
+      "id": "himnos-coros-estrofa-003",
+      "type": "text",
+      "title": "No te dé temor hablar por Cristo",
+      "prompt": "No te dé temor, no te dé temor,\nNunca, nunca, nunca.\n________________________\n________________________\n_______?",
+      "answer": "Es tu amante Salvador,\nNunca, pues, te dé temor."
+    },
+    {
+      "id": "himnos-coros-estrofa-004",
+      "type": "text",
+      "title": "Oh bondad tan infinita",
+      "prompt": "Como el vasto firmamento,\nComo el insondable mar,\n________________________\n________________________\n_______?",
+      "answer": "Es la gracia salvadora\nQue Jesús al alma da."
+    },
+    {
+      "id": "himnos-coros-estrofa-005",
+      "type": "text",
+      "title": "Bellas palabras de vida",
+      "prompt": "¡Oh! cantádmelas otra vez,\nBellas palabras de vida;\nHallo en ellas mi gozo y luz,\nBellas palabras de vida.\n________________________\n________________________\n________________________\n________________________\n_______?",
+      "answer": "Sí, de luz y vida\nSon sostén y guía,\n¡Qué bellas son, qué bellas son!\nBellas palabras de vida, vida."
+    },
+    {
+      "id": "himnos-coros-estrofa-006",
+      "type": "text",
+      "title": "Gloria",
+      "prompt": "A nuestro Padre Dios\nAlcemos nuestra voz,\n¡Gloria a él!\n________________________\n________________________\n________________________\n_______?",
+      "answer": "Tal fue su amor que dio\nAl hijo que murió,\nEn quien confío yo; ¡Gloria a él!"
+    },
+    {
+      "id": "himnos-coros-estrofa-007",
+      "type": "text",
+      "title": "Hay un lugar do quiero estar",
+      "prompt": "Hay un lugar do quiero estar\nMuy cerca de mi Redentor,\n________________________\n________________________\n_______?",
+      "answer": "Allí podré yo descansar\nAl fiel amparo de su amor."
+    },
+    {
+      "id": "himnos-coros-estrofa-008",
+      "type": "text",
+      "title": "Cerca de ti Señor",
+      "prompt": "Pasos inciertos doy,\nEl sol se va;\nMas si contigo estoy,\nNo temo ya.\n________________________\n________________________\n________________________\n________________________\n_______?",
+      "answer": "Himnos de gratitud\nFerviente cantaré,\nY fiel a Ti, Jesús,\nSiempre seré."
+    },
+    {
+      "id": "himnos-coros-estrofa-009",
+      "type": "text",
+      "title": "¿Oyes como el evangelio?",
+      "prompt": "En el arca la paloma\nEncontró do reposar;\nPara mi alma atribulada,\nEl Señor arca será.\n________________________\n________________________\n________________________\n________________________\n_______?",
+      "answer": "Combatido vengo, y crece\nEl diluvio sin cesar;\nÁbreme, Jesús, y en vano\nRugirá la tempestad."
+    },
+    {
+      "id": "himnos-coros-estrofa-010",
+      "type": "text",
+      "title": "Padre, tu palabra es",
+      "prompt": "Es tu ley, Señor,\nFaro celestial,\n________________________\n________________________\n_______?",
+      "answer": "Que en perenne resplandor\nNorte y guía da al mortal."
+    },
+    {
+      "id": "himnos-coros-estrofa-011",
+      "type": "text",
+      "title": "Salvador a ti me rindo",
+      "prompt": "Yo me rindo a ti,\nYo me rindo a ti,\n________________________\n________________________\n_______?",
+      "answer": "Mis flaquezas y pecados\nTodo traigo a ti."
+    },
+    {
+      "id": "himnos-coros-estrofa-012",
+      "type": "text",
+      "title": "Que mi vida entera esté",
+      "prompt": "Lávame en la sangre del Señor,\nLímpiame de toda mi maldad;\n________________________\n________________________\n_______?",
+      "answer": "Traigo a ti mi vida para ser, Señor,\nTuya por la eternidad."
+    },
+    {
+      "id": "himnos-coros-estrofa-013",
+      "type": "text",
+      "title": "Tal como soy",
+      "prompt": "Tal como soy, en aflicción;\nExpuesto a muerte y perdición,\n________________________\n________________________\n_______?",
+      "answer": "Buscando vida y perdón,\nBendito Cristo, héme aquí."
+    },
+    {
+      "id": "himnos-coros-estrofa-014",
+      "type": "text",
+      "title": "¿Eres limpio en la sangre?",
+      "prompt": "¿Vives siempre al lado de tu Salvador?\n¿Por la sangre que él derramó?\n________________________\n________________________\n_______?",
+      "answer": "¿Del pecado eres siempre vencedor?\n¿Eres limpio en la sangre eficaz?"
+    },
+    {
+      "id": "himnos-coros-estrofa-015",
+      "type": "text",
+      "title": "Jesús es mi Rey Soberano",
+      "prompt": "Señor, ¿qué pudiera yo darte\nPor tanta bondad para mí?\n¿Me basta servirte y amarte?\n¿Es todo entregarme yo a ti?\n________________________\n________________________\n________________________\n________________________\n_______?",
+      "answer": "Entonces acepta mi vida,\nque a ti solo queda rendida,\nPues yo soy feliz,\nPues yo soy feliz por ti."
+    },
+    {
+      "id": "himnos-coros-estrofa-016",
+      "type": "text",
+      "title": "En la viña del Señor",
+      "prompt": "Yo quiero cada día trabajar,\nY esclavos del pecado libertar;\n________________________\n________________________\n________________________\n_______?",
+      "answer": "Conducirlos a Jesús,\nNuestro guía, nuestra luz\nEn la viña del Señor."
+    },
+    {
+      "id": "himnos-coros-estrofa-017",
+      "type": "text",
+      "title": "Te loamos oh Dios",
+      "prompt": "¡Aleluya! Te alabamos,\n¡Cuán grande es tu amor!\n________________________\n________________________\n_______?",
+      "answer": "¡Aleluya! Te adoramos,\nBendito Señor."
+    },
+    {
+      "id": "himnos-coros-estrofa-018",
+      "type": "text",
+      "title": "Habladme más de Cristo",
+      "prompt": "Quiero que habléis de aquel grande amor\nQue en el Calvario Dios nos mostró;\n________________________\n________________________\n_______?",
+      "answer": "Quiero que habléis del buen Salvador,\n¡Habladme más de Cristo!"
+    },
+    {
+      "id": "himnos-coros-estrofa-019",
+      "type": "text",
+      "title": "Gloria a ti Jesús divino",
+      "prompt": "Tú me amaste con ternura,\nY por mí en la cruz moriste;\n________________________\n________________________\n_______?",
+      "answer": "Con ternura me quisiste,\nQuerido Salvador."
+    },
+    {
+      "id": "himnos-coros-estrofa-020",
+      "type": "text",
+      "title": "Junto a la cruz",
+      "prompt": "Fuente preciosa de Salvación,\nQué grande gozo yo pude hallar\n________________________\n________________________\n_______?",
+      "answer": "Al encontrar en Jesús perdón,\n¡A su nombre gloria!"
+    },
+    {
+      "id": "himnos-coros-estrofa-021",
+      "type": "text",
+      "title": "Cuando allá se pase lista",
+      "prompt": "Trabajemos por el Maestro\nDesde el alba al vislumbrar;\nSiempre hablemos de su amor y fiel bondad,\n________________________\n________________________\n________________________\n_______?",
+      "answer": "Cuando todo aquí fenezca\ny nuestra obra cese ya,\nY que sea pasada lista, allí he de estar."
+    },
+    {
+      "id": "himnos-coros-estrofa-022",
+      "type": "text",
+      "title": "A Jesucristo ven sin tardar",
+      "prompt": "Piensa que Él solo puede colmar\nTu triste pecho de gozo y paz;\n________________________\n________________________\n_______?",
+      "answer": "Y porque anhela tu bienestar,\nVuelve a decirte: \"Ven.\""
+    },
+    {
+      "id": "himnos-coros-estrofa-023",
+      "type": "text",
+      "title": "Cantaré la maravilla",
+      "prompt": "Cristo vino a rescatarme,\nVil, perdido me encontró;\n________________________\n________________________\n_______?",
+      "answer": "Con su mano fiel y tierna\nAl redil Él me llevó."
+    },
+    {
+      "id": "himnos-coros-estrofa-024",
+      "type": "text",
+      "title": "Oh excelsa gracia de amor",
+      "prompt": "Aun cuando él nada tenga aquí,\nSu gran herencia tiene, sí,\n________________________\n________________________\n_______?",
+      "answer": "Arriba en gloria con Jesús,\nQuien le ha salvado por su cruz."
+    },
+    {
+      "id": "himnos-coros-estrofa-025",
+      "type": "text",
+      "title": "Soy yo soldado de Jesús",
+      "prompt": "Lucharon otros por la fe;\n¿Cobarde habré de ser?\n________________________\n________________________\n_______?",
+      "answer": "Por mi Señor yo pelearé,\nConfiando en su poder."
+    },
+    {
+      "id": "himnos-coros-estrofa-026",
+      "type": "text",
+      "title": "Grande gozo hay en mi alma",
+      "prompt": "Paz divina hay en mi alma hoy,\nPorque Cristo me salvó;\n________________________\n________________________\n_______?",
+      "answer": "Las cadenas rotas ya están,\nJesús me libertó."
+    },
+    {
+      "id": "himnos-coros-estrofa-027",
+      "type": "text",
+      "title": "Cuando andemos con Dios",
+      "prompt": "Cuando Cristo murió,\nNuestro llanto enjugó,\nProclamarle debemos doquier;\n________________________\n________________________\n________________________\n_______?",
+      "answer": "Gozarás del amor,\nDe tu Rey y Señor,\nSi obediente le quieres tú ser."
+    },
+    {
+      "id": "himnos-coros-estrofa-028",
+      "type": "text",
+      "title": "Grandes cosas Cristo ha hecho para mí",
+      "prompt": "Yo sé que Jesucristo\nMuy pronto volverá,\nY entre tanto me prepara un hogar,\nEn la casa de mi Padre\nMansión de luz y paz,\nDo el creyente fiel con él ha de morar.\n________________________\n________________________\n________________________\n________________________\n________________________\n_______?",
+      "answer": "Llegándome a la gloria,\nNingún pesar tendré,\nContemplaré su rostro siempre allí;\nCon los santos redimidos\nGozoso cantaré:"
+    },
+    {
+      "id": "himnos-coros-estrofa-029",
+      "type": "text",
+      "title": "Cristo es mi dulce Salvador",
+      "prompt": "Cristo es mi dulce Salvador,\nMi eterno Redentor,\n¡Oh! nunca yo podré pagar\nLa deuda de su amor;\n________________________\n________________________\n________________________\n________________________\n_______?",
+      "answer": "Le seguiré, pues, en la luz,\nNo temeré llevar su cruz,\nNo temeré llevar la cruz,\nDe Jesús."
+    },
+    {
+      "id": "himnos-coros-estrofa-030",
+      "type": "text",
+      "title": "El gran día viene",
+      "prompt": "¿Estás listo? ¿Estás listo?\nLa trompeta ya da la señal.\n________________________\n________________________\n_______?",
+      "answer": "¿Estás listo, esperando,\nEl juicio final?"
+    },
+    {
+      "id": "himnos-coros-estrofa-031",
+      "type": "text",
+      "title": "En busca de obreros",
+      "prompt": "Cristo quiere mensajeros hoy,\nQue anuncien su verdad;\n________________________\n________________________\n_______?",
+      "answer": "¿Quién dirá: \"Señor, yo listo estoy,\nHaré tu voluntad\"?"
+    },
+    {
+      "id": "himnos-coros-estrofa-032",
+      "type": "text",
+      "title": "En la cruz",
+      "prompt": "Venció la muerte con poder,\nY al cielo se exaltó;\n________________________\n________________________\n_______?",
+      "answer": "Confiar en él es mi placer,\nMorir no temo yo."
+    },
+    {
+      "id": "himnos-coros-estrofa-033",
+      "type": "text",
+      "title": "Todos los que tengan sed",
+      "prompt": "Si le prestan atención,\nLes dará, les dará;\nParte en su pactado bien,\nEternal, eternal,\n________________________\n________________________\n________________________\n________________________\n_______?",
+      "answer": "Como el místico David,\nRey, Maestro, Capitán,\nDe las huestes que al Edén,\nLlevará, llevará."
+    },
+    {
+      "id": "himnos-coros-estrofa-034",
+      "type": "text",
+      "title": "Oh cuán dulce",
+      "prompt": "Siempre es grato fiar en Cristo\nCuando busca el corazón,\n________________________\n________________________\n_______?",
+      "answer": "Los tesoros celestiales\nDe la paz y del perdón."
+    },
+    {
+      "id": "himnos-coros-estrofa-035",
+      "type": "text",
+      "title": "Oh cuánto amo a Cristo",
+      "prompt": "Jesús su sangre derramó,\nMi Rey por mí murió;\n________________________\n________________________\n_______?",
+      "answer": "Por mí, porque él me amó,\nMi iniquidad limpió."
+    },
+    {
+      "id": "himnos-coros-estrofa-036",
+      "type": "text",
+      "title": "Comprado con sangre por Cristo",
+      "prompt": "Soy libre de pena y culpa,\nSu gozo Él me hace sentir;\n________________________\n________________________\n_______?",
+      "answer": "Él llena de gracia mi alma,\nCon Él es tan dulce vivir."
+    },
+    {
+      "id": "himnos-coros-estrofa-037",
+      "type": "text",
+      "title": "Por una senda ancha",
+      "prompt": "Clamé al Señor Jesús y él me habló,\nSus manos lastimadas vi.\n________________________\n________________________\n_______?",
+      "answer": "Las huellas que el desprecio que él sufrió.\nSufrió por redimirme a mí."
+    },
+    {
+      "id": "himnos-coros-estrofa-038",
+      "type": "text",
+      "title": "A cada paso",
+      "prompt": "Siento a veces que mi fe flaquea.\nAl ver tardanza en su gran llegar.\n________________________\n________________________\n_______?",
+      "answer": "Entonces busco a él mi panacea.\nY soy fuerte yendo él a la par."
+    },
+    {
+      "id": "himnos-coros-estrofa-039",
+      "type": "text",
+      "title": "Mientras viva",
+      "prompt": "Este mundo no me quiere.\nEso no me podrá desalentar.\n________________________\n________________________\n_______?",
+      "answer": "El Señor lo ha vencido\nYa él su gracia me da para triunfar."
+    },
+    {
+      "id": "himnos-coros-estrofa-040",
+      "type": "text",
+      "title": "Los cielos nos cuentan la gloria",
+      "prompt": "El mundo que vive en pecado,\nViviendo tinieblas de horror,\nNo puede admirar anhelado\n________________________\n________________________\n________________________\n_______?",
+      "answer": "Los grandes portentos de Dios\nSus días son noches eternas\nNo pueden oír la canción"
+    }
+  ]
 }
