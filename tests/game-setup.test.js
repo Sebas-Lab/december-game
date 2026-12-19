@@ -158,9 +158,13 @@ test("el host conecta botones, marcador por intentos y resultado con el estado d
   assert.match(hostScript, /audioClipPlaying = hasAudio && \["pending", "playing"\]\.includes\(state\.audioPlaybackStatus\)/);
   assert.match(hostScript, /state\.winner/);
   assert.match(hostScript, /hostHymnStanza\.textContent = state\.hymnContinuation \|\| ""/);
-  assert.doesNotMatch(hostScript, /hostHymnTitle|hymnPublicText/);
+  assert.match(hostScript, /hostHymnTitle\.textContent = state\.hymnTitle \|\| ""/);
+  assert.doesNotMatch(hostScript, /hostHymnNumber|hymnNumber/);
   assert.match(html, /Estrofa que deben adivinar/);
-  assert.doesNotMatch(html, /host-hymn-title|Título interno|Estrofa completa/);
+  assert.match(html, /id="host-hymn-title"/);
+  assert.doesNotMatch(html, /host-hymn-number|Himno n\.º/);
+  const screenHtml = fs.readFileSync(path.join(ROOT, "public/screen.html"), "utf8");
+  assert.doesNotMatch(screenHtml, /host-hymn-number|host-hymn-title/);
 });
 
 test("los estilos mantienen el selector, los intentos y el estado disabled en móvil", () => {

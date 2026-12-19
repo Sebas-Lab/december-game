@@ -5,7 +5,7 @@ const path = require("node:path");
 
 const ROOT = path.resolve(__dirname, "..");
 const SECTIONS = [
-  ["Universos", ["Universo Harry Potter", "Universo Star Wars", "Universo Dragon Ball", "Universo Resident Evil", "Universo Señor de los Anillos", "Universo Simpson", "Universo Mario Bros"]],
+  ["Universos", ["Universo Harry Potter", "Universo Star Wars", "Universo Dragon Ball", "Universo Resident Evil", "Universo Señor de los Anillos", "Universo Simpson", "Universo Mario Bros", "Universo Yu-Gi-Oh"]],
   ["Cine, televisión y videojuegos", ["Personajes de Marvel", "Personajes de DC", "Personajes de televisión y animación", "Actores/Actrices", "Películas", "Series y animes", "Videojuegos", "Personajes de videojuegos", "Consolas", "Frases de películas"]],
   ["Música", ["Artistas musicales", "Instrumentos musicales", "Canciones", "Sonidos Populares"]],
   ["Marcas y aplicaciones", ["Logos de comida", "Logos de empresas", "Aplicaciones digitales", "Marcas de carros"]],
@@ -22,11 +22,11 @@ const RETIRED_IDS = [
   "personajes-disney", "personajes-pixar", "personajes-dreamworks", "personajes-caricaturas-clasicas", "titulos-animes",
 ];
 
-test("el catálogo activo tiene 54 categorías únicas, con secciones y orden aprobados", () => {
+test("el catálogo activo tiene 55 categorías únicas, con secciones y orden aprobados", () => {
   const catalog = JSON.parse(fs.readFileSync(path.join(ROOT, "content/catalog.json"), "utf8"));
-  assert.equal(catalog.categories.length, 54);
-  assert.equal(new Set(catalog.categories.map(category => category.id)).size, 54);
-  assert.equal(new Set(catalog.categories.map(category => category.name)).size, 54);
+  assert.equal(catalog.categories.length, 55);
+  assert.equal(new Set(catalog.categories.map(category => category.id)).size, 55);
+  assert.equal(new Set(catalog.categories.map(category => category.name)).size, 55);
   assert.equal(catalog.categories.some(category => category.id === "personajes-peliculas"), false);
   for (const id of ["items-videojuegos", "objetos-iconicos-peliculas-series"]) {
     assert.equal(catalog.categories.some(category => category.id === id), false, `${id} quedó fuera del catálogo`);
@@ -66,6 +66,29 @@ test("el catálogo activo tiene 54 categorías únicas, con secciones y orden ap
   }
 });
 
+test("Universo Yu-Gi-Oh queda integrado con sus 65 imágenes y listo para jugar", () => {
+  const catalog = JSON.parse(fs.readFileSync(path.join(ROOT, "content/catalog.json"), "utf8"));
+  const category = catalog.categories.find(item => item.id === "universo-yu-gi-oh");
+  assert.equal(category?.name, "Universo Yu-Gi-Oh");
+  assert.equal(category?.section, "Universos");
+  assert.equal(category?.deckFile, "decks/universo-yu-gi-oh/cards.json");
+  assert.equal(category?.targetCards, 65);
+  assert.equal(category?.activationPending, undefined);
+  assert.equal(category?.shuffleFixed, true);
+  const deck = JSON.parse(fs.readFileSync(path.join(ROOT, "content", category.deckFile), "utf8"));
+  assert.equal(deck.id, "universo-yu-gi-oh");
+  assert.equal(deck.cards.length, 65);
+  assert.equal(new Set(deck.cards.map(card => card.id)).size, 65);
+  assert.equal(new Set(deck.cards.map(card => card.image)).size, 65);
+  for (const card of deck.cards) {
+    assert.ok(card.image.startsWith("/media/universo-yu-gi-oh/asset-"));
+    assert.ok(fs.existsSync(path.join(ROOT, "content/decks/universo-yu-gi-oh", path.basename(card.image))));
+  }
+  assert.equal(fs.readdirSync(path.join(ROOT, "content/decks/universo-yu-gi-oh")).filter(file => /\.(?:png|jpe?g|webp)$/i.test(file)).length, 65);
+  assert.equal(fs.readdirSync(path.join(ROOT, "assets/deck-source-originals/universo-yu-gi-oh")).filter(file => /\.(?:png|jpe?g|webp)$/i.test(file)).length, 65);
+  assert.ok(fs.existsSync(path.join(ROOT, "content/decks/universo-yu-gi-oh/FUENTES.md")));
+});
+
 test("las fusiones preservan contenido y recursos, DC y Marvel quedan completos y Pokémon Experto se integra íntegro", () => {
   const catalog = JSON.parse(fs.readFileSync(path.join(ROOT, "content/catalog.json"), "utf8"));
   for (const category of catalog.categories) {
@@ -78,7 +101,7 @@ test("las fusiones preservan contenido y recursos, DC y Marvel quedan completos 
   const marioCategory = catalog.categories.find(item => item.id === "mario-bros");
   const marioDeck = JSON.parse(fs.readFileSync(path.join(ROOT, "content", marioCategory.deckFile), "utf8"));
   assert.equal(marioDeck.cards.length, 60, "Universo Mario Bros integra las 60 imágenes entregadas");
-  for (const [id, count] of [["letra-de-canciones", 80], ["sonidos-populares", 35]]) {
+  for (const [id, count] of [["letra-de-canciones", 80], ["sonidos-populares", 40]]) {
     const category = catalog.categories.find(item => item.id === id);
     const deck = JSON.parse(fs.readFileSync(path.join(ROOT, "content", category.deckFile), "utf8"));
     assert.equal(deck.cards.length, count, `${id} conserva el contenido aportado`);

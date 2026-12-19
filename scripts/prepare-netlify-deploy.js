@@ -29,8 +29,8 @@ function decodedRouteParts(image, categoryId) {
 }
 
 function copyAudio(category, card, deckDirectory, trackNumber) {
-  if (typeof card.audioFile !== "string" || card.audioFile !== path.basename(card.audioFile) || !/\.mp3$/i.test(card.audioFile)) {
-    throw new Error(`${category.id}/${card.id}: se requiere un audio MP3 local con nombre de archivo seguro.`);
+  if (typeof card.audioFile !== "string" || card.audioFile !== path.basename(card.audioFile) || !/\.(?:mp3|m4a)$/i.test(card.audioFile)) {
+    throw new Error(`${category.id}/${card.id}: se requiere un audio MP3 o M4A local con nombre de archivo seguro.`);
   }
   const source = path.resolve(deckDirectory, card.audioFile);
   const relative = path.relative(deckDirectory, source);
@@ -38,7 +38,8 @@ function copyAudio(category, card, deckDirectory, trackNumber) {
     throw new Error(`${category.id}/${card.id}: no se encontró el audio ${card.audioFile}.`);
   }
   const track = String(trackNumber).padStart(3, "0");
-  const destination = path.resolve(PUBLISH_DIR, "audio", category.id, `track-${track}.mp3`);
+  const extension = path.extname(card.audioFile).toLowerCase();
+  const destination = path.resolve(PUBLISH_DIR, "audio", category.id, `track-${track}${extension}`);
   const destinationRelative = path.relative(path.join(PUBLISH_DIR, "audio"), destination);
   if (destinationRelative.startsWith("..") || path.isAbsolute(destinationRelative)) {
     throw new Error(`${category.id}/${card.id}: el destino del audio queda fuera del directorio publicado.`);

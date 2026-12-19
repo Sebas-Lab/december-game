@@ -1,0 +1,851 @@
+{
+  "schemaVersion": 1,
+  "id": "universo-yu-gi-oh",
+  "cards": [
+    {
+      "id": "universo-yu-gi-oh-001",
+      "type": "image",
+      "image": "/media/universo-yu-gi-oh/asset-001.png",
+      "alt": "Imagen para identificar",
+      "answer": "Agujero Oscuro",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado por el usuario: agujero_oscuro.png.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-yu-gi-oh-002",
+      "type": "image",
+      "image": "/media/universo-yu-gi-oh/asset-002.png",
+      "alt": "Imagen para identificar",
+      "answer": "Agujero Trampa",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado por el usuario: agujero_trampa.png.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-yu-gi-oh-003",
+      "type": "image",
+      "image": "/media/universo-yu-gi-oh/asset-003.png",
+      "alt": "Imagen para identificar",
+      "answer": "Anillo Destructor",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado por el usuario: anillo_destructor.png.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-yu-gi-oh-004",
+      "type": "image",
+      "image": "/media/universo-yu-gi-oh/asset-004.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Bakura",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado por el usuario: bakura.jpg.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-yu-gi-oh-005",
+      "type": "image",
+      "image": "/media/universo-yu-gi-oh/asset-005.png",
+      "alt": "Imagen para identificar",
+      "answer": "Barrera Dimensional",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado por el usuario: barrera_dimensional.png.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-yu-gi-oh-006",
+      "type": "image",
+      "image": "/media/universo-yu-gi-oh/asset-006.png",
+      "alt": "Imagen para identificar",
+      "answer": "Bebé Dragón",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado por el usuario: bebe_dragon.png.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-yu-gi-oh-007",
+      "type": "image",
+      "image": "/media/universo-yu-gi-oh/asset-007.png",
+      "alt": "Imagen para identificar",
+      "answer": "Buster Blader",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado por el usuario: buster_blader.png.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-yu-gi-oh-008",
+      "type": "image",
+      "image": "/media/universo-yu-gi-oh/asset-008.png",
+      "alt": "Imagen para identificar",
+      "answer": "Cambio de Corazón",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado por el usuario: cambio_de_corazon.png.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-yu-gi-oh-009",
+      "type": "image",
+      "image": "/media/universo-yu-gi-oh/asset-009.png",
+      "alt": "Imagen para identificar",
+      "answer": "Chica Maga Oscura",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado por el usuario: chica_maga_oscura.png.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-yu-gi-oh-010",
+      "type": "image",
+      "image": "/media/universo-yu-gi-oh/asset-010.png",
+      "alt": "Imagen para identificar",
+      "answer": "Cilindro Mágico",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado por el usuario: cilindro_magico.png.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-yu-gi-oh-011",
+      "type": "image",
+      "image": "/media/universo-yu-gi-oh/asset-011.png",
+      "alt": "Imagen para identificar",
+      "answer": "Control Cerebral",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado por el usuario: control_cerebral.png.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-yu-gi-oh-012",
+      "type": "image",
+      "image": "/media/universo-yu-gi-oh/asset-012.png",
+      "alt": "Imagen para identificar",
+      "answer": "Cortina de Magia Oscura",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado por el usuario: cortina_de_magia_oscura.png.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-yu-gi-oh-013",
+      "type": "image",
+      "image": "/media/universo-yu-gi-oh/asset-013.png",
+      "alt": "Imagen para identificar",
+      "answer": "Destrucción de la Carta",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado por el usuario: destruccion_de_la_carta.png.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-yu-gi-oh-014",
+      "type": "image",
+      "image": "/media/universo-yu-gi-oh/asset-014.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Dragón Blanco de Ojos Azules",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado por el usuario: dragón_blanco_de_ojos_azules.jpg.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-yu-gi-oh-015",
+      "type": "image",
+      "image": "/media/universo-yu-gi-oh/asset-015.png",
+      "alt": "Imagen para identificar",
+      "answer": "Dragón Cañón",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado por el usuario: dragon_canon.png.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-yu-gi-oh-016",
+      "type": "image",
+      "image": "/media/universo-yu-gi-oh/asset-016.png",
+      "alt": "Imagen para identificar",
+      "answer": "Dragón de Cinco Cabezas",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado por el usuario: dragon_de_cinco_cabezas.png.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-yu-gi-oh-017",
+      "type": "image",
+      "image": "/media/universo-yu-gi-oh/asset-017.png",
+      "alt": "Imagen para identificar",
+      "answer": "Dragón Toon de Ojos Azules",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado por el usuario: dragon_toon_de_ojos_azules.png.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-yu-gi-oh-018",
+      "type": "image",
+      "image": "/media/universo-yu-gi-oh/asset-018.png",
+      "alt": "Imagen para identificar",
+      "answer": "Dragón de Polvo de Estrellas",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado por el usuario: dragonde_polvo_de_estrellas.png.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-yu-gi-oh-019",
+      "type": "image",
+      "image": "/media/universo-yu-gi-oh/asset-019.png",
+      "alt": "Imagen para identificar",
+      "answer": "Drenaje de Habilidad",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado por el usuario: drenaje_de_habilidad.png.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-yu-gi-oh-020",
+      "type": "image",
+      "image": "/media/universo-yu-gi-oh/asset-020.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Duel Runner",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado por el usuario: duel_runner.jpg.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-yu-gi-oh-021",
+      "type": "image",
+      "image": "/media/universo-yu-gi-oh/asset-021.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "El Dragón Alado de Ra",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado por el usuario: el_dragón_alado_de_ra.jpg.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-yu-gi-oh-022",
+      "type": "image",
+      "image": "/media/universo-yu-gi-oh/asset-022.png",
+      "alt": "Imagen para identificar",
+      "answer": "Escudo Drenador",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado por el usuario: escudo_drenador.png.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-yu-gi-oh-023",
+      "type": "image",
+      "image": "/media/universo-yu-gi-oh/asset-023.png",
+      "alt": "Imagen para identificar",
+      "answer": "Espadas de la Luz Reveladora",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado por el usuario: espadas_de_la_luz_reveladora.png.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-yu-gi-oh-024",
+      "type": "image",
+      "image": "/media/universo-yu-gi-oh/asset-024.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Exodia, el Prohibido",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado por el usuario: exodia_el_prohibido.jpg.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-yu-gi-oh-025",
+      "type": "image",
+      "image": "/media/universo-yu-gi-oh/asset-025.png",
+      "alt": "Imagen para identificar",
+      "answer": "Fisura",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado por el usuario: fisura.png.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-yu-gi-oh-026",
+      "type": "image",
+      "image": "/media/universo-yu-gi-oh/asset-026.png",
+      "alt": "Imagen para identificar",
+      "answer": "Fuerza de Espejo",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado por el usuario: fuerza_de_espejo.png.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-yu-gi-oh-027",
+      "type": "image",
+      "image": "/media/universo-yu-gi-oh/asset-027.png",
+      "alt": "Imagen para identificar",
+      "answer": "Fusión Futura",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado por el usuario: fusion_futura.png.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-yu-gi-oh-028",
+      "type": "image",
+      "image": "/media/universo-yu-gi-oh/asset-028.png",
+      "alt": "Imagen para identificar",
+      "answer": "Fusión Milagrosa",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado por el usuario: fusion_milagrosa.png.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-yu-gi-oh-029",
+      "type": "image",
+      "image": "/media/universo-yu-gi-oh/asset-029.png",
+      "alt": "Imagen para identificar",
+      "answer": "Gaia el Campeón",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado por el usuario: gaia_el_campeon.png.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-yu-gi-oh-030",
+      "type": "image",
+      "image": "/media/universo-yu-gi-oh/asset-030.png",
+      "alt": "Imagen para identificar",
+      "answer": "Guardián Celta",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado por el usuario: guardian_celta.png.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-yu-gi-oh-031",
+      "type": "image",
+      "image": "/media/universo-yu-gi-oh/asset-031.png",
+      "alt": "Imagen para identificar",
+      "answer": "Guardián de la Puerta",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado por el usuario: guardian_de_la_puerta.png.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-yu-gi-oh-032",
+      "type": "image",
+      "image": "/media/universo-yu-gi-oh/asset-032.png",
+      "alt": "Imagen para identificar",
+      "answer": "Intercambio de Almas",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado por el usuario: intercambio_de_almas.png.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-yu-gi-oh-033",
+      "type": "image",
+      "image": "/media/universo-yu-gi-oh/asset-033.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Jinzo",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado por el usuario: jinzo.jpg.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-yu-gi-oh-034",
+      "type": "image",
+      "image": "/media/universo-yu-gi-oh/asset-034.png",
+      "alt": "Imagen para identificar",
+      "answer": "Joey Wheeler",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado por el usuario: joey_wheeler.png.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-yu-gi-oh-035",
+      "type": "image",
+      "image": "/media/universo-yu-gi-oh/asset-035.png",
+      "alt": "Imagen para identificar",
+      "answer": "Juicio Solemne",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado por el usuario: juicio_solemne.png.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-yu-gi-oh-036",
+      "type": "image",
+      "image": "/media/universo-yu-gi-oh/asset-036.png",
+      "alt": "Imagen para identificar",
+      "answer": "Kazejin",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado por el usuario: kazejin.png.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-yu-gi-oh-037",
+      "type": "image",
+      "image": "/media/universo-yu-gi-oh/asset-037.jpeg",
+      "alt": "Imagen para identificar",
+      "answer": "Kuriboh",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado por el usuario: kuriboh.jpeg.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-yu-gi-oh-038",
+      "type": "image",
+      "image": "/media/universo-yu-gi-oh/asset-038.png",
+      "alt": "Imagen para identificar",
+      "answer": "Libro de la Luna",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado por el usuario: libro_de_la_luna.png.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-yu-gi-oh-039",
+      "type": "image",
+      "image": "/media/universo-yu-gi-oh/asset-039.png",
+      "alt": "Imagen para identificar",
+      "answer": "Llamada de los Condenados",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado por el usuario: llamada_de_los_condenados.png.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-yu-gi-oh-040",
+      "type": "image",
+      "image": "/media/universo-yu-gi-oh/asset-040.png",
+      "alt": "Imagen para identificar",
+      "answer": "Mago del Caos Negro",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado por el usuario: mago_del_caos_negro.png.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-yu-gi-oh-041",
+      "type": "image",
+      "image": "/media/universo-yu-gi-oh/asset-041.png",
+      "alt": "Imagen para identificar",
+      "answer": "Mago del Tiempo",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado por el usuario: mago_del_tiempo.png.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-yu-gi-oh-042",
+      "type": "image",
+      "image": "/media/universo-yu-gi-oh/asset-042.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Mago Oscuro",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado por el usuario: mago_oscuro.jpg.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-yu-gi-oh-043",
+      "type": "image",
+      "image": "/media/universo-yu-gi-oh/asset-043.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Mai Valentine",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado por el usuario: mai_valentine.jpg.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-yu-gi-oh-044",
+      "type": "image",
+      "image": "/media/universo-yu-gi-oh/asset-044.png",
+      "alt": "Imagen para identificar",
+      "answer": "Marik Ishtar",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado por el usuario: marik_ishtar.png.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-yu-gi-oh-045",
+      "type": "image",
+      "image": "/media/universo-yu-gi-oh/asset-045.png",
+      "alt": "Imagen para identificar",
+      "answer": "Maximillion Pegasus",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado por el usuario: maximillion_pegasus.png.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-yu-gi-oh-046",
+      "type": "image",
+      "image": "/media/universo-yu-gi-oh/asset-046.png",
+      "alt": "Imagen para identificar",
+      "answer": "Monstruo Renacido",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado por el usuario: monstruo_renacido.png.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-yu-gi-oh-047",
+      "type": "image",
+      "image": "/media/universo-yu-gi-oh/asset-047.png",
+      "alt": "Imagen para identificar",
+      "answer": "Multiplicar",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado por el usuario: multiplicar.png.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-yu-gi-oh-048",
+      "type": "image",
+      "image": "/media/universo-yu-gi-oh/asset-048.png",
+      "alt": "Imagen para identificar",
+      "answer": "Negar Ataque",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado por el usuario: negar_ataque.png.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-yu-gi-oh-049",
+      "type": "image",
+      "image": "/media/universo-yu-gi-oh/asset-049.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Obelisco el Atormentador",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado por el usuario: obelisco_el_atormentador.jpg.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-yu-gi-oh-050",
+      "type": "image",
+      "image": "/media/universo-yu-gi-oh/asset-050.png",
+      "alt": "Imagen para identificar",
+      "answer": "Olla de la Codicia",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado por el usuario: olla_de_la_codicia.png.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-yu-gi-oh-051",
+      "type": "image",
+      "image": "/media/universo-yu-gi-oh/asset-051.png",
+      "alt": "Imagen para identificar",
+      "answer": "Orden Real",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado por el usuario: orden_real.png.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-yu-gi-oh-052",
+      "type": "image",
+      "image": "/media/universo-yu-gi-oh/asset-052.png",
+      "alt": "Imagen para identificar",
+      "answer": "Polimerización",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado por el usuario: polimerizacion.png.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-yu-gi-oh-053",
+      "type": "image",
+      "image": "/media/universo-yu-gi-oh/asset-053.png",
+      "alt": "Imagen para identificar",
+      "answer": "Polvo de Pluma de Arpía",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado por el usuario: polvo_de_pluma_de_arpia.png.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-yu-gi-oh-054",
+      "type": "image",
+      "image": "/media/universo-yu-gi-oh/asset-054.png",
+      "alt": "Imagen para identificar",
+      "answer": "Raigeki",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado por el usuario: raigeki.png.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-yu-gi-oh-055",
+      "type": "image",
+      "image": "/media/universo-yu-gi-oh/asset-055.png",
+      "alt": "Imagen para identificar",
+      "answer": "Sanga del Trueno",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado por el usuario: sanga_del_trueno.png.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-yu-gi-oh-056",
+      "type": "image",
+      "image": "/media/universo-yu-gi-oh/asset-056.png",
+      "alt": "Imagen para identificar",
+      "answer": "Scrap-Iron Scarecrow",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado por el usuario: scrap_iron_scarecrow.png.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-yu-gi-oh-057",
+      "type": "image",
+      "image": "/media/universo-yu-gi-oh/asset-057.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Seto Kaiba",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado por el usuario: seto_kaiba.jpg.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-yu-gi-oh-058",
+      "type": "image",
+      "image": "/media/universo-yu-gi-oh/asset-058.png",
+      "alt": "Imagen para identificar",
+      "answer": "Slifer el Dragón del Cielo",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado por el usuario: slifer_el_dragon_del_cielo.png.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-yu-gi-oh-059",
+      "type": "image",
+      "image": "/media/universo-yu-gi-oh/asset-059.png",
+      "alt": "Imagen para identificar",
+      "answer": "Sobrecarga de Fusión",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado por el usuario: sobrecarga_de_fusion.png.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-yu-gi-oh-060",
+      "type": "image",
+      "image": "/media/universo-yu-gi-oh/asset-060.png",
+      "alt": "Imagen para identificar",
+      "answer": "Soldado del Brillo Negro",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado por el usuario: soldado_del_brillo_negro.png.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-yu-gi-oh-061",
+      "type": "image",
+      "image": "/media/universo-yu-gi-oh/asset-061.png",
+      "alt": "Imagen para identificar",
+      "answer": "Suijin",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado por el usuario: suijin.png.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-yu-gi-oh-062",
+      "type": "image",
+      "image": "/media/universo-yu-gi-oh/asset-062.png",
+      "alt": "Imagen para identificar",
+      "answer": "Tea Gardner",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado por el usuario: tea_gardner.png.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-yu-gi-oh-063",
+      "type": "image",
+      "image": "/media/universo-yu-gi-oh/asset-063.png",
+      "alt": "Imagen para identificar",
+      "answer": "Tributo Torrencial",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado por el usuario: tributo_torrencial.png.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-yu-gi-oh-064",
+      "type": "image",
+      "image": "/media/universo-yu-gi-oh/asset-064.jpg",
+      "alt": "Imagen para identificar",
+      "answer": "Yami",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado por el usuario: yami.jpg.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "universo-yu-gi-oh-065",
+      "type": "image",
+      "image": "/media/universo-yu-gi-oh/asset-065.jpeg",
+      "alt": "Imagen para identificar",
+      "answer": "Yugi Muto",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Archivo local proporcionado por el usuario: yugi_muto.jpeg.",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados."
+      }
+    }
+  ]
+}

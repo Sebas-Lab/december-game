@@ -157,11 +157,11 @@ test("los siete mazos de texto completan pista privada, Pasar y Correcto sin fil
       const hymn = JSON.parse(fs.readFileSync(path.join(ROOT, "content/decks/himnos-coros-estrofa/cards.json"), "utf8")).cards.find(card => card.prompt === publicBefore.body.prompt);
       assert.equal(hostBefore.body.hymnContinuation, hymn.answer);
       assert.equal(hostBefore.body.correctAnswer, hymn.answer, "el panel del host recibe solo la estrofa esperada");
-      assert.equal(Object.hasOwn(hostBefore.body, "hymnTitle"), false, "el panel no recibe texto extra del himno");
+      assert.equal(hostBefore.body.hymnTitle, hymn.title);
       assert.equal(Object.hasOwn(hostBefore.body, "hymnPublicText"), false, "el panel no recibe la pista pública como parte de la respuesta");
     }
     assert.equal(publicBefore.body.revealedAnswer, null);
-    for (const secretKey of ["correctAnswer", "answer", "acceptedAnswers", "sourceId", "direction", "hymnTitle", "hymnContinuation", "hymnPublicText"]) {
+    for (const secretKey of ["correctAnswer", "answer", "acceptedAnswers", "sourceId", "direction", "hymnNumber", "hymnTitle", "hymnContinuation", "hymnPublicText"]) {
       assert.equal(Object.hasOwn(publicBefore.body, secretKey), false, `${categoryId} public state omits ${secretKey}`);
     }
     if (hostBefore.body.correctAnswer.length >= 6) {

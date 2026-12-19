@@ -2,7 +2,7 @@
 
 Las 80 imágenes se proporcionaron localmente y se revisó visualmente la correspondencia nombre/imagen. Se conserva el orden de los archivos según sus marcas de tiempo originales. No se asignaron niveles de dificultad porque no existe una progresión aprobada documentada; el modo fijo recorre las tarjetas en ese orden.
 
-Los originales se conservan en `assets/deck-source-originals/peliculas/`. Los recursos reemplazados (`pinocho.jpg` para la tarjeta 055 y `zootopia.jpg` para la 076) quedan archivados, pero ya no se usan en el mazo activo. Autoría y licencias no indicadas; los derechos de redistribución no están verificados.
+Los originales se conservan en `assets/deck-source-originals/peliculas/`. Los recursos reemplazados (`diablo_viste_a_la_moda.jpg` para la tarjeta 025, `pinocho.jpg` para la 055 y `zootopia.jpg` para la 076) quedan archivados, pero ya no se usan en el mazo activo. Autoría y licencias no indicadas; los derechos de redistribución no están verificados.
 
 | Orden | Archivo de origen | Respuesta | Archivo público neutral |
 |---:|---|---|---|
@@ -30,7 +30,7 @@ Los originales se conservan en `assets/deck-source-originals/peliculas/`. Los re
 | 022 | `cazafantasmas.jpg` | `Cazafantasmas` | `asset-022.jpg` |
 | 023 | `piratas_del_caribe.png` | `Piratas del Caribe` | `asset-023.png` |
 | 024 | `gladiador.jpg` | `Gladiador` | `asset-024.jpg` |
-| 025 | `diablo_viste_a_la_moda.jpg` | `El diablo viste a la moda` | `asset-025.jpg` |
+| 025 | `asset-025.jpg` (reemplazo proporcionado) | `Todo poderoso` | `asset-025.jpg` |
 | 026 | `forrest_gump.jpg` | `Forrest Gump` | `asset-026.jpg` |
 | 027 | `el_padrino.jpg` | `El Padrino` | `asset-027.jpg` |
 | 028 | `jumanji.jpg` | `Jumanji` | `asset-028.jpg` |
@@ -63,7 +63,7 @@ Los originales se conservan en `assets/deck-source-originals/peliculas/`. Los re
 | 055 | `sherlock_holmes.png` | `Sherlock Holmes` | `asset-055.png` |
 | 056 | `megalodon.jpg` | `Megalodon` | `asset-056.jpg` |
 | 057 | `charlie_y_la_fabrica_de_chocolate.jpg` | `Charlie y la fábrica de chocolate` | `asset-057.jpg` |
-| 058 | `el_show_truman.jpg` | `Todo poderoso` | `asset-058.jpg` |
+| 058 | `el_show_truman.jpg` | `El show de Truman` | `asset-058.jpg` |
 | 059 | `en_busca_de_la_felicidad.jpg` | `En busca de la felicidad` | `asset-059.jpg` |
 | 060 | `codigo_davinci.jpg` | `El código Da Vinci` | `asset-060.jpg` |
 | 061 | `interestellar.jpg` | `Interstellar` | `asset-061.jpg` |

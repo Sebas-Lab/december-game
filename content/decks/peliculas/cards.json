@@ -319,10 +319,10 @@
       "type": "image",
       "image": "/media/peliculas/asset-025.jpg",
       "alt": "Imagen de la tarjeta",
-      "answer": "El diablo viste a la moda",
+      "answer": "Todo poderoso",
       "acceptedAnswers": [],
       "source": {
-        "origin": "Archivo local proporcionado: diablo_viste_a_la_moda.jpg",
+        "origin": "Imagen de reemplazo proporcionada por el usuario: asset-025.jpg",
         "author": null,
         "license": "No indicada; derechos de redistribución no verificados."
       }
@@ -748,7 +748,7 @@
       "type": "image",
       "image": "/media/peliculas/asset-058.jpg",
       "alt": "Imagen de la tarjeta",
-      "answer": "Todo poderoso",
+      "answer": "El show de Truman",
       "acceptedAnswers": [],
       "source": {
         "origin": "Archivo local proporcionado: el_show_truman.jpg",

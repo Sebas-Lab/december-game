@@ -1,4 +1,4 @@
-# Carpetas de los 54 mazos activos
+# Carpetas de los 55 mazos activos
 
 Cada carpeta activa contiene un `cards.json`; las imágenes exclusivas se guardan junto a él. El catálogo declara IDs, rutas, disponibilidad y encabezados visuales en `content/catalog.json`. Los encabezados de sección no son mazos seleccionables.
 
@@ -19,6 +19,7 @@ Cada carpeta activa contiene un `cards.json`; las imágenes exclusivas se guarda
 | `videojuegos/` | Videojuegos | Cine, televisión y videojuegos |
 | `personajes-videojuegos/` | Personajes de videojuegos | Cine, televisión y videojuegos |
 | `mario-bros/` | Universo Mario Bros | Universos |
+| `universo-yu-gi-oh/` | Universo Yu-Gi-Oh | Universos |
 | `consolas/` | Consolas | Cine, televisión y videojuegos |
 | `frases-peliculas/` | Frases de películas | Cine, televisión y videojuegos |
 | `artistas-musicales/` | Artistas musicales | Música |

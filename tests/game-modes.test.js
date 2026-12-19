@@ -252,18 +252,20 @@ test("Todos contra todos termina al consumir todas las tarjetas en vez de recicl
   const started = await server.start({ gameMode: "free-for-all", category: "sonidos-populares" });
   assert.equal(started.status, 200);
   let state = await server.waitForStatus("playing");
+  const deck = JSON.parse(fs.readFileSync(path.join(ROOT, "content/decks/sonidos-populares/cards.json"), "utf8"));
+  assert.equal(deck.cards.length, 40);
   const visited = [state.audioUrl];
-  for (let index = 0; index < 35; index++) {
+  for (let index = 0; index < deck.cards.length; index++) {
     const passed = await server.action("pass", `sounds-pass-${index}`);
     assert.equal(passed.status, 200);
     assert.equal(passed.body.phase, "revealing");
     assert.ok(passed.body.revealedAnswer, "cada Pasar revela la respuesta antes de seguir");
-    state = index < 34 ? await server.waitForPhase("turn") : await server.waitForStatus("deck_exhausted");
-    if (index < 34) visited.push(state.audioUrl);
+    state = index < deck.cards.length - 1 ? await server.waitForPhase("turn") : await server.waitForStatus("deck_exhausted");
+    if (index < deck.cards.length - 1) visited.push(state.audioUrl);
   }
   assert.equal(state.status, "deck_exhausted");
-  assert.equal(visited.length, 35);
-  assert.equal(new Set(visited).size, 35, "ningún sonido se repite y la presentación termina al agotar el mazo");
+  assert.equal(visited.length, deck.cards.length);
+  assert.equal(new Set(visited).size, deck.cards.length, "ningún sonido se repite y la presentación termina al agotar el mazo");
 });
 
 test("Por intentos descuenta fallos, conserva tarjeta, cambia turno sin permitir pasar y termina al alcanzar la meta", { timeout: 15_000 }, async (t) => {
@@ -351,6 +353,9 @@ test("sonidos populares muestra títulos y respuestas corregidos", () => {
     ["sonidos-populares-030", "The Legend of Zelda"], ["sonidos-populares-031", "Moon Knight"],
     ["sonidos-populares-032", "20th Century Fox"], ["sonidos-populares-033", "Reunión de emergencia de Among Us"],
     ["sonidos-populares-034", "La Pantera Rosa"], ["sonidos-populares-035", "PlayStation 1"],
+    ["sonidos-populares-036", "Ben 10"], ["sonidos-populares-037", "Bob Esponja"],
+    ["sonidos-populares-038", "Mega Man"], ["sonidos-populares-039", "Plantas vs Zombies: Último Batallón"],
+    ["sonidos-populares-040", "Yu-Gi-Oh!"],
   ]);
   for (const [cardId, label] of corrected) {
     const card = deck.cards.find((item) => item.id === cardId);
@@ -383,7 +388,7 @@ test("todas las categorías disponibles aceptan los tres modos sin alterar pista
       assert.ok(hostState.body.correctAnswer, `${summary.id} mantiene respuesta privada en ${mode}`);
       const card = deck.cards.find((candidate, index) => {
         if (candidate.type === "image") return candidate.image === publicState.image?.src;
-        if (candidate.type === "audio") return publicState.audioUrl === `/audio/${summary.id}/track-${String(index + 1).padStart(3, "0")}.mp3`;
+        if (candidate.type === "audio") return publicState.audioUrl === `/audio/${summary.id}/track-${String(index + 1).padStart(3, "0")}${path.extname(candidate.audioFile).toLowerCase()}`;
         if (candidate.sourceId) {
           const resolved = resolveVerseCard(candidate, content.sourcesById, { answerScope: category.answerScope });
           return resolved?.prompt === publicState.prompt;
@@ -470,7 +475,7 @@ test("los tres modos admiten categorías de imagen, texto y audio; el audio cons
   assert.equal(playingSoundAttempts.cardType, "audio");
   assert.equal(playingSoundAttempts.maxAttempts, 2);
   assert.equal(playingSoundAttempts.pointsToWin, 7);
-  assert.match(playingSoundAttempts.audioUrl, /^\/audio\/sonidos-populares\/track-\d{3}\.mp3$/);
+  assert.match(playingSoundAttempts.audioUrl, /^\/audio\/sonidos-populares\/track-\d{3}\.(?:mp3|m4a)$/);
   assert.equal(Object.hasOwn(playingSoundAttempts, "correctAnswer"), false, "la respuesta no se expone en el estado público");
   assert.equal(Object.hasOwn(soundAttempts.body, "correctAnswer"), true, "la respuesta queda disponible únicamente en el estado privado del host");
   const publicSound = await server.request("/api/state");

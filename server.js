@@ -26,7 +26,7 @@ const COUNTDOWN_LEAD_IN_MS = Number.isFinite(configuredCountdownLeadIn) && confi
 const COUNTDOWN_DURATION_MS = COUNTDOWN_STEP_MS * 3;
 const START_CUE_MS = Math.min(800, COUNTDOWN_STEP_MS);
 const MEDIA_ROUTE = /^\/media\/(?:[a-zA-Z0-9_-]|%[0-9a-f]{2})+(?:\/(?:[a-zA-Z0-9_-]|%[0-9a-f]{2})+)*\.(?:jpe?g|png|webp)$/i;
-const AUDIO_ROUTE = /^\/audio\/([a-z0-9]+(?:-[a-z0-9]+)*)\/track-(\d{3})\.mp3$/i;
+const AUDIO_ROUTE = /^\/audio\/([a-z0-9]+(?:-[a-z0-9]+)*)\/track-(\d{3})\.(mp3|m4a)$/i;
 const content = loadContent();
 
 for (const error of content.errors) console.error(`[contenido] ${error}`);
@@ -82,6 +82,7 @@ function prepareCategoryShuffle(category) {
     progressionStyle: category.progressionStyle || "stepped",
     allowUnratedTail: Boolean(category.allowUnratedTail),
     shuffleFixed: Boolean(category.shuffleFixed),
+    shuffleAllCards: Boolean(category.shuffleAllCards),
     previousOrder,
   }).map((card) => card.id);
   shuffledCardOrderByCategory.set(category.id, order);
@@ -191,6 +192,7 @@ function selectAvailableCard(category) {
     difficultyMode: category.difficultyMode,
     progressionStyle: category.progressionStyle || "stepped",
     allowUnratedTail: Boolean(category.allowUnratedTail),
+    shuffleAllCards: Boolean(category.shuffleAllCards),
   });
 
   const order = shuffledCardOrderByCategory.get(category.id);
@@ -230,8 +232,10 @@ function resolveCard(categoryId, cardId) {
 
 function publicAudioUrl(categoryId, card) {
   if (card?.type !== "audio") return null;
+  const extension = path.extname(card.audioFile || "").toLowerCase();
+  if (!['.mp3', '.m4a'].includes(extension)) return null;
   const trackIndex = cardsFor(categoryId).findIndex((candidate) => candidate.id === card.id);
-  return trackIndex >= 0 ? `/audio/${categoryId}/track-${String(trackIndex + 1).padStart(3, "0")}.mp3` : null;
+  return trackIndex >= 0 ? `/audio/${categoryId}/track-${String(trackIndex + 1).padStart(3, "0")}${extension}` : null;
 }
 
 function createWaitingState(version = 0) {
@@ -536,6 +540,7 @@ function privateHostState() {
     acceptedAnswers: Array.isArray(card?.acceptedAnswers) ? card.acceptedAnswers : [],
     answerReference: card?.reference || null,
     hymnContinuation: gameState.categoryId === "himnos-coros-estrofa" ? card?.answer || null : null,
+    hymnTitle: gameState.categoryId === "himnos-coros-estrofa" ? card?.title || null : null,
   };
 }
 
@@ -550,6 +555,7 @@ const mimeTypes = {
   ".svg": "image/svg+xml",
   ".webp": "image/webp",
   ".mp3": "audio/mpeg",
+  ".m4a": "audio/mp4",
   ".wav": "audio/wav",
 };
 
@@ -1237,10 +1243,11 @@ const server = http.createServer(async (req, res) => {
     return;
   }
   if (req.method === "GET" && AUDIO_ROUTE.test(url.pathname)) {
-    const [, categoryId, track] = url.pathname.match(AUDIO_ROUTE);
+    const [, categoryId, track, extension] = url.pathname.match(AUDIO_ROUTE);
     const category = content.categoriesById.get(categoryId);
     const card = cardsFor(categoryId)[Number(track) - 1];
     const audioPath = category?.deckFile && card?.type === "audio" && card.audioFile
+      && path.extname(card.audioFile).toLowerCase() === `.${extension.toLowerCase()}`
       ? path.resolve(path.dirname(path.resolve(CONTENT_DIR, category.deckFile)), card.audioFile)
       : null;
     if (!audioPath || !fs.existsSync(audioPath) || !fs.statSync(audioPath).isFile()) {

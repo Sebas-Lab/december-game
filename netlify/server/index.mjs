@@ -5,7 +5,7 @@ process.env.NETLIFY_STATIC_MEDIA = "true";
 
 // includedFiles in this source config are resolved from this entrypoint's directory.
 // Keep runtime JSON and existing short game effects in the server package;
-// card media (images and category MP3 clips) is published separately as static files.
+// card media (images and category audio clips) is published separately as static files.
 export const config = {
   includedFiles: [
     "../../content/catalog.json",

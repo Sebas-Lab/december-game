@@ -92,7 +92,7 @@ test("las metas solicitadas reutilizan mazos e historiales existentes sin invent
   const goals = new Map([
     ["pokemon-1ra-generacion", 80], ["pokemon-2da-generacion", 80], ["pokemon-3ra-generacion", 80], ["pokemon-4ta-generacion", 80],
     ["letra-de-canciones", 80], ["frases-peliculas", 70], ["refranes-dichos-incompletos", 60], ["numeros-romanos", 60], ["operaciones-matematicas", 60], ["peliculas", 80], ["artistas-musicales", 80], ["personajes-videojuegos", 80],
-    ["videojuegos", 90], ["logos-marcas", 80], ["empresas-cadenas-comida", 80], ["aplicaciones-digitales", 80],
+    ["videojuegos", 90], ["logos-marcas", 73], ["empresas-cadenas-comida", 80], ["aplicaciones-digitales", 80],
   ]);
   for (const [id, target] of goals) {
     const category = catalog.categories.find((item) => item.id === id);
@@ -103,7 +103,7 @@ test("las metas solicitadas reutilizan mazos e historiales existentes sin invent
   for (const id of ["pokemon-1ra-generacion", "pokemon-4ta-generacion", "personajes-videojuegos", "logos-marcas", "aplicaciones-digitales"]) {
     const category = catalog.categories.find((item) => item.id === id);
     const deck = JSON.parse(fs.readFileSync(path.join(ROOT, "content", category.deckFile), "utf8"));
-    assert.equal(deck.cards.length, 80, `${id} integra el mazo completo`);
+    assert.equal(deck.cards.length, id === "logos-marcas" ? 73 : 80, `${id} integra el mazo completo`);
   }
   for (const id of ["pokemon-2da-generacion", "pokemon-3ra-generacion", "peliculas", "videojuegos", "artistas-musicales", "empresas-cadenas-comida"]) {
     const category = catalog.categories.find((item) => item.id === id);
@@ -165,7 +165,7 @@ test("las metas solicitadas reutilizan mazos e historiales existentes sin invent
   assert.equal(popularSounds.section, "Música");
   assert.equal(popularSounds.activationPending, undefined);
   assert.equal(popularSounds.gameMode, "free-for-all");
-  assert.equal(JSON.parse(fs.readFileSync(path.join(ROOT, "content", popularSounds.deckFile), "utf8")).cards.length, 35, "sonidos integra los 35 MP3 en Todos contra todos");
+  assert.equal(JSON.parse(fs.readFileSync(path.join(ROOT, "content", popularSounds.deckFile), "utf8")).cards.length, 40, "sonidos integra los 40 clips en Todos contra todos");
 });
 
 test("las colas sin dificultad siguen a easy, medium y hard y conservan el orden aprobado", () => {
@@ -214,8 +214,31 @@ test("la nueva mezcla conserva fáciles primero y evita repetir casi el mismo pr
 
 test("todas las categorías del catálogo usan progresión estricta stepped", () => {
   const catalog = JSON.parse(fs.readFileSync(path.join(ROOT, "content/catalog.json"), "utf8"));
-  assert.equal(catalog.categories.length, 54);
+  assert.equal(catalog.categories.length, 55);
   for (const category of catalog.categories) assert.equal(category.progressionStyle, "stepped", category.id);
+});
+
+test("las cinco categorías Pokémon barajan todas las tarjetas sin agrupar por dificultad", () => {
+  const catalog = JSON.parse(fs.readFileSync(path.join(ROOT, "content/catalog.json"), "utf8"));
+  const ids = ["pokemon-1ra-generacion", "pokemon-2da-generacion", "pokemon-3ra-generacion", "pokemon-4ta-generacion", "pokemon-experto"];
+  for (const id of ids) {
+    const category = catalog.categories.find(item => item.id === id);
+    const deck = JSON.parse(fs.readFileSync(path.join(ROOT, "content", category.deckFile), "utf8"));
+    assert.equal(deck.cards.length, 80, `${id} conserva las 80 tarjetas`);
+    assert.equal(category.shuffleAllCards, true, `${id} solicita orden aleatorio completo`);
+    const shuffled = shuffledCardsByDifficulty(deck.cards, {
+      difficultyMode: category.difficultyMode, progressionStyle: category.progressionStyle,
+      allowUnratedTail: Boolean(category.allowUnratedTail), shuffleAllCards: category.shuffleAllCards, random: () => 0,
+    });
+    assert.equal(shuffled.length, 80);
+    assert.deepEqual(new Set(shuffled.map(card => card.id)), new Set(deck.cards.map(card => card.id)));
+    const eligible = cardsAtCurrentDifficulty(deck.cards, {
+      totalCards: 80, usedCount: 0, difficultyMode: category.difficultyMode,
+      progressionStyle: category.progressionStyle, allowUnratedTail: Boolean(category.allowUnratedTail),
+      shuffleAllCards: category.shuffleAllCards,
+    });
+    assert.equal(eligible.length, 80, `${id} puede sacar cualquier nivel desde la primera ronda`);
+  }
 });
 
 test("los mazos graduales agotan niveles; los fijos preservan el orden salvo que pidan mezcla", () => {
@@ -225,6 +248,24 @@ test("los mazos graduales agotan niveles; los fijos preservan el orden salvo que
     if (!category.deckFile) continue;
     const file = path.join(ROOT, "content", category.deckFile);
     const deck = JSON.parse(fs.readFileSync(file, "utf8"));
+    if (category.shuffleAllCards) {
+      const shuffled = shuffledCardsByDifficulty(deck.cards, {
+        difficultyMode: category.difficultyMode,
+        progressionStyle: category.progressionStyle,
+        allowUnratedTail: Boolean(category.allowUnratedTail),
+        shuffleAllCards: true,
+        random: () => 0,
+      });
+      assert.equal(shuffled.length, deck.cards.length, `${category.id} mezcla todas las tarjetas`);
+      assert.deepEqual(new Set(shuffled.map(card => card.id)), new Set(deck.cards.map(card => card.id)), `${category.id} no omite ni duplica tarjetas`);
+      assert.notDeepEqual(shuffled, deck.cards, `${category.id} no conserva el orden lineal de origen`);
+      const eligible = cardsAtCurrentDifficulty(deck.cards, {
+        totalCards: deck.cards.length, usedCount: 0, difficultyMode: category.difficultyMode,
+        progressionStyle: category.progressionStyle, allowUnratedTail: Boolean(category.allowUnratedTail), shuffleAllCards: true,
+      });
+      assert.equal(eligible.length, deck.cards.length, `${category.id} no agrupa la salida por dificultad`);
+      continue;
+    }
     if (category.difficultyMode === "fixed") {
       assert.ok(deck.cards.every(card => card.difficulty === undefined), `${category.id} no inventa niveles`);
       const fixedOrder = shuffledCardsByDifficulty(deck.cards, { difficultyMode: "fixed", progressionStyle: category.progressionStyle, shuffleFixed: Boolean(category.shuffleFixed), random: () => 0 });
@@ -273,7 +314,7 @@ test("los mazos ampliados quedan listos con rutas neutrales y Bombanana restaura
   for (const [id, target] of [
     ["pokemon-1ra-generacion", 80], ["pokemon-2da-generacion", 80], ["pokemon-3ra-generacion", 80],
     ["pokemon-4ta-generacion", 80], ["peliculas", 80], ["videojuegos", 90], ["artistas-musicales", 80],
-    ["personajes-videojuegos", 80], ["logos-marcas", 80], ["empresas-cadenas-comida", 80], ["aplicaciones-digitales", 80],
+    ["personajes-videojuegos", 80], ["logos-marcas", 73], ["empresas-cadenas-comida", 80], ["aplicaciones-digitales", 80],
   ]) {
     const category = catalog.categories.find(item => item.id === id);
     const deck = JSON.parse(fs.readFileSync(path.join(ROOT, "content/decks", id, "cards.json"), "utf8"));
@@ -362,7 +403,7 @@ test("Medios de transporte, instrumentos musicales y logos usan rutas neutrales 
   const checks = [
     ["medios-transporte", 40, 40, 40],
     ["instrumentos-musicales", 30, 30, 30],
-    ["logos-marcas", 80, 80, 40],
+    ["logos-marcas", 73, 73, 40],
     ["aplicaciones-digitales", 80, 80, 40],
   ];
   for (const [id, count, target, normalMinimum] of checks) {
@@ -391,9 +432,12 @@ test("Medios de transporte, instrumentos musicales y logos usan rutas neutrales 
     }
   }
   const logoDeck = JSON.parse(fs.readFileSync(path.join(ROOT, "content/decks/logos-marcas/cards.json"), "utf8"));
-  assert.equal(logoDeck.cards.length, 80);
-  assert.equal(logoDeck.cards.filter(card => card.difficulty === undefined).length, 40);
-  assert.equal(logoDeck.cards.slice(-40).every(card => card.difficulty === undefined), true);
+  assert.equal(logoDeck.cards.length, 73);
+  assert.equal(logoDeck.cards.filter(card => card.difficulty === undefined).length, 50);
+  assert.equal(logoDeck.cards.slice(-50).every(card => card.difficulty === undefined), true);
+  assert.deepEqual(logoDeck.cards.map((card, index) => card.image), Array.from({ length: 73 }, (_, index) => `/media/logos-marcas/asset-${String(index + 1).padStart(3, "0")}.png`));
+  assert.equal(fs.readdirSync(path.join(ROOT, "content/decks/logos-marcas")).filter(file => /_[0-9]+\.png$/i.test(file)).length, 0, "los archivos públicos no revelan respuestas por nombre");
+  assert.equal(fs.readdirSync(path.join(ROOT, "assets/deck-source-originals/logos-marcas-refresh")).filter(file => /\.png$/i.test(file)).length, 73, "se conservan los originales proporcionados");
   assert.equal(catalog.categories.find(item => item.id === "logos-marcas").allowUnratedTail, true);
   const appDeck = JSON.parse(fs.readFileSync(path.join(ROOT, "content/decks/aplicaciones-digitales/cards.json"), "utf8"));
   assert.equal(appDeck.cards.length, 80);

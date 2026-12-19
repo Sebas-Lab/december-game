@@ -86,7 +86,7 @@ test("el paquete real de Netlify incluye JSON en la raíz esperada, excluye imá
       const category = catalog.categories.find((item) => item.id === "pokemon-4ta-generacion");
       assert.equal(category?.totalCards, 80);
       assert.equal(category?.normalPlayable, true);
-      for (const [id, count] of [["letra-de-canciones", 80], ["sonidos-populares", 35]]) {
+      for (const [id, count] of [["letra-de-canciones", 80], ["sonidos-populares", 40]]) {
         const audioDeck = catalog.categories.find((item) => item.id === id);
         assert.equal(audioDeck?.totalCards, count);
         assert.equal(audioDeck?.gameMode, "free-for-all");
@@ -103,7 +103,7 @@ test("el paquete real de Netlify incluye JSON en la raíz esperada, excluye imá
         audioPrivateState = await fetch(base + "/api/host/state").then((response) => response.json());
       }
       assert.equal(audioPrivateState.audioUrl.startsWith("/audio/sonidos-populares/track-"), true);
-      assert.equal(audioPrivateState.audioUrl.endsWith(".mp3"), true);
+      assert.match(audioPrivateState.audioUrl, /\.(?:mp3|m4a)$/);
       assert.ok(audioPrivateState.correctAnswer);
       const audioPublicState = await fetch(base + "/api/state").then((response) => response.json());
       assert.equal(audioPublicState.correctAnswer, undefined);
@@ -208,5 +208,5 @@ test("el staging de Netlify verifica todas las imágenes referenciadas sin gener
   assert.equal(result.status, 0, result.stderr || result.stdout);
   assert.match(result.stdout, /Comprobación de medios Netlify correcta/);
   assert.match(result.stdout, /Imágenes de tarjeta verificadas: \d+/);
-  assert.match(result.stdout, /Clips de audio verificados: 115/);
+  assert.match(result.stdout, /Clips de audio verificados: 120/);
 });

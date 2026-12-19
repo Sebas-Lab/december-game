@@ -271,12 +271,12 @@ async function waitForStatus(server, expected, timeoutMs = 8_000) {
   throw new Error(`La partida no llegó a ${expected}; último estado: ${JSON.stringify(state?.body)}`);
 }
 
-test("los mazos fixed comienzan por la primera tarjeta en orden y mantienen privada la respuesta", { timeout: 15_000 }, async (t) => {
+test("los mazos fixed sin mezcla comienzan por la primera tarjeta y mantienen privada la respuesta", { timeout: 15_000 }, async (t) => {
   const server = await startIsolatedServer();
   t.after(() => server.close());
-  const deck = JSON.parse(fs.readFileSync(path.join(ROOT, "content/decks/pokemon-2da-generacion/cards.json"), "utf8"));
+  const deck = JSON.parse(fs.readFileSync(path.join(ROOT, "content/decks/universo-resident/cards.json"), "utf8"));
   const started = await server.post("/api/start", {
-    players: ["Ada", "Rui"], category: "pokemon-2da-generacion", mode: "normal", durationSeconds: 45,
+    players: ["Ada", "Rui"], category: "universo-resident", mode: "normal", durationSeconds: 45,
   });
   assert.equal(started.status, 200);
   await waitForStatus(server, "playing");

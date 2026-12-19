@@ -193,6 +193,18 @@
       "section": "Universos"
     },
     {
+      "id": "universo-yu-gi-oh",
+      "name": "Universo Yu-Gi-Oh",
+      "mode": "image",
+      "difficultyMode": "fixed",
+      "supportsEra": true,
+      "progressionStyle": "stepped",
+      "deckFile": "decks/universo-yu-gi-oh/cards.json",
+      "targetCards": 65,
+      "section": "Universos",
+      "shuffleFixed": true
+    },
+    {
       "id": "consolas",
       "name": "Consolas",
       "mode": "image",
@@ -262,7 +274,7 @@
       "difficultyMode": "fixed",
       "supportsEra": false,
       "progressionStyle": "stepped",
-      "targetCards": 35,
+      "targetCards": 40,
       "shuffleFixed": true,
       "deckFile": "decks/sonidos-populares/cards.json",
       "section": "Música",
@@ -287,7 +299,7 @@
       "supportsEra": true,
       "progressionStyle": "stepped",
       "deckFile": "decks/logos-marcas/cards.json",
-      "targetCards": 80,
+      "targetCards": 73,
       "allowUnratedTail": true,
       "section": "Marcas y aplicaciones"
     },
@@ -636,7 +648,8 @@
       "pilotOnly": false,
       "targetCards": 80,
       "deckFile": "decks/pokemon-1ra-generacion/cards.json",
-      "section": "Pokémon"
+      "section": "Pokémon",
+      "shuffleAllCards": true
     },
     {
       "id": "pokemon-2da-generacion",
@@ -649,7 +662,8 @@
       "pilotOnly": false,
       "targetCards": 80,
       "deckFile": "decks/pokemon-2da-generacion/cards.json",
-      "section": "Pokémon"
+      "section": "Pokémon",
+      "shuffleAllCards": true
     },
     {
       "id": "pokemon-3ra-generacion",
@@ -662,7 +676,8 @@
       "pilotOnly": false,
       "targetCards": 80,
       "deckFile": "decks/pokemon-3ra-generacion/cards.json",
-      "section": "Pokémon"
+      "section": "Pokémon",
+      "shuffleAllCards": true
     },
     {
       "id": "pokemon-4ta-generacion",
@@ -674,7 +689,8 @@
       "targetCards": 80,
       "deckFile": "decks/pokemon-4ta-generacion/cards.json",
       "allowUnratedTail": true,
-      "section": "Pokémon"
+      "section": "Pokémon",
+      "shuffleAllCards": true
     },
     {
       "id": "pokemon-experto",
@@ -690,6 +706,7 @@
       "section": "Pokémon",
       "imagePromptPublic": false,
       "shuffleFixed": true,
+      "shuffleAllCards": true,
       "scope": "El jugador debe decir únicamente a qué Pokémon evoluciona el mostrado y a qué nivel. La pantalla pública muestra solo la imagen; el anfitrión ve la especie inicial, la evolución siguiente y el nivel."
     }
   ],

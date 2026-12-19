@@ -54,10 +54,10 @@ async function startServer(t) {
 
 const AUDIO_DECKS = [
   { id: "letra-de-canciones", file: "canciones", count: 80 },
-  { id: "sonidos-populares", file: "sonidos-populares", count: 35 },
+  { id: "sonidos-populares", file: "sonidos-populares", count: 40 },
 ];
 
-test("Canciones y Sonidos Populares enlazan 115 MP3 existentes con títulos y respuestas coherentes", () => {
+test("Canciones y Sonidos Populares enlazan 120 MP3/M4A existentes con títulos y respuestas coherentes", () => {
   const catalog = JSON.parse(fs.readFileSync(path.join(ROOT, "content/catalog.json"), "utf8"));
   let total = 0;
   for (const expected of AUDIO_DECKS) {
@@ -79,7 +79,7 @@ test("Canciones y Sonidos Populares enlazan 115 MP3 existentes con títulos y re
       assert.ok(fs.existsSync(audioPath) && fs.statSync(audioPath).isFile(), `${card.id}: existe ${card.audioFile}`);
       assert.ok(fs.statSync(audioPath).size > 1_000, `${card.id}: el clip no está vacío`);
       assert.ok(card.title && card.answer, `${card.id}: debe tener título y respuesta`);
-      assert.ok(path.basename(card.audioFile, ".mp3"), `${card.id}: tiene nombre de archivo de audio`);
+      assert.ok(path.basename(card.audioFile, path.extname(card.audioFile)), `${card.id}: tiene nombre de archivo de audio`);
       if (expected.id === "letra-de-canciones") {
         assert.ok(card.artist, `${card.id}: falta artista`);
         assert.equal(card.answer, `${card.title} — ${card.artist}`, `${card.id}: la respuesta combina título y artista`);
@@ -89,7 +89,23 @@ test("Canciones y Sonidos Populares enlazan 115 MP3 existentes con títulos y re
     }
     total += deck.cards.length;
   }
-  assert.equal(total, 115);
+  assert.equal(total, 120);
+});
+
+test("los M4A de Sonidos Populares se sirven con MIME correcto en rutas neutrales", { timeout: 20_000 }, async (t) => {
+  const { baseUrl } = await startServer(t);
+  const deck = JSON.parse(fs.readFileSync(path.join(ROOT, "content/decks/sonidos-populares/cards.json"), "utf8"));
+  const m4aCards = deck.cards.map((card, index) => ({ card, index })).filter(({ card }) => card.audioFile.endsWith(".m4a"));
+  assert.ok(m4aCards.length >= 1);
+  for (const { card, index } of m4aCards) {
+    const number = String(index + 1).padStart(3, "0");
+    const response = await fetch(`${baseUrl}/audio/sonidos-populares/track-${number}.m4a`);
+    assert.equal(response.status, 200, card.id);
+    assert.equal(response.headers.get("content-type"), "audio/mp4", card.id);
+    const bytes = Buffer.from(await response.arrayBuffer());
+    assert.deepEqual(bytes, fs.readFileSync(path.join(ROOT, "content/decks/sonidos-populares", card.audioFile)), card.id);
+    assert.equal((await fetch(`${baseUrl}/audio/sonidos-populares/track-${number}.mp3`)).status, 404, `${card.id} no se sirve con extensión incorrecta`);
+  }
 });
 
 for (const expected of AUDIO_DECKS) {
@@ -98,6 +114,7 @@ for (const expected of AUDIO_DECKS) {
     const catalog = await fetch(`${baseUrl}/api/decks`).then((response) => response.json());
     const summary = catalog.categories.find((item) => item.id === expected.id);
     assert.equal(summary?.readiness, "ready");
+    assert.equal(summary?.availableForGameModes, true);
     assert.equal(summary?.freeForAllPlayable, true);
     assert.equal(summary?.normalPlayable, false);
     assert.equal(summary?.testPlayable, false);
@@ -126,7 +143,7 @@ for (const expected of AUDIO_DECKS) {
     assert.equal(hostStart.audioPlaySequence, 1);
     assert.equal(hostStart.totalCards, expected.count);
     assert.ok(hostStart.cardsUsed >= 1, "el host conoce cuántas tarjetas lleva usadas");
-    assert.match(hostStart.audioUrl, new RegExp(`^/audio/${expected.id}/track-\\d{3}\\.mp3$`));
+    assert.match(hostStart.audioUrl, new RegExp(`^/audio/${expected.id}/track-\\d{3}\\.(?:mp3|m4a)$`));
     assert.ok(hostStart.audioTitle && hostStart.correctAnswer, "el host recibe la respuesta esperada");
     if (expected.id === "letra-de-canciones") assert.ok(hostStart.audioArtist);
 
@@ -145,10 +162,10 @@ for (const expected of AUDIO_DECKS) {
     assert.ok(card);
     const routeResponse = await fetch(`${baseUrl}${hostStart.audioUrl}`);
     assert.equal(routeResponse.status, 200);
-    assert.equal(routeResponse.headers.get("content-type"), "audio/mpeg");
+    assert.equal(routeResponse.headers.get("content-type"), path.extname(card.audioFile).toLowerCase() === ".m4a" ? "audio/mp4" : "audio/mpeg");
     const routedBytes = Buffer.from(await routeResponse.arrayBuffer());
     const sourceBytes = fs.readFileSync(path.join(ROOT, "content/decks", expected.file, card.audioFile));
-    assert.equal(routedBytes.length, sourceBytes.length, "la ruta sirve el MP3 completo");
+    assert.equal(routedBytes.length, sourceBytes.length, "la ruta sirve el clip de audio completo");
     assert.deepEqual(routedBytes.subarray(0, 16), sourceBytes.subarray(0, 16), "la ruta sirve el archivo asociado a la tarjeta");
 
     await sleep(1_050);

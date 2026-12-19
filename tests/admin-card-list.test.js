@@ -97,6 +97,13 @@ test("La interfaz ajusta los nombres largos de categoría en selector, partida y
   assert.match(STYLES, /#deck-admin-view\.is-detail \.admin-detail-heading h2 \{[^}]*font-size:\s*clamp\(22px,/);
 });
 
+test("Ver mazos y selector marcan en verde los mazos disponibles en cualquier modo, incluido audio", () => {
+  assert.match(HOST, /counts\.classList\.toggle\('is-available', allowed\)/, "el selector refleja la disponibilidad del modo elegido");
+  assert.match(HOST, /counts\.classList\.toggle\('is-available', deck\.availableForGameModes\)/, "Ver mazos refleja la disponibilidad de cualquier modo");
+  assert.match(STYLES, /\.category-choice-counts\.is-available \{ color: var\(--lime\);/);
+  assert.match(STYLES, /#deck-admin-view \.admin-category-item-copy small\.is-available \{ color: var\(--lime\);/);
+});
+
 test("Pantalla pública: la barra flotante aumenta texto y escala con el viewport", () => {
   assert.match(STYLES, /\.scoreboard\s*\{[^}]*width:\s*min\(74vw,\s*1440px\);[^}]*min-height:\s*clamp\(72px,\s*8\.5vh,\s*108px\);/s);
   assert.match(STYLES, /\.player-name\s*\{[^}]*font-size:\s*clamp\(1rem,\s*2vw,\s*2\.35rem\);/s);

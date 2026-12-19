@@ -84,6 +84,7 @@ const hostCountdown = document.querySelector("#host-countdown");
 const hostCurrentAnswer = document.querySelector("#host-current-answer");
 const hostHymnDetails = document.querySelector("#host-hymn-details");
 const hostHymnStanza = document.querySelector("#host-hymn-stanza");
+const hostHymnTitle = document.querySelector("#host-hymn-title");
 const hostAnswerReference = document.querySelector("#host-answer-reference");
 const hostReferenceText = document.querySelector("#host-reference-text");
 const hostAcceptedAnswers = document.querySelector("#host-accepted-answers");
@@ -320,7 +321,7 @@ function renderCategoryPickerList() {
     const counts = document.createElement("small");
     counts.className = "category-choice-counts";
     counts.textContent = categoryCount(deck);
-    counts.classList.toggle('is-normal-ready', deck.normalPlayable);
+    counts.classList.toggle('is-available', allowed);
     copy.append(name, counts);
 
     const status = document.createElement("span");
@@ -445,7 +446,7 @@ function renderAdminCategoryList() {
           : `${deck.availableCards} disponibles${deck.freeForAllPlayable ? ' · Todos contra todos' : deck.testPlayable && !deck.normalPlayable ? ' · Solo prueba' : ''}`;
       counts.classList.toggle('is-exhausted', !isDeckInPreparation(deck) && deck.totalCards > 0 && deck.availableCards === 0);
       counts.classList.toggle('is-planned', isDeckInPreparation(deck));
-      counts.classList.toggle('is-normal-ready', deck.normalPlayable);
+      counts.classList.toggle('is-available', deck.availableForGameModes);
       copy.append(name, counts);
       const status = document.createElement("span");
       status.className = `admin-category-item-status is-${deck.readiness}`;
@@ -971,8 +972,13 @@ function renderState(state) {
   hostAnswerPanel.classList.toggle("is-hymn-answer", isHymn);
   hostCurrentAnswer.textContent = state.correctAnswer || "";
   hostHymnDetails.hidden = !isHymn;
-  if (isHymn) hostHymnStanza.textContent = state.hymnContinuation || "";
-  else hostHymnStanza.textContent = "";
+  if (isHymn) {
+    hostHymnStanza.textContent = state.hymnContinuation || "";
+    hostHymnTitle.textContent = state.hymnTitle || "";
+  } else {
+    hostHymnStanza.textContent = "";
+    hostHymnTitle.textContent = "";
+  }
   hostAnswerReference.hidden = !state.answerReference;
   hostReferenceText.textContent = state.answerReference || "";
   const alternatives = (state.acceptedAnswers || []).filter(answer => answer.trim().toLocaleLowerCase('es') !== (state.correctAnswer || '').trim().toLocaleLowerCase('es'));

@@ -55,100 +55,9 @@
       }
     },
     {
-      "id": "logos-marcas-005",
-      "type": "image",
-      "image": "/media/logos-marcas/asset-005.png",
-      "alt": "Símbolo de una empresa",
-      "answer": "McDonald's",
-      "difficulty": "easy",
-      "source": {
-        "origin": "Simple Icons 16.40.0 vector: https://github.com/simple-icons/simple-icons/blob/16.40.0/icons/mcdonalds.svg; brand reference: https://www.mcdonalds.com/gb/en-gb/newsroom.html",
-        "author": "Simple Icons contributors; titular de la marca",
-        "license": "CC0 1.0 Universal para el vector (https://github.com/simple-icons/simple-icons/blob/16.40.0/LICENSE.md); las marcas y sus derechos siguen perteneciendo a sus titulares."
-      }
-    },
-    {
-      "id": "logos-marcas-007",
-      "type": "image",
-      "image": "/media/logos-marcas/asset-007.png",
-      "alt": "Símbolo de una empresa",
-      "answer": "Pepsi",
-      "difficulty": "easy",
-      "source": {
-        "origin": "Archivo proporcionado por el usuario: pepsi.png. No se indicó URL de origen.",
-        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
-        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
-      }
-    },
-    {
-      "id": "logos-marcas-008",
-      "type": "image",
-      "image": "/media/logos-marcas/asset-008.png",
-      "alt": "Símbolo de una empresa",
-      "answer": "Starbucks",
-      "difficulty": "easy",
-      "source": {
-        "origin": "Simple Icons 16.40.0 vector: https://github.com/simple-icons/simple-icons/blob/16.40.0/icons/starbucks.svg; brand reference: https://starbucks.com",
-        "author": "Simple Icons contributors; titular de la marca",
-        "license": "CC0 1.0 Universal para el vector (https://github.com/simple-icons/simple-icons/blob/16.40.0/LICENSE.md); las marcas y sus derechos siguen perteneciendo a sus titulares."
-      }
-    },
-    {
-      "id": "logos-marcas-009",
-      "type": "image",
-      "image": "/media/logos-marcas/asset-009.png",
-      "alt": "Símbolo de una empresa",
-      "answer": "KFC",
-      "difficulty": "easy",
-      "source": {
-        "origin": "Archivo proporcionado por el usuario: kfc.png. No se indicó URL de origen.",
-        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
-        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
-      }
-    },
-    {
-      "id": "logos-marcas-010",
-      "type": "image",
-      "image": "/media/logos-marcas/asset-010.png",
-      "alt": "Símbolo de una empresa",
-      "answer": "Taco Bell",
-      "difficulty": "easy",
-      "source": {
-        "origin": "Simple Icons 16.40.0 vector: https://github.com/simple-icons/simple-icons/blob/16.40.0/icons/tacobell.svg; brand reference: https://www.tacobell.com",
-        "author": "Simple Icons contributors; titular de la marca",
-        "license": "CC0 1.0 Universal para el vector (https://github.com/simple-icons/simple-icons/blob/16.40.0/LICENSE.md); las marcas y sus derechos siguen perteneciendo a sus titulares."
-      }
-    },
-    {
-      "id": "logos-marcas-011",
-      "type": "image",
-      "image": "/media/logos-marcas/asset-011.png",
-      "alt": "Símbolo de una empresa",
-      "answer": "Domino's",
-      "difficulty": "easy",
-      "source": {
-        "origin": "https://commons.wikimedia.org/wiki/File:Domino%27s_2025_(symbol).svg",
-        "author": "Domino's Pizza Inc.",
-        "license": "Dominio público según Wikimedia Commons; la marca sigue registrada."
-      }
-    },
-    {
-      "id": "logos-marcas-012",
-      "type": "image",
-      "image": "/media/logos-marcas/asset-012.png",
-      "alt": "Símbolo de una empresa",
-      "answer": "Red Bull",
-      "difficulty": "easy",
-      "source": {
-        "origin": "Simple Icons 16.40.0 vector: https://github.com/simple-icons/simple-icons/blob/16.40.0/icons/redbull.svg; brand reference: https://www.redbull.com",
-        "author": "Simple Icons contributors; titular de la marca",
-        "license": "CC0 1.0 Universal para el vector (https://github.com/simple-icons/simple-icons/blob/16.40.0/LICENSE.md); las marcas y sus derechos siguen perteneciendo a sus titulares."
-      }
-    },
-    {
       "id": "logos-marcas-014",
       "type": "image",
-      "image": "/media/logos-marcas/asset-014.png",
+      "image": "/media/logos-marcas/asset-005.png",
       "alt": "Símbolo de una empresa",
       "answer": "Rolex",
       "difficulty": "easy",
@@ -161,7 +70,7 @@
     {
       "id": "logos-marcas-016",
       "type": "image",
-      "image": "/media/logos-marcas/asset-016.png",
+      "image": "/media/logos-marcas/asset-006.png",
       "alt": "Símbolo de una empresa",
       "answer": "NBC",
       "difficulty": "medium",
@@ -174,7 +83,7 @@
     {
       "id": "logos-marcas-017",
       "type": "image",
-      "image": "/media/logos-marcas/asset-017.png",
+      "image": "/media/logos-marcas/asset-007.png",
       "alt": "Símbolo de una empresa",
       "answer": "Microsoft",
       "difficulty": "medium",
@@ -187,7 +96,7 @@
     {
       "id": "logos-marcas-018",
       "type": "image",
-      "image": "/media/logos-marcas/asset-018.png",
+      "image": "/media/logos-marcas/asset-008.png",
       "alt": "Símbolo de una empresa",
       "answer": "Android",
       "difficulty": "medium",
@@ -200,7 +109,7 @@
     {
       "id": "logos-marcas-019",
       "type": "image",
-      "image": "/media/logos-marcas/asset-019.png",
+      "image": "/media/logos-marcas/asset-009.png",
       "alt": "Símbolo de una empresa",
       "answer": "Mastercard",
       "difficulty": "medium",
@@ -213,7 +122,7 @@
     {
       "id": "logos-marcas-021",
       "type": "image",
-      "image": "/media/logos-marcas/asset-021.png",
+      "image": "/media/logos-marcas/asset-010.png",
       "alt": "Símbolo de una empresa",
       "answer": "Walmart",
       "difficulty": "medium",
@@ -226,7 +135,7 @@
     {
       "id": "logos-marcas-024",
       "type": "image",
-      "image": "/media/logos-marcas/asset-024.png",
+      "image": "/media/logos-marcas/asset-011.png",
       "alt": "Símbolo de una empresa",
       "answer": "Airbnb",
       "difficulty": "medium",
@@ -237,48 +146,9 @@
       }
     },
     {
-      "id": "logos-marcas-032",
-      "type": "image",
-      "image": "/media/logos-marcas/asset-032.png",
-      "alt": "Símbolo de una empresa",
-      "answer": "Pringles",
-      "difficulty": "hard",
-      "source": {
-        "origin": "https://www.pringles.com/content/dam/scoengage/pringles/old_images/logo-pringles-v3.svg",
-        "author": "Pringles / Kellanova",
-        "license": "Logo propietario; el sitio no declara una licencia abierta. Se recortó la mascota sin el nombre."
-      }
-    },
-    {
-      "id": "logos-marcas-033",
-      "type": "image",
-      "image": "/media/logos-marcas/asset-033.png",
-      "alt": "Símbolo de una empresa",
-      "answer": "M&M's",
-      "difficulty": "hard",
-      "source": {
-        "origin": "Archivo proporcionado por el usuario: m&m.png. No se indicó URL de origen.",
-        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
-        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
-      }
-    },
-    {
-      "id": "logos-marcas-035",
-      "type": "image",
-      "image": "/media/logos-marcas/asset-035.png",
-      "alt": "Símbolo de una empresa",
-      "answer": "Quaker Oats",
-      "difficulty": "hard",
-      "source": {
-        "origin": "Archivo proporcionado por el usuario: quaker.png. No se indicó URL de origen.",
-        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
-        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
-      }
-    },
-    {
       "id": "logos-marcas-037",
       "type": "image",
-      "image": "/media/logos-marcas/asset-037.png",
+      "image": "/media/logos-marcas/asset-012.png",
       "alt": "Símbolo de una empresa",
       "answer": "Disney",
       "difficulty": "hard",
@@ -291,7 +161,7 @@
     {
       "id": "logos-marcas-038",
       "type": "image",
-      "image": "/media/logos-marcas/asset-038.png",
+      "image": "/media/logos-marcas/asset-013.png",
       "alt": "Símbolo de una empresa",
       "answer": "Pixar",
       "difficulty": "hard",
@@ -304,7 +174,7 @@
     {
       "id": "logos-marcas-039",
       "type": "image",
-      "image": "/media/logos-marcas/asset-039.png",
+      "image": "/media/logos-marcas/asset-014.png",
       "alt": "Símbolo de una empresa",
       "answer": "Paramount",
       "difficulty": "hard",
@@ -317,7 +187,7 @@
     {
       "id": "logos-marcas-040",
       "type": "image",
-      "image": "/media/logos-marcas/asset-040.png",
+      "image": "/media/logos-marcas/asset-015.png",
       "alt": "Símbolo de una empresa",
       "answer": "DreamWorks",
       "difficulty": "hard",
@@ -330,7 +200,7 @@
     {
       "id": "logos-marcas-041",
       "type": "image",
-      "image": "/media/logos-marcas/asset-041.png",
+      "image": "/media/logos-marcas/asset-016.png",
       "alt": "Símbolo de una empresa",
       "answer": "Crocs",
       "difficulty": "easy",
@@ -341,35 +211,9 @@
       }
     },
     {
-      "id": "logos-marcas-042",
-      "type": "image",
-      "image": "/media/logos-marcas/asset-042.png",
-      "alt": "Símbolo de una empresa",
-      "answer": "Pizza Hut",
-      "difficulty": "easy",
-      "source": {
-        "origin": "Archivo proporcionado por el usuario: pizza_hut.png. No se indicó URL de origen.",
-        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
-        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
-      }
-    },
-    {
-      "id": "logos-marcas-043",
-      "type": "image",
-      "image": "/media/logos-marcas/asset-043.png",
-      "alt": "Símbolo de una empresa",
-      "answer": "Subway",
-      "difficulty": "easy",
-      "source": {
-        "origin": "Archivo proporcionado por el usuario: subway.png. No se indicó URL de origen.",
-        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
-        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
-      }
-    },
-    {
       "id": "logos-marcas-044",
       "type": "image",
-      "image": "/media/logos-marcas/asset-044.png",
+      "image": "/media/logos-marcas/asset-017.png",
       "alt": "Símbolo de una empresa",
       "answer": "BAC",
       "acceptedAnswers": [
@@ -385,7 +229,7 @@
     {
       "id": "logos-marcas-045",
       "type": "image",
-      "image": "/media/logos-marcas/asset-045.png",
+      "image": "/media/logos-marcas/asset-018.png",
       "alt": "Símbolo de una empresa",
       "answer": "Claro",
       "difficulty": "medium",
@@ -396,48 +240,9 @@
       }
     },
     {
-      "id": "logos-marcas-046",
-      "type": "image",
-      "image": "/media/logos-marcas/asset-046.png",
-      "alt": "Símbolo de una empresa",
-      "answer": "Dos Pinos",
-      "difficulty": "medium",
-      "source": {
-        "origin": "Archivo proporcionado por el usuario: dos_pinos.png. No se indicó URL de origen.",
-        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
-        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
-      }
-    },
-    {
-      "id": "logos-marcas-047",
-      "type": "image",
-      "image": "/media/logos-marcas/asset-047.png",
-      "alt": "Símbolo de una empresa",
-      "answer": "Heineken",
-      "difficulty": "medium",
-      "source": {
-        "origin": "Archivo proporcionado por el usuario: heineken.png. No se indicó URL de origen.",
-        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
-        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
-      }
-    },
-    {
-      "id": "logos-marcas-048",
-      "type": "image",
-      "image": "/media/logos-marcas/asset-048.png",
-      "alt": "Símbolo de una empresa",
-      "answer": "Popeyes",
-      "difficulty": "medium",
-      "source": {
-        "origin": "Archivo proporcionado por el usuario: popeyes.png. No se indicó URL de origen.",
-        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
-        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
-      }
-    },
-    {
       "id": "logos-marcas-049",
       "type": "image",
-      "image": "/media/logos-marcas/asset-049.png",
+      "image": "/media/logos-marcas/asset-019.png",
       "alt": "Símbolo de una empresa",
       "answer": "Warner Bros.",
       "acceptedAnswers": [
@@ -454,7 +259,7 @@
     {
       "id": "logos-marcas-050",
       "type": "image",
-      "image": "/media/logos-marcas/asset-050.png",
+      "image": "/media/logos-marcas/asset-020.png",
       "alt": "Símbolo de una empresa",
       "answer": "Auto Mercado",
       "acceptedAnswers": [
@@ -470,7 +275,7 @@
     {
       "id": "logos-marcas-051",
       "type": "image",
-      "image": "/media/logos-marcas/asset-051.png",
+      "image": "/media/logos-marcas/asset-021.png",
       "alt": "Símbolo de una empresa",
       "answer": "Banco Nacional",
       "acceptedAnswers": [
@@ -485,26 +290,9 @@
       }
     },
     {
-      "id": "logos-marcas-052",
-      "type": "image",
-      "image": "/media/logos-marcas/asset-052.png",
-      "alt": "Símbolo de una empresa",
-      "answer": "Chili's",
-      "acceptedAnswers": [
-        "Chilis",
-        "Chili’s"
-      ],
-      "difficulty": "hard",
-      "source": {
-        "origin": "Archivo proporcionado por el usuario: chillis.png. No se indicó URL de origen.",
-        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
-        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
-      }
-    },
-    {
       "id": "logos-marcas-053",
       "type": "image",
-      "image": "/media/logos-marcas/asset-053.png",
+      "image": "/media/logos-marcas/asset-022.png",
       "alt": "Símbolo de una empresa",
       "answer": "Extreme Tech",
       "difficulty": "hard",
@@ -515,22 +303,9 @@
       }
     },
     {
-      "id": "logos-marcas-054",
-      "type": "image",
-      "image": "/media/logos-marcas/asset-054.png",
-      "alt": "Símbolo de una empresa",
-      "answer": "Imperial",
-      "difficulty": "hard",
-      "source": {
-        "origin": "Archivo proporcionado por el usuario: imperial.png. No se indicó URL de origen.",
-        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
-        "license": "Archivo aportado por el usuario; fuente y licencia originales no verificadas. Si corresponde a una marca de terceros, sus derechos pertenecen a sus titulares."
-      }
-    },
-    {
       "id": "logos-marcas-055",
       "type": "image",
-      "image": "/media/logos-marcas/asset-055.png",
+      "image": "/media/logos-marcas/asset-023.png",
       "alt": "Símbolo de una empresa",
       "answer": "PriceSmart",
       "acceptedAnswers": [
@@ -546,7 +321,7 @@
     {
       "id": "logos-marcas-056",
       "type": "image",
-      "image": "/media/logos-marcas/asset-056.png",
+      "image": "/media/logos-marcas/asset-024.png",
       "alt": "Símbolo de una empresa",
       "answer": "Netflix",
       "acceptedAnswers": [],
@@ -559,7 +334,7 @@
     {
       "id": "logos-marcas-057",
       "type": "image",
-      "image": "/media/logos-marcas/asset-057.png",
+      "image": "/media/logos-marcas/asset-025.png",
       "alt": "Símbolo de una empresa",
       "answer": "Google",
       "acceptedAnswers": [],
@@ -572,7 +347,7 @@
     {
       "id": "logos-marcas-058",
       "type": "image",
-      "image": "/media/logos-marcas/asset-058.png",
+      "image": "/media/logos-marcas/asset-026.png",
       "alt": "Símbolo de una empresa",
       "answer": "Huawei",
       "acceptedAnswers": [],
@@ -585,7 +360,7 @@
     {
       "id": "logos-marcas-059",
       "type": "image",
-      "image": "/media/logos-marcas/asset-059.png",
+      "image": "/media/logos-marcas/asset-027.png",
       "alt": "Símbolo de una empresa",
       "answer": "Adobe",
       "acceptedAnswers": [],
@@ -598,7 +373,7 @@
     {
       "id": "logos-marcas-060",
       "type": "image",
-      "image": "/media/logos-marcas/asset-060.png",
+      "image": "/media/logos-marcas/asset-028.png",
       "alt": "Símbolo de una empresa",
       "answer": "NVIDIA",
       "acceptedAnswers": [],
@@ -611,7 +386,7 @@
     {
       "id": "logos-marcas-061",
       "type": "image",
-      "image": "/media/logos-marcas/asset-061.png",
+      "image": "/media/logos-marcas/asset-029.png",
       "alt": "Símbolo de una empresa",
       "answer": "Intel",
       "acceptedAnswers": [],
@@ -624,7 +399,7 @@
     {
       "id": "logos-marcas-062",
       "type": "image",
-      "image": "/media/logos-marcas/asset-062.png",
+      "image": "/media/logos-marcas/asset-030.png",
       "alt": "Símbolo de una empresa",
       "answer": "Dell",
       "acceptedAnswers": [],
@@ -637,7 +412,7 @@
     {
       "id": "logos-marcas-063",
       "type": "image",
-      "image": "/media/logos-marcas/asset-063.png",
+      "image": "/media/logos-marcas/asset-031.png",
       "alt": "Símbolo de una empresa",
       "answer": "Lenovo",
       "acceptedAnswers": [],
@@ -650,7 +425,7 @@
     {
       "id": "logos-marcas-064",
       "type": "image",
-      "image": "/media/logos-marcas/asset-064.png",
+      "image": "/media/logos-marcas/asset-032.png",
       "alt": "Símbolo de una empresa",
       "answer": "Nikon",
       "acceptedAnswers": [],
@@ -663,7 +438,7 @@
     {
       "id": "logos-marcas-065",
       "type": "image",
-      "image": "/media/logos-marcas/asset-065.png",
+      "image": "/media/logos-marcas/asset-033.png",
       "alt": "Símbolo de una empresa",
       "answer": "Logitech",
       "acceptedAnswers": [],
@@ -676,7 +451,7 @@
     {
       "id": "logos-marcas-066",
       "type": "image",
-      "image": "/media/logos-marcas/asset-066.png",
+      "image": "/media/logos-marcas/asset-034.png",
       "alt": "Símbolo de una empresa",
       "answer": "Nintendo",
       "acceptedAnswers": [],
@@ -689,7 +464,7 @@
     {
       "id": "logos-marcas-067",
       "type": "image",
-      "image": "/media/logos-marcas/asset-067.png",
+      "image": "/media/logos-marcas/asset-035.png",
       "alt": "Símbolo de una empresa",
       "answer": "PlayStation",
       "acceptedAnswers": [],
@@ -702,7 +477,7 @@
     {
       "id": "logos-marcas-068",
       "type": "image",
-      "image": "/media/logos-marcas/asset-068.png",
+      "image": "/media/logos-marcas/asset-036.png",
       "alt": "Símbolo de una empresa",
       "answer": "Uber",
       "acceptedAnswers": [],
@@ -715,7 +490,7 @@
     {
       "id": "logos-marcas-069",
       "type": "image",
-      "image": "/media/logos-marcas/asset-069.png",
+      "image": "/media/logos-marcas/asset-037.png",
       "alt": "Símbolo de una empresa",
       "answer": "Xbox",
       "acceptedAnswers": [],
@@ -728,7 +503,7 @@
     {
       "id": "logos-marcas-070",
       "type": "image",
-      "image": "/media/logos-marcas/asset-070.png",
+      "image": "/media/logos-marcas/asset-038.png",
       "alt": "Símbolo de una empresa",
       "answer": "DiDi",
       "acceptedAnswers": [],
@@ -741,7 +516,7 @@
     {
       "id": "logos-marcas-071",
       "type": "image",
-      "image": "/media/logos-marcas/asset-071.png",
+      "image": "/media/logos-marcas/asset-039.png",
       "alt": "Símbolo de una empresa",
       "answer": "DHL",
       "acceptedAnswers": [],
@@ -754,7 +529,7 @@
     {
       "id": "logos-marcas-072",
       "type": "image",
-      "image": "/media/logos-marcas/asset-072.png",
+      "image": "/media/logos-marcas/asset-040.png",
       "alt": "Símbolo de una empresa",
       "answer": "UPS",
       "acceptedAnswers": [],
@@ -767,7 +542,7 @@
     {
       "id": "logos-marcas-073",
       "type": "image",
-      "image": "/media/logos-marcas/asset-073.png",
+      "image": "/media/logos-marcas/asset-041.png",
       "alt": "Símbolo de una empresa",
       "answer": "IKEA",
       "acceptedAnswers": [],
@@ -780,7 +555,7 @@
     {
       "id": "logos-marcas-074",
       "type": "image",
-      "image": "/media/logos-marcas/asset-074.png",
+      "image": "/media/logos-marcas/asset-042.png",
       "alt": "Símbolo de una empresa",
       "answer": "LEGO",
       "acceptedAnswers": [],
@@ -793,7 +568,7 @@
     {
       "id": "logos-marcas-075",
       "type": "image",
-      "image": "/media/logos-marcas/asset-075.png",
+      "image": "/media/logos-marcas/asset-043.png",
       "alt": "Símbolo de una empresa",
       "answer": "Target",
       "acceptedAnswers": [],
@@ -806,7 +581,7 @@
     {
       "id": "logos-marcas-076",
       "type": "image",
-      "image": "/media/logos-marcas/asset-076.png",
+      "image": "/media/logos-marcas/asset-044.png",
       "alt": "Símbolo de una empresa",
       "answer": "Mattel",
       "acceptedAnswers": [],
@@ -819,7 +594,7 @@
     {
       "id": "logos-marcas-077",
       "type": "image",
-      "image": "/media/logos-marcas/asset-077.png",
+      "image": "/media/logos-marcas/asset-045.png",
       "alt": "Símbolo de una empresa",
       "answer": "Hasbro",
       "acceptedAnswers": [],
@@ -832,7 +607,7 @@
     {
       "id": "logos-marcas-078",
       "type": "image",
-      "image": "/media/logos-marcas/asset-078.png",
+      "image": "/media/logos-marcas/asset-046.png",
       "alt": "Símbolo de una empresa",
       "answer": "Visa",
       "acceptedAnswers": [],
@@ -845,7 +620,7 @@
     {
       "id": "logos-marcas-079",
       "type": "image",
-      "image": "/media/logos-marcas/asset-079.png",
+      "image": "/media/logos-marcas/asset-047.png",
       "alt": "Símbolo de una empresa",
       "answer": "PayPal",
       "acceptedAnswers": [],
@@ -858,7 +633,7 @@
     {
       "id": "logos-marcas-080",
       "type": "image",
-      "image": "/media/logos-marcas/asset-080.png",
+      "image": "/media/logos-marcas/asset-048.png",
       "alt": "Símbolo de una empresa",
       "answer": "Bank of America",
       "acceptedAnswers": [],
@@ -871,7 +646,7 @@
     {
       "id": "logos-marcas-081",
       "type": "image",
-      "image": "/media/logos-marcas/asset-081.png",
+      "image": "/media/logos-marcas/asset-049.png",
       "alt": "Símbolo de una empresa",
       "answer": "Movistar",
       "acceptedAnswers": [],
@@ -884,7 +659,7 @@
     {
       "id": "logos-marcas-082",
       "type": "image",
-      "image": "/media/logos-marcas/asset-082.png",
+      "image": "/media/logos-marcas/asset-050.png",
       "alt": "Símbolo de una empresa",
       "answer": "Vodafone",
       "acceptedAnswers": [],
@@ -897,7 +672,7 @@
     {
       "id": "logos-marcas-083",
       "type": "image",
-      "image": "/media/logos-marcas/asset-083.png",
+      "image": "/media/logos-marcas/asset-051.png",
       "alt": "Símbolo de una empresa",
       "answer": "Lufthansa",
       "acceptedAnswers": [],
@@ -910,7 +685,7 @@
     {
       "id": "logos-marcas-084",
       "type": "image",
-      "image": "/media/logos-marcas/asset-084.png",
+      "image": "/media/logos-marcas/asset-052.png",
       "alt": "Símbolo de una empresa",
       "answer": "Verizon",
       "acceptedAnswers": [],
@@ -923,7 +698,7 @@
     {
       "id": "logos-marcas-085",
       "type": "image",
-      "image": "/media/logos-marcas/asset-085.png",
+      "image": "/media/logos-marcas/asset-053.png",
       "alt": "Símbolo de una empresa",
       "answer": "AT&T",
       "acceptedAnswers": [],
@@ -936,7 +711,7 @@
     {
       "id": "logos-marcas-086",
       "type": "image",
-      "image": "/media/logos-marcas/asset-086.png",
+      "image": "/media/logos-marcas/asset-054.png",
       "alt": "Símbolo de una empresa",
       "answer": "Hilton",
       "acceptedAnswers": [],
@@ -949,7 +724,7 @@
     {
       "id": "logos-marcas-087",
       "type": "image",
-      "image": "/media/logos-marcas/asset-087.png",
+      "image": "/media/logos-marcas/asset-055.png",
       "alt": "Símbolo de una empresa",
       "answer": "Converse",
       "acceptedAnswers": [],
@@ -962,7 +737,7 @@
     {
       "id": "logos-marcas-088",
       "type": "image",
-      "image": "/media/logos-marcas/asset-088.png",
+      "image": "/media/logos-marcas/asset-056.png",
       "alt": "Símbolo de una empresa",
       "answer": "Shell",
       "acceptedAnswers": [],
@@ -975,7 +750,7 @@
     {
       "id": "logos-marcas-089",
       "type": "image",
-      "image": "/media/logos-marcas/asset-089.png",
+      "image": "/media/logos-marcas/asset-057.png",
       "alt": "Símbolo de una empresa",
       "answer": "Energizer",
       "acceptedAnswers": [],
@@ -988,7 +763,7 @@
     {
       "id": "logos-marcas-090",
       "type": "image",
-      "image": "/media/logos-marcas/asset-090.png",
+      "image": "/media/logos-marcas/asset-058.png",
       "alt": "Símbolo de una empresa",
       "answer": "Ralph Lauren",
       "acceptedAnswers": [],
@@ -1001,7 +776,7 @@
     {
       "id": "logos-marcas-091",
       "type": "image",
-      "image": "/media/logos-marcas/asset-091.png",
+      "image": "/media/logos-marcas/asset-059.png",
       "alt": "Símbolo de una empresa",
       "answer": "Reebok",
       "acceptedAnswers": [],
@@ -1014,7 +789,7 @@
     {
       "id": "logos-marcas-092",
       "type": "image",
-      "image": "/media/logos-marcas/asset-092.png",
+      "image": "/media/logos-marcas/asset-060.png",
       "alt": "Símbolo de una empresa",
       "answer": "Ubisoft",
       "acceptedAnswers": [],
@@ -1027,7 +802,7 @@
     {
       "id": "logos-marcas-093",
       "type": "image",
-      "image": "/media/logos-marcas/asset-093.png",
+      "image": "/media/logos-marcas/asset-061.png",
       "alt": "Símbolo de una empresa",
       "answer": "Riot Games",
       "acceptedAnswers": [],
@@ -1040,7 +815,7 @@
     {
       "id": "logos-marcas-094",
       "type": "image",
-      "image": "/media/logos-marcas/asset-094.png",
+      "image": "/media/logos-marcas/asset-062.png",
       "alt": "Símbolo de una empresa",
       "answer": "Corsair",
       "acceptedAnswers": [],
@@ -1053,7 +828,7 @@
     {
       "id": "logos-marcas-095",
       "type": "image",
-      "image": "/media/logos-marcas/asset-095.png",
+      "image": "/media/logos-marcas/asset-063.png",
       "alt": "Símbolo de una empresa",
       "answer": "Razer",
       "acceptedAnswers": [],
@@ -1061,6 +836,126 @@
         "origin": "Archivo local proporcionado: 70-Razer.png",
         "author": null,
         "license": "No indicada; derechos de redistribución no verificados."
+      }
+    },
+    {
+      "id": "logos-marcas-096",
+      "type": "image",
+      "image": "/media/logos-marcas/asset-064.png",
+      "alt": "Símbolo de una empresa",
+      "answer": "Atari",
+      "source": {
+        "origin": "Archivo local proporcionado por el usuario: atari_64.png.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "No indicada; fuente y licencia originales no verificadas. Los derechos de las marcas pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "logos-marcas-097",
+      "type": "image",
+      "image": "/media/logos-marcas/asset-065.png",
+      "alt": "Símbolo de una empresa",
+      "answer": "NBA",
+      "source": {
+        "origin": "Archivo local proporcionado por el usuario: nba_65.png.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "No indicada; fuente y licencia originales no verificadas. Los derechos de las marcas pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "logos-marcas-098",
+      "type": "image",
+      "image": "/media/logos-marcas/asset-066.png",
+      "alt": "Símbolo de una empresa",
+      "answer": "Tigo",
+      "source": {
+        "origin": "Archivo local proporcionado por el usuario: tigo_66.png.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "No indicada; fuente y licencia originales no verificadas. Los derechos de las marcas pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "logos-marcas-099",
+      "type": "image",
+      "image": "/media/logos-marcas/asset-067.png",
+      "alt": "Símbolo de una empresa",
+      "answer": "Columbia Pictures",
+      "source": {
+        "origin": "Archivo local proporcionado por el usuario: columbia_pictures_67.png.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "No indicada; fuente y licencia originales no verificadas. Los derechos de las marcas pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "logos-marcas-100",
+      "type": "image",
+      "image": "/media/logos-marcas/asset-068.png",
+      "alt": "Símbolo de una empresa",
+      "answer": "Samsung",
+      "source": {
+        "origin": "Archivo local proporcionado por el usuario: samsung_67.png.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "No indicada; fuente y licencia originales no verificadas. Los derechos de las marcas pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "logos-marcas-101",
+      "type": "image",
+      "image": "/media/logos-marcas/asset-069.png",
+      "alt": "Símbolo de una empresa",
+      "answer": "National Geographic",
+      "source": {
+        "origin": "Archivo local proporcionado por el usuario: national_geographic_68.png.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "No indicada; fuente y licencia originales no verificadas. Los derechos de las marcas pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "logos-marcas-102",
+      "type": "image",
+      "image": "/media/logos-marcas/asset-070.png",
+      "alt": "Símbolo de una empresa",
+      "answer": "Universal",
+      "source": {
+        "origin": "Archivo local proporcionado por el usuario: universal_69.png.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "No indicada; fuente y licencia originales no verificadas. Los derechos de las marcas pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "logos-marcas-103",
+      "type": "image",
+      "image": "/media/logos-marcas/asset-071.png",
+      "alt": "Símbolo de una empresa",
+      "answer": "Motorola",
+      "source": {
+        "origin": "Archivo local proporcionado por el usuario: motorola_70.png.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "No indicada; fuente y licencia originales no verificadas. Los derechos de las marcas pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "logos-marcas-104",
+      "type": "image",
+      "image": "/media/logos-marcas/asset-072.png",
+      "alt": "Símbolo de una empresa",
+      "answer": "Michelin",
+      "source": {
+        "origin": "Archivo local proporcionado por el usuario: michelin_71.png.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "No indicada; fuente y licencia originales no verificadas. Los derechos de las marcas pertenecen a sus titulares."
+      }
+    },
+    {
+      "id": "logos-marcas-105",
+      "type": "image",
+      "image": "/media/logos-marcas/asset-073.png",
+      "alt": "Símbolo de una empresa",
+      "answer": "HP",
+      "source": {
+        "origin": "Archivo local proporcionado por el usuario: hp_73.png.",
+        "author": "No indicado; archivo proporcionado por el responsable del proyecto.",
+        "license": "No indicada; fuente y licencia originales no verificadas. Los derechos de las marcas pertenecen a sus titulares."
       }
     }
   ]

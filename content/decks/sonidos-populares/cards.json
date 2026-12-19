@@ -61,7 +61,7 @@
     {
       "id": "sonidos-populares-009",
       "type": "audio",
-      "audioFile": "harry_potter_theme.mp3",
+      "audioFile": "harry_potter_theme.m4a",
       "title": "Harry Potter",
       "answer": "Harry Potter"
     },
@@ -145,7 +145,7 @@
     {
       "id": "sonidos-populares-021",
       "type": "audio",
-      "audioFile": "plantas_vs_zombies.mp3",
+      "audioFile": "plantas_vs_zombies_bolos.m4a",
       "title": "Plantas vs Zombies",
       "answer": "Plantas vs Zombies"
     },
@@ -246,6 +246,41 @@
       "audioFile": "play_1_intro_song.mp3",
       "title": "PlayStation 1",
       "answer": "PlayStation 1"
+    },
+    {
+      "id": "sonidos-populares-036",
+      "type": "audio",
+      "audioFile": "ben_10.m4a",
+      "title": "Ben 10",
+      "answer": "Ben 10"
+    },
+    {
+      "id": "sonidos-populares-037",
+      "type": "audio",
+      "audioFile": "bob_esponja.m4a",
+      "title": "Bob Esponja",
+      "answer": "Bob Esponja"
+    },
+    {
+      "id": "sonidos-populares-038",
+      "type": "audio",
+      "audioFile": "megaman.m4a",
+      "title": "Mega Man",
+      "answer": "Mega Man"
+    },
+    {
+      "id": "sonidos-populares-039",
+      "type": "audio",
+      "audioFile": "plantas_vs_zombies_ultimo_batallon.mp3",
+      "title": "Plantas vs Zombies: Último Batallón",
+      "answer": "Plantas vs Zombies: Último Batallón"
+    },
+    {
+      "id": "sonidos-populares-040",
+      "type": "audio",
+      "audioFile": "yu_gi_oh.m4a",
+      "title": "Yu-Gi-Oh!",
+      "answer": "Yu-Gi-Oh!"
     }
   ]
 }

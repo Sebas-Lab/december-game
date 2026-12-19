@@ -1,6 +1,6 @@
 # Esquema de contenido
 
-`catalog.json` es el índice de las 54 categorías activas. Su campo `section` organiza el selector en encabezados visuales no seleccionables. El `deckFile` de cada categoría apunta a `cards.json`; algunas rutas de carpeta conservan nombres históricos distintos del ID. No cambies los IDs de categoría ni reutilices IDs de tarjetas: el registro local de uso los conserva entre duelos y reinicios. Las categorías retiradas siguen conservadas en archivos fuera del catálogo activo.
+`catalog.json` es el índice de las 55 categorías activas. Su campo `section` organiza el selector en encabezados visuales no seleccionables. El `deckFile` de cada categoría apunta a `cards.json`; algunas rutas de carpeta conservan nombres históricos distintos del ID. No cambies los IDs de categoría ni reutilices IDs de tarjetas: el registro local de uso los conserva entre duelos y reinicios. Las categorías retiradas siguen conservadas en archivos fuera del catálogo activo.
 
 Las carpetas sin contenido incluyen un `cards.json` vacío listo para completar. Dentro de `cards.json`, agrega tarjetas al array `cards`; no crees un JSON distinto por tarjeta. Una categoría con `activationPending: true` conserva contenido preparado, pero el servidor la mantiene fuera de Normal y Prueba hasta que exista un modo compatible.
 
@@ -36,7 +36,7 @@ Ejemplo de texto:
 }
 ```
 
-Las tarjetas de audio usan `type: "audio"`, `audioFile`, `title`, `answer` y, cuando corresponde, `artist`; pueden iniciar en cualquiera de los tres modos mediante `gameMode` (`duel`, `free-for-all` o `attempts`). El `gameMode` heredado en una categoría solo condiciona la compatibilidad con solicitudes antiguas que envían `mode`. Los MP3 se publican como archivos estáticos neutrales `/audio/<category-id>/track-NNN.mp3`, fuera del paquete del servidor. La pantalla espera la reproducción y los eventos identifican cada partida, clip y pestaña; Repetir conserva el tiempo restante en 1 vs 1.
+Las tarjetas de audio usan `type: "audio"`, `audioFile`, `title`, `answer` y, cuando corresponde, `artist`; pueden iniciar en cualquiera de los tres modos mediante `gameMode` (`duel`, `free-for-all` o `attempts`). El `gameMode` heredado en una categoría solo condiciona la compatibilidad con solicitudes antiguas que envían `mode`. Los MP3 y M4A se publican como archivos estáticos neutrales `/audio/<category-id>/track-NNN.<extensión>`, fuera del paquete del servidor. La pantalla espera la reproducción y los eventos identifican cada partida, clip y pestaña; Repetir conserva el tiempo restante en 1 vs 1.
 
 Las tarjetas de Himnos usan `title` como dato privado, `prompt` como texto público y `answer` como continuación privada; el host recibe y muestra solo la estrofa que deben adivinar. La pantalla pública conserva los saltos de línea y, al revelar, sustituye los espacios por la continuación sin mostrar un popup. Las tarjetas de Versículos bíblicos usan `sourceId` y `direction`; el texto y la referencia viven en `sources/versiculos-rvr1960.json`. El texto original se conserva como pista y `answerScope: "book"` limita la respuesta al nombre del libro, sin capítulo ni número. No copies el versículo dentro del mazo.
 

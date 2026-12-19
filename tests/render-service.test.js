@@ -107,7 +107,18 @@ test("Render: las rutas, APIs, mazos, medios y audio funcionan con host público
   const decksResponse = await fetch(`${baseUrl}/api/decks`);
   assert.equal(decksResponse.status, 200);
   const decks = await decksResponse.json();
-  assert.equal(decks.categories.length, 54);
+  assert.equal(decks.categories.length, 55);
+  const yugioh = decks.categories.find(category => category.id === "universo-yu-gi-oh");
+  assert.equal(yugioh?.name, "Universo Yu-Gi-Oh");
+  assert.equal(yugioh?.targetCards, 65);
+  assert.equal(yugioh?.totalCards, 65);
+  assert.equal(yugioh?.availableCards, 65);
+  assert.equal(yugioh?.readiness, "ready");
+  assert.equal(yugioh?.activationPending, false);
+  assert.equal(yugioh?.normalPlayable, true);
+  assert.equal(yugioh?.testPlayable, false);
+  assert.equal(yugioh?.shuffleFixed, true);
+  assert.equal((await fetch(`${baseUrl}/api/host/decks/universo-yu-gi-oh/cards`).then(response => response.json())).cards.length, 65);
   const firstGeneration = decks.categories.find(category => category.id === "pokemon-1ra-generacion");
   assert.equal(firstGeneration?.name, "Pokémon 1.ª generación");
   const fourthGeneration = decks.categories.find(category => category.id === "pokemon-4ta-generacion");
@@ -163,11 +174,11 @@ test("Render: las rutas, APIs, mazos, medios y audio funcionan con host público
   assert.equal(soundsCategory?.normalPlayable, false);
   assert.equal(soundsCategory?.testPlayable, false);
   assert.equal(soundsCategory?.freeForAllPlayable, true);
-  assert.equal(soundsCategory?.totalCards, 35);
+  assert.equal(soundsCategory?.totalCards, 40);
   const soundsResponse = await fetch(`${baseUrl}/api/host/decks/sonidos-populares/cards`);
   assert.equal(soundsResponse.status, 200);
   const soundCards = (await soundsResponse.json()).cards;
-  assert.equal(soundCards.length, 35);
+  assert.equal(soundCards.length, 40);
   assert.ok(soundCards.every(card => card.type === "audio" && card.audioFile && card.answer));
 
   const marioCategory = decks.categories.find(item => item.id === "mario-bros");
