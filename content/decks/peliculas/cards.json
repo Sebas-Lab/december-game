@@ -436,10 +436,10 @@
       "type": "image",
       "image": "/media/peliculas/asset-034.jpg",
       "alt": "Imagen de la tarjeta",
-      "answer": "El sexto sentido",
+      "answer": "Transformers",
       "acceptedAnswers": [],
       "source": {
-        "origin": "Archivo local proporcionado: sexto_sentido.jpg",
+        "origin": "Imagen de reemplazo proporcionada por el usuario: asset-034.jpg (Optimus Prime / Transformers)",
         "author": null,
         "license": "No indicada; derechos de redistribución no verificados."
       }

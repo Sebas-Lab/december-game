@@ -142,14 +142,14 @@ test("Render: las rutas, APIs, mazos, medios y audio funcionan con host público
   assert.equal(seriesCategory?.normalPlayable, true);
   assert.equal((await fetch(`${baseUrl}/api/host/decks/series/cards`).then(response => response.json())).cards.length, 80);
   const expertCategory = decks.categories.find(item => item.id === "pokemon-experto");
-  assert.equal(expertCategory?.targetCards, 80);
-  assert.equal(expertCategory?.totalCards, 80);
-  assert.equal(expertCategory?.availableCards, 80);
+  assert.equal(expertCategory?.targetCards, 100);
+  assert.equal(expertCategory?.totalCards, 100);
+  assert.equal(expertCategory?.availableCards, 100);
   assert.equal(expertCategory?.readiness, "ready");
   assert.equal(expertCategory?.normalPlayable, true);
   assert.equal(expertCategory?.difficultyMode, "fixed");
   assert.equal(expertCategory?.shuffleFixed, true);
-  assert.equal((await fetch(`${baseUrl}/api/host/decks/pokemon-experto/cards`).then(response => response.json())).cards.length, 80);
+  assert.equal((await fetch(`${baseUrl}/api/host/decks/pokemon-experto/cards`).then(response => response.json())).cards.length, 100);
   const actorsCategory = decks.categories.find(item => item.id === "actores-actrices");
   assert.equal(actorsCategory?.targetCards, 40);
   assert.equal(actorsCategory?.totalCards, 40);
@@ -174,11 +174,11 @@ test("Render: las rutas, APIs, mazos, medios y audio funcionan con host público
   assert.equal(soundsCategory?.normalPlayable, false);
   assert.equal(soundsCategory?.testPlayable, false);
   assert.equal(soundsCategory?.freeForAllPlayable, true);
-  assert.equal(soundsCategory?.totalCards, 40);
+  assert.equal(soundsCategory?.totalCards, 68);
   const soundsResponse = await fetch(`${baseUrl}/api/host/decks/sonidos-populares/cards`);
   assert.equal(soundsResponse.status, 200);
   const soundCards = (await soundsResponse.json()).cards;
-  assert.equal(soundCards.length, 40);
+  assert.equal(soundCards.length, 68);
   assert.ok(soundCards.every(card => card.type === "audio" && card.audioFile && card.answer));
 
   const marioCategory = decks.categories.find(item => item.id === "mario-bros");

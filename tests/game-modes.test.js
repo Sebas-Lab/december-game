@@ -253,7 +253,7 @@ test("Todos contra todos termina al consumir todas las tarjetas en vez de recicl
   assert.equal(started.status, 200);
   let state = await server.waitForStatus("playing");
   const deck = JSON.parse(fs.readFileSync(path.join(ROOT, "content/decks/sonidos-populares/cards.json"), "utf8"));
-  assert.equal(deck.cards.length, 40);
+  assert.equal(deck.cards.length, 68);
   const visited = [state.audioUrl];
   for (let index = 0; index < deck.cards.length; index++) {
     const passed = await server.action("pass", `sounds-pass-${index}`);
@@ -282,7 +282,7 @@ test("Por intentos descuenta fallos, conserva tarjeta, cambia turno sin permitir
   assert.equal(started.body.pointsToWin, 2);
   assert.deepEqual(started.body.players.map((player) => [player.score, player.attemptsRemaining]), [[0, 2], [0, 2]]);
   const active = await server.waitForStatus("playing");
-  assert.match(started.body.correctAnswer, /^Pokémon mostrado — .+\nEvoluciona a — .+\nNivel — \d+$/);
+  assert.match(started.body.correctAnswer, /^Pokémon mostrado: .+\n(?:Nivel de evolución: \d+|Método de evolución: .+)\nEvoluciona a: .+$/);
   const firstCard = active.image.src;
   const missWithoutId = await server.action("wrong");
   assert.equal(missWithoutId.status, 400, "descontar intentos requiere actionId");
@@ -339,28 +339,27 @@ test("Por intentos descuenta fallos, conserva tarjeta, cambia turno sin permitir
   assert.equal((await server.action("wrong", "after-finish")).status, 409);
 });
 
-test("sonidos populares muestra títulos y respuestas corregidos", () => {
+test("sonidos populares muestra los nombres completos en estilo de oración al revelar", () => {
   const deck = JSON.parse(fs.readFileSync(path.join(ROOT, "content/decks/sonidos-populares/cards.json"), "utf8"));
-  const corrected = new Map([
-    ["sonidos-populares-002", "Avengers"], ["sonidos-populares-004", "Chapulín Colorado"],
-    ["sonidos-populares-005", "El Chavo del 8"], ["sonidos-populares-007", "Expedientes X"],
-    ["sonidos-populares-009", "Harry Potter"], ["sonidos-populares-010", "Jurassic Park"],
-    ["sonidos-populares-011", "Kung Fu Panda"], ["sonidos-populares-012", "Los Simpsons"],
-    ["sonidos-populares-013", "Estrella de Mario"], ["sonidos-populares-014", "Mario"],
-    ["sonidos-populares-017", "Misión Imposible"], ["sonidos-populares-020", "Piratas del Caribe"],
-    ["sonidos-populares-014", "Mario Bros"], ["sonidos-populares-021", "Plantas vs Zombies"],
-    ["sonidos-populares-024", "GTA San Andreas"], ["sonidos-populares-029", "Volver al futuro"],
-    ["sonidos-populares-030", "The Legend of Zelda"], ["sonidos-populares-031", "Moon Knight"],
-    ["sonidos-populares-032", "20th Century Fox"], ["sonidos-populares-033", "Reunión de emergencia de Among Us"],
-    ["sonidos-populares-034", "La Pantera Rosa"], ["sonidos-populares-035", "PlayStation 1"],
-    ["sonidos-populares-036", "Ben 10"], ["sonidos-populares-037", "Bob Esponja"],
-    ["sonidos-populares-038", "Mega Man"], ["sonidos-populares-039", "Plantas vs Zombies: Último Batallón"],
-    ["sonidos-populares-040", "Yu-Gi-Oh!"],
-  ]);
-  for (const [cardId, label] of corrected) {
-    const card = deck.cards.find((item) => item.id === cardId);
+  const expectedNames = [
+    "Among us", "Avengers", "Castlevania", "Chapulín colorado", "El chavo del 8", "Crash bandicoot", "Expedientes x", "God of war",
+    "Harry potter", "Jurassic park", "Kung fu panda", "Los simpsons", "Estrella de mario", "Mario bros", "Matrix", "Minecraft",
+    "Misión imposible", "Pac man", "Parasite eve", "Piratas del caribe", "Plantas vs zombies bolos", "Pokémon", "Rocky", "Gta san andreas",
+    "Shrek", "Space invaders", "Toy story", "Undertale", "Volver al futuro", "The legend of zelda", "Moon knight", "20th century fox",
+    "Reunión de emergencia de among us", "La pantera rosa", "Playstation 1", "Ben 10", "Bob esponja", "Mega man",
+    "Plantas vs zombies: último batallón", "Yu-gi-oh!", "Batman", "Castlevania: sinfonía de la noche", "Counter-strike", "Cuphead",
+    "Doctor mario", "El exorcista", "Fiona", "Fall guys", "Game of thrones", "Indiana jones", "Interstellar", "Jimmy neutron",
+    "Kung fu panda: hero", "Looney tunes", "Mega man x", "Nintendo wii", "Los padrinos mágicos", "Pueblo lavanda",
+    "El señor de los anillos", "Star wars", "Stranger things", "Street fighter", "Superman", "Super smash bros", "Tetris", "Tomba!",
+    "Tom y jerry", "Transformers",
+  ];
+  assert.equal(deck.cards.length, expectedNames.length);
+  for (const [index, label] of expectedNames.entries()) {
+    const card = deck.cards[index];
+    const cardId = `sonidos-populares-${String(index + 1).padStart(3, "0")}`;
+    assert.equal(card?.id, cardId, `${cardId} conserva su posición/ID estable`);
     assert.equal(card?.title, label, `${cardId} title`);
-    assert.equal(card?.answer, label, `${cardId} answer`);
+    assert.equal(card?.answer, label, `${cardId} revela el nombre completo`);
   }
 });
 

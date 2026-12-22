@@ -439,6 +439,11 @@ html:has(.host-body) { overflow-x: hidden; }
 .host-answer-panel { display: grid; grid-template-columns: minmax(0, 1fr); gap: .55rem; margin-top: .8rem; padding: .8rem .9rem; border: 1px solid rgba(207, 220, 207, .2); border-radius: 14px; background: rgba(31, 35, 32, .72); }
 .host-answer-primary span, .host-answer-alternatives span { display: block; color: var(--muted); font-size: .68rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
 .host-answer-primary strong { display: block; margin-top: .16rem; color: var(--white); font-size: clamp(1.4rem, 6vw, 2.3rem); font-weight: 740; line-height: 1.18; overflow-wrap: anywhere; white-space: pre-line; }
+.host-answer-primary strong .host-pokemon-answer-line { display: block; margin: .12em 0; color: var(--white); font-size: .92em; font-weight: 680; line-height: 1.32; letter-spacing: normal; text-transform: none; }
+.host-answer-primary strong .host-pokemon-answer-label { display: inline; color: #aeb9ae; font-size: .66em; font-weight: 650; letter-spacing: normal; text-transform: none; }
+.host-answer-primary strong .host-pokemon-answer-value { display: inline; color: #f0f2ec; font-size: 1em; font-weight: 720; letter-spacing: normal; text-transform: none; }
+.host-answer-primary strong .host-pokemon-answer-line--pokemon .host-pokemon-answer-value, .host-answer-primary strong .host-pokemon-answer-line--evolution .host-pokemon-answer-value { color: #c6f5a2; font-weight: 880; }
+.host-answer-primary strong .host-pokemon-answer-line--detail .host-pokemon-answer-value { color: #f2d178; font-weight: 800; }
 .host-answer-panel.has-long-answer { max-height: min(22vh, 12rem); overflow-y: auto; overscroll-behavior: contain; }
 .host-answer-panel.has-long-answer .host-answer-primary strong { font-size: clamp(1rem, 3.6vw, 1.5rem); line-height: 1.35; overflow-wrap: break-word; word-break: normal; }
 .host-answer-alternatives p { margin: .2rem 0 0; color: #d3d8d2; font-size: clamp(.95rem, 3.8vw, 1.15rem); line-height: 1.4; overflow-wrap: anywhere; }

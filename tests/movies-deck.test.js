@@ -5,7 +5,7 @@ const path = require("node:path");
 
 const ROOT = path.resolve(__dirname, "..");
 
-test("Películas conserva 80 tarjetas y corrige las imágenes de Todo poderoso y El show de Truman", () => {
+test("Películas conserva 80 tarjetas y alinea los reemplazos de Transformers, Todo poderoso y Truman", () => {
   const catalog = JSON.parse(fs.readFileSync(path.join(ROOT, "content/catalog.json"), "utf8"));
   const category = catalog.categories.find((item) => item.id === "peliculas");
   const deck = JSON.parse(fs.readFileSync(path.join(ROOT, "content/decks/peliculas/cards.json"), "utf8"));
@@ -14,6 +14,14 @@ test("Películas conserva 80 tarjetas y corrige las imágenes de Todo poderoso y
   assert.equal(deck.cards.length, 80);
   assert.equal(new Set(deck.cards.map((card) => card.id)).size, 80);
   assert.equal(new Set(deck.cards.map((card) => card.image)).size, 80);
+
+  const transformers = deck.cards.find((item) => item.id === "peliculas-034");
+  assert.equal(transformers.answer, "Transformers");
+  assert.equal(transformers.image, "/media/peliculas/asset-034.jpg");
+  assert.equal(transformers.source.origin, "Imagen de reemplazo proporcionada por el usuario: asset-034.jpg (Optimus Prime / Transformers)");
+  assert.ok(fs.existsSync(path.join(ROOT, "content/decks/peliculas/asset-034.jpg")));
+  assert.ok(fs.existsSync(path.join(ROOT, "assets/deck-source-originals/peliculas/transformers_asset-034.jpg")));
+  assert.equal(deck.cards.filter((card) => card.answer === "Transformers").length, 1);
 
   const todoPoderoso = deck.cards.find((item) => item.id === "peliculas-025");
   assert.equal(todoPoderoso.answer, "Todo poderoso");
@@ -40,6 +48,7 @@ test("Películas conserva 80 tarjetas y corrige las imágenes de Todo poderoso y
   assert.ok(fs.existsSync(path.join(ROOT, "assets/deck-source-originals/peliculas/resident_evil.jpg")));
 
   const sources = fs.readFileSync(path.join(ROOT, "content/decks/peliculas/FUENTES.md"), "utf8");
+  assert.match(sources, /\| 034 \| `asset-034\.jpg` \(reemplazo proporcionado\) \| `Transformers` \| `asset-034\.jpg` \|/);
   assert.match(sources, /\| 025 \| `asset-025\.jpg` \(reemplazo proporcionado\) \| `Todo poderoso` \| `asset-025\.jpg` \|/);
   assert.match(sources, /\| 058 \| `el_show_truman\.jpg` \| `El show de Truman` \| `asset-058\.jpg` \|/);
   assert.match(sources, /\| 055 \| `sherlock_holmes\.png` \| `Sherlock Holmes` \| `asset-055\.png` \|/);

@@ -48,6 +48,22 @@
     return `${excerpt.trimEnd()}…`;
   }
 
+  function parsePokemonExpertAnswer(answer) {
+    const knownLabels = new Map([
+      ["Pokémon mostrado", "pokemon"],
+      ["Nivel de evolución", "detail"],
+      ["Método de evolución", "detail"],
+      ["Evoluciona a", "evolution"],
+      ["También puede evolucionar a", "evolution"],
+    ]);
+    return String(answer ?? "").split(/\r?\n/).map((line) => {
+      const separator = line.indexOf(":");
+      if (separator < 0) return { label: "", value: line, kind: "detail" };
+      const label = line.slice(0, separator).trim();
+      return { label, value: line.slice(separator + 1).trim(), kind: knownLabels.get(label) || "detail" };
+    });
+  }
+
   function formatCardDetails(card) {
     const difficulty = { easy: "Fácil", medium: "Media", hard: "Difícil" }[card.difficulty] || "Sin nivel";
     const rows = [];
@@ -67,5 +83,5 @@
     return rows;
   }
 
-  return { reconcileKeyedElements, formatCardDetails, compactTextPreview };
+  return { reconcileKeyedElements, formatCardDetails, parsePokemonExpertAnswer, compactTextPreview };
 });

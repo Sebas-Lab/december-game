@@ -569,6 +569,8 @@ test("un bloqueo de autoplay conserva pausado el 1v1 y permite habilitar audio d
   assert.equal(screen.elements.get("#enable-audio-clip").hidden, false, "la pantalla ofrece el gesto de desbloqueo");
   let events = screen.fetchRequests.filter((request) => request.url === "/api/audio-playback").map((request) => JSON.parse(request.options.body));
   assert.deepEqual(events.map((event) => event.event), ["error"]);
+  await screen.poll({ ...playing, version: 2, audioPlaybackStatus: "error" });
+  assert.equal(screen.elements.get("#enable-audio-clip").hidden, false, "el sondeo del error conserva el botón para reintentar");
 
   await screen.pointerDown();
   await flush();
@@ -577,6 +579,32 @@ test("un bloqueo de autoplay conserva pausado el 1v1 y permite habilitar audio d
   assert.equal(clip.paused, false);
   assert.equal(screen.elements.get("#enable-audio-clip").hidden, true);
   events = screen.fetchRequests.filter((request) => request.url === "/api/audio-playback").map((request) => JSON.parse(request.options.body));
+  assert.deepEqual(events.map((event) => event.event), ["error", "started"]);
+});
+
+test("Todos contra todos conserva el control para volver a habilitar un audio bloqueado", async () => {
+  const screen = await createScreenHarness(waitingState());
+  const clip = screen.audio[4];
+  clip.rejectNextPlay = true;
+  const playing = {
+    ...waitingState(), status: "playing", phase: "turn", version: 1, gameId: "ffa-autoplay-game",
+    gameMode: "free-for-all", mode: "free-for-all", categoryId: "sonidos-populares", players: [],
+    durationSeconds: 0, cardType: "audio", audioUrl: "/audio/sonidos-populares/track-001.mp3",
+    audioPlaySequence: 1, audioPlaybackStatus: "pending", revealedAnswer: null,
+  };
+  await screen.poll(playing);
+  await screen.runTimers(350);
+  await flush();
+  await flush();
+  assert.equal(clip.playRequests, 1);
+  await screen.poll({ ...playing, version: 2, audioPlaybackStatus: "error" });
+  assert.equal(screen.elements.get("#enable-audio-clip").hidden, false, "el botón no desaparece al sincronizar el error del servidor");
+  await screen.pointerDown();
+  await flush();
+  await flush();
+  assert.equal(clip.playRequests, 2);
+  assert.equal(clip.paused, false);
+  const events = screen.fetchRequests.filter((request) => request.url === "/api/audio-playback").map((request) => JSON.parse(request.options.body));
   assert.deepEqual(events.map((event) => event.event), ["error", "started"]);
 });
 

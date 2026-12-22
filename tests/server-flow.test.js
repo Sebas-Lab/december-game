@@ -170,13 +170,13 @@ test("Series, personajes DC y televisión/animación inician en Normal y mantien
   }
 });
 
-test("Pokémon Experto muestra solo la imagen, mantiene evolución/nivel privados y Pasar revela la respuesta completa", { timeout: 20_000 }, async (t) => {
+test("Pokémon Experto muestra solo la imagen, mantiene su respuesta privada y Pasar la revela completa", { timeout: 20_000 }, async (t) => {
   const server = await startIsolatedServer();
   t.after(() => server.close());
   const decks = await server.get("/api/decks");
   const category = decks.body.categories.find((item) => item.id === "pokemon-experto");
-  assert.equal(category.totalCards, 80);
-  assert.equal(category.availableCards, 80);
+  assert.equal(category.totalCards, 100);
+  assert.equal(category.availableCards, 100);
   assert.equal(category.normalPlayable, true);
   const started = await server.post("/api/start", {
     players: ["Ada", "Rui"], category: "pokemon-experto", mode: "normal", durationSeconds: 45,
@@ -189,7 +189,7 @@ test("Pokémon Experto muestra solo la imagen, mantiene evolución/nivel privado
   assert.equal(publicState.prompt, null, "el público ve únicamente la imagen");
   assert.equal(Object.hasOwn(publicState, "correctAnswer"), false);
   assert.ok(hostState.body.correctAnswer);
-  assert.match(hostState.body.correctAnswer, /^Pokémon mostrado — .+\nEvoluciona a — .+\nNivel — \d+$/);
+  assert.match(hostState.body.correctAnswer, /^Pokémon mostrado: .+\n(?:Nivel de evolución: \d+|Método de evolución: .+)\nEvoluciona a: .+$/);
   assert.equal(hostState.body.correctAnswer.split("\n").length, 3);
   assert.equal(JSON.stringify(publicState).includes(hostState.body.correctAnswer), false);
   assert.match(publicState.image.src, /^\/media\/pokemon-experto\/asset-\d{3}\.jpg$/);

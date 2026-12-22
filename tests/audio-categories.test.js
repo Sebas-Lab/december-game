@@ -54,10 +54,10 @@ async function startServer(t) {
 
 const AUDIO_DECKS = [
   { id: "letra-de-canciones", file: "canciones", count: 80 },
-  { id: "sonidos-populares", file: "sonidos-populares", count: 40 },
+  { id: "sonidos-populares", file: "sonidos-populares", count: 68 },
 ];
 
-test("Canciones y Sonidos Populares enlazan 120 MP3/M4A existentes con títulos y respuestas coherentes", () => {
+test("Canciones y Sonidos Populares enlazan 148 MP3/M4A existentes con títulos y respuestas coherentes", () => {
   const catalog = JSON.parse(fs.readFileSync(path.join(ROOT, "content/catalog.json"), "utf8"));
   let total = 0;
   for (const expected of AUDIO_DECKS) {
@@ -84,12 +84,18 @@ test("Canciones y Sonidos Populares enlazan 120 MP3/M4A existentes con títulos 
         assert.ok(card.artist, `${card.id}: falta artista`);
         assert.equal(card.answer, `${card.title} — ${card.artist}`, `${card.id}: la respuesta combina título y artista`);
       } else {
-        assert.equal(card.answer, card.title, `${card.id}: la respuesta coincide con el nombre del sonido`);
+        assert.equal(card.answer, card.title, `${card.id}: la respuesta coincide con el nombre completo del sonido`);
+        const [initial, ...rest] = Array.from(card.title);
+        assert.equal(card.title, initial.toLocaleUpperCase("es") + rest.join("").toLocaleLowerCase("es"), `${card.id}: usa mayúscula inicial y minúsculas después`);
       }
+    }
+    if (expected.id === "sonidos-populares") {
+      const audioFiles = fs.readdirSync(path.join(ROOT, "content", "decks", expected.file)).filter((name) => [".mp3", ".m4a"].includes(path.extname(name).toLowerCase())).sort();
+      assert.deepEqual([...files].sort(), audioFiles, "cada archivo nuevo o existente aparece exactamente una vez en el mazo");
     }
     total += deck.cards.length;
   }
-  assert.equal(total, 120);
+  assert.equal(total, 148);
 });
 
 test("los M4A de Sonidos Populares se sirven con MIME correcto en rutas neutrales", { timeout: 20_000 }, async (t) => {
@@ -105,7 +111,17 @@ test("los M4A de Sonidos Populares se sirven con MIME correcto en rutas neutrale
     const bytes = Buffer.from(await response.arrayBuffer());
     assert.deepEqual(bytes, fs.readFileSync(path.join(ROOT, "content/decks/sonidos-populares", card.audioFile)), card.id);
     assert.equal((await fetch(`${baseUrl}/audio/sonidos-populares/track-${number}.mp3`)).status, 404, `${card.id} no se sirve con extensión incorrecta`);
+    const ranged = await fetch(`${baseUrl}/audio/sonidos-populares/track-${number}.m4a`, { headers: { Range: "bytes=0-1023" } });
+    assert.equal(ranged.status, 206, `${card.id}: el reproductor puede solicitar fragmentos`);
+    assert.equal(ranged.headers.get("accept-ranges"), "bytes", card.id);
+    assert.equal(ranged.headers.get("content-range"), `bytes 0-1023/${bytes.length}`, card.id);
+    assert.deepEqual(Buffer.from(await ranged.arrayBuffer()), bytes.subarray(0, 1024), card.id);
   }
+  const mp3Index = deck.cards.findIndex((card) => card.audioFile.endsWith(".mp3"));
+  const mp3Range = await fetch(`${baseUrl}/audio/sonidos-populares/track-${String(mp3Index + 1).padStart(3, "0")}.mp3`, { headers: { Range: "bytes=0-1023" } });
+  assert.equal(mp3Range.status, 206, "los MP3 también permiten reproducción por rangos");
+  assert.equal(mp3Range.headers.get("content-type"), "audio/mpeg");
+  assert.equal(Buffer.from(await mp3Range.arrayBuffer()).length, 1024);
 });
 
 for (const expected of AUDIO_DECKS) {

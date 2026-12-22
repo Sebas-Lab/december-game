@@ -2,7 +2,7 @@
 
 Las 80 imágenes se proporcionaron localmente y se revisó visualmente la correspondencia nombre/imagen. Se conserva el orden de los archivos según sus marcas de tiempo originales. No se asignaron niveles de dificultad porque no existe una progresión aprobada documentada; el modo fijo recorre las tarjetas en ese orden.
 
-Los originales se conservan en `assets/deck-source-originals/peliculas/`. Los recursos reemplazados (`diablo_viste_a_la_moda.jpg` para la tarjeta 025, `pinocho.jpg` para la 055 y `zootopia.jpg` para la 076) quedan archivados, pero ya no se usan en el mazo activo. Autoría y licencias no indicadas; los derechos de redistribución no están verificados.
+Los originales se conservan en `assets/deck-source-originals/peliculas/`. Los recursos reemplazados (`sexto_sentido.jpg` para la tarjeta 034, `diablo_viste_a_la_moda.jpg` para la 025, `pinocho.jpg` para la 055 y `zootopia.jpg` para la 076) quedan archivados y ya no se usan en el mazo activo. El nuevo reemplazo de la tarjeta 034 se archiva como `transformers_asset-034.jpg`. Autoría y licencias no indicadas; los derechos de redistribución no están verificados.
 
 | Orden | Archivo de origen | Respuesta | Archivo público neutral |
 |---:|---|---|---|
@@ -39,7 +39,7 @@ Los originales se conservan en `assets/deck-source-originals/peliculas/`. Los re
 | 031 | `top_gun.jpg` | `Top Gun` | `asset-031.jpg` |
 | 032 | `la_mascara.jpg` | `La máscara` | `asset-032.jpg` |
 | 033 | `dia_de_la_independencia.png` | `Día de la Independencia` | `asset-033.png` |
-| 034 | `sexto_sentido.jpg` | `El sexto sentido` | `asset-034.jpg` |
+| 034 | `asset-034.jpg` (reemplazo proporcionado) | `Transformers` | `asset-034.jpg` |
 | 035 | `showman.jpg` | `The Greatest Showman` | `asset-035.jpg` |
 | 036 | `avatar.jpg` | `Avatar` | `asset-036.jpg` |
 | 037 | `barbie.jpeg` | `Barbie` | `asset-037.jpeg` |

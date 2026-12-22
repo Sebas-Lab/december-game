@@ -89,7 +89,7 @@ const hostAnswerReference = document.querySelector("#host-answer-reference");
 const hostReferenceText = document.querySelector("#host-reference-text");
 const hostAcceptedAnswers = document.querySelector("#host-accepted-answers");
 const hostToken = new URLSearchParams(window.location.search).get("key") || "";
-const { reconcileKeyedElements, formatCardDetails, compactTextPreview } = window.DecemberAdminCardList;
+const { reconcileKeyedElements, formatCardDetails, parsePokemonExpertAnswer, compactTextPreview } = window.DecemberAdminCardList;
 const { buildStartPayload, getModePresentation, updateModeControls, validateSetup } = window.DecemberGameSetup;
 const decksById = new Map();
 const adminCardElementsById = new Map();
@@ -970,7 +970,26 @@ function renderState(state) {
   hostAnswerPanel.hidden = !state.correctAnswer;
   hostAnswerPanel.classList.toggle("has-long-answer", (state.correctAnswer || "").length > 80);
   hostAnswerPanel.classList.toggle("is-hymn-answer", isHymn);
-  hostCurrentAnswer.textContent = state.correctAnswer || "";
+  if (state.categoryId === "pokemon-experto" && state.correctAnswer) {
+    hostCurrentAnswer.replaceChildren();
+    for (const item of parsePokemonExpertAnswer(state.correctAnswer)) {
+      const line = document.createElement("span");
+      line.className = `host-pokemon-answer-line host-pokemon-answer-line--${item.kind}`;
+      if (item.label) {
+        const label = document.createElement("span");
+        label.className = "host-pokemon-answer-label";
+        label.textContent = `${item.label}: `;
+        line.append(label);
+      }
+      const value = document.createElement("span");
+      value.className = "host-pokemon-answer-value";
+      value.textContent = item.value;
+      line.append(value);
+      hostCurrentAnswer.append(line);
+    }
+  } else {
+    hostCurrentAnswer.textContent = state.correctAnswer || "";
+  }
   hostHymnDetails.hidden = !isHymn;
   if (isHymn) {
     hostHymnStanza.textContent = state.hymnContinuation || "";

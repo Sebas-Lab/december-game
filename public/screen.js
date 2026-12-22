@@ -387,14 +387,14 @@ function sendAudioPlaybackEvent(event, playback) {
     .catch(() => null);
 }
 
-function stopRoundClip() {
+function stopRoundClip({ preservePendingFailure = false } = {}) {
   if (roundClipStartTimer !== null) window.clearTimeout(roundClipStartTimer);
   roundClipStartTimer = null;
   scheduledRoundClipKey = null;
   activeRoundClipPlayback = null;
   roundClip.pause();
   try { roundClip.currentTime = 0; } catch {}
-  if (pendingAudioEvent?.kind === "clip") pendingAudioEvent = null;
+  if (!preservePendingFailure && pendingAudioEvent?.kind === "clip") pendingAudioEvent = null;
 }
 
 function scheduleRoundClip(state) {
@@ -519,7 +519,7 @@ function processAudioState(state) {
         else playRoundClip(state);
       }
     }
-    else if (!clipInProgress) stopRoundClip();
+    else if (!clipInProgress) stopRoundClip({ preservePendingFailure: hasAudioCard && state.audioPlaybackStatus === "error" });
     previousAudioState = audioStateSnapshot(state);
     return;
   }
@@ -535,7 +535,7 @@ function processAudioState(state) {
         if (needsBreather && lastRoundClipKey !== key) scheduleRoundClip(state);
         else playRoundClip(state);
       }
-    } else stopRoundClip();
+    } else stopRoundClip({ preservePendingFailure: hasAudioCard && state.audioPlaybackStatus === "error" });
     const answerTransition = previous
       && previous.status === "playing"
       && previous.gameId === state.gameId

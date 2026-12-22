@@ -51,47 +51,91 @@ function assertNoImageTextMetadata(file) {
   }
 }
 
-test("Pokémon Experto conserva las 50 evoluciones originales y añade 30 evoluciones verificadas", () => {
+test("Pokémon Experto conserva sus 80 tarjetas, integra 20 métodos verificados y mantiene las respuestas privadas", () => {
   const catalog = JSON.parse(fs.readFileSync(path.join(ROOT, "content/catalog.json"), "utf8"));
   const category = catalog.categories.find((item) => item.id === "pokemon-experto");
   const directory = path.join(ROOT, "content/decks/pokemon-experto");
+  const originalsDirectory = path.join(ROOT, "assets/deck-source-originals/pokemon-experto");
   const deck = JSON.parse(fs.readFileSync(path.join(directory, "cards.json"), "utf8"));
-  assert.equal(category.targetCards, 80);
+  assert.equal(category.targetCards, 100);
   assert.equal(category.difficultyMode, "fixed");
   assert.equal(category.shuffleFixed, true);
+  assert.equal(category.shuffleAllCards, true);
   assert.equal(category.imagePromptPublic, false);
-  assert.equal(deck.cards.length, 80);
-  assert.deepEqual(deck.cards.map((card) => card.id), Array.from({ length: 80 }, (_, i) => `pokemon-experto-${String(i + 1).padStart(3, "0")}`));
-  assert.equal(new Set(deck.cards.map((card) => card.id)).size, 80);
-  assert.equal(new Set(deck.cards.map((card) => card.image)).size, 80);
-  assert.equal(new Set(deck.cards.map((card) => card.answer.match(/^Pokémon mostrado — (.+)$/m)?.[1])).size, 80);
+  assert.equal(deck.cards.length, 100);
+  assert.deepEqual(deck.cards.map((card) => card.id), Array.from({ length: 100 }, (_, i) => `pokemon-experto-${String(i + 1).padStart(3, "0")}`));
+  assert.equal(new Set(deck.cards.map((card) => card.id)).size, 100);
+  assert.equal(new Set(deck.cards.map((card) => card.image)).size, 100);
   assert.deepEqual(fs.readdirSync(directory).filter((file) => /^asset-\d{3}\.jpg$/i.test(file)).sort(), deck.cards.map((card) => path.posix.basename(card.image)).sort());
-  assert.equal(fs.readdirSync(path.join(ROOT, "assets/deck-source-originals/pokemon-experto")).filter((file) => /\.(?:png|jpe?g|webp)$/i.test(file)).length, 80);
+  assert.equal(fs.readdirSync(originalsDirectory).filter((file) => /\.(?:png|jpe?g|webp)$/i.test(file)).length, 100);
 
+  const names = new Set();
+  const evolutions = new Set();
   for (const [index, card] of deck.cards.entries()) {
-    const [shown, evolution, level] = expected[index];
-    assert.equal(card.answer, `Pokémon mostrado — ${shown}\nEvoluciona a — ${evolution}\nNivel — ${level}`, card.id);
     assert.equal(card.prompt, undefined, `${card.id} no tiene pista pública`);
     assert.equal(card.alt, "Imagen de un Pokémon", `${card.id} no filtra el nombre`);
     assert.equal(card.type, "image");
     assert.equal(card.difficulty, undefined, `${card.id} no recibió dificultad inventada`);
-    assert.deepEqual(card.acceptedAnswers, []);
     assert.match(card.image, /^\/media\/pokemon-experto\/asset-\d{3}\.jpg$/);
-    assert.doesNotMatch(card.answer, /tipo|estadística|piedra|intercambio|amistad|método/i);
     assert.match(card.source.reference, /^https:\/\/pokeapi\.co\/api\/v2\/pokemon-species\/\d+\/$/);
     assert.match(card.source.evolutionReference, /^https:\/\/pokeapi\.co\/api\/v2\/evolution-chain\/\d+\/$/);
     assert.match(card.source.license, /no verificados/i);
     const active = path.join(directory, path.posix.basename(card.image));
-    const original = path.join(ROOT, "assets/deck-source-originals/pokemon-experto", `${shown.toLowerCase()}.jpg`);
-    assert.equal(visualPayloadHash(active), visualPayloadHash(original), `${card.id} conserva exactamente los datos visuales del original`);
     assertNoImageTextMetadata(active);
-    const bytes = fs.readFileSync(active);
-    assert.deepEqual([bytes[0], bytes[1]], [0xff, 0xd8]);
+    assert.deepEqual([...fs.readFileSync(active).subarray(0, 2)], [0xff, 0xd8]);
+    if (index < 80) {
+      const [shown, evolution, level] = expected[index];
+      assert.equal(card.answer, `Pokémon mostrado: ${shown}\nNivel de evolución: ${level}\nEvoluciona a: ${evolution}`, card.id);
+      assert.deepEqual(card.acceptedAnswers, []);
+      assert.equal(card.image, `/media/pokemon-experto/asset-${String(index + 1).padStart(3, "0")}.jpg`);
+      names.add(shown.toLowerCase());
+      evolutions.add(evolution.toLowerCase());
+      continue;
+    }
+    const newCard = [
+      ["Exeggcute", "Exeggutor", "Piedra Hoja", "exeggcute", 102, 45],
+      ["Staryu", "Starmie", "Piedra Agua", "staryu", 120, 56],
+      ["Shellder", "Cloyster", "Piedra Agua", "shellder", 90, 39],
+      ["Clefairy", "Clefable", "Piedra Lunar", "clefairy", 35, 14],
+      ["Onix", "Steelix", "Intercambio con Revestimiento Metálico", "onix", 95, 41],
+      ["Scyther", "Scizor", "Intercambio con Revestimiento Metálico", "scyther", 123, 58],
+      ["Porygon", "Porygon2", "Intercambio con Mejora", "porygon", 137, 68],
+      ["Sunkern", "Sunflora", "Piedra Solar", "sunkern", 191, 94],
+      ["Skitty", "Delcatty", "Piedra Lunar", "skitty", 300, 148],
+      ["Clamperl", "Huntail", "Intercambio con Diente Marino", "clamperl", 366, 188],
+      ["Vulpix (forma de Kanto)", "Ninetales (forma de Kanto)", "Piedra Fuego", "vulpix", 37, 15],
+      ["Growlithe", "Arcanine", "Piedra Fuego", "growlithe", 58, 25],
+      ["Jigglypuff", "Wigglytuff", "Piedra Lunar", "jigglypuff", 39, 16],
+      ["Pikachu", "Raichu", "Piedra Trueno", "pikachu", 25, 10],
+      ["Roselia", "Roserade", "Piedra Día", "roselia", 315, 158],
+      ["Misdreavus", "Mismagius", "Piedra Noche", "misdreavus", 200, 98],
+      ["Murkrow", "Honchkrow", "Piedra Noche", "murkrow", 198, 97],
+      ["Electabuzz", "Electivire", "Intercambio con Electrizador", "electabuzz", 125, 60],
+      ["Magmar", "Magmortar", "Intercambio con Magmatizador", "magmar", 126, 61],
+      ["Dusclops", "Dusknoir", "Intercambio con Tela Terrible", "dusclops", 356, 182],
+    ][index - 80];
+    const [shown, evolution, method, sourceName, speciesId, chainId] = newCard;
+    const suffix = shown === "Vulpix (forma de Kanto)" ? "Vulpix" : shown;
+    assert.equal(card.answer, `Pokémon mostrado: ${shown}\nMétodo de evolución: ${method}\nEvoluciona a: ${evolution}`, card.id);
+    assert.deepEqual(card.acceptedAnswers, shown === "Clamperl" ? ["Gorebyss — Intercambio con Escama Marina"] : []);
+    assert.equal(card.image, `/media/pokemon-experto/asset-${String(index + 1).padStart(3, "0")}.jpg`);
+    assert.equal(card.source.reference, `https://pokeapi.co/api/v2/pokemon-species/${speciesId}/`);
+    assert.equal(card.source.evolutionReference, `https://pokeapi.co/api/v2/evolution-chain/${chainId}/`);
+    const original = path.join(originalsDirectory, `${sourceName}.jpg`);
+    assert.equal(visualPayloadHash(active), visualPayloadHash(original), `${card.id} conserva la imagen proporcionada de ${sourceName}`);
+    names.add(suffix.toLowerCase());
+    evolutions.add(evolution.toLowerCase());
+    if (shown === "Clamperl") evolutions.add("gorebyss");
   }
+  assert.equal(names.size, 100, "no se repiten Pokémon mostrados");
+  assert.equal(evolutions.size, 101, "no se repiten evoluciones de destino, incluida la alternativa de Clamperl");
   assert.equal(expected.some(([shown]) => /^nidoran/i.test(shown)), false);
-  assert.equal(fs.readdirSync(path.join(ROOT, "assets/deck-source-originals/pokemon-experto")).some((file) => /nidoran/i.test(file)), false);
+  assert.equal(fs.readdirSync(originalsDirectory).some((file) => /nidoran/i.test(file)), false);
+  const clamperl = deck.cards[89];
+  assert.match(clamperl.answer, /Diente Marino[\s\S]*Huntail/);
+  assert.deepEqual(clamperl.acceptedAnswers, ["Gorebyss — Intercambio con Escama Marina"]);
   const sources = fs.readFileSync(path.join(directory, "FUENTES.md"), "utf8");
-  assert.match(sources, /30 imágenes proporcionadas/);
-  assert.match(sources, /No se encontraron discrepancias/);
-  assert.match(sources, /Nidoran macho y hembra; Seel.*Goldeen/i);
+  assert.match(sources, /20 imágenes del usuario/);
+  assert.match(sources, /Piedra Fuego/);
+  assert.match(sources, /PokéAPI/);
 });

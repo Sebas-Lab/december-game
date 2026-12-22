@@ -165,7 +165,8 @@ test("las metas solicitadas reutilizan mazos e historiales existentes sin invent
   assert.equal(popularSounds.section, "Música");
   assert.equal(popularSounds.activationPending, undefined);
   assert.equal(popularSounds.gameMode, "free-for-all");
-  assert.equal(JSON.parse(fs.readFileSync(path.join(ROOT, "content", popularSounds.deckFile), "utf8")).cards.length, 40, "sonidos integra los 40 clips en Todos contra todos");
+  assert.equal(popularSounds.targetCards, 68);
+  assert.equal(JSON.parse(fs.readFileSync(path.join(ROOT, "content", popularSounds.deckFile), "utf8")).cards.length, 68, "sonidos integra los 68 clips en Todos contra todos");
 });
 
 test("las colas sin dificultad siguen a easy, medium y hard y conservan el orden aprobado", () => {
@@ -224,20 +225,20 @@ test("las cinco categorías Pokémon barajan todas las tarjetas sin agrupar por 
   for (const id of ids) {
     const category = catalog.categories.find(item => item.id === id);
     const deck = JSON.parse(fs.readFileSync(path.join(ROOT, "content", category.deckFile), "utf8"));
-    assert.equal(deck.cards.length, 80, `${id} conserva las 80 tarjetas`);
+    assert.equal(deck.cards.length, category.targetCards, `${id} conserva sus ${category.targetCards} tarjetas`);
     assert.equal(category.shuffleAllCards, true, `${id} solicita orden aleatorio completo`);
     const shuffled = shuffledCardsByDifficulty(deck.cards, {
       difficultyMode: category.difficultyMode, progressionStyle: category.progressionStyle,
       allowUnratedTail: Boolean(category.allowUnratedTail), shuffleAllCards: category.shuffleAllCards, random: () => 0,
     });
-    assert.equal(shuffled.length, 80);
+    assert.equal(shuffled.length, category.targetCards);
     assert.deepEqual(new Set(shuffled.map(card => card.id)), new Set(deck.cards.map(card => card.id)));
     const eligible = cardsAtCurrentDifficulty(deck.cards, {
-      totalCards: 80, usedCount: 0, difficultyMode: category.difficultyMode,
+      totalCards: category.targetCards, usedCount: 0, difficultyMode: category.difficultyMode,
       progressionStyle: category.progressionStyle, allowUnratedTail: Boolean(category.allowUnratedTail),
       shuffleAllCards: category.shuffleAllCards,
     });
-    assert.equal(eligible.length, 80, `${id} puede sacar cualquier nivel desde la primera ronda`);
+    assert.equal(eligible.length, category.targetCards, `${id} puede sacar cualquier nivel desde la primera ronda`);
   }
 });
 

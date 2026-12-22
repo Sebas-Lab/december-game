@@ -2,7 +2,7 @@ const test = require("node:test");
 const assert = require("node:assert/strict");
 const fs = require("node:fs");
 const path = require("node:path");
-const { compactTextPreview, formatCardDetails, reconcileKeyedElements } = require("../public/admin-card-list.js");
+const { compactTextPreview, formatCardDetails, parsePokemonExpertAnswer, reconcileKeyedElements } = require("../public/admin-card-list.js");
 const STYLES = fs.readFileSync(path.join(__dirname, "../public/styles.css"), "utf8");
 const HOST = fs.readFileSync(path.join(__dirname, "../public/host.js"), "utf8");
 
@@ -120,14 +120,26 @@ test("Ver mazos: las pistas privadas de tarjetas visuales muestran instrucciones
     id: "pokemon-experto-001",
     type: "image",
     prompt: "Indica el método, condición y tipo(s).",
-    answer: "Pokémon: Charmander; siguiente evolución: Charmeleon; método: Nivel; condición: nivel 16; tipo(s): Fuego",
+    answer: "Pokémon mostrado: Charmander\nNivel de evolución: 16\nEvoluciona a: Charmeleon",
     difficulty: "easy",
   }), [
     ["Pista pública", "Indica el método, condición y tipo(s)."],
-    ["Respuesta", "Pokémon: Charmander; siguiente evolución: Charmeleon; método: Nivel; condición: nivel 16; tipo(s): Fuego"],
+    ["Respuesta", "Pokémon mostrado: Charmander\nNivel de evolución: 16\nEvoluciona a: Charmeleon"],
     ["Dificultad", "Fácil"],
     ["ID", "pokemon-experto-001"],
   ]);
+});
+
+test("Pokémon Experto: el host recibe las líneas etiquetadas y destaca especie, método/nivel y evolución", () => {
+  assert.deepEqual(parsePokemonExpertAnswer("Pokémon mostrado: Onix\nMétodo de evolución: Intercambio con Revestimiento Metálico\nEvoluciona a: Steelix"), [
+    { label: "Pokémon mostrado", value: "Onix", kind: "pokemon" },
+    { label: "Método de evolución", value: "Intercambio con Revestimiento Metálico", kind: "detail" },
+    { label: "Evoluciona a", value: "Steelix", kind: "evolution" },
+  ]);
+  assert.deepEqual(parsePokemonExpertAnswer("Pokémon mostrado: Bulbasaur\nNivel de evolución: 16\nEvoluciona a: Ivysaur").map(({ kind }) => kind), ["pokemon", "detail", "evolution"]);
+  assert.match(HOST, /state\.categoryId === "pokemon-experto"/);
+  assert.match(HOST, /hostCurrentAnswer\.replaceChildren\(\)/);
+  assert.match(STYLES, /host-pokemon-answer-line--pokemon .*host-pokemon-answer-value, .*host-pokemon-answer-line--evolution .*host-pokemon-answer-value/);
 });
 
 test("Ver mazos: los detalles incluyen respuesta, alternativas y dificultad", () => {

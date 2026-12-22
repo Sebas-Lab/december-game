@@ -567,7 +567,7 @@ function sendJson(res, status, data) {
   res.end(JSON.stringify(data));
 }
 
-function serveFile(res, filename) {
+function serveFile(res, filename, req = null) {
   fs.stat(filename, (error, stats) => {
     if (error || !stats.isFile()) {
       res.writeHead(404, { "Content-Type": "text/plain; charset=utf-8" });
@@ -575,7 +575,46 @@ function serveFile(res, filename) {
       return;
     }
 
-    const stream = fs.createReadStream(filename);
+    const rangeHeader = req?.headers?.range;
+    let start = 0;
+    let end = stats.size - 1;
+    let status = 200;
+    const headers = {
+      "Content-Type": mimeTypes[path.extname(filename).toLowerCase()] || "application/octet-stream",
+      "Cache-Control": "no-cache",
+    };
+    if (req) headers["Accept-Ranges"] = "bytes";
+    if (rangeHeader) {
+      const range = /^bytes=(\d*)-(\d*)$/i.exec(rangeHeader.trim());
+      if (!range || (!range[1] && !range[2])) {
+        res.writeHead(416, { ...headers, "Content-Range": `bytes */${stats.size}` });
+        res.end();
+        return;
+      }
+      if (!range[1]) {
+        const suffixLength = Number(range[2]);
+        if (!Number.isSafeInteger(suffixLength) || suffixLength <= 0 || stats.size === 0) {
+          res.writeHead(416, { ...headers, "Content-Range": `bytes */${stats.size}` });
+          res.end();
+          return;
+        }
+        start = Math.max(0, stats.size - suffixLength);
+      } else {
+        start = Number(range[1]);
+        end = range[2] ? Number(range[2]) : stats.size - 1;
+      }
+      if (!Number.isSafeInteger(start) || !Number.isSafeInteger(end) || start < 0 || end < start || start >= stats.size) {
+        res.writeHead(416, { ...headers, "Content-Range": `bytes */${stats.size}` });
+        res.end();
+        return;
+      }
+      end = Math.min(end, stats.size - 1);
+      status = 206;
+      headers["Content-Range"] = `bytes ${start}-${end}/${stats.size}`;
+    }
+    headers["Content-Length"] = end - start + 1;
+
+    const stream = fs.createReadStream(filename, { start, end });
     stream.on("error", (streamError) => {
       console.error(`[archivo] No se pudo transmitir ${filename}: ${streamError.message}`);
       if (res.headersSent) {
@@ -585,11 +624,7 @@ function serveFile(res, filename) {
       res.writeHead(404, { "Content-Type": "text/plain; charset=utf-8" });
       res.end("No encontrado");
     });
-    res.writeHead(200, {
-      "Content-Type": mimeTypes[path.extname(filename).toLowerCase()] || "application/octet-stream",
-      "Content-Length": stats.size,
-      "Cache-Control": "no-cache",
-    });
+    res.writeHead(status, headers);
     stream.pipe(res);
   });
 }
@@ -1255,7 +1290,7 @@ const server = http.createServer(async (req, res) => {
       res.end("No encontrado");
       return;
     }
-    serveFile(res, audioPath);
+    serveFile(res, audioPath, req);
     return;
   }
   if (req.method === "GET" && /^\/sounds\/(?:duel_song|correct_answer|wrong_answer|end_round)\.mp3$/i.test(url.pathname)) {

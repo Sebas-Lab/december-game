@@ -9,7 +9,7 @@
       "type": "image",
       "image": "/media/pokemon-experto/asset-001.jpg",
       "alt": "Imagen de un Pokémon",
-      "answer": "Pokémon mostrado — Bulbasaur\nEvoluciona a — Ivysaur\nNivel — 16",
+      "answer": "Pokémon mostrado: Bulbasaur\nNivel de evolución: 16\nEvoluciona a: Ivysaur",
       "acceptedAnswers": [],
       "source": {
         "origin": "Imagen proporcionada por el usuario: bulbasaur.jpg",
@@ -24,7 +24,7 @@
       "type": "image",
       "image": "/media/pokemon-experto/asset-002.jpg",
       "alt": "Imagen de un Pokémon",
-      "answer": "Pokémon mostrado — Ivysaur\nEvoluciona a — Venusaur\nNivel — 32",
+      "answer": "Pokémon mostrado: Ivysaur\nNivel de evolución: 32\nEvoluciona a: Venusaur",
       "acceptedAnswers": [],
       "source": {
         "origin": "Imagen proporcionada por el usuario: ivysaur.jpg",
@@ -39,7 +39,7 @@
       "type": "image",
       "image": "/media/pokemon-experto/asset-003.jpg",
       "alt": "Imagen de un Pokémon",
-      "answer": "Pokémon mostrado — Charmander\nEvoluciona a — Charmeleon\nNivel — 16",
+      "answer": "Pokémon mostrado: Charmander\nNivel de evolución: 16\nEvoluciona a: Charmeleon",
       "acceptedAnswers": [],
       "source": {
         "origin": "Imagen proporcionada por el usuario: charmander.jpg",
@@ -54,7 +54,7 @@
       "type": "image",
       "image": "/media/pokemon-experto/asset-004.jpg",
       "alt": "Imagen de un Pokémon",
-      "answer": "Pokémon mostrado — Charmeleon\nEvoluciona a — Charizard\nNivel — 36",
+      "answer": "Pokémon mostrado: Charmeleon\nNivel de evolución: 36\nEvoluciona a: Charizard",
       "acceptedAnswers": [],
       "source": {
         "origin": "Imagen proporcionada por el usuario: charmeleon.jpg",
@@ -69,7 +69,7 @@
       "type": "image",
       "image": "/media/pokemon-experto/asset-005.jpg",
       "alt": "Imagen de un Pokémon",
-      "answer": "Pokémon mostrado — Squirtle\nEvoluciona a — Wartortle\nNivel — 16",
+      "answer": "Pokémon mostrado: Squirtle\nNivel de evolución: 16\nEvoluciona a: Wartortle",
       "acceptedAnswers": [],
       "source": {
         "origin": "Imagen proporcionada por el usuario: squirtle.jpg",
@@ -84,7 +84,7 @@
       "type": "image",
       "image": "/media/pokemon-experto/asset-006.jpg",
       "alt": "Imagen de un Pokémon",
-      "answer": "Pokémon mostrado — Wartortle\nEvoluciona a — Blastoise\nNivel — 36",
+      "answer": "Pokémon mostrado: Wartortle\nNivel de evolución: 36\nEvoluciona a: Blastoise",
       "acceptedAnswers": [],
       "source": {
         "origin": "Imagen proporcionada por el usuario: wartortle.jpg",
@@ -99,7 +99,7 @@
       "type": "image",
       "image": "/media/pokemon-experto/asset-007.jpg",
       "alt": "Imagen de un Pokémon",
-      "answer": "Pokémon mostrado — Caterpie\nEvoluciona a — Metapod\nNivel — 7",
+      "answer": "Pokémon mostrado: Caterpie\nNivel de evolución: 7\nEvoluciona a: Metapod",
       "acceptedAnswers": [],
       "source": {
         "origin": "Imagen proporcionada por el usuario: caterpie.jpg",
@@ -114,7 +114,7 @@
       "type": "image",
       "image": "/media/pokemon-experto/asset-008.jpg",
       "alt": "Imagen de un Pokémon",
-      "answer": "Pokémon mostrado — Metapod\nEvoluciona a — Butterfree\nNivel — 10",
+      "answer": "Pokémon mostrado: Metapod\nNivel de evolución: 10\nEvoluciona a: Butterfree",
       "acceptedAnswers": [],
       "source": {
         "origin": "Imagen proporcionada por el usuario: metapod.jpg",
@@ -129,7 +129,7 @@
       "type": "image",
       "image": "/media/pokemon-experto/asset-009.jpg",
       "alt": "Imagen de un Pokémon",
-      "answer": "Pokémon mostrado — Weedle\nEvoluciona a — Kakuna\nNivel — 7",
+      "answer": "Pokémon mostrado: Weedle\nNivel de evolución: 7\nEvoluciona a: Kakuna",
       "acceptedAnswers": [],
       "source": {
         "origin": "Imagen proporcionada por el usuario: weedle.jpg",
@@ -144,7 +144,7 @@
       "type": "image",
       "image": "/media/pokemon-experto/asset-010.jpg",
       "alt": "Imagen de un Pokémon",
-      "answer": "Pokémon mostrado — Kakuna\nEvoluciona a — Beedrill\nNivel — 10",
+      "answer": "Pokémon mostrado: Kakuna\nNivel de evolución: 10\nEvoluciona a: Beedrill",
       "acceptedAnswers": [],
       "source": {
         "origin": "Imagen proporcionada por el usuario: kakuna.jpg",
@@ -159,7 +159,7 @@
       "type": "image",
       "image": "/media/pokemon-experto/asset-011.jpg",
       "alt": "Imagen de un Pokémon",
-      "answer": "Pokémon mostrado — Pidgey\nEvoluciona a — Pidgeotto\nNivel — 18",
+      "answer": "Pokémon mostrado: Pidgey\nNivel de evolución: 18\nEvoluciona a: Pidgeotto",
       "acceptedAnswers": [],
       "source": {
         "origin": "Imagen proporcionada por el usuario: pidgey.jpg",
@@ -174,7 +174,7 @@
       "type": "image",
       "image": "/media/pokemon-experto/asset-012.jpg",
       "alt": "Imagen de un Pokémon",
-      "answer": "Pokémon mostrado — Pidgeotto\nEvoluciona a — Pidgeot\nNivel — 36",
+      "answer": "Pokémon mostrado: Pidgeotto\nNivel de evolución: 36\nEvoluciona a: Pidgeot",
       "acceptedAnswers": [],
       "source": {
         "origin": "Imagen proporcionada por el usuario: pidgeotto.jpg",
@@ -189,7 +189,7 @@
       "type": "image",
       "image": "/media/pokemon-experto/asset-013.jpg",
       "alt": "Imagen de un Pokémon",
-      "answer": "Pokémon mostrado — Rattata\nEvoluciona a — Raticate\nNivel — 20",
+      "answer": "Pokémon mostrado: Rattata\nNivel de evolución: 20\nEvoluciona a: Raticate",
       "acceptedAnswers": [],
       "source": {
         "origin": "Imagen proporcionada por el usuario: rattata.jpg",
@@ -204,7 +204,7 @@
       "type": "image",
       "image": "/media/pokemon-experto/asset-014.jpg",
       "alt": "Imagen de un Pokémon",
-      "answer": "Pokémon mostrado — Spearow\nEvoluciona a — Fearow\nNivel — 20",
+      "answer": "Pokémon mostrado: Spearow\nNivel de evolución: 20\nEvoluciona a: Fearow",
       "acceptedAnswers": [],
       "source": {
         "origin": "Imagen proporcionada por el usuario: spearow.jpg",
@@ -219,7 +219,7 @@
       "type": "image",
       "image": "/media/pokemon-experto/asset-015.jpg",
       "alt": "Imagen de un Pokémon",
-      "answer": "Pokémon mostrado — Ekans\nEvoluciona a — Arbok\nNivel — 22",
+      "answer": "Pokémon mostrado: Ekans\nNivel de evolución: 22\nEvoluciona a: Arbok",
       "acceptedAnswers": [],
       "source": {
         "origin": "Imagen proporcionada por el usuario: ekans.jpg",
@@ -234,7 +234,7 @@
       "type": "image",
       "image": "/media/pokemon-experto/asset-016.jpg",
       "alt": "Imagen de un Pokémon",
-      "answer": "Pokémon mostrado — Sandshrew\nEvoluciona a — Sandslash\nNivel — 22",
+      "answer": "Pokémon mostrado: Sandshrew\nNivel de evolución: 22\nEvoluciona a: Sandslash",
       "acceptedAnswers": [],
       "source": {
         "origin": "Imagen proporcionada por el usuario: sandshrew.jpg",
@@ -249,7 +249,7 @@
       "type": "image",
       "image": "/media/pokemon-experto/asset-017.jpg",
       "alt": "Imagen de un Pokémon",
-      "answer": "Pokémon mostrado — Seel\nEvoluciona a — Dewgong\nNivel — 34",
+      "answer": "Pokémon mostrado: Seel\nNivel de evolución: 34\nEvoluciona a: Dewgong",
       "acceptedAnswers": [],
       "source": {
         "origin": "Imagen proporcionada por el usuario: seel.jpg",
@@ -264,7 +264,7 @@
       "type": "image",
       "image": "/media/pokemon-experto/asset-018.jpg",
       "alt": "Imagen de un Pokémon",
-      "answer": "Pokémon mostrado — Goldeen\nEvoluciona a — Seaking\nNivel — 33",
+      "answer": "Pokémon mostrado: Goldeen\nNivel de evolución: 33\nEvoluciona a: Seaking",
       "acceptedAnswers": [],
       "source": {
         "origin": "Imagen proporcionada por el usuario: goldeen.jpg",
@@ -279,7 +279,7 @@
       "type": "image",
       "image": "/media/pokemon-experto/asset-019.jpg",
       "alt": "Imagen de un Pokémon",
-      "answer": "Pokémon mostrado — Zubat\nEvoluciona a — Golbat\nNivel — 22",
+      "answer": "Pokémon mostrado: Zubat\nNivel de evolución: 22\nEvoluciona a: Golbat",
       "acceptedAnswers": [],
       "source": {
         "origin": "Imagen proporcionada por el usuario: zubat.jpg",
@@ -294,7 +294,7 @@
       "type": "image",
       "image": "/media/pokemon-experto/asset-020.jpg",
       "alt": "Imagen de un Pokémon",
-      "answer": "Pokémon mostrado — Oddish\nEvoluciona a — Gloom\nNivel — 21",
+      "answer": "Pokémon mostrado: Oddish\nNivel de evolución: 21\nEvoluciona a: Gloom",
       "acceptedAnswers": [],
       "source": {
         "origin": "Imagen proporcionada por el usuario: oddish.jpg",
@@ -309,7 +309,7 @@
       "type": "image",
       "image": "/media/pokemon-experto/asset-021.jpg",
       "alt": "Imagen de un Pokémon",
-      "answer": "Pokémon mostrado — Paras\nEvoluciona a — Parasect\nNivel — 24",
+      "answer": "Pokémon mostrado: Paras\nNivel de evolución: 24\nEvoluciona a: Parasect",
       "acceptedAnswers": [],
       "source": {
         "origin": "Imagen proporcionada por el usuario: paras.jpg",
@@ -324,7 +324,7 @@
       "type": "image",
       "image": "/media/pokemon-experto/asset-022.jpg",
       "alt": "Imagen de un Pokémon",
-      "answer": "Pokémon mostrado — Venonat\nEvoluciona a — Venomoth\nNivel — 31",
+      "answer": "Pokémon mostrado: Venonat\nNivel de evolución: 31\nEvoluciona a: Venomoth",
       "acceptedAnswers": [],
       "source": {
         "origin": "Imagen proporcionada por el usuario: venonat.jpg",
@@ -339,7 +339,7 @@
       "type": "image",
       "image": "/media/pokemon-experto/asset-023.jpg",
       "alt": "Imagen de un Pokémon",
-      "answer": "Pokémon mostrado — Diglett\nEvoluciona a — Dugtrio\nNivel — 26",
+      "answer": "Pokémon mostrado: Diglett\nNivel de evolución: 26\nEvoluciona a: Dugtrio",
       "acceptedAnswers": [],
       "source": {
         "origin": "Imagen proporcionada por el usuario: diglett.jpg",
@@ -354,7 +354,7 @@
       "type": "image",
       "image": "/media/pokemon-experto/asset-024.jpg",
       "alt": "Imagen de un Pokémon",
-      "answer": "Pokémon mostrado — Meowth\nEvoluciona a — Persian\nNivel — 28",
+      "answer": "Pokémon mostrado: Meowth\nNivel de evolución: 28\nEvoluciona a: Persian",
       "acceptedAnswers": [],
       "source": {
         "origin": "Imagen proporcionada por el usuario: meowth.jpg",
@@ -369,7 +369,7 @@
       "type": "image",
       "image": "/media/pokemon-experto/asset-025.jpg",
       "alt": "Imagen de un Pokémon",
-      "answer": "Pokémon mostrado — Psyduck\nEvoluciona a — Golduck\nNivel — 33",
+      "answer": "Pokémon mostrado: Psyduck\nNivel de evolución: 33\nEvoluciona a: Golduck",
       "acceptedAnswers": [],
       "source": {
         "origin": "Imagen proporcionada por el usuario: psyduck.jpg",
@@ -384,7 +384,7 @@
       "type": "image",
       "image": "/media/pokemon-experto/asset-026.jpg",
       "alt": "Imagen de un Pokémon",
-      "answer": "Pokémon mostrado — Mankey\nEvoluciona a — Primeape\nNivel — 28",
+      "answer": "Pokémon mostrado: Mankey\nNivel de evolución: 28\nEvoluciona a: Primeape",
       "acceptedAnswers": [],
       "source": {
         "origin": "Imagen proporcionada por el usuario: mankey.jpg",
@@ -399,7 +399,7 @@
       "type": "image",
       "image": "/media/pokemon-experto/asset-027.jpg",
       "alt": "Imagen de un Pokémon",
-      "answer": "Pokémon mostrado — Poliwag\nEvoluciona a — Poliwhirl\nNivel — 25",
+      "answer": "Pokémon mostrado: Poliwag\nNivel de evolución: 25\nEvoluciona a: Poliwhirl",
       "acceptedAnswers": [],
       "source": {
         "origin": "Imagen proporcionada por el usuario: poliwag.jpg",
@@ -414,7 +414,7 @@
       "type": "image",
       "image": "/media/pokemon-experto/asset-028.jpg",
       "alt": "Imagen de un Pokémon",
-      "answer": "Pokémon mostrado — Abra\nEvoluciona a — Kadabra\nNivel — 16",
+      "answer": "Pokémon mostrado: Abra\nNivel de evolución: 16\nEvoluciona a: Kadabra",
       "acceptedAnswers": [],
       "source": {
         "origin": "Imagen proporcionada por el usuario: abra.jpg",
@@ -429,7 +429,7 @@
       "type": "image",
       "image": "/media/pokemon-experto/asset-029.jpg",
       "alt": "Imagen de un Pokémon",
-      "answer": "Pokémon mostrado — Machop\nEvoluciona a — Machoke\nNivel — 28",
+      "answer": "Pokémon mostrado: Machop\nNivel de evolución: 28\nEvoluciona a: Machoke",
       "acceptedAnswers": [],
       "source": {
         "origin": "Imagen proporcionada por el usuario: machop.jpg",
@@ -444,7 +444,7 @@
       "type": "image",
       "image": "/media/pokemon-experto/asset-030.jpg",
       "alt": "Imagen de un Pokémon",
-      "answer": "Pokémon mostrado — Bellsprout\nEvoluciona a — Weepinbell\nNivel — 21",
+      "answer": "Pokémon mostrado: Bellsprout\nNivel de evolución: 21\nEvoluciona a: Weepinbell",
       "acceptedAnswers": [],
       "source": {
         "origin": "Imagen proporcionada por el usuario: bellsprout.jpg",
@@ -459,7 +459,7 @@
       "type": "image",
       "image": "/media/pokemon-experto/asset-031.jpg",
       "alt": "Imagen de un Pokémon",
-      "answer": "Pokémon mostrado — Tentacool\nEvoluciona a — Tentacruel\nNivel — 30",
+      "answer": "Pokémon mostrado: Tentacool\nNivel de evolución: 30\nEvoluciona a: Tentacruel",
       "acceptedAnswers": [],
       "source": {
         "origin": "Imagen proporcionada por el usuario: tentacool.jpg",
@@ -474,7 +474,7 @@
       "type": "image",
       "image": "/media/pokemon-experto/asset-032.jpg",
       "alt": "Imagen de un Pokémon",
-      "answer": "Pokémon mostrado — Geodude\nEvoluciona a — Graveler\nNivel — 25",
+      "answer": "Pokémon mostrado: Geodude\nNivel de evolución: 25\nEvoluciona a: Graveler",
       "acceptedAnswers": [],
       "source": {
         "origin": "Imagen proporcionada por el usuario: geodude.jpg",
@@ -489,7 +489,7 @@
       "type": "image",
       "image": "/media/pokemon-experto/asset-033.jpg",
       "alt": "Imagen de un Pokémon",
-      "answer": "Pokémon mostrado — Ponyta\nEvoluciona a — Rapidash\nNivel — 40",
+      "answer": "Pokémon mostrado: Ponyta\nNivel de evolución: 40\nEvoluciona a: Rapidash",
       "acceptedAnswers": [],
       "source": {
         "origin": "Imagen proporcionada por el usuario: ponyta.jpg",
@@ -504,7 +504,7 @@
       "type": "image",
       "image": "/media/pokemon-experto/asset-034.jpg",
       "alt": "Imagen de un Pokémon",
-      "answer": "Pokémon mostrado — Slowpoke\nEvoluciona a — Slowbro\nNivel — 37",
+      "answer": "Pokémon mostrado: Slowpoke\nNivel de evolución: 37\nEvoluciona a: Slowbro",
       "acceptedAnswers": [],
       "source": {
         "origin": "Imagen proporcionada por el usuario: slowpoke.jpg",
@@ -519,7 +519,7 @@
       "type": "image",
       "image": "/media/pokemon-experto/asset-035.jpg",
       "alt": "Imagen de un Pokémon",
-      "answer": "Pokémon mostrado — Magnemite\nEvoluciona a — Magneton\nNivel — 30",
+      "answer": "Pokémon mostrado: Magnemite\nNivel de evolución: 30\nEvoluciona a: Magneton",
       "acceptedAnswers": [],
       "source": {
         "origin": "Imagen proporcionada por el usuario: magnemite.jpg",
@@ -534,7 +534,7 @@
       "type": "image",
       "image": "/media/pokemon-experto/asset-036.jpg",
       "alt": "Imagen de un Pokémon",
-      "answer": "Pokémon mostrado — Doduo\nEvoluciona a — Dodrio\nNivel — 31",
+      "answer": "Pokémon mostrado: Doduo\nNivel de evolución: 31\nEvoluciona a: Dodrio",
       "acceptedAnswers": [],
       "source": {
         "origin": "Imagen proporcionada por el usuario: doduo.jpg",
@@ -549,7 +549,7 @@
       "type": "image",
       "image": "/media/pokemon-experto/asset-037.jpg",
       "alt": "Imagen de un Pokémon",
-      "answer": "Pokémon mostrado — Grimer\nEvoluciona a — Muk\nNivel — 38",
+      "answer": "Pokémon mostrado: Grimer\nNivel de evolución: 38\nEvoluciona a: Muk",
       "acceptedAnswers": [],
       "source": {
         "origin": "Imagen proporcionada por el usuario: grimer.jpg",
@@ -564,7 +564,7 @@
       "type": "image",
       "image": "/media/pokemon-experto/asset-038.jpg",
       "alt": "Imagen de un Pokémon",
-      "answer": "Pokémon mostrado — Gastly\nEvoluciona a — Haunter\nNivel — 25",
+      "answer": "Pokémon mostrado: Gastly\nNivel de evolución: 25\nEvoluciona a: Haunter",
       "acceptedAnswers": [],
       "source": {
         "origin": "Imagen proporcionada por el usuario: gastly.jpg",
@@ -579,7 +579,7 @@
       "type": "image",
       "image": "/media/pokemon-experto/asset-039.jpg",
       "alt": "Imagen de un Pokémon",
-      "answer": "Pokémon mostrado — Drowzee\nEvoluciona a — Hypno\nNivel — 26",
+      "answer": "Pokémon mostrado: Drowzee\nNivel de evolución: 26\nEvoluciona a: Hypno",
       "acceptedAnswers": [],
       "source": {
         "origin": "Imagen proporcionada por el usuario: drowzee.jpg",
@@ -594,7 +594,7 @@
       "type": "image",
       "image": "/media/pokemon-experto/asset-040.jpg",
       "alt": "Imagen de un Pokémon",
-      "answer": "Pokémon mostrado — Krabby\nEvoluciona a — Kingler\nNivel — 28",
+      "answer": "Pokémon mostrado: Krabby\nNivel de evolución: 28\nEvoluciona a: Kingler",
       "acceptedAnswers": [],
       "source": {
         "origin": "Imagen proporcionada por el usuario: krabby.jpg",
@@ -609,7 +609,7 @@
       "type": "image",
       "image": "/media/pokemon-experto/asset-041.jpg",
       "alt": "Imagen de un Pokémon",
-      "answer": "Pokémon mostrado — Voltorb\nEvoluciona a — Electrode\nNivel — 30",
+      "answer": "Pokémon mostrado: Voltorb\nNivel de evolución: 30\nEvoluciona a: Electrode",
       "acceptedAnswers": [],
       "source": {
         "origin": "Imagen proporcionada por el usuario: voltorb.jpg",
@@ -624,7 +624,7 @@
       "type": "image",
       "image": "/media/pokemon-experto/asset-042.jpg",
       "alt": "Imagen de un Pokémon",
-      "answer": "Pokémon mostrado — Cubone\nEvoluciona a — Marowak\nNivel — 28",
+      "answer": "Pokémon mostrado: Cubone\nNivel de evolución: 28\nEvoluciona a: Marowak",
       "acceptedAnswers": [],
       "source": {
         "origin": "Imagen proporcionada por el usuario: cubone.jpg",
@@ -639,7 +639,7 @@
       "type": "image",
       "image": "/media/pokemon-experto/asset-043.jpg",
       "alt": "Imagen de un Pokémon",
-      "answer": "Pokémon mostrado — Koffing\nEvoluciona a — Weezing\nNivel — 35",
+      "answer": "Pokémon mostrado: Koffing\nNivel de evolución: 35\nEvoluciona a: Weezing",
       "acceptedAnswers": [],
       "source": {
         "origin": "Imagen proporcionada por el usuario: koffing.jpg",
@@ -654,7 +654,7 @@
       "type": "image",
       "image": "/media/pokemon-experto/asset-044.jpg",
       "alt": "Imagen de un Pokémon",
-      "answer": "Pokémon mostrado — Rhyhorn\nEvoluciona a — Rhydon\nNivel — 42",
+      "answer": "Pokémon mostrado: Rhyhorn\nNivel de evolución: 42\nEvoluciona a: Rhydon",
       "acceptedAnswers": [],
       "source": {
         "origin": "Imagen proporcionada por el usuario: rhyhorn.jpg",
@@ -669,7 +669,7 @@
       "type": "image",
       "image": "/media/pokemon-experto/asset-045.jpg",
       "alt": "Imagen de un Pokémon",
-      "answer": "Pokémon mostrado — Horsea\nEvoluciona a — Seadra\nNivel — 32",
+      "answer": "Pokémon mostrado: Horsea\nNivel de evolución: 32\nEvoluciona a: Seadra",
       "acceptedAnswers": [],
       "source": {
         "origin": "Imagen proporcionada por el usuario: horsea.jpg",
@@ -684,7 +684,7 @@
       "type": "image",
       "image": "/media/pokemon-experto/asset-046.jpg",
       "alt": "Imagen de un Pokémon",
-      "answer": "Pokémon mostrado — Magikarp\nEvoluciona a — Gyarados\nNivel — 20",
+      "answer": "Pokémon mostrado: Magikarp\nNivel de evolución: 20\nEvoluciona a: Gyarados",
       "acceptedAnswers": [],
       "source": {
         "origin": "Imagen proporcionada por el usuario: magikarp.jpg",
@@ -699,7 +699,7 @@
       "type": "image",
       "image": "/media/pokemon-experto/asset-047.jpg",
       "alt": "Imagen de un Pokémon",
-      "answer": "Pokémon mostrado — Omanyte\nEvoluciona a — Omastar\nNivel — 40",
+      "answer": "Pokémon mostrado: Omanyte\nNivel de evolución: 40\nEvoluciona a: Omastar",
       "acceptedAnswers": [],
       "source": {
         "origin": "Imagen proporcionada por el usuario: omanyte.jpg",
@@ -714,7 +714,7 @@
       "type": "image",
       "image": "/media/pokemon-experto/asset-048.jpg",
       "alt": "Imagen de un Pokémon",
-      "answer": "Pokémon mostrado — Kabuto\nEvoluciona a — Kabutops\nNivel — 40",
+      "answer": "Pokémon mostrado: Kabuto\nNivel de evolución: 40\nEvoluciona a: Kabutops",
       "acceptedAnswers": [],
       "source": {
         "origin": "Imagen proporcionada por el usuario: kabuto.jpg",
@@ -729,7 +729,7 @@
       "type": "image",
       "image": "/media/pokemon-experto/asset-049.jpg",
       "alt": "Imagen de un Pokémon",
-      "answer": "Pokémon mostrado — Dratini\nEvoluciona a — Dragonair\nNivel — 30",
+      "answer": "Pokémon mostrado: Dratini\nNivel de evolución: 30\nEvoluciona a: Dragonair",
       "acceptedAnswers": [],
       "source": {
         "origin": "Imagen proporcionada por el usuario: dratini.jpg",
@@ -744,7 +744,7 @@
       "type": "image",
       "image": "/media/pokemon-experto/asset-050.jpg",
       "alt": "Imagen de un Pokémon",
-      "answer": "Pokémon mostrado — Dragonair\nEvoluciona a — Dragonite\nNivel — 55",
+      "answer": "Pokémon mostrado: Dragonair\nNivel de evolución: 55\nEvoluciona a: Dragonite",
       "acceptedAnswers": [],
       "source": {
         "origin": "Imagen proporcionada por el usuario: dragonair.jpg",
@@ -759,7 +759,7 @@
       "type": "image",
       "image": "/media/pokemon-experto/asset-051.jpg",
       "alt": "Imagen de un Pokémon",
-      "answer": "Pokémon mostrado — Chikorita\nEvoluciona a — Bayleef\nNivel — 16",
+      "answer": "Pokémon mostrado: Chikorita\nNivel de evolución: 16\nEvoluciona a: Bayleef",
       "acceptedAnswers": [],
       "source": {
         "origin": "Imagen proporcionada por el usuario: chikorita.jpg",
@@ -774,7 +774,7 @@
       "type": "image",
       "image": "/media/pokemon-experto/asset-052.jpg",
       "alt": "Imagen de un Pokémon",
-      "answer": "Pokémon mostrado — Bayleef\nEvoluciona a — Meganium\nNivel — 32",
+      "answer": "Pokémon mostrado: Bayleef\nNivel de evolución: 32\nEvoluciona a: Meganium",
       "acceptedAnswers": [],
       "source": {
         "origin": "Imagen proporcionada por el usuario: bayleef.jpg",
@@ -789,7 +789,7 @@
       "type": "image",
       "image": "/media/pokemon-experto/asset-053.jpg",
       "alt": "Imagen de un Pokémon",
-      "answer": "Pokémon mostrado — Cyndaquil\nEvoluciona a — Quilava\nNivel — 14",
+      "answer": "Pokémon mostrado: Cyndaquil\nNivel de evolución: 14\nEvoluciona a: Quilava",
       "acceptedAnswers": [],
       "source": {
         "origin": "Imagen proporcionada por el usuario: cyndaquil.jpg",
@@ -804,7 +804,7 @@
       "type": "image",
       "image": "/media/pokemon-experto/asset-054.jpg",
       "alt": "Imagen de un Pokémon",
-      "answer": "Pokémon mostrado — Quilava\nEvoluciona a — Typhlosion\nNivel — 36",
+      "answer": "Pokémon mostrado: Quilava\nNivel de evolución: 36\nEvoluciona a: Typhlosion",
       "acceptedAnswers": [],
       "source": {
         "origin": "Imagen proporcionada por el usuario: quilava.jpg",
@@ -819,7 +819,7 @@
       "type": "image",
       "image": "/media/pokemon-experto/asset-055.jpg",
       "alt": "Imagen de un Pokémon",
-      "answer": "Pokémon mostrado — Totodile\nEvoluciona a — Croconaw\nNivel — 18",
+      "answer": "Pokémon mostrado: Totodile\nNivel de evolución: 18\nEvoluciona a: Croconaw",
       "acceptedAnswers": [],
       "source": {
         "origin": "Imagen proporcionada por el usuario: totodile.jpg",
@@ -834,7 +834,7 @@
       "type": "image",
       "image": "/media/pokemon-experto/asset-056.jpg",
       "alt": "Imagen de un Pokémon",
-      "answer": "Pokémon mostrado — Croconaw\nEvoluciona a — Feraligatr\nNivel — 30",
+      "answer": "Pokémon mostrado: Croconaw\nNivel de evolución: 30\nEvoluciona a: Feraligatr",
       "acceptedAnswers": [],
       "source": {
         "origin": "Imagen proporcionada por el usuario: croconaw.jpg",
@@ -849,7 +849,7 @@
       "type": "image",
       "image": "/media/pokemon-experto/asset-057.jpg",
       "alt": "Imagen de un Pokémon",
-      "answer": "Pokémon mostrado — Sentret\nEvoluciona a — Furret\nNivel — 15",
+      "answer": "Pokémon mostrado: Sentret\nNivel de evolución: 15\nEvoluciona a: Furret",
       "acceptedAnswers": [],
       "source": {
         "origin": "Imagen proporcionada por el usuario: sentret.jpg",
@@ -864,7 +864,7 @@
       "type": "image",
       "image": "/media/pokemon-experto/asset-058.jpg",
       "alt": "Imagen de un Pokémon",
-      "answer": "Pokémon mostrado — Hoothoot\nEvoluciona a — Noctowl\nNivel — 20",
+      "answer": "Pokémon mostrado: Hoothoot\nNivel de evolución: 20\nEvoluciona a: Noctowl",
       "acceptedAnswers": [],
       "source": {
         "origin": "Imagen proporcionada por el usuario: hoothoot.jpg",
@@ -879,7 +879,7 @@
       "type": "image",
       "image": "/media/pokemon-experto/asset-059.jpg",
       "alt": "Imagen de un Pokémon",
-      "answer": "Pokémon mostrado — Ledyba\nEvoluciona a — Ledian\nNivel — 18",
+      "answer": "Pokémon mostrado: Ledyba\nNivel de evolución: 18\nEvoluciona a: Ledian",
       "acceptedAnswers": [],
       "source": {
         "origin": "Imagen proporcionada por el usuario: ledyba.jpg",
@@ -894,7 +894,7 @@
       "type": "image",
       "image": "/media/pokemon-experto/asset-060.jpg",
       "alt": "Imagen de un Pokémon",
-      "answer": "Pokémon mostrado — Spinarak\nEvoluciona a — Ariados\nNivel — 22",
+      "answer": "Pokémon mostrado: Spinarak\nNivel de evolución: 22\nEvoluciona a: Ariados",
       "acceptedAnswers": [],
       "source": {
         "origin": "Imagen proporcionada por el usuario: spinarak.jpg",
@@ -909,7 +909,7 @@
       "type": "image",
       "image": "/media/pokemon-experto/asset-061.jpg",
       "alt": "Imagen de un Pokémon",
-      "answer": "Pokémon mostrado — Mareep\nEvoluciona a — Flaaffy\nNivel — 15",
+      "answer": "Pokémon mostrado: Mareep\nNivel de evolución: 15\nEvoluciona a: Flaaffy",
       "acceptedAnswers": [],
       "source": {
         "origin": "Imagen proporcionada por el usuario: mareep.jpg",
@@ -924,7 +924,7 @@
       "type": "image",
       "image": "/media/pokemon-experto/asset-062.jpg",
       "alt": "Imagen de un Pokémon",
-      "answer": "Pokémon mostrado — Flaaffy\nEvoluciona a — Ampharos\nNivel — 30",
+      "answer": "Pokémon mostrado: Flaaffy\nNivel de evolución: 30\nEvoluciona a: Ampharos",
       "acceptedAnswers": [],
       "source": {
         "origin": "Imagen proporcionada por el usuario: flaaffy.jpg",
@@ -939,7 +939,7 @@
       "type": "image",
       "image": "/media/pokemon-experto/asset-063.jpg",
       "alt": "Imagen de un Pokémon",
-      "answer": "Pokémon mostrado — Hoppip\nEvoluciona a — Skiploom\nNivel — 18",
+      "answer": "Pokémon mostrado: Hoppip\nNivel de evolución: 18\nEvoluciona a: Skiploom",
       "acceptedAnswers": [],
       "source": {
         "origin": "Imagen proporcionada por el usuario: hoppip.jpg",
@@ -954,7 +954,7 @@
       "type": "image",
       "image": "/media/pokemon-experto/asset-064.jpg",
       "alt": "Imagen de un Pokémon",
-      "answer": "Pokémon mostrado — Skiploom\nEvoluciona a — Jumpluff\nNivel — 27",
+      "answer": "Pokémon mostrado: Skiploom\nNivel de evolución: 27\nEvoluciona a: Jumpluff",
       "acceptedAnswers": [],
       "source": {
         "origin": "Imagen proporcionada por el usuario: skiploom.jpg",
@@ -969,7 +969,7 @@
       "type": "image",
       "image": "/media/pokemon-experto/asset-065.jpg",
       "alt": "Imagen de un Pokémon",
-      "answer": "Pokémon mostrado — Wooper\nEvoluciona a — Quagsire\nNivel — 20",
+      "answer": "Pokémon mostrado: Wooper\nNivel de evolución: 20\nEvoluciona a: Quagsire",
       "acceptedAnswers": [],
       "source": {
         "origin": "Imagen proporcionada por el usuario: wooper.jpg",
@@ -984,7 +984,7 @@
       "type": "image",
       "image": "/media/pokemon-experto/asset-066.jpg",
       "alt": "Imagen de un Pokémon",
-      "answer": "Pokémon mostrado — Treecko\nEvoluciona a — Grovyle\nNivel — 16",
+      "answer": "Pokémon mostrado: Treecko\nNivel de evolución: 16\nEvoluciona a: Grovyle",
       "acceptedAnswers": [],
       "source": {
         "origin": "Imagen proporcionada por el usuario: treecko.jpg",
@@ -999,7 +999,7 @@
       "type": "image",
       "image": "/media/pokemon-experto/asset-067.jpg",
       "alt": "Imagen de un Pokémon",
-      "answer": "Pokémon mostrado — Grovyle\nEvoluciona a — Sceptile\nNivel — 36",
+      "answer": "Pokémon mostrado: Grovyle\nNivel de evolución: 36\nEvoluciona a: Sceptile",
       "acceptedAnswers": [],
       "source": {
         "origin": "Imagen proporcionada por el usuario: grovyle.jpg",
@@ -1014,7 +1014,7 @@
       "type": "image",
       "image": "/media/pokemon-experto/asset-068.jpg",
       "alt": "Imagen de un Pokémon",
-      "answer": "Pokémon mostrado — Torchic\nEvoluciona a — Combusken\nNivel — 16",
+      "answer": "Pokémon mostrado: Torchic\nNivel de evolución: 16\nEvoluciona a: Combusken",
       "acceptedAnswers": [],
       "source": {
         "origin": "Imagen proporcionada por el usuario: torchic.jpg",
@@ -1029,7 +1029,7 @@
       "type": "image",
       "image": "/media/pokemon-experto/asset-069.jpg",
       "alt": "Imagen de un Pokémon",
-      "answer": "Pokémon mostrado — Combusken\nEvoluciona a — Blaziken\nNivel — 36",
+      "answer": "Pokémon mostrado: Combusken\nNivel de evolución: 36\nEvoluciona a: Blaziken",
       "acceptedAnswers": [],
       "source": {
         "origin": "Imagen proporcionada por el usuario: combusken.jpg",
@@ -1044,7 +1044,7 @@
       "type": "image",
       "image": "/media/pokemon-experto/asset-070.jpg",
       "alt": "Imagen de un Pokémon",
-      "answer": "Pokémon mostrado — Mudkip\nEvoluciona a — Marshtomp\nNivel — 16",
+      "answer": "Pokémon mostrado: Mudkip\nNivel de evolución: 16\nEvoluciona a: Marshtomp",
       "acceptedAnswers": [],
       "source": {
         "origin": "Imagen proporcionada por el usuario: mudkip.jpg",
@@ -1059,7 +1059,7 @@
       "type": "image",
       "image": "/media/pokemon-experto/asset-071.jpg",
       "alt": "Imagen de un Pokémon",
-      "answer": "Pokémon mostrado — Marshtomp\nEvoluciona a — Swampert\nNivel — 36",
+      "answer": "Pokémon mostrado: Marshtomp\nNivel de evolución: 36\nEvoluciona a: Swampert",
       "acceptedAnswers": [],
       "source": {
         "origin": "Imagen proporcionada por el usuario: marshtomp.jpg",
@@ -1074,7 +1074,7 @@
       "type": "image",
       "image": "/media/pokemon-experto/asset-072.jpg",
       "alt": "Imagen de un Pokémon",
-      "answer": "Pokémon mostrado — Poochyena\nEvoluciona a — Mightyena\nNivel — 18",
+      "answer": "Pokémon mostrado: Poochyena\nNivel de evolución: 18\nEvoluciona a: Mightyena",
       "acceptedAnswers": [],
       "source": {
         "origin": "Imagen proporcionada por el usuario: poochyena.jpg",
@@ -1089,7 +1089,7 @@
       "type": "image",
       "image": "/media/pokemon-experto/asset-073.jpg",
       "alt": "Imagen de un Pokémon",
-      "answer": "Pokémon mostrado — Zigzagoon\nEvoluciona a — Linoone\nNivel — 20",
+      "answer": "Pokémon mostrado: Zigzagoon\nNivel de evolución: 20\nEvoluciona a: Linoone",
       "acceptedAnswers": [],
       "source": {
         "origin": "Imagen proporcionada por el usuario: zigzagoon.jpg",
@@ -1104,7 +1104,7 @@
       "type": "image",
       "image": "/media/pokemon-experto/asset-074.jpg",
       "alt": "Imagen de un Pokémon",
-      "answer": "Pokémon mostrado — Silcoon\nEvoluciona a — Beautifly\nNivel — 10",
+      "answer": "Pokémon mostrado: Silcoon\nNivel de evolución: 10\nEvoluciona a: Beautifly",
       "acceptedAnswers": [],
       "source": {
         "origin": "Imagen proporcionada por el usuario: silcoon.jpg",
@@ -1119,7 +1119,7 @@
       "type": "image",
       "image": "/media/pokemon-experto/asset-075.jpg",
       "alt": "Imagen de un Pokémon",
-      "answer": "Pokémon mostrado — Cascoon\nEvoluciona a — Dustox\nNivel — 10",
+      "answer": "Pokémon mostrado: Cascoon\nNivel de evolución: 10\nEvoluciona a: Dustox",
       "acceptedAnswers": [],
       "source": {
         "origin": "Imagen proporcionada por el usuario: cascoon.jpg",
@@ -1134,7 +1134,7 @@
       "type": "image",
       "image": "/media/pokemon-experto/asset-076.jpg",
       "alt": "Imagen de un Pokémon",
-      "answer": "Pokémon mostrado — Lotad\nEvoluciona a — Lombre\nNivel — 14",
+      "answer": "Pokémon mostrado: Lotad\nNivel de evolución: 14\nEvoluciona a: Lombre",
       "acceptedAnswers": [],
       "source": {
         "origin": "Imagen proporcionada por el usuario: lotad.jpg",
@@ -1149,7 +1149,7 @@
       "type": "image",
       "image": "/media/pokemon-experto/asset-077.jpg",
       "alt": "Imagen de un Pokémon",
-      "answer": "Pokémon mostrado — Seedot\nEvoluciona a — Nuzleaf\nNivel — 14",
+      "answer": "Pokémon mostrado: Seedot\nNivel de evolución: 14\nEvoluciona a: Nuzleaf",
       "acceptedAnswers": [],
       "source": {
         "origin": "Imagen proporcionada por el usuario: seedot.jpg",
@@ -1164,7 +1164,7 @@
       "type": "image",
       "image": "/media/pokemon-experto/asset-078.jpg",
       "alt": "Imagen de un Pokémon",
-      "answer": "Pokémon mostrado — Taillow\nEvoluciona a — Swellow\nNivel — 22",
+      "answer": "Pokémon mostrado: Taillow\nNivel de evolución: 22\nEvoluciona a: Swellow",
       "acceptedAnswers": [],
       "source": {
         "origin": "Imagen proporcionada por el usuario: taillow.jpg",
@@ -1179,7 +1179,7 @@
       "type": "image",
       "image": "/media/pokemon-experto/asset-079.jpg",
       "alt": "Imagen de un Pokémon",
-      "answer": "Pokémon mostrado — Wingull\nEvoluciona a — Pelipper\nNivel — 25",
+      "answer": "Pokémon mostrado: Wingull\nNivel de evolución: 25\nEvoluciona a: Pelipper",
       "acceptedAnswers": [],
       "source": {
         "origin": "Imagen proporcionada por el usuario: wingull.jpg",
@@ -1194,7 +1194,7 @@
       "type": "image",
       "image": "/media/pokemon-experto/asset-080.jpg",
       "alt": "Imagen de un Pokémon",
-      "answer": "Pokémon mostrado — Ralts\nEvoluciona a — Kirlia\nNivel — 20",
+      "answer": "Pokémon mostrado: Ralts\nNivel de evolución: 20\nEvoluciona a: Kirlia",
       "acceptedAnswers": [],
       "source": {
         "origin": "Imagen proporcionada por el usuario: ralts.jpg",
@@ -1202,6 +1202,308 @@
         "license": "No indicada; derechos de redistribución no verificados.",
         "reference": "https://pokeapi.co/api/v2/pokemon-species/280/",
         "evolutionReference": "https://pokeapi.co/api/v2/evolution-chain/140/"
+      }
+    },
+    {
+      "id": "pokemon-experto-081",
+      "type": "image",
+      "image": "/media/pokemon-experto/asset-081.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Pokémon mostrado: Exeggcute\nMétodo de evolución: Piedra Hoja\nEvoluciona a: Exeggutor",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: exeggcute.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados.",
+        "reference": "https://pokeapi.co/api/v2/pokemon-species/102/",
+        "evolutionReference": "https://pokeapi.co/api/v2/evolution-chain/45/"
+      }
+    },
+    {
+      "id": "pokemon-experto-082",
+      "type": "image",
+      "image": "/media/pokemon-experto/asset-082.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Pokémon mostrado: Staryu\nMétodo de evolución: Piedra Agua\nEvoluciona a: Starmie",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: staryu.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados.",
+        "reference": "https://pokeapi.co/api/v2/pokemon-species/120/",
+        "evolutionReference": "https://pokeapi.co/api/v2/evolution-chain/56/"
+      }
+    },
+    {
+      "id": "pokemon-experto-083",
+      "type": "image",
+      "image": "/media/pokemon-experto/asset-083.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Pokémon mostrado: Shellder\nMétodo de evolución: Piedra Agua\nEvoluciona a: Cloyster",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: shellder.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados.",
+        "reference": "https://pokeapi.co/api/v2/pokemon-species/90/",
+        "evolutionReference": "https://pokeapi.co/api/v2/evolution-chain/39/"
+      }
+    },
+    {
+      "id": "pokemon-experto-084",
+      "type": "image",
+      "image": "/media/pokemon-experto/asset-084.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Pokémon mostrado: Clefairy\nMétodo de evolución: Piedra Lunar\nEvoluciona a: Clefable",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: clefairy.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados.",
+        "reference": "https://pokeapi.co/api/v2/pokemon-species/35/",
+        "evolutionReference": "https://pokeapi.co/api/v2/evolution-chain/14/"
+      }
+    },
+    {
+      "id": "pokemon-experto-085",
+      "type": "image",
+      "image": "/media/pokemon-experto/asset-085.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Pokémon mostrado: Onix\nMétodo de evolución: Intercambio con Revestimiento Metálico\nEvoluciona a: Steelix",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: onix.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados.",
+        "reference": "https://pokeapi.co/api/v2/pokemon-species/95/",
+        "evolutionReference": "https://pokeapi.co/api/v2/evolution-chain/41/"
+      }
+    },
+    {
+      "id": "pokemon-experto-086",
+      "type": "image",
+      "image": "/media/pokemon-experto/asset-086.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Pokémon mostrado: Scyther\nMétodo de evolución: Intercambio con Revestimiento Metálico\nEvoluciona a: Scizor",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: scyther.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados.",
+        "reference": "https://pokeapi.co/api/v2/pokemon-species/123/",
+        "evolutionReference": "https://pokeapi.co/api/v2/evolution-chain/58/"
+      }
+    },
+    {
+      "id": "pokemon-experto-087",
+      "type": "image",
+      "image": "/media/pokemon-experto/asset-087.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Pokémon mostrado: Porygon\nMétodo de evolución: Intercambio con Mejora\nEvoluciona a: Porygon2",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: porygon.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados.",
+        "reference": "https://pokeapi.co/api/v2/pokemon-species/137/",
+        "evolutionReference": "https://pokeapi.co/api/v2/evolution-chain/68/"
+      }
+    },
+    {
+      "id": "pokemon-experto-088",
+      "type": "image",
+      "image": "/media/pokemon-experto/asset-088.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Pokémon mostrado: Sunkern\nMétodo de evolución: Piedra Solar\nEvoluciona a: Sunflora",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: sunkern.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados.",
+        "reference": "https://pokeapi.co/api/v2/pokemon-species/191/",
+        "evolutionReference": "https://pokeapi.co/api/v2/evolution-chain/94/"
+      }
+    },
+    {
+      "id": "pokemon-experto-089",
+      "type": "image",
+      "image": "/media/pokemon-experto/asset-089.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Pokémon mostrado: Skitty\nMétodo de evolución: Piedra Lunar\nEvoluciona a: Delcatty",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: skitty.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados.",
+        "reference": "https://pokeapi.co/api/v2/pokemon-species/300/",
+        "evolutionReference": "https://pokeapi.co/api/v2/evolution-chain/148/"
+      }
+    },
+    {
+      "id": "pokemon-experto-090",
+      "type": "image",
+      "image": "/media/pokemon-experto/asset-090.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Pokémon mostrado: Clamperl\nMétodo de evolución: Intercambio con Diente Marino\nEvoluciona a: Huntail",
+      "acceptedAnswers": [
+        "Gorebyss — Intercambio con Escama Marina"
+      ],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: clamperl.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados.",
+        "reference": "https://pokeapi.co/api/v2/pokemon-species/366/",
+        "evolutionReference": "https://pokeapi.co/api/v2/evolution-chain/188/"
+      }
+    },
+    {
+      "id": "pokemon-experto-091",
+      "type": "image",
+      "image": "/media/pokemon-experto/asset-091.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Pokémon mostrado: Vulpix (forma de Kanto)\nMétodo de evolución: Piedra Fuego\nEvoluciona a: Ninetales (forma de Kanto)",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: vulpix.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados.",
+        "reference": "https://pokeapi.co/api/v2/pokemon-species/37/",
+        "evolutionReference": "https://pokeapi.co/api/v2/evolution-chain/15/"
+      }
+    },
+    {
+      "id": "pokemon-experto-092",
+      "type": "image",
+      "image": "/media/pokemon-experto/asset-092.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Pokémon mostrado: Growlithe\nMétodo de evolución: Piedra Fuego\nEvoluciona a: Arcanine",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: growlithe.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados.",
+        "reference": "https://pokeapi.co/api/v2/pokemon-species/58/",
+        "evolutionReference": "https://pokeapi.co/api/v2/evolution-chain/25/"
+      }
+    },
+    {
+      "id": "pokemon-experto-093",
+      "type": "image",
+      "image": "/media/pokemon-experto/asset-093.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Pokémon mostrado: Jigglypuff\nMétodo de evolución: Piedra Lunar\nEvoluciona a: Wigglytuff",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: jigglypuff.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados.",
+        "reference": "https://pokeapi.co/api/v2/pokemon-species/39/",
+        "evolutionReference": "https://pokeapi.co/api/v2/evolution-chain/16/"
+      }
+    },
+    {
+      "id": "pokemon-experto-094",
+      "type": "image",
+      "image": "/media/pokemon-experto/asset-094.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Pokémon mostrado: Pikachu\nMétodo de evolución: Piedra Trueno\nEvoluciona a: Raichu",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: pikachu.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados.",
+        "reference": "https://pokeapi.co/api/v2/pokemon-species/25/",
+        "evolutionReference": "https://pokeapi.co/api/v2/evolution-chain/10/"
+      }
+    },
+    {
+      "id": "pokemon-experto-095",
+      "type": "image",
+      "image": "/media/pokemon-experto/asset-095.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Pokémon mostrado: Roselia\nMétodo de evolución: Piedra Día\nEvoluciona a: Roserade",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: roselia.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados.",
+        "reference": "https://pokeapi.co/api/v2/pokemon-species/315/",
+        "evolutionReference": "https://pokeapi.co/api/v2/evolution-chain/158/"
+      }
+    },
+    {
+      "id": "pokemon-experto-096",
+      "type": "image",
+      "image": "/media/pokemon-experto/asset-096.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Pokémon mostrado: Misdreavus\nMétodo de evolución: Piedra Noche\nEvoluciona a: Mismagius",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: misdreavus.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados.",
+        "reference": "https://pokeapi.co/api/v2/pokemon-species/200/",
+        "evolutionReference": "https://pokeapi.co/api/v2/evolution-chain/98/"
+      }
+    },
+    {
+      "id": "pokemon-experto-097",
+      "type": "image",
+      "image": "/media/pokemon-experto/asset-097.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Pokémon mostrado: Murkrow\nMétodo de evolución: Piedra Noche\nEvoluciona a: Honchkrow",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: murkrow.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados.",
+        "reference": "https://pokeapi.co/api/v2/pokemon-species/198/",
+        "evolutionReference": "https://pokeapi.co/api/v2/evolution-chain/97/"
+      }
+    },
+    {
+      "id": "pokemon-experto-098",
+      "type": "image",
+      "image": "/media/pokemon-experto/asset-098.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Pokémon mostrado: Electabuzz\nMétodo de evolución: Intercambio con Electrizador\nEvoluciona a: Electivire",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: electabuzz.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados.",
+        "reference": "https://pokeapi.co/api/v2/pokemon-species/125/",
+        "evolutionReference": "https://pokeapi.co/api/v2/evolution-chain/60/"
+      }
+    },
+    {
+      "id": "pokemon-experto-099",
+      "type": "image",
+      "image": "/media/pokemon-experto/asset-099.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Pokémon mostrado: Magmar\nMétodo de evolución: Intercambio con Magmatizador\nEvoluciona a: Magmortar",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: magmar.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados.",
+        "reference": "https://pokeapi.co/api/v2/pokemon-species/126/",
+        "evolutionReference": "https://pokeapi.co/api/v2/evolution-chain/61/"
+      }
+    },
+    {
+      "id": "pokemon-experto-100",
+      "type": "image",
+      "image": "/media/pokemon-experto/asset-100.jpg",
+      "alt": "Imagen de un Pokémon",
+      "answer": "Pokémon mostrado: Dusclops\nMétodo de evolución: Intercambio con Tela Terrible\nEvoluciona a: Dusknoir",
+      "acceptedAnswers": [],
+      "source": {
+        "origin": "Imagen proporcionada por el usuario: dusclops.jpg",
+        "author": null,
+        "license": "No indicada; derechos de redistribución no verificados.",
+        "reference": "https://pokeapi.co/api/v2/pokemon-species/356/",
+        "evolutionReference": "https://pokeapi.co/api/v2/evolution-chain/182/"
       }
     }
   ]

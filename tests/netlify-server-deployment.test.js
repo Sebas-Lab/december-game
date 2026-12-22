@@ -69,7 +69,7 @@ test("el paquete real de Netlify incluye JSON en la raíz esperada, excluye imá
   assert.ok(fs.existsSync(path.join(packageRoot, "sounds/wrong_answer.mp3")), "runtime audio is included");
   assert.equal(fs.existsSync(path.join(packageRoot, "content/decks/pokemon-4ta-generacion/asset-001.jpg")), false, "card images are not duplicated in the server package");
   assert.equal(fs.existsSync(path.join(packageRoot, "content/decks/canciones/a_donde_vamos_a_parar.mp3")), false, "category clips are not duplicated in the server package");
-  assert.equal(fs.existsSync(path.join(packageRoot, "content/decks/sonidos-populares/among_us.mp3")), false, "popular-sound clips remain static only");
+  assert.equal(fs.existsSync(path.join(packageRoot, "content/decks/sonidos-populares/among_us_intro.mp3")), false, "popular-sound clips remain static only");
   assert.equal(fs.existsSync(path.join(packageRoot, "public/media")), false, "public media remains in static publishing only");
 
   const startAndProbe = `
@@ -86,7 +86,7 @@ test("el paquete real de Netlify incluye JSON en la raíz esperada, excluye imá
       const category = catalog.categories.find((item) => item.id === "pokemon-4ta-generacion");
       assert.equal(category?.totalCards, 80);
       assert.equal(category?.normalPlayable, true);
-      for (const [id, count] of [["letra-de-canciones", 80], ["sonidos-populares", 40]]) {
+      for (const [id, count] of [["letra-de-canciones", 80], ["sonidos-populares", 68]]) {
         const audioDeck = catalog.categories.find((item) => item.id === id);
         assert.equal(audioDeck?.totalCards, count);
         assert.equal(audioDeck?.gameMode, "free-for-all");
@@ -208,5 +208,5 @@ test("el staging de Netlify verifica todas las imágenes referenciadas sin gener
   assert.equal(result.status, 0, result.stderr || result.stdout);
   assert.match(result.stdout, /Comprobación de medios Netlify correcta/);
   assert.match(result.stdout, /Imágenes de tarjeta verificadas: \d+/);
-  assert.match(result.stdout, /Clips de audio verificados: 120/);
+  assert.match(result.stdout, /Clips de audio verificados: 148/);
 });

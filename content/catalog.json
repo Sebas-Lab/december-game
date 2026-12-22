@@ -274,7 +274,7 @@
       "difficultyMode": "fixed",
       "supportsEra": false,
       "progressionStyle": "stepped",
-      "targetCards": 40,
+      "targetCards": 68,
       "shuffleFixed": true,
       "deckFile": "decks/sonidos-populares/cards.json",
       "section": "Música",
@@ -700,14 +700,14 @@
       "supportsEra": false,
       "progressionStyle": "stepped",
       "deckFile": "decks/pokemon-experto/cards.json",
-      "targetCards": 80,
+      "targetCards": 100,
       "pilotAllowed": false,
       "pilotOnly": false,
       "section": "Pokémon",
       "imagePromptPublic": false,
       "shuffleFixed": true,
       "shuffleAllCards": true,
-      "scope": "El jugador debe decir únicamente a qué Pokémon evoluciona el mostrado y a qué nivel. La pantalla pública muestra solo la imagen; el anfitrión ve la especie inicial, la evolución siguiente y el nivel."
+      "scope": "El jugador debe decir qué Pokémon aparece y su siguiente evolución, junto con el nivel o método requerido. La pantalla pública muestra solo la imagen; el anfitrión ve la respuesta completa en formato legible."
     }
   ],
   "minimumNormalCards": 40

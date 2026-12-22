@@ -4,7 +4,7 @@ Integradas exactamente 50 tarjetas según el listado definitivo del usuario, en 
 
 ## Verificación de evoluciones
 
-El 2026-12-16 se consultaron en PokéAPI los endpoints de especie y cadena evolutiva. Se verificaron las 50 aristas directas y su `evolution_details.min_level`; todas coinciden exactamente con la especie de destino y nivel listados. Se usa la línea evolutiva de Kanto indicada por el usuario; se excluyen ramas/formas regionales y no se añaden métodos, piedras, tipos ni estadísticas. La respuesta privada contiene únicamente Pokémon mostrado, siguiente evolución y nivel.
+El 2026-12-16 se consultaron en PokéAPI los endpoints de especie y cadena evolutiva para las tarjetas 001–050; se verificaron especie, destino y nivel. En las tarjetas 051–080 también se verificaron especie, destino y nivel. Las respuestas se conservan privadas y ahora muestran siempre el Pokémon, su evolución siguiente y el nivel o método comprobado.
 
 No se encontraron discrepancias con el listado definitivo.
 
@@ -68,7 +68,7 @@ Las imágenes fueron proporcionadas por el usuario. Autoría y permisos/licencia
 
 ## Integración de las tarjetas 051–080
 
-Se preservaron sin cambios las 50 tarjetas originales. Se añadieron 30 imágenes proporcionadas por el usuario y se conservaron sus originales en `assets/deck-source-originals/pokemon-experto/`; las rutas activas son neutrales. Las imágenes se revisaron visualmente: Wooper es la forma original de Johto y Zigzagoon la forma de Hoenn. Se consultó PokéAPI para verificar las especies, las cadenas y los niveles de evolución. Para Cyndaquil se usa nivel 14 (Pokémon Gold/Silver); PokéAPI también documenta 17 para juegos posteriores.
+Se conservaron las 50 tarjetas iniciales con sus IDs, especies e imágenes. Se añadieron 30 imágenes proporcionadas por el usuario y se conservaron sus originales en `assets/deck-source-originals/pokemon-experto/`; las rutas activas son neutrales. Las imágenes se revisaron visualmente: Wooper es la forma original de Johto y Zigzagoon la forma de Hoenn. Se consultó PokéAPI para verificar las especies, las cadenas y los niveles de evolución. Para Cyndaquil se usa nivel 14 (Pokémon Gold/Silver); PokéAPI también documenta 17 para juegos posteriores.
 
 | # | Pokémon mostrado | Evoluciona a | Nivel | Imagen pública | Fuente PokéAPI |
 |---:|---|---|---:|---|---|
@@ -102,3 +102,30 @@ Se preservaron sin cambios las 50 tarjetas originales. Se añadieron 30 imágene
 | 078 | Taillow | Swellow | 22 | `asset-078.jpg` | [especie](https://pokeapi.co/api/v2/pokemon-species/276/) · [cadena](https://pokeapi.co/api/v2/evolution-chain/138/) |
 | 079 | Wingull | Pelipper | 25 | `asset-079.jpg` | [especie](https://pokeapi.co/api/v2/pokemon-species/278/) · [cadena](https://pokeapi.co/api/v2/evolution-chain/139/) |
 | 080 | Ralts | Kirlia | 20 | `asset-080.jpg` | [especie](https://pokeapi.co/api/v2/pokemon-species/280/) · [cadena](https://pokeapi.co/api/v2/evolution-chain/140/) |
+
+## Integración de las tarjetas 081–100
+
+Se añadieron las 20 imágenes del usuario como originales en `assets/deck-source-originals/pokemon-experto/`; el mazo usa copias con rutas neutrales `asset-081.jpg`–`asset-100.jpg`. Se revisó visualmente cada imagen y coincide con el Pokémon indicado. PokéAPI confirmó cada especie, cadena y método/objeto. Las evoluciones por objeto o intercambio no tienen nivel. Para Vulpix se usa explícitamente la forma de Kanto y la Piedra Fuego; se excluye Ninetales de Alola. Clamperl admite las dos ramas indicadas: Huntail con Diente Marino o Gorebyss con Escama Marina.
+
+| # | Pokémon mostrado | Evoluciona a | Método de evolución | Imagen pública neutral | Fuente PokéAPI |
+|---:|---|---|---|---|---|
+| 081 | Exeggcute | Exeggutor | Piedra Hoja | `asset-081.jpg` | [especie](https://pokeapi.co/api/v2/pokemon-species/102/) · [cadena](https://pokeapi.co/api/v2/evolution-chain/45/) |
+| 082 | Staryu | Starmie | Piedra Agua | `asset-082.jpg` | [especie](https://pokeapi.co/api/v2/pokemon-species/120/) · [cadena](https://pokeapi.co/api/v2/evolution-chain/56/) |
+| 083 | Shellder | Cloyster | Piedra Agua | `asset-083.jpg` | [especie](https://pokeapi.co/api/v2/pokemon-species/90/) · [cadena](https://pokeapi.co/api/v2/evolution-chain/39/) |
+| 084 | Clefairy | Clefable | Piedra Lunar | `asset-084.jpg` | [especie](https://pokeapi.co/api/v2/pokemon-species/35/) · [cadena](https://pokeapi.co/api/v2/evolution-chain/14/) |
+| 085 | Onix | Steelix | Intercambio con Revestimiento Metálico | `asset-085.jpg` | [especie](https://pokeapi.co/api/v2/pokemon-species/95/) · [cadena](https://pokeapi.co/api/v2/evolution-chain/41/) |
+| 086 | Scyther | Scizor | Intercambio con Revestimiento Metálico | `asset-086.jpg` | [especie](https://pokeapi.co/api/v2/pokemon-species/123/) · [cadena](https://pokeapi.co/api/v2/evolution-chain/58/) |
+| 087 | Porygon | Porygon2 | Intercambio con Mejora | `asset-087.jpg` | [especie](https://pokeapi.co/api/v2/pokemon-species/137/) · [cadena](https://pokeapi.co/api/v2/evolution-chain/68/) |
+| 088 | Sunkern | Sunflora | Piedra Solar | `asset-088.jpg` | [especie](https://pokeapi.co/api/v2/pokemon-species/191/) · [cadena](https://pokeapi.co/api/v2/evolution-chain/94/) |
+| 089 | Skitty | Delcatty | Piedra Lunar | `asset-089.jpg` | [especie](https://pokeapi.co/api/v2/pokemon-species/300/) · [cadena](https://pokeapi.co/api/v2/evolution-chain/148/) |
+| 090 | Clamperl | Huntail; también Gorebyss | Intercambio con Diente Marino; para Gorebyss, Escama Marina | `asset-090.jpg` | [especie](https://pokeapi.co/api/v2/pokemon-species/366/) · [cadena](https://pokeapi.co/api/v2/evolution-chain/188/) |
+| 091 | Vulpix (forma de Kanto) | Ninetales (forma de Kanto) | Piedra Fuego | `asset-091.jpg` | [especie](https://pokeapi.co/api/v2/pokemon-species/37/) · [cadena](https://pokeapi.co/api/v2/evolution-chain/15/) |
+| 092 | Growlithe | Arcanine | Piedra Fuego | `asset-092.jpg` | [especie](https://pokeapi.co/api/v2/pokemon-species/58/) · [cadena](https://pokeapi.co/api/v2/evolution-chain/25/) |
+| 093 | Jigglypuff | Wigglytuff | Piedra Lunar | `asset-093.jpg` | [especie](https://pokeapi.co/api/v2/pokemon-species/39/) · [cadena](https://pokeapi.co/api/v2/evolution-chain/16/) |
+| 094 | Pikachu | Raichu | Piedra Trueno | `asset-094.jpg` | [especie](https://pokeapi.co/api/v2/pokemon-species/25/) · [cadena](https://pokeapi.co/api/v2/evolution-chain/10/) |
+| 095 | Roselia | Roserade | Piedra Día | `asset-095.jpg` | [especie](https://pokeapi.co/api/v2/pokemon-species/315/) · [cadena](https://pokeapi.co/api/v2/evolution-chain/158/) |
+| 096 | Misdreavus | Mismagius | Piedra Noche | `asset-096.jpg` | [especie](https://pokeapi.co/api/v2/pokemon-species/200/) · [cadena](https://pokeapi.co/api/v2/evolution-chain/98/) |
+| 097 | Murkrow | Honchkrow | Piedra Noche | `asset-097.jpg` | [especie](https://pokeapi.co/api/v2/pokemon-species/198/) · [cadena](https://pokeapi.co/api/v2/evolution-chain/97/) |
+| 098 | Electabuzz | Electivire | Intercambio con Electrizador | `asset-098.jpg` | [especie](https://pokeapi.co/api/v2/pokemon-species/125/) · [cadena](https://pokeapi.co/api/v2/evolution-chain/60/) |
+| 099 | Magmar | Magmortar | Intercambio con Magmatizador | `asset-099.jpg` | [especie](https://pokeapi.co/api/v2/pokemon-species/126/) · [cadena](https://pokeapi.co/api/v2/evolution-chain/61/) |
+| 100 | Dusclops | Dusknoir | Intercambio con Tela Terrible | `asset-100.jpg` | [especie](https://pokeapi.co/api/v2/pokemon-species/356/) · [cadena](https://pokeapi.co/api/v2/evolution-chain/182/) |
