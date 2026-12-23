@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#080817" />
+    <title>Neon Tower · Arcade</title>
+    <link rel="icon" type="image/png" sizes="128x128" href="/favicon.png" />
+    <link rel="stylesheet" href="/neon-tower.css" />
+  </head>
+  <body class="neon-body">
+    <main id="neon-game" class="neon-game" aria-label="Neon Tower">
+      <header class="neon-topbar">
+        <a id="neon-back" class="neon-back" href="/host" aria-label="Volver al menú principal">← <span>Menú principal</span></a>
+        <div class="neon-brand"><span class="neon-brand-mark" aria-hidden="true">N</span><div><p>ARCADE</p><h1>Neon Tower</h1></div></div>
+        <div class="neon-zone-chip"><span class="zone-dot"></span><span id="neon-zone">Ciudad</span></div>
+      </header>
+
+      <section class="neon-hud" aria-label="Marcador">
+        <div class="neon-stat"><span>PUNTOS</span><strong id="neon-score">0</strong></div>
+        <div class="neon-stat"><span>RÉCORD</span><strong id="neon-best">0</strong></div>
+        <div class="neon-stat"><span>ALTURA</span><strong><span id="neon-floor">0</span><small> pisos</small></strong></div>
+        <div class="neon-stat neon-streak"><span>RACHA PERFECTA</span><strong id="neon-streak">0</strong></div>
+      </section>
+
+      <section class="neon-playfield" aria-label="Zona de juego">
+        <canvas id="neon-canvas" aria-label="Torre Neon Tower. Pulsa espacio, haz clic o toca para soltar el bloque." role="img"></canvas>
+        <div id="neon-zone-toast" class="neon-zone-toast" aria-live="polite" hidden><span>ENTRANDO EN</span><strong id="neon-zone-toast-name">NUBES</strong></div>
+        <div id="neon-perfect-toast" class="neon-perfect-toast" aria-live="polite" hidden>¡PERFECTO!</div>
+        <div id="neon-wind" class="neon-wind" aria-live="polite" hidden><span>VIENTO</span><strong id="neon-wind-arrow" aria-label="Sin viento">→</strong><small id="neon-wind-strength">0%</small></div>
+        <div id="neon-game-over" class="neon-game-over" hidden>
+          <div class="neon-result-card">
+            <span class="result-eyebrow">TORRE INTERRUMPIDA</span>
+            <h2>Hasta aquí llegaste</h2>
+            <p class="result-score-label">Puntuación</p><strong id="neon-final-score" class="neon-final-score">0</strong>
+            <p id="neon-result-detail" class="neon-result-detail">0 pisos · racha perfecta 0</p>
+            <button id="neon-restart" class="neon-primary-button" type="button">Volver a jugar <span aria-hidden="true">↻</span></button>
+            <a class="neon-secondary-link" href="/host">Volver al menú principal</a>
+          </div>
+        </div>
+      </section>
+
+      <footer class="neon-footer">
+        <p id="neon-status" class="neon-status" aria-live="polite">Suelta el bloque cuando coincida con la torre.</p>
+        <div class="neon-controls-hint"><kbd>ESPACIO</kbd><span>o clic / toque para soltar</span></div>
+        <span class="neon-height-hint">La torre no tiene fin.</span>
+      </footer>
+    </main>
+    <script src="/neon-tower-engine.js" defer></script>
+    <script src="/neon-tower.js" defer></script>
+  </body>
+</html>

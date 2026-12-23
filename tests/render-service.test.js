@@ -100,7 +100,11 @@ test("Render: las rutas, APIs, mazos, medios y audio funcionan con host público
   const hostPage = await fetch(`${baseUrl}/host`);
   assert.equal(hostPage.status, 200, "el host es público en esta configuración");
   assert.match(await hostPage.text(), /<title>Juego diciembre<\/title>/);
-  for (const route of ["/styles.css", "/screen.js", "/host.js", "/admin-card-list.js", "/game-setup.js", "/favicon.png"]) {
+
+  const arcadePage = await fetch(`${baseUrl}/arcade?back=%2Fhost`);
+  assert.equal(arcadePage.status, 200);
+  assert.match(await arcadePage.text(), /<title>Neon Tower · Arcade<\/title>/);
+  for (const route of ["/styles.css", "/screen.js", "/host.js", "/admin-card-list.js", "/game-setup.js", "/neon-tower.css", "/neon-tower.js", "/neon-tower-engine.js", "/favicon.png"]) {
     assert.equal((await fetch(`${baseUrl}${route}`)).status, 200, `${route} se sirve`);
   }
 

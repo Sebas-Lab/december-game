@@ -1239,6 +1239,10 @@ const server = http.createServer(async (req, res) => {
     serveFile(res, path.join(PUBLIC_DIR, "screen.html"));
     return;
   }
+  if (req.method === "GET" && url.pathname === "/arcade") {
+    serveFile(res, path.join(PUBLIC_DIR, "neon-tower.html"));
+    return;
+  }
   if (req.method === "GET" && url.pathname === "/host") {
     if (!hasHostAccess(req, url)) {
       res.writeHead(403, { "Content-Type": "text/plain; charset=utf-8" });
@@ -1248,7 +1252,7 @@ const server = http.createServer(async (req, res) => {
     serveFile(res, path.join(PUBLIC_DIR, "host.html"));
     return;
   }
-  if (req.method === "GET" && ["/styles.css", "/screen.js", "/host.js", "/admin-card-list.js", "/game-setup.js", "/favicon.png"].includes(url.pathname)) {
+  if (req.method === "GET" && ["/styles.css", "/screen.js", "/host.js", "/admin-card-list.js", "/game-setup.js", "/neon-tower.css", "/neon-tower.js", "/neon-tower-engine.js", "/favicon.png"].includes(url.pathname)) {
     serveFile(res, path.join(PUBLIC_DIR, url.pathname.slice(1)));
     return;
   }
