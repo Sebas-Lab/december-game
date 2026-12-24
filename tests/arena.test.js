@@ -86,7 +86,9 @@ test('Arena pone el botón bajo el dropdown y mantiene una ruta de regreso priva
   const rowClose = host.indexOf('</div>\n            <div class="time-row">', button);
   assert.ok(mode < button && button < rowClose, 'el botón se renderiza como hijo de la fila del dropdown');
   assert.doesNotMatch(host, /id="arcade-button"/);
+  assert.match(hostJs, /arenaHostUrl\.pathname = "\/arena"/);
   assert.match(hostJs, /window\.location\.pathname\}\$\{window\.location\.search/);
+  assert.match(arenaJs, /const hostPath = `\/arena\?key=/);
   assert.match(arenaJs, /role === 'host' \|\| !role \? returnToHost/);
   assert.match(arenaJs, /const hostSetup = params\.get\('arena'\) === '1' && !params\.has\('join'\)/);
   assert.match(arenaJs, /if \(hostSetup\) \{/);

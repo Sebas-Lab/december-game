@@ -106,7 +106,7 @@ async function showHome() {
       };
       try {
         const created = await api('/api/arena/create', payload, hostToken);
-        const hostPath = `/host?key=${encodeURIComponent(params.get('key') || hostToken)}&arena=1&role=host&room=${encodeURIComponent(created.code)}&token=${encodeURIComponent(created.hostToken)}&back=${encodeURIComponent(returnToHost)}`;
+        const hostPath = `/arena?key=${encodeURIComponent(params.get('key') || hostToken)}&arena=1&role=host&room=${encodeURIComponent(created.code)}&token=${encodeURIComponent(created.hostToken)}&back=${encodeURIComponent(returnToHost)}`;
         location.href = hostPath;
       } catch (error) { errorNode.textContent = error.message; }
     });

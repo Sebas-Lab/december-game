@@ -7,9 +7,10 @@ const startButton = document.querySelector("#start-button");
 const arenaButton = document.querySelector("#arena-button");
 if (arenaButton) {
   const arenaHostUrl = new URL(window.location.href);
+  arenaHostUrl.pathname = "/arena";
   arenaHostUrl.searchParams.set("arena", "1");
   arenaHostUrl.searchParams.set("back", `${window.location.pathname}${window.location.search}`);
-  arenaButton.href = `${window.location.pathname}${arenaHostUrl.search}`;
+  arenaButton.href = `${arenaHostUrl.pathname}${arenaHostUrl.search}`;
 }
 const formError = document.querySelector("#form-error");
 const hostConnection = document.querySelector("#host-connection");

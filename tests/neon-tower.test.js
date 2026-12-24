@@ -197,7 +197,8 @@ test("Neon Tower queda sin botón en el menú y December Arena ocupa su lugar", 
   assert.match(host, /id="arena-button"[^>]*href="\/arena"/);
   const hostScript = fs.readFileSync(path.join(ROOT, "public/host.js"), "utf8");
   assert.match(hostScript, /arenaHostUrl\.searchParams\.set\("arena", "1"\)/);
-  assert.match(hostScript, /arenaButton\.href = `\$\{window\.location\.pathname\}\$\{arenaHostUrl\.search\}`/);
+  assert.match(hostScript, /arenaHostUrl\.pathname = "\/arena"/);
+  assert.match(hostScript, /arenaButton\.href = `\$\{arenaHostUrl\.pathname\}\$\{arenaHostUrl\.search\}`/);
   assert.match(page, /<canvas id="neon-canvas"/);
   assert.match(page, /Volver a jugar/);
   assert.match(script, /addEventListener\("pointerdown"/);
