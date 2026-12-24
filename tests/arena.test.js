@@ -14,11 +14,11 @@ async function freePort() {
   await new Promise((resolve) => server.close(resolve));
   return port;
 }
-async function startServer() {
+async function startServer(extraEnv = {}) {
   const port = await freePort();
   const child = spawn(process.execPath, ['server.js'], {
     cwd: path.resolve(__dirname, '..'),
-    env: { ...process.env, PORT: String(port), PERSIST_DECK_USAGE: 'false', HOST_TOKEN: 'arena-test-host' },
+    env: { ...process.env, PORT: String(port), PERSIST_DECK_USAGE: 'false', HOST_TOKEN: 'arena-test-host', ...extraEnv },
     stdio: 'ignore',
   });
   const base = `http://127.0.0.1:${port}`;
@@ -92,6 +92,7 @@ test('Arena pone el botón bajo el dropdown y mantiene una ruta de regreso priva
   assert.match(arenaJs, /role === 'host' \|\| !role \? returnToHost/);
   assert.match(arenaJs, /const hostSetup = params\.get\('arena'\) === '1' && !params\.has\('join'\)/);
   assert.match(arenaJs, /if \(hostSetup\) \{/);
+  assert.doesNotMatch(arenaJs, /if \(!hostToken\).*Abre December Arena/);
   assert.match(arenaJs, /id="create-room-form"/);
   assert.match(arenaJs, /id="join-room-form"/);
   assert.match(arenaHtml, /id="arena-back"/);
@@ -152,6 +153,16 @@ test('API independiente: TV recibe la pregunta completa, TV y móviles comparten
   assert.deepEqual(outcome.body.results.correct, [players[0].playerId, players[1].playerId]);
   assert.equal(outcome.body.results.incorrectCount, 2);
   assert.equal((await state(base, code, 'player', players[0].playerToken)).body.players[0].score, 1000);
+});
+
+test('Arena permite crear desde la entrada pública del anfitrión sin exigir una clave privada', async (t) => {
+  const { child, base } = await startServer({ PUBLIC_HOST_MODE: 'true' });
+  t.after(() => child.kill());
+  const hostEntry = await fetch(`${base}/arena?arena=1`).then((response) => response.text());
+  assert.match(hostEntry, /id="app"/, 'la URL dedicada sirve la interfaz de Arena, no vuelve a host.html');
+  const created = await request(base, '/api/arena/create', { categoryId: 'hazanas-biblicas', mode: 'points', questionCount: 10, capacity: 4 });
+  assert.equal(created.status, 200, created.body.error);
+  assert.equal((await state(base, created.body.code, 'tv')).body.status, 'lobby');
 });
 
 test('Arena respeta el timeout configurado, rechaza respuestas tardías y reconecta sin duplicar jugadores', () => {

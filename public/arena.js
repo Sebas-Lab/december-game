@@ -95,7 +95,6 @@ async function showHome() {
       const errorNode = document.querySelector('#create-error');
       errorNode.textContent = '';
       const hostToken = hostKeyFromReturnPath();
-      if (!hostToken) { errorNode.textContent = 'Abre December Arena desde el panel privado del anfitrión para crear una sala.'; return; }
       const selectedMode = document.querySelector('#arena-mode').value;
       const payload = {
         categoryId: categorySelect.value,
