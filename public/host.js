@@ -4,8 +4,13 @@ const deckAdminView = document.querySelector("#deck-admin-view");
 const setupForm = document.querySelector("#setup-form");
 setupForm.noValidate = true;
 const startButton = document.querySelector("#start-button");
-const arcadeButton = document.querySelector("#arcade-button");
-if (arcadeButton) arcadeButton.href = `/arcade?back=${encodeURIComponent(`${window.location.pathname}${window.location.search}`)}`;
+const arenaButton = document.querySelector("#arena-button");
+if (arenaButton) {
+  const arenaHostUrl = new URL(window.location.href);
+  arenaHostUrl.searchParams.set("arena", "1");
+  arenaHostUrl.searchParams.set("back", `${window.location.pathname}${window.location.search}`);
+  arenaButton.href = `${window.location.pathname}${arenaHostUrl.search}`;
+}
 const formError = document.querySelector("#form-error");
 const hostConnection = document.querySelector("#host-connection");
 const controlMessage = document.querySelector("#control-message");

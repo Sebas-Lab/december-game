@@ -1,6 +1,6 @@
 # Sonidos Populares
 
-El mazo integra los 68 archivos MP3/M4A disponibles en esta carpeta, cada uno enlazado exactamente una vez. Se conservaron los IDs estables 001–040; sus 15 referencias a archivos retirados o renombrados se actualizaron a los audios que los reemplazan. Se añadieron las tarjetas 041–068. Todos los títulos y respuestas usan estilo de oración (mayúscula inicial y minúsculas después), y la respuesta completa es la que se revela al marcar **Correcto** o **Pasar**.
+El mazo integra los 70 archivos MP3/M4A disponibles en esta carpeta, cada uno enlazado exactamente una vez. Se conservaron los IDs estables 001–040; sus 15 referencias a archivos retirados o renombrados se actualizaron a los audios que los reemplazan. Se añadieron las tarjetas 041–070. Todos los títulos y respuestas usan estilo de oración (mayúscula inicial y minúsculas después), y la respuesta completa es la que se revela al marcar **Correcto** o **Pasar**.
 
 Los nombres se normalizaron a partir de los nombres de archivo, incluyendo correcciones evidentes de escritura como `full_guys` → Fall guys, `interestellar` → Interstellar y `loney_toons` → Looney tunes. No se ha cotejado independientemente cada respuesta escuchando los clips; si algún nombre no corresponde al audio, debe corregirse antes de publicar.
 
@@ -76,3 +76,5 @@ La categoría está habilitada en Todos contra todos: el clip se reproduce compl
 | 066 | `tomba.mp3` | Tomba! |
 | 067 | `tom_y_jerry.mp3` | Tom y jerry |
 | 068 | `transformers.mp3` | Transformers |
+| 069 | `combat_arms.mp3` | Combat arms |
+| 070 | `spiderman.mp3` | Spiderman |

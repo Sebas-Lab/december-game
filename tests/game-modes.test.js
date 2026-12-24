@@ -253,7 +253,7 @@ test("Todos contra todos termina al consumir todas las tarjetas en vez de recicl
   assert.equal(started.status, 200);
   let state = await server.waitForStatus("playing");
   const deck = JSON.parse(fs.readFileSync(path.join(ROOT, "content/decks/sonidos-populares/cards.json"), "utf8"));
-  assert.equal(deck.cards.length, 68);
+  assert.equal(deck.cards.length, 70);
   const visited = [state.audioUrl];
   for (let index = 0; index < deck.cards.length; index++) {
     const passed = await server.action("pass", `sounds-pass-${index}`);
@@ -351,7 +351,7 @@ test("sonidos populares muestra los nombres completos en estilo de oración al r
     "Doctor mario", "El exorcista", "Fiona", "Fall guys", "Game of thrones", "Indiana jones", "Interstellar", "Jimmy neutron",
     "Kung fu panda: hero", "Looney tunes", "Mega man x", "Nintendo wii", "Los padrinos mágicos", "Pueblo lavanda",
     "El señor de los anillos", "Star wars", "Stranger things", "Street fighter", "Superman", "Super smash bros", "Tetris", "Tomba!",
-    "Tom y jerry", "Transformers",
+    "Tom y jerry", "Transformers", "Combat arms", "Spiderman",
   ];
   assert.equal(deck.cards.length, expectedNames.length);
   for (const [index, label] of expectedNames.entries()) {

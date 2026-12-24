@@ -86,6 +86,30 @@
       </section>
     </main>
 
+    <main id="arena-public-view" class="arena-public-view" aria-live="polite" hidden>
+      <div id="arena-public-counters" class="arena-public-counters" hidden><strong id="arena-public-round-counter"></strong><strong id="arena-public-clock"></strong></div>
+      <section class="arena-public-shell">
+        <section id="arena-public-lobby" class="arena-public-lobby" hidden>
+          <strong id="arena-public-code" class="arena-public-code"></strong>
+          <div class="arena-public-invite"><img id="arena-public-qr" alt="Código QR de invitación para jugadores" width="210" height="210"></div>
+          <strong id="arena-public-count" class="arena-public-count"></strong>
+        </section>
+        <section id="arena-public-round" class="arena-public-round" hidden>
+          <h1 id="arena-public-question"></h1>
+          <h2 id="arena-public-answer-heading" hidden>Respuesta correcta</h2>
+          <div id="arena-public-options" class="arena-public-options"></div>
+          <div id="arena-public-round-players" class="arena-public-players" hidden></div>
+        </section>
+        <section id="arena-public-finale" class="arena-public-finale" hidden>
+          <p>PARTIDA TERMINADA</p><h1 id="arena-public-winner"></h1>
+          <table class="arena-public-leaderboard" aria-label="Posiciones finales">
+            <thead><tr><th>Lugar</th><th>Jugador</th><th id="arena-public-score-heading">Puntos</th></tr></thead>
+            <tbody id="arena-public-rankings"></tbody>
+          </table>
+        </section>
+      </section>
+    </main>
+
     <div id="screen-countdown" class="countdown-overlay" role="status" aria-live="assertive" hidden>
       <strong id="screen-countdown-value">3</strong>
       <button id="enable-audio" class="countdown-audio-help" type="button" hidden>Toca para habilitar el sonido</button>

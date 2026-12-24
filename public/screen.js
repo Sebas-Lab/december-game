@@ -34,6 +34,29 @@ const closingPlayerOneName = document.querySelector("#closing-player-one-name");
 const closingPlayerTwoName = document.querySelector("#closing-player-two-name");
 const closingPlayerOneScore = document.querySelector("#closing-player-one-score");
 const closingPlayerTwoScore = document.querySelector("#closing-player-two-score");
+const arenaPublicView = document.querySelector("#arena-public-view");
+const arenaPublicCounters = document.querySelector("#arena-public-counters");
+const arenaPublicRoundCounter = document.querySelector("#arena-public-round-counter");
+const arenaPublicClock = document.querySelector("#arena-public-clock");
+const arenaPublicLobby = document.querySelector("#arena-public-lobby");
+const arenaPublicRound = document.querySelector("#arena-public-round");
+const arenaPublicFinale = document.querySelector("#arena-public-finale");
+const arenaPublicWinner = document.querySelector("#arena-public-winner");
+const arenaPublicScoreHeading = document.querySelector("#arena-public-score-heading");
+const arenaPublicRankings = document.querySelector("#arena-public-rankings");
+const arenaPublicCode = document.querySelector("#arena-public-code");
+const arenaPublicQr = document.querySelector("#arena-public-qr");
+const arenaPublicCount = document.querySelector("#arena-public-count");
+const arenaPublicQuestion = document.querySelector("#arena-public-question");
+const arenaPublicAnswerHeading = document.querySelector("#arena-public-answer-heading");
+const arenaPublicOptions = document.querySelector("#arena-public-options");
+const arenaPublicRoundPlayers = document.querySelector("#arena-public-round-players");
+let arenaRenderedVersion = -1;
+let arenaRenderedCode = null;
+let arenaFinaleKey = null;
+let arenaShowFinale = false;
+let arenaFinaleTimer = null;
+let currentPublicArenaState = null;
 
 const MUSIC_VOLUME = 0.18;
 const DUCKED_MUSIC_VOLUME = 0.055;
@@ -967,12 +990,162 @@ function renderGame(state) {
   renderMatch(state);
 }
 
+function renderArenaParticipants(target, state) {
+  target.replaceChildren();
+  const correct = new Set(state.results?.correct || []);
+  for (const player of state.players || []) {
+    const row = document.createElement("article");
+    const isCorrect = correct.has(player.id);
+    row.className = `arena-public-player ${isCorrect ? "is-correct" : "is-wrong"}`;
+    const name = document.createElement("strong");
+    name.className = "arena-public-player-name";
+    name.textContent = player.name;
+    row.append(name);
+    target.append(row);
+  }
+}
+
+function renderArenaFinale(state) {
+  arenaPublicLobby.hidden = true;
+  arenaPublicRound.hidden = true;
+  arenaPublicFinale.hidden = false;
+  arenaPublicCounters.hidden = true;
+  arenaPublicWinner.textContent = state.winner ? `¡${state.winner} ganó!` : "Resultado final";
+  const showPoints = state.mode === "points";
+  arenaPublicScoreHeading.hidden = !showPoints;
+  const rankedPlayers = [...(state.players || [])].sort((first, second) => {
+    if (showPoints) return Number(second.score || 0) - Number(first.score || 0);
+    return Number(second.active) - Number(first.active);
+  });
+  arenaPublicRankings.replaceChildren();
+  for (const [index, player] of rankedPlayers.entries()) {
+    const row = document.createElement("tr");
+    if (index === 0) row.classList.add("is-first-place");
+    const place = document.createElement("td");
+    place.className = "arena-public-place";
+    place.textContent = `${index + 1}.º`;
+    const name = document.createElement("td");
+    name.className = "arena-public-rank-name";
+    name.textContent = player.name;
+    row.append(place, name);
+    if (showPoints) {
+      const score = document.createElement("td");
+      score.className = "arena-public-rank-score";
+      score.textContent = `${Number(player.score || 0).toLocaleString("es")} pts`;
+      row.append(score);
+    }
+    arenaPublicRankings.append(row);
+  }
+}
+
+function renderArenaPublic(state) {
+  currentPublicArenaState = state;
+  document.body.classList.add("is-arena-public");
+  arenaPublicView.hidden = false;
+  waitingView.hidden = true;
+  gameView.hidden = true;
+  closingView.hidden = true;
+  countdownOverlay.hidden = true;
+  if (state.status === "lobby") {
+    if (arenaFinaleTimer) window.clearTimeout(arenaFinaleTimer);
+    arenaFinaleTimer = null;
+    arenaFinaleKey = null;
+    arenaShowFinale = false;
+    arenaPublicCounters.hidden = true;
+    arenaPublicLobby.hidden = false;
+    arenaPublicRound.hidden = true;
+    arenaPublicFinale.hidden = true;
+    arenaPublicCode.textContent = state.code;
+    arenaPublicCount.textContent = `${state.connectedCount} conectados`;
+    const qrData = encodeURIComponent(state.inviteUrl);
+    arenaPublicQr.src = `https://api.qrserver.com/v1/create-qr-code/?size=240x240&margin=6&data=${qrData}`;
+    arenaRenderedVersion = state.version;
+    arenaRenderedCode = state.code;
+    return;
+  }
+  const finalKey = state.status === "finished" && state.revealed && state.results
+    ? `${state.code}:${state.questionNumber}`
+    : null;
+  if (finalKey && arenaFinaleKey !== finalKey) {
+    if (arenaFinaleTimer) window.clearTimeout(arenaFinaleTimer);
+    arenaFinaleKey = finalKey;
+    arenaShowFinale = false;
+    arenaFinaleTimer = window.setTimeout(() => {
+      arenaShowFinale = true;
+      if (currentPublicArenaState?.code === state.code) renderArenaPublic(currentPublicArenaState);
+    }, 3_500);
+  } else if (!finalKey) {
+    if (arenaFinaleTimer) window.clearTimeout(arenaFinaleTimer);
+    arenaFinaleTimer = null;
+    arenaFinaleKey = null;
+    arenaShowFinale = false;
+  }
+  arenaPublicLobby.hidden = true;
+  if (finalKey && arenaShowFinale) {
+    renderArenaFinale(state);
+    arenaRenderedVersion = state.version;
+    arenaRenderedCode = state.code;
+    return;
+  }
+  arenaPublicFinale.hidden = true;
+  arenaPublicRound.hidden = false;
+  const revealed = Boolean(state.revealed && state.results);
+  arenaPublicCounters.hidden = state.status !== "playing";
+  if (state.status === "playing") {
+    arenaPublicRoundCounter.textContent = state.isTieBreakQuestion
+      ? "DESEMPATE"
+      : `${Math.min(state.questionNumber, state.questionCount)}/${state.questionCount}`;
+    arenaPublicClock.textContent = String(state.secondsLeft);
+  }
+  arenaPublicQuestion.hidden = revealed;
+  arenaPublicQuestion.textContent = state.prompt || "";
+  arenaPublicAnswerHeading.hidden = !revealed;
+  arenaPublicOptions.classList.toggle("is-revealed", revealed);
+  arenaPublicOptions.replaceChildren();
+  const optionColors = ["#5bd4ff", "#ffd35a", "#ff7fbd", "#78e5a2"];
+  const indices = revealed ? [state.correctIndex] : (state.options || []).map((_, index) => index);
+  for (const index of indices) {
+    const option = document.createElement("article");
+    option.className = `arena-public-option${revealed ? " is-correct" : ""}`;
+    option.style.setProperty("--arena-option-color", revealed ? "#78e5a2" : optionColors[index]);
+    const letter = document.createElement("span");
+    letter.className = "arena-public-option-letter";
+    letter.textContent = String.fromCharCode(65 + index);
+    const text = document.createElement("strong");
+    text.textContent = state.options[index];
+    option.append(letter, text);
+    arenaPublicOptions.append(option);
+  }
+  arenaPublicRoundPlayers.hidden = !revealed;
+  if (revealed) renderArenaParticipants(arenaPublicRoundPlayers, state);
+  arenaRenderedVersion = state.version;
+  arenaRenderedCode = state.code;
+}
+
+function leaveArenaPublic() {
+  arenaPublicView.hidden = true;
+  document.body.classList.remove("is-arena-public");
+  if (arenaFinaleTimer) window.clearTimeout(arenaFinaleTimer);
+  arenaFinaleTimer = null;
+  arenaFinaleKey = null;
+  arenaShowFinale = false;
+  currentPublicArenaState = null;
+  arenaRenderedVersion = -1;
+  arenaRenderedCode = null;
+}
+
 async function syncScreen() {
   try {
     const response = await fetch("/api/state", { cache: "no-store" });
     if (!response.ok) throw new Error("No se pudo leer el estado");
     setConnection(true);
-    renderGame(await response.json());
+    const state = await response.json();
+    if (state.arena) {
+      if (state.arena.code !== arenaRenderedCode || state.arena.version !== arenaRenderedVersion) renderArenaPublic(state.arena);
+      return;
+    }
+    leaveArenaPublic();
+    renderGame(state);
   } catch {
     setConnection(false);
   }

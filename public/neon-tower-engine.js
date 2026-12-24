@@ -14,13 +14,13 @@
   ]);
 
   const DEFAULTS = Object.freeze({
-    blockHeight: 25,
-    baseHeight: 34,
+    blockHeight: 32,
+    baseHeight: 44,
     initialWidthRatio: 0.43,
     minInitialWidth: 96,
     maxInitialWidth: 300,
-    sideMargin: 20,
-    dropDistance: 132,
+    sideMargin: 24,
+    dropDistance: 150,
     perfectTolerance: 3.25,
     minimumVisibleWidth: 8,
     citySpeed: 88,
@@ -36,8 +36,19 @@
     atmosphereGravity: 880,
     spaceGravity: 365,
     windMaxAcceleration: 172,
+    cloudWindScale: 0.16,
+    stormWindScale: 1,
+    atmosphereWindScale: 0.42,
     windWaveSlow: 0.18,
     windWaveFast: 0.43,
+    swingFrequency: 1.65,
+    swingMaxTilt: 0.035,
+    citySwingAmplitude: 5,
+    cloudSwingAmplitude: 7,
+    stormSwingAmplitude: 13,
+    atmosphereSwingAmplitude: 9,
+    spaceSwingAmplitude: 5,
+    windSwingBonus: 5,
     cameraFollow: 4.2,
     landingScreenRatio: 0.71,
     bestScoreKey: "december-neon-tower-best-score-v1",
@@ -80,10 +91,25 @@
     const zone = zoneForFloor(floor);
     const wave = Math.sin(elapsed * config.windWaveFast) * 0.64
       + Math.sin(elapsed * config.windWaveSlow + 1.15) * 0.36;
-    if (zone.id === "storm") return wave * config.windMaxAcceleration;
-    if (zone.id === "atmosphere") return wave * config.windMaxAcceleration * 0.15;
-    if (zone.id === "space") return wave * config.windMaxAcceleration * 0.035;
+    if (zone.id === "clouds") return wave * config.windMaxAcceleration * config.cloudWindScale;
+    if (zone.id === "storm") return wave * config.windMaxAcceleration * config.stormWindScale;
+    if (zone.id === "atmosphere") return wave * config.windMaxAcceleration * config.atmosphereWindScale;
     return 0;
+  }
+
+  function swingAmplitudeForFloor(floor, wind, config = DEFAULTS) {
+    const zone = zoneForFloor(floor);
+    const base = {
+      city: config.citySwingAmplitude,
+      clouds: config.cloudSwingAmplitude,
+      storm: config.stormSwingAmplitude,
+      atmosphere: config.atmosphereSwingAmplitude,
+      space: config.spaceSwingAmplitude,
+    }[zone.id];
+    const gustScale = zone.id === "storm" || zone.id === "atmosphere"
+      ? Math.min(1, Math.abs(wind) / Math.max(1, config.windMaxAcceleration))
+      : 0;
+    return base + gustScale * config.windSwingBonus;
   }
 
   function bestFromStorage(storage, config = DEFAULTS) {
@@ -111,8 +137,21 @@
     const right = Math.max(left, game.width - game.config.sideMargin - top.width);
     const nextFloor = game.floor + 1;
     const travelDirection = direction || (nextFloor % 2 === 1 ? 1 : -1);
+    const amplitude = Math.min(swingAmplitudeForFloor(nextFloor, game.windAcceleration, game.config), (right - left) / 2);
+    const carrierLeft = left + amplitude;
+    const carrierRight = right - amplitude;
+    const swingPhase = nextFloor * 0.71 + 0.3;
+    const swingOffset = Math.sin(game.elapsed * game.config.swingFrequency + swingPhase) * amplitude;
+    const carrierX = travelDirection > 0 ? carrierLeft : carrierRight;
     return {
-      x: travelDirection > 0 ? left : right,
+      x: Math.max(left, Math.min(right, carrierX + swingOffset)),
+      carrierX,
+      swingOffset,
+      swingAmplitude: amplitude,
+      swingPhase,
+      tilt: Math.sin(game.elapsed * game.config.swingFrequency + swingPhase) * game.config.swingMaxTilt,
+      releasedTilt: 0,
+      fallTime: 0,
       y: game.topY + game.config.dropDistance,
       width: top.width,
       height: game.config.blockHeight,
@@ -142,6 +181,7 @@
       streak: 0,
       elapsed: 0,
       topY: config.baseHeight,
+      craneMastX: baseX + baseWidth + Math.min(17, Math.max(6, baseWidth * 0.055)) + 24,
       cameraY: 0,
       windAcceleration: 0,
       blocks: [{ x: baseX, y: 0, width: baseWidth, height: config.baseHeight, base: true }],
@@ -156,12 +196,14 @@
     if (!game || game.status !== "playing" || game.active?.phase !== "moving") return false;
     const floor = game.floor + 1;
     const zone = zoneForFloor(floor);
-    const wind = zone.id === "storm" || zone.id === "atmosphere" || zone.id === "space"
+    const wind = zone.id === "clouds" || zone.id === "storm" || zone.id === "atmosphere"
       ? game.windAcceleration
       : 0;
     game.active.phase = "falling";
     game.active.vy = 0;
-    game.active.vx = wind * 0.11;
+    game.active.vx = 0;
+    game.active.fallTime = 0;
+    game.active.releasedTilt = game.active.tilt || 0;
     game.active.dropWind = wind;
     game.lastEvent = { type: "release", floor, wind };
     return true;
@@ -175,8 +217,17 @@
     const overlap = right - left;
     if (overlap <= 0) {
       game.status = "gameover";
+      game.lastEvent = {
+        type: "miss",
+        floor: game.floor + 1,
+        x: active.x,
+        width: active.width,
+        y: active.y,
+        height: active.height,
+        vy: active.vy,
+        tilt: active.tilt || 0,
+      };
       game.active = null;
-      game.lastEvent = { type: "miss", floor: game.floor + 1, x: active.x, width: active.width };
       return game.lastEvent;
     }
 
@@ -241,14 +292,25 @@
     if (active?.phase === "moving") {
       const left = game.config.sideMargin;
       const right = Math.max(left, game.width - game.config.sideMargin - active.width);
-      active.x += active.direction * active.speed * dt;
-      if (active.x >= right) { active.x = right; active.direction = -1; }
-      if (active.x <= left) { active.x = left; active.direction = 1; }
+      const amplitude = Math.min(swingAmplitudeForFloor(nextFloor, game.windAcceleration, game.config), (right - left) / 2);
+      const carrierLeft = left + amplitude;
+      const carrierRight = right - amplitude;
+      active.swingAmplitude = amplitude;
+      active.carrierX += active.direction * active.speed * dt;
+      if (active.carrierX >= carrierRight) { active.carrierX = carrierRight; active.direction = -1; }
+      if (active.carrierX <= carrierLeft) { active.carrierX = carrierLeft; active.direction = 1; }
+      const swing = game.elapsed * game.config.swingFrequency + active.swingPhase;
+      active.swingOffset = Math.sin(swing) * amplitude;
+      active.x = Math.max(left, Math.min(right, active.carrierX + active.swingOffset));
+      active.tilt = Math.sin(swing) * game.config.swingMaxTilt;
     } else if (active?.phase === "falling") {
-      active.vy += gravityForFloor(nextFloor, game.config) * dt;
+      active.fallTime += dt;
+      const gravity = gravityForFloor(nextFloor, game.config);
+      active.y -= active.vy * dt + 0.5 * gravity * dt * dt;
+      active.vy += gravity * dt;
       active.x += active.vx * dt + 0.5 * active.dropWind * dt * dt;
       active.vx += active.dropWind * dt;
-      active.y -= active.vy * dt;
+      active.tilt = active.releasedTilt * Math.exp(-active.fallTime * 2.6);
       if (active.y <= game.topY) return [resolveLanding(game)];
     }
 
@@ -270,9 +332,13 @@
     }
     if (game.active) {
       game.active.x *= scaleX;
+      game.active.carrierX *= scaleX;
+      game.active.swingOffset *= scaleX;
+      game.active.swingAmplitude *= scaleX;
       game.active.width *= scaleX;
       game.active.speed = speedForFloor(game.floor + 1, game.config);
     }
+    game.craneMastX *= scaleX;
     game.width = nextWidth;
     game.height = nextHeight;
     return game;
@@ -289,6 +355,7 @@
     speedForFloor,
     gravityForFloor,
     windForFloor,
+    swingAmplitudeForFloor,
     bestFromStorage,
     saveBestToStorage,
   });

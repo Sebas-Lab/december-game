@@ -477,6 +477,21 @@
       "audioFile": "transformers.mp3",
       "title": "Transformers",
       "answer": "Transformers"
+    },
+    {
+      "id": "sonidos-populares-069",
+      "type": "audio",
+      "audioFile": "combat_arms.mp3",
+      "title": "Combat arms",
+      "answer": "Combat arms"
+    },
+    {
+      "id": "sonidos-populares-070",
+      "type": "audio",
+      "audioFile": "spiderman.mp3",
+      "title": "Spiderman",
+      "answer": "Spiderman",
+      "acceptedAnswers": ["Spider-Man", "Spider Man"]
     }
   ]
 }

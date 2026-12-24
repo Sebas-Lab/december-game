@@ -274,7 +274,7 @@
       "difficultyMode": "fixed",
       "supportsEra": false,
       "progressionStyle": "stepped",
-      "targetCards": 68,
+      "targetCards": 70,
       "shuffleFixed": true,
       "deckFile": "decks/sonidos-populares/cards.json",
       "section": "Música",

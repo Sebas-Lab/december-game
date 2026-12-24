@@ -30,6 +30,7 @@ class FakeElement {
     this.children = [];
     this.dataset = {};
     this.src = "";
+    this.style = { setProperty() {} };
   }
   addEventListener(type, callback) {
     if (!this.listeners.has(type)) this.listeners.set(type, []);
@@ -41,6 +42,7 @@ class FakeElement {
   setAttribute(name, value) { this.attributes.set(name, String(value)); }
   getAttribute(name) { return this.attributes.get(name) ?? (name === "src" ? this.src : null); }
   replaceChildren(...children) { this.children = children; this.textContent = children.map((child) => child.textContent || "").join(""); }
+  append(...children) { this.children.push(...children); this.textContent += children.map((child) => child.textContent || "").join(""); }
   querySelector(selector) { return this.childrenBySelector?.get(selector) || null; }
 }
 
@@ -139,6 +141,7 @@ async function createScreenHarness(initialState) {
     [".connection-text", new FakeElement()],
   ]);
   const document = {
+    body: getElement("body"),
     querySelector: getElement,
     createElement() { return new FakeElement(); },
     createTextNode(text) { const node = new FakeElement(); node.textContent = String(text); return node; },
@@ -839,4 +842,55 @@ test("la pantalla pública no repite los efectos al sondear o recargar y detiene
   assert.equal(music.paused, true, "el final detiene duel_song");
   await screen.poll(finished);
   assert.equal(ending.playRequests, 1, "el estado final repetido no dispara otra vez el sonido");
+});
+
+test("December Arena muestra ronda y reloj, revela nombres en vertical y después publica la tabla final", async () => {
+  const firstPlayer = { id: "p1", name: "Ana", score: 1000, active: true };
+  const secondPlayer = { id: "p2", name: "Beto", score: 2000, active: true };
+  const playing = {
+    status: "waiting", phase: "waiting", version: 0, players: [],
+    arena: {
+      code: "ABCDE", version: 1, status: "playing", mode: "points", questionNumber: 1, questionCount: 10,
+      questionSeconds: 30, secondsLeft: 30, prompt: "¿Quién soy?", options: ["Uno", "Dos", "Tres", "Cuatro"],
+      revealed: false, results: null, players: [firstPlayer, secondPlayer],
+    },
+  };
+  const screen = await createScreenHarness(playing);
+  assert.equal(screen.elements.get("#arena-public-round-counter").textContent, "1/10");
+  assert.equal(screen.elements.get("#arena-public-clock").textContent, "30");
+  assert.equal(screen.elements.get("#arena-public-question").textContent, "¿Quién soy?");
+  assert.equal(screen.elements.get("#arena-public-options").children.length, 4);
+
+  const revealed = {
+    ...playing,
+    arena: {
+      ...playing.arena, version: 2, status: "results", secondsLeft: 0, revealed: true, correctIndex: 1,
+      results: { correct: ["p2"], incorrect: ["p1"], unanswered: [], correctCount: 1, incorrectCount: 1, unansweredCount: 0 },
+      players: [firstPlayer, secondPlayer],
+    },
+  };
+  await screen.poll(revealed);
+  const options = screen.elements.get("#arena-public-options").children;
+  const names = screen.elements.get("#arena-public-round-players").children;
+  assert.equal(options.length, 1, "solo se queda la opción correcta");
+  assert.equal(options[0].children[0].textContent, "B", "la opción conserva su letra original");
+  assert.equal(names.length, 2);
+  assert.deepEqual(names.map((row) => row.children[0].textContent), ["Ana", "Beto"]);
+  assert.equal(names[0].className.includes("is-wrong"), true);
+  assert.equal(names[1].className.includes("is-correct"), true);
+
+  const finished = {
+    ...revealed,
+    arena: {
+      ...revealed.arena, version: 3, status: "finished", winner: "Beto",
+      players: [firstPlayer, secondPlayer],
+    },
+  };
+  await screen.poll(finished);
+  assert.equal(await screen.runTimers(3500), 1, "la pantalla cambia a la tabla tras la revelación final");
+  assert.equal(screen.elements.get("#arena-public-finale").hidden, false);
+  assert.equal(screen.elements.get("#arena-public-winner").textContent, "¡Beto ganó!");
+  const rankings = screen.elements.get("#arena-public-rankings").children;
+  assert.deepEqual(rankings.map((row) => row.children[1].textContent), ["Beto", "Ana"]);
+  assert.deepEqual(rankings.map((row) => row.children[0].textContent), ["1.º", "2.º"]);
 });

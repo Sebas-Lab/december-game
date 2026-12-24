@@ -5,6 +5,7 @@ const os = require("node:os");
 const { randomBytes, timingSafeEqual } = require("node:crypto");
 const { CONTENT_DIR, PUBLIC_DIR, SOUNDS_DIR, loadContent, resolveVerseCard } = require("./lib/content");
 const { cardsAtCurrentDifficulty, isDeckPlayable, shuffledCardsByDifficulty } = require("./lib/game-rules");
+const { ArenaService } = require("./lib/arena");
 
 const PORT = Number(process.env.PORT) || 3000;
 const PUBLIC_HOST_MODE = process.env.PUBLIC_HOST_MODE === "true";
@@ -28,6 +29,7 @@ const START_CUE_MS = Math.min(800, COUNTDOWN_STEP_MS);
 const MEDIA_ROUTE = /^\/media\/(?:[a-zA-Z0-9_-]|%[0-9a-f]{2})+(?:\/(?:[a-zA-Z0-9_-]|%[0-9a-f]{2})+)*\.(?:jpe?g|png|webp)$/i;
 const AUDIO_ROUTE = /^\/audio\/([a-z0-9]+(?:-[a-z0-9]+)*)\/track-(\d{3})\.(mp3|m4a)$/i;
 const content = loadContent();
+const arena = new ArenaService(content);
 
 for (const error of content.errors) console.error(`[contenido] ${error}`);
 
@@ -43,6 +45,20 @@ function hasHostAccess(req, url) {
   const providedBytes = Buffer.from(provided);
   const expectedBytes = Buffer.from(HOST_TOKEN);
   return providedBytes.length === expectedBytes.length && timingSafeEqual(providedBytes, expectedBytes);
+}
+
+function localInviteOrigin(req) {
+  const forwarded = String(req.headers["x-forwarded-proto"] || "").split(",")[0].trim();
+  const protocol = forwarded === "https" || req.socket.encrypted ? "https:" : "http:";
+  const rawHost = String(req.headers.host || `localhost:${PORT}`);
+  const requested = new URL(`${protocol}//${rawHost}`);
+  const localNames = new Set(["localhost", "127.0.0.1", "::1", "[::1]", "0.0.0.0"]);
+  if (!localNames.has(requested.hostname.toLowerCase())) return requested.origin;
+  const configured = String(process.env.ARENA_PUBLIC_HOST || "").trim();
+  const lanHost = configured || Object.values(os.networkInterfaces()).flat().find((entry) => entry && entry.family === "IPv4" && !entry.internal)?.address;
+  if (!lanHost) throw new Error("No se encontró una IP de red local para generar una invitación escaneable desde un celular.");
+  const port = requested.port ? `:${requested.port}` : "";
+  return `${protocol}//${lanHost}${port}`;
 }
 
 function readUsageStore() {
@@ -522,6 +538,7 @@ function publicState() {
     // La respuesta solo se publica durante la breve fase posterior a una resolución.
     revealedAnswer: phase === "revealing" ? gameState.revealedAnswer : null,
     revealOutcome: phase === "revealing" ? gameState.revealOutcome : null,
+    arena: arena.publicSnapshot(),
   };
 }
 
@@ -653,6 +670,36 @@ function readJson(req) {
 const server = http.createServer(async (req, res) => {
   const url = new URL(req.url, `http://${req.headers.host || "localhost"}`);
 
+  if (req.method === "GET" && url.pathname === "/api/arena/decks") {
+    sendJson(res, 200, { categories: arena.listDecks() });
+    return;
+  }
+  if (req.method === "POST" && url.pathname === "/api/arena/create") {
+    if (!hasHostAccess(req, url)) { sendJson(res, 403, { error: "Crea la sala desde el panel privado del anfitrión." }); return; }
+    try {
+      const payload = await readJson(req);
+      sendJson(res, 200, arena.create({ ...payload, inviteOrigin: localInviteOrigin(req) }));
+    } catch (error) { sendJson(res, error.status || 400, { error: error.message }); }
+    return;
+  }
+  if (req.method === "POST" && url.pathname === "/api/arena/join") {
+    try { sendJson(res, 200, arena.join(await readJson(req))); }
+    catch (error) { sendJson(res, error.status || 400, { error: error.message }); }
+    return;
+  }
+  if (req.method === "GET" && url.pathname === "/api/arena/state") {
+    try {
+      sendJson(res, 200, arena.state({ code: url.searchParams.get("code"), role: url.searchParams.get("role"), token: String(req.headers["x-arena-token"] || "") }));
+    } catch (error) { sendJson(res, error.status || 400, { error: error.message }); }
+    return;
+  }
+  if (req.method === "POST" && url.pathname === "/api/arena/action") {
+    try {
+      const payload = await readJson(req);
+      sendJson(res, 200, arena.action({ code: payload.code, token: String(req.headers["x-arena-token"] || ""), payload }));
+    } catch (error) { sendJson(res, error.status || 400, { error: error.message }); }
+    return;
+  }
   if (req.method === "GET" && url.pathname === "/api/state") {
     sendJson(res, 200, publicState());
     return;
@@ -1239,6 +1286,10 @@ const server = http.createServer(async (req, res) => {
     serveFile(res, path.join(PUBLIC_DIR, "screen.html"));
     return;
   }
+  if (req.method === "GET" && url.pathname === "/arena") {
+    serveFile(res, path.join(PUBLIC_DIR, "arena.html"));
+    return;
+  }
   if (req.method === "GET" && url.pathname === "/arcade") {
     serveFile(res, path.join(PUBLIC_DIR, "neon-tower.html"));
     return;
@@ -1249,10 +1300,11 @@ const server = http.createServer(async (req, res) => {
       res.end("Usa el enlace privado del anfitrión que aparece al iniciar el servidor.");
       return;
     }
-    serveFile(res, path.join(PUBLIC_DIR, "host.html"));
+    const hostPage = url.searchParams.get("arena") === "1" ? "arena.html" : "host.html";
+    serveFile(res, path.join(PUBLIC_DIR, hostPage));
     return;
   }
-  if (req.method === "GET" && ["/styles.css", "/screen.js", "/host.js", "/admin-card-list.js", "/game-setup.js", "/neon-tower.css", "/neon-tower.js", "/neon-tower-engine.js", "/favicon.png"].includes(url.pathname)) {
+  if (req.method === "GET" && ["/styles.css", "/screen.js", "/host.js", "/admin-card-list.js", "/game-setup.js", "/neon-tower.css", "/neon-tower.js", "/neon-tower-engine.js", "/arena.css", "/arena.js", "/favicon.png"].includes(url.pathname)) {
     serveFile(res, path.join(PUBLIC_DIR, url.pathname.slice(1)));
     return;
   }

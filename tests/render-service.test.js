@@ -178,11 +178,11 @@ test("Render: las rutas, APIs, mazos, medios y audio funcionan con host público
   assert.equal(soundsCategory?.normalPlayable, false);
   assert.equal(soundsCategory?.testPlayable, false);
   assert.equal(soundsCategory?.freeForAllPlayable, true);
-  assert.equal(soundsCategory?.totalCards, 68);
+  assert.equal(soundsCategory?.totalCards, 70);
   const soundsResponse = await fetch(`${baseUrl}/api/host/decks/sonidos-populares/cards`);
   assert.equal(soundsResponse.status, 200);
   const soundCards = (await soundsResponse.json()).cards;
-  assert.equal(soundCards.length, 68);
+  assert.equal(soundCards.length, 70);
   assert.ok(soundCards.every(card => card.type === "audio" && card.audioFile && card.answer));
 
   const marioCategory = decks.categories.find(item => item.id === "mario-bros");

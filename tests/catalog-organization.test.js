@@ -101,7 +101,7 @@ test("las fusiones preservan contenido y recursos, DC y Marvel quedan completos 
   const marioCategory = catalog.categories.find(item => item.id === "mario-bros");
   const marioDeck = JSON.parse(fs.readFileSync(path.join(ROOT, "content", marioCategory.deckFile), "utf8"));
   assert.equal(marioDeck.cards.length, 60, "Universo Mario Bros integra las 60 imágenes entregadas");
-  for (const [id, count] of [["letra-de-canciones", 80], ["sonidos-populares", 68]]) {
+  for (const [id, count] of [["letra-de-canciones", 80], ["sonidos-populares", 70]]) {
     const category = catalog.categories.find(item => item.id === id);
     const deck = JSON.parse(fs.readFileSync(path.join(ROOT, "content", category.deckFile), "utf8"));
     assert.equal(deck.cards.length, count, `${id} conserva el contenido aportado`);

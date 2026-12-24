@@ -165,8 +165,8 @@ test("las metas solicitadas reutilizan mazos e historiales existentes sin invent
   assert.equal(popularSounds.section, "Música");
   assert.equal(popularSounds.activationPending, undefined);
   assert.equal(popularSounds.gameMode, "free-for-all");
-  assert.equal(popularSounds.targetCards, 68);
-  assert.equal(JSON.parse(fs.readFileSync(path.join(ROOT, "content", popularSounds.deckFile), "utf8")).cards.length, 68, "sonidos integra los 68 clips en Todos contra todos");
+  assert.equal(popularSounds.targetCards, 70);
+  assert.equal(JSON.parse(fs.readFileSync(path.join(ROOT, "content", popularSounds.deckFile), "utf8")).cards.length, 70, "sonidos integra los 70 clips en Todos contra todos");
 });
 
 test("las colas sin dificultad siguen a easy, medium y hard y conservan el orden aprobado", () => {

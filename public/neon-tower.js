@@ -38,6 +38,10 @@
   let previousFrame = 0;
   let previousZone = "city";
   let particles = [];
+  let debrisBlocks = [];
+  let impactTime = 0;
+  let edgeFlashUntil = 0;
+  let audioContext = null;
   let toastTimer = 0;
   let perfectTimer = 0;
   let randomSeed = 271828;
@@ -98,6 +102,9 @@
     storedBest = Engine.bestFromStorage(safeStorage());
     game = Engine.createGame(width, height, { bestScore: storedBest });
     particles = [];
+    debrisBlocks = [];
+    impactTime = 0;
+    edgeFlashUntil = 0;
     previousZone = Engine.zoneForFloor(1).id;
     gameOver.hidden = true;
     updateHud();
@@ -121,10 +128,14 @@
         if (event.leftOverhang > 0) addDebris(event.sourceX, event.landingY, event.leftOverhang, "left");
         if (event.rightOverhang > 0) addDebris(event.sourceRight - event.rightOverhang, event.landingY, event.rightOverhang, "right");
         addSparks(event.x + event.width / 2, event.landingY, event.perfect ? 18 : 8);
+        impactTime = event.perfect ? 0.2 : 0.1;
         if (event.perfect) {
+          edgeFlashUntil = game.elapsed + 0.28;
+          playImpact(true);
           showToast(perfectToast, 850);
           statusElement.textContent = event.bonus ? `¡Perfecto! +${event.points} puntos · bonus de racha +${event.bonus}.` : `¡Perfecto! +${event.points} puntos.`;
         } else {
+          playImpact(false);
           statusElement.textContent = `Bloque colocado · +${event.points} puntos. La torre se estrechó.`;
         }
         updateHud();
@@ -140,6 +151,7 @@
           Engine.saveBestToStorage(safeStorage(), storedBest);
         }
       } else if (event.type === "miss") {
+        addFallingModule(event);
         addSparks(event.x + event.width / 2, game.topY, 28, true);
         finishGame();
       }
@@ -165,20 +177,85 @@
   }
 
   function addDebris(worldX, worldY, width, side) {
-    const count = Math.max(3, Math.min(12, Math.round(width / 6)));
-    for (let index = 0; index < count; index++) {
-      const spread = Math.max(8, width);
-      particles.push({
-        x: worldX + (side === "left" ? -random() * spread : random() * spread),
-        y: worldY,
-        vx: (side === "left" ? -1 : 1) * (26 + random() * 72),
-        vy: -30 - random() * 105,
-        life: 0.55 + random() * 0.35,
-        maxLife: 0.9,
-        size: 2 + random() * 5,
-        color: random() > 0.5 ? "#ffad68" : "#75fff0",
-      });
+    if (width <= 0) return;
+    debrisBlocks.push({
+      x: worldX,
+      y: worldY,
+      width,
+      height: game.config.blockHeight,
+      vx: (side === "left" ? -1 : 1) * (26 + random() * 24),
+      vy: 0,
+      tilt: side === "left" ? -0.045 : 0.045,
+      spin: (side === "left" ? -1 : 1) * (0.5 + random() * 0.35),
+      life: 2.2,
+      maxLife: 2.2,
+      base: false,
+      debris: true,
+    });
+    addSparks(worldX + width / 2, worldY, Math.max(3, Math.min(8, Math.round(width / 8))), true);
+  }
+
+  function addFallingModule(event) {
+    const towerCenter = game.blocks.at(-1).x + game.blocks.at(-1).width / 2;
+    debrisBlocks.push({
+      x: event.x,
+      y: event.y,
+      width: event.width,
+      height: event.height,
+      vx: event.x + event.width / 2 < towerCenter ? -32 : 32,
+      vy: event.vy || 36,
+      tilt: event.tilt || 0,
+      spin: event.x + event.width / 2 < towerCenter ? -0.26 : 0.26,
+      life: 2.4,
+      maxLife: 2.4,
+      base: false,
+      debris: true,
+    });
+  }
+
+  function updateDebris(dt) {
+    for (const block of debrisBlocks) {
+      block.life -= dt;
+      block.vy += 900 * dt;
+      block.y -= block.vy * dt;
+      block.x += block.vx * dt;
+      block.tilt += block.spin * dt;
     }
+    debrisBlocks = debrisBlocks.filter((block) => block.life > 0 && block.width > 0.5);
+    if (debrisBlocks.length > 12) debrisBlocks.splice(0, debrisBlocks.length - 12);
+  }
+
+  function ensureAudio() {
+    if (audioContext) {
+      if (audioContext.state === "suspended") audioContext.resume().catch(() => {});
+      return;
+    }
+    const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+    if (!AudioContextClass) return;
+    try {
+      audioContext = new AudioContextClass();
+      if (audioContext.state === "suspended") audioContext.resume().catch(() => {});
+    } catch { audioContext = null; }
+  }
+
+  function playImpact(perfect) {
+    if (!audioContext || audioContext.state === "closed") return;
+    if (audioContext.state === "suspended") audioContext.resume().catch(() => {});
+    try {
+      const start = audioContext.currentTime;
+      const oscillator = audioContext.createOscillator();
+      const gain = audioContext.createGain();
+      oscillator.type = perfect ? "triangle" : "sine";
+      oscillator.frequency.setValueAtTime(perfect ? 640 : 390, start);
+      oscillator.frequency.exponentialRampToValueAtTime(perfect ? 280 : 210, start + 0.12);
+      gain.gain.setValueAtTime(0.0001, start);
+      gain.gain.exponentialRampToValueAtTime(perfect ? 0.055 : 0.035, start + 0.012);
+      gain.gain.exponentialRampToValueAtTime(0.0001, start + 0.16);
+      oscillator.connect(gain);
+      gain.connect(audioContext.destination);
+      oscillator.start(start);
+      oscillator.stop(start + 0.17);
+    } catch {}
   }
 
   function updateParticles(dt) {
@@ -200,10 +277,11 @@
     const zone = Engine.zoneForFloor(game.floor + 1);
     zoneElement.textContent = zone.name;
     gameRoot.dataset.zone = zone.id;
-    const strength = Math.abs(game.windAcceleration);
-    windPanel.hidden = zone.id !== "storm";
-    windArrow.textContent = strength < 4 ? "↔" : game.windAcceleration >= 0 ? "→" : "←";
-    windArrow.setAttribute("aria-label", strength < 4 ? "Viento en calma" : game.windAcceleration >= 0 ? "Viento hacia la derecha" : "Viento hacia la izquierda");
+    const displayedWind = game.active?.phase === "falling" ? game.active.dropWind : game.windAcceleration;
+    const strength = Math.abs(displayedWind);
+    windPanel.hidden = !["clouds", "storm", "atmosphere"].includes(zone.id);
+    windArrow.textContent = strength < 2 ? "↔" : displayedWind >= 0 ? "→" : "←";
+    windArrow.setAttribute("aria-label", strength < 2 ? "Viento en calma" : displayedWind >= 0 ? "Viento hacia la derecha" : "Viento hacia la izquierda");
     windStrength.textContent = `${Math.round(Math.min(100, strength / game.config.windMaxAcceleration * 100))}%`;
     zoneDot.style.background = currentPalette(game.floor + 1).glow;
     zoneDot.style.boxShadow = `0 0 10px ${currentPalette(game.floor + 1).glow}`;
@@ -220,6 +298,7 @@
 
   function release() {
     if (!game || game.status !== "playing") return;
+    ensureAudio();
     if (Engine.releaseBlock(game)) statusElement.textContent = "¡Bloque soltado! Ajusta el siguiente al ritmo.";
   }
 
@@ -367,34 +446,312 @@
     return height - 70 - worldY + game.cameraY;
   }
 
-  function drawBlock(block, palette, active = false) {
+  function polygon(points, fill, stroke, lineWidth = 1) {
+    context.beginPath();
+    context.moveTo(points[0][0], points[0][1]);
+    for (let index = 1; index < points.length; index++) context.lineTo(points[index][0], points[index][1]);
+    context.closePath();
+    context.fillStyle = fill;
+    context.fill();
+    if (stroke) {
+      context.strokeStyle = stroke;
+      context.lineWidth = lineWidth;
+      context.stroke();
+    }
+  }
+
+  function drawSolidPrism(x, bottom, width, height, depthX, depthY, palette) {
+    const top = bottom - height;
+    polygon([[x + width, top], [x + width + depthX, top - depthY], [x + width + depthX, bottom - depthY], [x + width, bottom]], "#111a2d", "#5b7693", 1);
+    polygon([[x, top], [x + depthX, top - depthY], [x + width + depthX, top - depthY], [x + width, top]], "#35445b", palette.glow, 1);
+    polygon([[x, top], [x + width, top], [x + width, bottom], [x, bottom]], "#26364b", "#7890a5", 1);
+  }
+
+  function drawFoundation(palette) {
+    const base = game.blocks.find((block) => block.base);
+    if (!base) return;
+    const width = canvas.clientWidth;
+    const height = canvas.clientHeight;
+    const ground = worldBottomToScreen(0, height);
+    if (ground > height + 24 || ground < -20) return;
+    context.save();
+    const terrain = context.createLinearGradient(0, ground - 2, 0, height);
+    terrain.addColorStop(0, "#1b2530");
+    terrain.addColorStop(1, "#080d18");
+    polygon([[0, ground + 9], [width * 0.22, ground - 3], [width * 0.78, ground - 3], [width, ground + 11], [width, height], [0, height]], terrain, null);
+    context.strokeStyle = "#66efdb55";
+    context.lineWidth = 1;
+    context.beginPath();
+    context.moveTo(0, ground + 9);
+    context.lineTo(width * 0.22, ground - 3);
+    context.lineTo(width * 0.78, ground - 3);
+    context.lineTo(width, ground + 11);
+    context.stroke();
+    const slabWidth = Math.min(width - 20, base.width + 94);
+    const slabX = Math.max(10, Math.min(width - slabWidth - 10, base.x - (slabWidth - base.width) / 2));
+    drawSolidPrism(slabX, ground + 18, slabWidth, 18, 19, 9, palette);
+    context.fillStyle = "#0b1322";
+    context.fillRect(slabX + 9, ground + 12, slabWidth - 18, 5);
+    context.fillStyle = "#ffcf71";
+    context.shadowColor = "#ffb858";
+    context.shadowBlur = 9;
+    context.fillRect(slabX + 8, ground + 8, 5, 4);
+    context.fillRect(slabX + slabWidth - 13, ground + 8, 5, 4);
+    context.shadowBlur = 0;
+    context.strokeStyle = "#a9b9c966";
+    context.lineWidth = 2;
+    for (const side of [slabX + 19, slabX + slabWidth - 19]) {
+      context.beginPath();
+      context.moveTo(side, ground + 18);
+      context.lineTo(side, ground + 38);
+      context.stroke();
+    }
+    for (let index = 0; index < 5; index++) {
+      const x = slabX + 24 + index * (slabWidth - 48) / 4;
+      context.fillStyle = index % 2 ? "#54ecdc" : "#ffc76c";
+      context.globalAlpha = 0.52 + 0.3 * Math.sin(game.elapsed * 2.3 + index);
+      context.fillRect(x, ground + 26, 3, 2);
+    }
+    context.restore();
+  }
+
+  function drawCrane(palette) {
+    const active = game.active;
+    const width = canvas.clientWidth;
+    const height = canvas.clientHeight;
+    const landingY = worldBottomToScreen(game.topY, height);
+    const mastX = game.craneMastX;
+    const boomY = Math.max(34, landingY - game.config.dropDistance - game.config.blockHeight - 82);
+    const mastTop = boomY - 27;
+    const groundY = worldBottomToScreen(0, height);
+    const mastEnd = Math.min(groundY, height + 42);
+    const leftTip = 9;
+    const rightTip = width - 12;
+    const stroke = (x1, y1, x2, y2, color, lineWidth, alpha = 1) => {
+      context.globalAlpha = alpha;
+      context.strokeStyle = color;
+      context.lineWidth = lineWidth;
+      context.beginPath();
+      context.moveTo(x1, y1);
+      context.lineTo(x2, y2);
+      context.stroke();
+    };
+    context.save();
+    context.lineCap = "square";
+    context.lineJoin = "round";
+    // Continuous tower mast: it reaches the real ground at low height and keeps running below the viewport as the camera climbs.
+    stroke(mastX - 10, mastTop + 14, mastX - 10, mastEnd, "#101a2c", 6);
+    stroke(mastX + 10, mastTop + 14, mastX + 10, mastEnd, "#101a2c", 6);
+    stroke(mastX - 10, mastTop + 14, mastX - 10, mastEnd, palette.glow, 1.2, 0.72);
+    stroke(mastX + 10, mastTop + 14, mastX + 10, mastEnd, palette.glow, 1.2, 0.72);
+    for (let y = mastTop + 19; y < mastEnd; y += 25) {
+      const next = Math.min(mastEnd, y + 25);
+      stroke(mastX - 9, y, mastX + 9, next, "#86a4bb", 1.4, 0.7);
+      stroke(mastX + 9, y, mastX - 9, next, "#86a4bb", 1.4, 0.7);
+      if (next < height + 2 || groundY <= height + 2) stroke(mastX - 10, next, mastX + 10, next, "#101a2c", 3.5);
+    }
+    if (groundY <= height + 24) {
+      stroke(mastX - 19, groundY + 2, mastX + 19, groundY + 2, "#b2c2cb", 3, 0.86);
+      stroke(mastX - 17, groundY + 7, mastX + 17, groundY + 7, palette.glow, 1.6, 0.82);
+      context.fillStyle = "#ffc66c";
+      context.shadowColor = "#ffb858";
+      context.shadowBlur = 8;
+      context.fillRect(mastX - 15, groundY - 2, 4, 4);
+      context.fillRect(mastX + 11, groundY - 2, 4, 4);
+      context.shadowBlur = 0;
+    }
+    // Jib and counter-jib, with a readable industrial truss silhouette.
+    stroke(leftTip, boomY + 5, rightTip, boomY + 5, "#0b1424", 8);
+    stroke(leftTip, boomY + 5, rightTip, boomY + 5, "#8196a9", 2, 0.92);
+    stroke(leftTip, boomY + 16, rightTip, boomY + 16, "#0b1424", 6);
+    stroke(leftTip, boomY + 16, rightTip, boomY + 16, palette.glow, 1.1, 0.62);
+    for (let x = leftTip + 16; x < rightTip - 8; x += 24) {
+      const endX = Math.min(rightTip, x + 24);
+      stroke(x, boomY + 6, endX, boomY + 15, "#8ea4b8", 1.2, 0.72);
+      stroke(x, boomY + 15, endX, boomY + 6, "#8ea4b8", 1.2, 0.72);
+    }
+    stroke(mastX, mastTop + 14, leftTip + 4, boomY + 5, "#afc1ce", 2, 0.74);
+    stroke(mastX, mastTop + 14, rightTip - 4, boomY + 5, "#afc1ce", 2, 0.74);
+    // Counterweight and signal beacons.
+    polygon([[mastX + 13, boomY + 5], [Math.min(rightTip - 4, mastX + 48), boomY + 5], [Math.min(rightTip - 4, mastX + 48), boomY + 17], [mastX + 13, boomY + 17]], "#263348", "#8296a8", 1);
+    const beaconPulse = 0.55 + Math.sin(game.elapsed * 3.1) * 0.25;
+    context.globalAlpha = beaconPulse;
+    context.shadowColor = "#ff856d";
+    context.shadowBlur = 8;
+    context.fillStyle = "#ff8b72";
+    context.beginPath();
+    context.arc(leftTip + 4, boomY + 3, 2.5, 0, Math.PI * 2);
+    context.arc(rightTip - 4, boomY + 3, 2.5, 0, Math.PI * 2);
+    context.fill();
+    context.shadowBlur = 0;
+    // The trolley follows the carrier; the suspended module follows the pendulum swing.
+    const trolleyX = active ? active.carrierX + active.width / 2 : game.lastEvent?.x + (game.lastEvent?.width || 0) / 2 || mastX - 45;
+    const safeTrolleyX = Math.max(leftTip + 10, Math.min(rightTip - 10, trolleyX));
+    context.globalAlpha = 1;
+    context.fillStyle = "#18273b";
+    context.strokeStyle = palette.glow;
+    context.lineWidth = 1.3;
+    roundedRect(context, safeTrolleyX - 9, boomY + 5, 18, 12, 3);
+    context.fill();
+    context.stroke();
+    context.fillStyle = "#a9fff1";
+    for (const wheelX of [safeTrolleyX - 5, safeTrolleyX + 5]) {
+      context.beginPath();
+      context.arc(wheelX, boomY + 4, 2.2, 0, Math.PI * 2);
+      context.fill();
+    }
+    if (active?.phase === "moving") {
+      const cableX = active.x + active.width / 2;
+      const blockTop = worldBottomToScreen(active.y, height) - active.height + 2;
+      const cableEndY = Math.max(boomY + 21, blockTop - 4);
+      const wind = game.windAcceleration;
+      const windBow = Math.max(-12, Math.min(12, wind / game.config.windMaxAcceleration * 12));
+      const cableMidX = (safeTrolleyX + cableX) / 2 + windBow;
+      const cableMidY = (boomY + 17 + cableEndY) / 2;
+      const drawCable = (color, lineWidth, alpha) => {
+        context.globalAlpha = alpha;
+        context.strokeStyle = color;
+        context.lineWidth = lineWidth;
+        context.beginPath();
+        context.moveTo(safeTrolleyX, boomY + 17);
+        context.quadraticCurveTo(cableMidX, cableMidY, cableX, cableEndY);
+        context.stroke();
+      };
+      drawCable("#d1e5e9", 2, 0.92);
+      drawCable(palette.glow, 0.8, 0.85);
+      context.strokeStyle = "#ffe28d";
+      context.lineWidth = 2;
+      context.beginPath();
+      context.moveTo(cableX, cableEndY - 1);
+      context.lineTo(cableX, cableEndY + 5);
+      context.quadraticCurveTo(cableX + 5, cableEndY + 7, cableX + 4, cableEndY + 2);
+      context.stroke();
+    }
+    context.restore();
+  }
+
+  function drawWindGuide(palette) {
+    const active = game.active;
+    if (active?.phase !== "moving") return;
+    const wind = game.windAcceleration;
+    if (Math.abs(wind) < 0.65) return;
+    const height = canvas.clientHeight;
+    const gravity = Engine.gravityForFloor(game.floor + 1, game.config);
+    const fallTime = Math.sqrt((2 * game.config.dropDistance) / gravity);
+    const predictedDrift = 0.5 * wind * fallTime * fallTime;
+    const startX = active.x + active.width / 2;
+    const startY = worldBottomToScreen(active.y, height) - active.height / 2;
+    const landingY = worldBottomToScreen(game.topY, height);
+    const endX = startX + predictedDrift;
+    const endY = landingY - active.height / 2;
+    const strength = Math.min(1, Math.abs(wind) / game.config.windMaxAcceleration);
+    const direction = Math.sign(wind) || 1;
+    const accent = wind > 0 ? "#8ff8ef" : "#b9a4ff";
+    context.save();
+    context.globalAlpha = 0.13 + strength * 0.27;
+    context.strokeStyle = accent;
+    context.lineWidth = 1.5;
+    context.setLineDash([3, 5]);
+    context.beginPath();
+    context.moveTo(startX, startY);
+    context.quadraticCurveTo(startX + predictedDrift * 0.48, (startY + endY) / 2, endX, endY);
+    context.stroke();
+    context.setLineDash([4, 4]);
+    context.strokeRect(endX - active.width / 2, landingY - active.height, active.width, active.height);
+    context.setLineDash([]);
+    // A short animated arrow beside the load teaches the horizontal drift before release.
+    const pulse = 1 + Math.sin(game.elapsed * 4.2) * 0.12;
+    const arrowLength = (15 + strength * 17) * pulse;
+    let arrowStart = direction > 0 ? active.x + active.width + 7 : active.x - 7;
+    let arrowEnd = arrowStart + direction * arrowLength;
+    const margin = 8;
+    if (arrowEnd > canvas.clientWidth - margin) {
+      arrowStart = active.x + active.width - 27;
+      arrowEnd = arrowStart + direction * arrowLength;
+    } else if (arrowEnd < margin) {
+      arrowStart = active.x + 27;
+      arrowEnd = arrowStart + direction * arrowLength;
+    }
+    const arrowY = startY;
+    context.globalAlpha = 0.56 + strength * 0.36;
+    context.strokeStyle = accent;
+    context.fillStyle = accent;
+    context.lineWidth = 2.3;
+    context.shadowColor = accent;
+    context.shadowBlur = 8;
+    context.beginPath();
+    context.moveTo(arrowStart, arrowY);
+    context.lineTo(arrowEnd, arrowY);
+    context.moveTo(arrowEnd - direction * 6, arrowY - 4);
+    context.lineTo(arrowEnd, arrowY);
+    context.lineTo(arrowEnd - direction * 6, arrowY + 4);
+    context.stroke();
+    context.restore();
+  }
+
+  function drawBlock(block, palette, active = false, opacity = 1) {
     const width = block.width;
     const height = block.height;
     const bottom = worldBottomToScreen(block.y, canvas.clientHeight);
-    const x = block.x;
-    const y = bottom - height;
-    if (y > canvas.clientHeight + 30 || bottom < -40 || width <= 0) return;
+    const top = bottom - height;
+    const depthX = Math.min(17, Math.max(6, width * 0.055));
+    const depthY = depthX * 0.52;
+    if (top - depthY > canvas.clientHeight + 34 || bottom < -depthY - 35 || width <= 0.5) return;
+    const centerX = block.x + width / 2;
+    const tilt = active || block.debris ? block.tilt || 0 : 0;
     context.save();
-    const small = width < 22;
-    context.shadowColor = palette.glow;
-    context.shadowBlur = active ? 19 : block.base ? 11 : 13;
-    context.fillStyle = active ? "#242548" : block.base ? "#141b39" : "#10172f";
-    context.strokeStyle = palette.glow;
-    context.lineWidth = active ? 2 : 1.5;
-    roundedRect(context, x, y, width, height, small ? 2 : 5);
-    context.fill();
-    context.stroke();
+    context.globalAlpha = opacity;
+    context.translate(centerX, bottom);
+    context.rotate(tilt);
+    const x = -width / 2;
+    const right = x + width;
+    const y = -height;
+    const flash = block.floor === game.floor && game.elapsed < edgeFlashUntil;
+    const front = context.createLinearGradient(x, y, right, 0);
+    front.addColorStop(0, block.base ? "#263a50" : active ? "#34466a" : "#1b2c46");
+    front.addColorStop(0.52, active ? "#202f4f" : "#15243b");
+    front.addColorStop(1, "#10192d");
+    context.shadowColor = active ? palette.glow : flash ? "#f5fff5" : palette.glow;
+    context.shadowBlur = active ? 13 : flash ? 16 : 5;
+    polygon([[right, y], [right + depthX, y - depthY], [right + depthX, -depthY], [right, 0]], "#0c1428", "#617b98", active ? 1.4 : 0.8);
+    polygon([[x, y], [x + depthX, y - depthY], [right + depthX, y - depthY], [right, y]], active ? "#465878" : "#34445d", palette.glow, active ? 1.5 : 0.9);
+    polygon([[x, y], [right, y], [right, 0], [x, 0]], front, flash ? "#f1fff4" : palette.glow, active || flash ? 2 : 1.1);
     context.shadowBlur = 0;
+    const small = width < 30;
     if (!small) {
-      const windowWidth = Math.max(3, Math.min(8, width / 16));
-      const gap = Math.max(5, Math.min(13, width / 10));
-      const count = Math.max(1, Math.min(20, Math.floor((width - 18) / gap)));
-      context.fillStyle = active ? "#b9fff2" : block.perfect ? "#99fff0" : "#68deea";
-      context.globalAlpha = active ? 0.82 : 0.48;
-      for (let index = 0; index < count; index++) {
-        const windowX = x + 10 + index * gap;
-        if (windowX + windowWidth < x + width - 4) context.fillRect(windowX, y + 7, windowWidth, Math.max(3, height - 14));
+      // Structural columns are repeated at the same facade positions on every floor.
+      const columnWidth = Math.min(4.2, Math.max(2.2, width * 0.025));
+      context.fillStyle = "#7293a4";
+      context.globalAlpha = opacity * (active ? 0.88 : 0.72);
+      context.fillRect(x + 5, y + 3, columnWidth, Math.max(1, height - 5));
+      if (width > 2 * columnWidth + 15) context.fillRect(right - 5 - columnWidth, y + 3, columnWidth, Math.max(1, height - 5));
+      context.fillStyle = palette.glow;
+      context.globalAlpha = opacity * 0.38;
+      context.fillRect(x + 5 + columnWidth, y + 4, 1, Math.max(1, height - 7));
+      if (width > 2 * columnWidth + 15) context.fillRect(right - 6, y + 4, 1, Math.max(1, height - 7));
+      const available = Math.max(0, width - 28);
+      const count = Math.max(1, Math.min(11, Math.floor(available / 19)));
+      const spacing = available / (count + 1);
+      const windowWidth = Math.min(9, Math.max(4, spacing * 0.5));
+      const windowHeight = Math.min(14, Math.max(8, height * 0.42));
+      const windowY = y + (height - windowHeight) / 2;
+      context.globalAlpha = opacity * (active ? 0.96 : 0.78);
+      for (let index = 1; index <= count; index++) {
+        const windowX = x + 14 + spacing * index - windowWidth / 2;
+        context.fillStyle = (index + (block.floor || 0)) % 5 === 0 ? "#ffe09a" : active ? "#bdfff5" : "#71e9e0";
+        context.shadowColor = context.fillStyle;
+        context.shadowBlur = active ? 7 : 3;
+        context.fillRect(windowX, windowY, windowWidth, windowHeight);
+        context.shadowBlur = 0;
+        context.fillStyle = "#13233b";
+        context.fillRect(windowX + 1, windowY + windowHeight * 0.55, Math.max(1, windowWidth - 2), 1);
       }
+      context.globalAlpha = opacity * 0.9;
+      context.fillStyle = "#0c172b";
+      context.fillRect(x, -4, width, 4);
+      context.fillStyle = flash ? "#f7fff6" : palette.glow;
+      context.globalAlpha = opacity * (flash ? 1 : 0.58);
+      context.fillRect(x, -2, width, 1.5);
     }
     context.restore();
   }
@@ -404,17 +761,25 @@
     const top = game.blocks[game.blocks.length - 1];
     const topScreen = worldBottomToScreen(game.topY, height);
     context.save();
+    if (impactTime > 0) context.translate(0, Math.sin(impactTime * 72) * impactTime * 5);
     context.strokeStyle = palette.glow;
-    context.globalAlpha = 0.42;
+    context.globalAlpha = 0.58;
     context.shadowColor = palette.glow;
-    context.shadowBlur = 8;
+    context.shadowBlur = 9;
     context.beginPath();
-    context.moveTo(top.x - 14, topScreen);
-    context.lineTo(top.x + top.width + 14, topScreen);
+    context.moveTo(top.x - 9, topScreen);
+    context.lineTo(top.x + top.width + 9, topScreen);
     context.stroke();
-    context.restore();
     for (const block of game.blocks) drawBlock(block, palette);
     if (game.active) drawBlock(game.active, palette, true);
+    context.restore();
+  }
+
+  function drawFallingDebris(palette) {
+    for (const block of debrisBlocks) {
+      const alpha = Math.min(1, block.life / Math.min(0.7, block.maxLife));
+      drawBlock(block, palette, false, alpha);
+    }
   }
 
   function drawParticles(palette) {
@@ -440,11 +805,11 @@
     drawSky(palette, width, height);
     const cloudBlend = Math.max(0, Math.min(1, (game.floor + 1 - 4) / 3));
     const stormBlend = Math.max(0, Math.min(1, (game.floor + 1 - 9) / 3));
-    const spaceBlend = Math.max(0, Math.min(1, (game.floor + 1 - 18) / 4));
+    const spaceBlend = Math.max(0, Math.min(1, (game.floor + 1 - 18) / 3));
     drawStars(width, height, Math.max(0, Math.min(1, (game.floor + 1 - 13) / 7)));
     drawCity(width, height, 1 - cloudBlend * 0.45 - spaceBlend * 0.55);
-    drawClouds(width, height, cloudBlend * (1 - spaceBlend * 0.5));
-    drawClouds(width, height, cloudBlend * 0.42, true);
+    drawClouds(width, height, cloudBlend * (1 - spaceBlend));
+    drawClouds(width, height, cloudBlend * (1 - spaceBlend) * 0.42, true);
     drawRain(width, height, stormBlend * (1 - spaceBlend));
     if (game.floor + 1 >= 15) {
       context.save();
@@ -471,7 +836,11 @@
       context.stroke();
     }
     context.restore();
+    drawFoundation(palette);
+    drawCrane(palette);
     drawTower(palette);
+    drawWindGuide(palette);
+    drawFallingDebris(palette);
     drawParticles(palette);
   }
 
@@ -481,10 +850,12 @@
     previousFrame = timestamp;
     if (game?.status === "playing") {
       const events = Engine.stepGame(game, delta);
-      updateParticles(delta);
       handleEvents(events);
       updateHud();
-    } else updateParticles(delta);
+    }
+    updateParticles(delta);
+    updateDebris(delta);
+    impactTime = Math.max(0, impactTime - delta);
     draw();
     window.requestAnimationFrame(frame);
   }

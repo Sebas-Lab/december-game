@@ -54,10 +54,10 @@ async function startServer(t) {
 
 const AUDIO_DECKS = [
   { id: "letra-de-canciones", file: "canciones", count: 80 },
-  { id: "sonidos-populares", file: "sonidos-populares", count: 68 },
+  { id: "sonidos-populares", file: "sonidos-populares", count: 70 },
 ];
 
-test("Canciones y Sonidos Populares enlazan 148 MP3/M4A existentes con títulos y respuestas coherentes", () => {
+test("Canciones y Sonidos Populares enlazan 150 MP3/M4A existentes con títulos y respuestas coherentes", () => {
   const catalog = JSON.parse(fs.readFileSync(path.join(ROOT, "content/catalog.json"), "utf8"));
   let total = 0;
   for (const expected of AUDIO_DECKS) {
@@ -95,7 +95,7 @@ test("Canciones y Sonidos Populares enlazan 148 MP3/M4A existentes con títulos 
     }
     total += deck.cards.length;
   }
-  assert.equal(total, 148);
+  assert.equal(total, 150);
 });
 
 test("los M4A de Sonidos Populares se sirven con MIME correcto en rutas neutrales", { timeout: 20_000 }, async (t) => {

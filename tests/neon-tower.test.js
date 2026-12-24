@@ -87,6 +87,47 @@ test("Neon Tower: las cinco zonas tienen límites definidos y gravedad espacial 
   assert.equal(Engine.speedForFloor(200), Engine.DEFAULTS.maxSpeed);
 });
 
+test("Neon Tower: los ambientes escalan viento desde calma en ciudad hasta tormenta y ráfagas atmosféricas", () => {
+  const sampleTime = 6;
+  const city = Engine.windForFloor(1, sampleTime);
+  const clouds = Engine.windForFloor(5, sampleTime);
+  const storm = Engine.windForFloor(10, sampleTime);
+  const atmosphere = Engine.windForFloor(15, sampleTime);
+  const space = Engine.windForFloor(20, sampleTime);
+  assert.equal(city, 0);
+  assert.ok(Math.abs(clouds) > 0);
+  assert.ok(Math.abs(storm) > Math.abs(clouds));
+  assert.ok(Math.abs(atmosphere) > Math.abs(clouds));
+  assert.equal(space, 0);
+  const cloudsGame = Engine.createGame(520, 720);
+  cloudsGame.floor = 4;
+  cloudsGame.windAcceleration = clouds;
+  assert.equal(Engine.releaseBlock(cloudsGame), true);
+  assert.equal(cloudsGame.active.dropWind, clouds);
+});
+
+test("Neon Tower: viento hacia ambos lados desplaza el módulo durante la caída y sin viento cae verticalmente", () => {
+  function fallSourceX(wind) {
+    const game = Engine.createGame(520, 720);
+    const startX = game.blocks[0].x;
+    game.floor = 9; // El siguiente módulo pertenece a Tormenta; la base sirve de superficie de prueba.
+    game.active.x = startX;
+    game.active.speed = 0;
+    game.windAcceleration = wind;
+    assert.equal(Engine.releaseBlock(game), true);
+    let landing;
+    for (let index = 0; index < 100 && !landing; index++) landing = Engine.stepGame(game, 0.05)[0];
+    assert.equal(landing?.type, "placed");
+    return { startX, event: landing };
+  }
+  const right = fallSourceX(90);
+  const left = fallSourceX(-90);
+  const calm = fallSourceX(0);
+  assert.ok(right.event.sourceX > right.startX);
+  assert.ok(left.event.sourceX < left.startX);
+  assert.equal(calm.event.sourceX, calm.startX);
+});
+
 test("Neon Tower: el viento afecta la caída pero queda fijado al soltar el bloque", () => {
   const withWind = Engine.createGame(520, 720);
   withWind.floor = 9;
@@ -103,6 +144,37 @@ test("Neon Tower: el viento afecta la caída pero queda fijado al soltar el bloq
   assert.ok(withWind.active.x > 190, "el bloque deriva en la dirección del viento capturado");
 });
 
+test("Neon Tower: el mástil mantiene su anclaje horizontal mientras sube la torre y escala con el viewport", () => {
+  const game = Engine.createGame(390, 650);
+  const anchor = game.craneMastX;
+  for (let floor = 0; floor < 12; floor++) {
+    lineUpForPerfect(game);
+    assert.equal(finishFall(game)[0].perfect, true);
+    assert.equal(game.craneMastX, anchor);
+  }
+  Engine.resizeGame(game, 780, 900);
+  assert.ok(Math.abs(game.craneMastX - anchor * 2) < 1e-9);
+});
+
+test("Neon Tower: el módulo oscila con el carro, limita la inclinación y se libera desde la posición visible", () => {
+  const game = Engine.createGame(600, 760);
+  game.active.speed = 0;
+  game.active.carrierX = 245;
+  const positions = [];
+  for (let index = 0; index < 40; index++) {
+    Engine.stepGame(game, 0.05);
+    positions.push(game.active.x);
+    assert.ok(Math.abs(game.active.x - (game.active.carrierX + game.active.swingOffset)) < 1e-9);
+    assert.ok(Math.abs(game.active.tilt) <= game.config.swingMaxTilt);
+  }
+  assert.ok(Math.max(...positions) - Math.min(...positions) > 3);
+  const visibleX = game.active.x;
+  assert.equal(Engine.releaseBlock(game), true);
+  assert.equal(game.active.x, visibleX, "soltar no cambia la posición que el jugador veía");
+  assert.equal(game.active.phase, "falling");
+  assert.ok(Engine.swingAmplitudeForFloor(10, 160) > Engine.swingAmplitudeForFloor(1, 0));
+});
+
 test("Neon Tower: el récord se lee y guarda sin depender de almacenamiento disponible", () => {
   const values = new Map();
   const storage = {
@@ -116,16 +188,29 @@ test("Neon Tower: el récord se lee y guarda sin depender de almacenamiento disp
   assert.equal(Engine.saveBestToStorage({ setItem() { throw new Error("bloqueado"); } }, 200), false);
 });
 
-test("Neon Tower: la página ofrece Canvas, controles y el acceso único desde el menú existente", () => {
+test("Neon Tower queda sin botón en el menú y December Arena ocupa su lugar", () => {
   const host = fs.readFileSync(path.join(ROOT, "public/host.html"), "utf8");
   const page = fs.readFileSync(path.join(ROOT, "public/neon-tower.html"), "utf8");
   const script = fs.readFileSync(path.join(ROOT, "public/neon-tower.js"), "utf8");
   const styles = fs.readFileSync(path.join(ROOT, "public/neon-tower.css"), "utf8");
-  assert.equal((host.match(/id="arcade-button"/g) || []).length, 1);
-  assert.match(host, /id="arcade-button"[^>]*href="\/arcade"/);
+  assert.equal((host.match(/id="arcade-button"/g) || []).length, 0);
+  assert.match(host, /id="arena-button"[^>]*href="\/arena"/);
+  const hostScript = fs.readFileSync(path.join(ROOT, "public/host.js"), "utf8");
+  assert.match(hostScript, /arenaHostUrl\.searchParams\.set\("arena", "1"\)/);
+  assert.match(hostScript, /arenaButton\.href = `\$\{window\.location\.pathname\}\$\{arenaHostUrl\.search\}`/);
   assert.match(page, /<canvas id="neon-canvas"/);
   assert.match(page, /Volver a jugar/);
   assert.match(script, /addEventListener\("pointerdown"/);
   assert.match(script, /event\.code !== "Space"/);
+  assert.match(script, /function drawSolidPrism/);
+  assert.match(script, /function drawFoundation/);
+  assert.match(script, /function drawCrane/);
+  assert.match(script, /game\.craneMastX/);
+  assert.match(script, /Math\.min\(groundY, height \+ 42\)/);
+  assert.match(script, /function drawWindGuide/);
+  assert.match(script, /setLineDash/);
+  assert.match(script, /context\.rotate\(tilt\)/);
+  assert.match(script, /function drawFallingDebris/);
+  assert.match(script, /requestAnimationFrame\(frame\)/);
   assert.match(styles, /touch-action:\s*none/);
 });
