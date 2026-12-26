@@ -26,6 +26,55 @@
       </div>
     </main>
 
+    <main id="mode-preview-view" class="mode-preview-view" data-mode="" aria-live="polite" hidden>
+      <div class="mode-preview-frame">
+        <header class="mode-preview-heading">
+          <p id="mode-preview-kicker" class="mode-preview-kicker">SELECCIÓN DE MODO</p>
+          <h1 id="mode-preview-title"></h1>
+          <p id="mode-preview-subtitle" class="mode-preview-subtitle"></p>
+        </header>
+        <section id="mode-preview-duel" class="mode-preview-layout mode-preview-versus" hidden aria-label="Presentación 1 vs 1">
+          <article class="mode-preview-player mode-preview-player-blue"><span>JUGADOR 01</span><strong id="preview-player-one">Jugador 1</strong><i aria-hidden="true"></i></article>
+          <div class="mode-preview-vs"><span>VS</span></div>
+          <article class="mode-preview-player mode-preview-player-pink"><span>JUGADOR 02</span><strong id="preview-player-two">Jugador 2</strong><i aria-hidden="true"></i></article>
+        </section>
+        <section id="mode-preview-teams" class="mode-preview-layout mode-preview-teams" hidden aria-label="Presentación de Batalla por equipos">
+          <article class="mode-preview-team mode-preview-team-lime"><span>SECTOR A</span><strong>BATALLÓN<br>VERDE</strong><div class="team-pips" aria-hidden="true"><i></i><i></i><i></i><i></i></div></article>
+          <div class="mode-preview-team-clash" aria-hidden="true"><span>VS</span><i></i></div>
+          <article class="mode-preview-team mode-preview-team-cyan"><span>SECTOR B</span><strong>BATALLÓN<br>CIAN</strong><div class="team-pips" aria-hidden="true"><i></i><i></i><i></i><i></i></div></article>
+          <p class="mode-preview-footer">RESPUESTA ABIERTA · JUEGO PARA TODO EL GRUPO</p>
+        </section>
+        <section id="mode-preview-attempts" class="mode-preview-layout mode-preview-attempts" hidden aria-label="Presentación Por intentos">
+          <article class="attempt-preview-player"><span id="preview-attempt-player-one">JUGADOR 01</span><div id="preview-attempt-lives-one" class="preview-lives" aria-hidden="true"></div></article>
+          <div class="attempt-preview-goal"><span>OBJETIVO</span><strong id="preview-points-to-win">7</strong><small>PUNTOS PARA GANAR</small></div>
+          <article class="attempt-preview-player"><span id="preview-attempt-player-two">JUGADOR 02</span><div id="preview-attempt-lives-two" class="preview-lives" aria-hidden="true"></div></article>
+          <div class="attempt-preview-vs" aria-hidden="true">VS</div>
+        </section>
+        <section id="mode-preview-arena" class="mode-preview-layout mode-preview-arena" hidden aria-label="Presentación Arena">
+          <div class="arena-preview-core"><span class="arena-preview-ring" aria-hidden="true"></span><strong>ARENA</strong><small>EL LOBBY, EL CÓDIGO Y EL QR SE MOSTRARÁN AL CREAR LA SALA</small></div>
+          <div class="arena-preview-lanes" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+        </section>
+        <section id="mode-preview-dle" class="mode-preview-layout mode-preview-dle" hidden aria-label="Presentación DLE">
+          <div class="dle-preview-chip"><span>01</span><strong>LoLdle</strong><small>CAMPEONES</small></div>
+          <div class="dle-preview-chip"><span>02</span><strong>PokémonDle</strong><small>POKÉMON</small></div>
+          <div class="dle-preview-chip"><span>03</span><strong>BibliaDle</strong><small>PERSONAJES</small></div>
+          <p class="mode-preview-footer">UN INTENTO · NUEVAS PISTAS · SOLUCIÓN</p>
+        </section>
+      </div>
+    </main>
+
+    <main id="dle-public-view" class="dle-public-view" aria-live="polite" hidden>
+      <div class="dle-public-frame">
+        <header class="dle-public-header"><span id="dle-screen-kicker">DLE / RETO DE HOY</span><span id="dle-screen-game-name"></span></header>
+        <section id="dle-screen-ready" class="dle-screen-ready" hidden><div class="dle-screen-orbit" aria-hidden="true">?</div><h1 id="dle-screen-ready-title">DLE</h1><p id="dle-screen-ready-copy"></p></section>
+        <section id="dle-screen-round" class="dle-screen-round" hidden>
+          <div id="dle-screen-hints" class="dle-screen-hints" hidden></div>
+          <div id="dle-screen-feedback" class="dle-screen-feedback" aria-live="polite"></div>
+          <div id="dle-screen-solution" class="dle-screen-solution" hidden><span>SOLUCIÓN</span><strong id="dle-screen-answer"></strong><small>EL RETO TERMINÓ · EL HOST ANUNCIA QUIÉN LO ACERTÓ</small></div>
+        </section>
+      </div>
+    </main>
+
     <main id="game-view" class="game-view" hidden>
       <span id="game-mode-badge" class="translation-badge game-mode-badge" aria-label="Modo de juego" hidden></span>
       <span id="translation-badge" class="translation-badge" hidden>Reina-Valera 1960</span>
@@ -60,6 +109,7 @@
 
         <div class="answer-zone" aria-live="polite">
           <div id="attempts-goal" class="attempts-goal" hidden>Meta <strong id="attempts-goal-value">7</strong> PTS</div>
+          <span id="match-versus-mark" class="match-versus-mark" aria-hidden="true" hidden>VS</span>
           <strong id="revealed-answer" class="answer-value">&nbsp;</strong>
         </div>
 

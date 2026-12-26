@@ -11,6 +11,7 @@
     "free-for-all": Object.freeze({ label: "Batalla por equipos", title: "Batalla por equipos", start: "Empezar partida" }),
     attempts: Object.freeze({ label: "Por intentos", title: "Por intentos", start: "Empezar partida" }),
     arena: Object.freeze({ label: "Arena", title: "Arena", start: "Abrir Arena" }),
+    dle: Object.freeze({ label: "DLE", title: "DLE", start: "Abrir DLE" }),
   });
 
   function getModePresentation(gameMode) {

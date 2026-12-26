@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "datasets": [
+    {
+      "id": "loldle",
+      "name": "LoLdle",
+      "subtitle": "Campeones de League of Legends",
+      "feedbackMode": "compare",
+      "targetCount": 60,
+      "maximumCount": 60,
+      "sampleOnly": true,
+      "fields": [
+        { "id": "position", "label": "POSICIÓN", "kind": "text" },
+        { "id": "region", "label": "REGIÓN", "kind": "text" },
+        { "id": "class", "label": "CLASE", "kind": "text" },
+        { "id": "resource", "label": "RECURSO", "kind": "text" },
+        { "id": "range", "label": "ALCANCE", "kind": "number" }
+      ],
+      "entries": [
+        { "id": "ahri", "name": "Ahri", "aliases": ["La zorra de nueve colas"], "attributes": { "position": "Mid", "region": "Ionia", "class": "Mage", "resource": "Mana", "range": 550 } },
+        { "id": "garen", "name": "Garen", "aliases": ["El poder de Demacia"], "attributes": { "position": "Top", "region": "Demacia", "class": "Fighter", "resource": "Manaless", "range": 175 } },
+        { "id": "jinx", "name": "Jinx", "aliases": ["La bala perdida"], "attributes": { "position": "Bottom", "region": "Zaun", "class": "Marksman", "resource": "Mana", "range": 525 } }
+      ]
+    },
+    {
+      "id": "pokemondle",
+      "name": "PokémonDle",
+      "subtitle": "Pokémon de distintas generaciones",
+      "feedbackMode": "compare",
+      "targetCount": 60,
+      "maximumCount": 60,
+      "sampleOnly": true,
+      "fields": [
+        { "id": "type1", "label": "TIPO 1", "kind": "text" },
+        { "id": "type2", "label": "TIPO 2", "kind": "text" },
+        { "id": "generation", "label": "GENERACIÓN", "kind": "number" },
+        { "id": "color", "label": "COLOR", "kind": "text" },
+        { "id": "stage", "label": "ETAPA", "kind": "text" }
+      ],
+      "entries": [
+        { "id": "pikachu", "name": "Pikachu", "aliases": ["Pikachu"], "attributes": { "type1": "Electric", "type2": "None", "generation": 1, "color": "Yellow", "stage": "Basic" } },
+        { "id": "bulbasaur", "name": "Bulbasaur", "aliases": ["Bulbasaur"], "attributes": { "type1": "Grass", "type2": "Poison", "generation": 1, "color": "Green", "stage": "Basic" } },
+        { "id": "charizard", "name": "Charizard", "aliases": ["Charizard"], "attributes": { "type1": "Fire", "type2": "Flying", "generation": 1, "color": "Orange", "stage": "Final" } }
+      ]
+    },
+    {
+      "id": "bibliadle",
+      "name": "BibliaDle",
+      "subtitle": "Personajes bíblicos · base de pistas",
+      "feedbackMode": "clues",
+      "targetCount": 40,
+      "maximumCount": 60,
+      "sampleOnly": true,
+      "fields": [],
+      "entries": [
+        { "id": "david", "name": "David", "aliases": ["Rey David"], "clues": ["Fue pastor y músico.", "Venció al filisteo Goliat.", "Llegó a ser rey de Israel."] },
+        { "id": "esther", "name": "Esther", "aliases": ["Reina Ester", "Ester"], "clues": ["Vivió en el Imperio persa.", "Intercedió por su pueblo ante el rey.", "Fue reina después de Vasti."] },
+        { "id": "ruth", "name": "Rut", "aliases": ["Ruth"], "clues": ["Procedía de Moab.", "Acompañó a Noemí a Belén.", "Fue antepasada del rey David."] }
+      ]
+    }
+  ]
+}

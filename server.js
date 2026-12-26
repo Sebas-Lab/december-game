@@ -6,6 +6,7 @@ const { randomBytes, timingSafeEqual } = require("node:crypto");
 const { CONTENT_DIR, PUBLIC_DIR, SOUNDS_DIR, loadContent, resolveVerseCard } = require("./lib/content");
 const { cardsAtCurrentDifficulty, isDeckPlayable, shuffledCardsByDifficulty } = require("./lib/game-rules");
 const { ArenaService } = require("./lib/arena");
+const { DleService } = require("./lib/dle");
 
 const PORT = Number(process.env.PORT) || 3000;
 const PUBLIC_HOST_MODE = process.env.PUBLIC_HOST_MODE === "true";
@@ -21,7 +22,7 @@ const MIN_AUDIO_LISTEN_MS = 3_000;
 const DEFAULT_MAX_ATTEMPTS = 2;
 const DEFAULT_POINTS_TO_WIN = 7;
 const GAME_MODES = new Set(["duel", "free-for-all", "attempts"]);
-const SELECTABLE_SETUP_MODES = new Set([...GAME_MODES, "arena"]);
+const SELECTABLE_SETUP_MODES = new Set([...GAME_MODES, "arena", "dle"]);
 const COUNTDOWN_STEP_MS = Math.max(1, Number(process.env.COUNTDOWN_STEP_MS) || 1_000);
 const configuredCountdownLeadIn = Number(process.env.COUNTDOWN_LEAD_IN_MS);
 const COUNTDOWN_LEAD_IN_MS = Number.isFinite(configuredCountdownLeadIn) && configuredCountdownLeadIn >= 0 ? configuredCountdownLeadIn : 300;
@@ -31,6 +32,8 @@ const MEDIA_ROUTE = /^\/media\/(?:[a-zA-Z0-9_-]|%[0-9a-f]{2})+(?:\/(?:[a-zA-Z0-9
 const AUDIO_ROUTE = /^\/audio\/([a-z0-9]+(?:-[a-z0-9]+)*)\/track-(\d{3})\.(mp3|m4a)$/i;
 const content = loadContent();
 const arena = new ArenaService(content);
+const dleData = JSON.parse(fs.readFileSync(path.join(CONTENT_DIR, "dle", "datasets.json"), "utf8"));
+const dle = new DleService(dleData);
 
 for (const error of content.errors) console.error(`[contenido] ${error}`);
 
@@ -261,6 +264,7 @@ function createWaitingState(version = 0) {
     version,
     categoryId: null,
     selectedGameMode: null,
+    setupPreview: { players: ["Jugador 1", "Jugador 2"], maxAttempts: DEFAULT_MAX_ATTEMPTS, pointsToWin: DEFAULT_POINTS_TO_WIN },
     gameMode: null,
     legacyMode: null,
     maxAttempts: null,
@@ -514,6 +518,9 @@ function publicState() {
     categoryId: gameState.categoryId,
     category: category?.name || "",
     selectedGameMode: gameState.status === "waiting" ? gameState.selectedGameMode : gameState.gameMode,
+    setupPreview: gameState.status === "waiting" && gameState.selectedGameMode !== "dle"
+      ? { ...gameState.setupPreview, players: [...gameState.setupPreview.players] }
+      : null,
     gameMode: gameState.gameMode,
     mode: gameState.legacyMode,
     maxAttempts: gameState.maxAttempts,
@@ -542,6 +549,7 @@ function publicState() {
     revealedAnswer: phase === "revealing" ? gameState.revealedAnswer : null,
     revealOutcome: phase === "revealing" ? gameState.revealOutcome : null,
     arena: arena.publicSnapshot(),
+    dle: dle.snapshot(),
   };
 }
 
@@ -703,6 +711,33 @@ const server = http.createServer(async (req, res) => {
     } catch (error) { sendJson(res, error.status || 400, { error: error.message }); }
     return;
   }
+  if (req.method === "GET" && url.pathname === "/api/dle/catalog") {
+    sendJson(res, 200, { games: dle.catalog() });
+    return;
+  }
+  if (req.method === "POST" && ["/api/dle/select", "/api/dle/start", "/api/dle/guess", "/api/dle/reveal", "/api/dle/reset"].includes(url.pathname)) {
+    if (!hasHostAccess(req, url)) { sendJson(res, 403, { error: "Acceso al panel no autorizado." }); return; }
+    if (gameState.status !== "waiting") { sendJson(res, 409, { error: "No se puede controlar DLE con otra partida activa." }); return; }
+    try {
+      const payload = await readJson(req);
+      let result;
+      if (url.pathname === "/api/dle/select") {
+        result = dle.select(payload.gameId);
+        gameState.selectedGameMode = "dle";
+        gameState.version++;
+      } else if (url.pathname === "/api/dle/start") {
+        if (gameState.selectedGameMode !== "dle") throw Object.assign(new Error("Selecciona DLE en el panel del host antes de iniciar."), { status: 409 });
+        result = dle.start();
+      } else if (url.pathname === "/api/dle/guess") {
+        if (gameState.selectedGameMode !== "dle") throw Object.assign(new Error("Selecciona DLE en el panel del host antes de enviar un intento."), { status: 409 });
+        result = dle.submitGuess(payload.guess);
+      } else if (url.pathname === "/api/dle/reveal") result = dle.reveal();
+      else result = dle.reset();
+      sendJson(res, 200, result);
+    } catch (error) { sendJson(res, error.status || 400, { error: error.message }); }
+    return;
+  }
+
   if (req.method === "GET" && url.pathname === "/api/state") {
     sendJson(res, 200, publicState());
     return;
@@ -730,9 +765,21 @@ const server = http.createServer(async (req, res) => {
       const payload = await readJson(req);
       const selectedMode = payload.gameMode;
       if (selectedMode !== null && (typeof selectedMode !== "string" || !SELECTABLE_SETUP_MODES.has(selectedMode))) {
-        sendJson(res, 400, { error: "Selecciona 1 vs 1, Batalla por equipos, Por intentos o Arena." });
+        sendJson(res, 400, { error: "Selecciona 1 vs 1, Batalla por equipos, Por intentos, Arena o DLE." });
         return;
       }
+      const preview = payload.setupPreview && typeof payload.setupPreview === "object" ? payload.setupPreview : {};
+      const players = Array.isArray(preview.players)
+        ? preview.players.slice(0, 2).map((name, index) => String(name ?? "").trim().slice(0, 40) || `Jugador ${index + 1}`)
+        : gameState.setupPreview.players;
+      const maxAttempts = numericInput(preview.maxAttempts);
+      const pointsToWin = numericInput(preview.pointsToWin);
+      gameState.setupPreview = {
+        players: selectedMode === "dle" ? [] : players,
+        maxAttempts: Number.isInteger(maxAttempts) && maxAttempts >= 1 && maxAttempts <= 100 ? maxAttempts : gameState.setupPreview.maxAttempts,
+        pointsToWin: Number.isInteger(pointsToWin) && pointsToWin >= 1 && pointsToWin <= 10_000 ? pointsToWin : gameState.setupPreview.pointsToWin,
+      };
+      if (gameState.selectedGameMode !== selectedMode || selectedMode !== "dle") dle.clear();
       if (gameState.selectedGameMode !== selectedMode) {
         gameState.selectedGameMode = selectedMode;
         gameState.version++;
@@ -932,6 +979,7 @@ const server = http.createServer(async (req, res) => {
       }
       preparedShuffleByCategory.delete(categoryId);
       const now = Date.now();
+      dle.clear();
       gameState = {
         status: "countdown",
         version: gameState.version + 1,
@@ -987,6 +1035,7 @@ const server = http.createServer(async (req, res) => {
     }
 
     gameState = createWaitingState(gameState.version + 1);
+    dle.clear();
     actionResponseCache.clear();
     // Preparar otra partida nunca reinicia las tarjetas usadas de ninguna categoría.
     sendJson(res, 200, publicState());
@@ -1321,6 +1370,15 @@ const server = http.createServer(async (req, res) => {
     serveFile(res, path.join(PUBLIC_DIR, "arena.html"));
     return;
   }
+  if (req.method === "GET" && url.pathname === "/dle") {
+    if (!hasHostAccess(req, url)) {
+      res.writeHead(403, { "Content-Type": "text/plain; charset=utf-8" });
+      res.end("El DLE se abre desde el panel del anfitrión.");
+      return;
+    }
+    serveFile(res, path.join(PUBLIC_DIR, "dle.html"));
+    return;
+  }
   if (req.method === "GET" && url.pathname === "/arcade") {
     serveFile(res, path.join(PUBLIC_DIR, "neon-tower.html"));
     return;
@@ -1335,7 +1393,7 @@ const server = http.createServer(async (req, res) => {
     serveFile(res, path.join(PUBLIC_DIR, hostPage));
     return;
   }
-  if (req.method === "GET" && ["/styles.css", "/screen.js", "/host.js", "/admin-card-list.js", "/game-setup.js", "/neon-tower.css", "/neon-tower.js", "/neon-tower-engine.js", "/arena.css", "/arena.js", "/favicon.png"].includes(url.pathname)) {
+  if (req.method === "GET" && ["/styles.css", "/screen.js", "/host.js", "/admin-card-list.js", "/game-setup.js", "/neon-tower.css", "/neon-tower.js", "/neon-tower-engine.js", "/arena.css", "/arena.js", "/dle.css", "/dle.js", "/favicon.png"].includes(url.pathname)) {
     serveFile(res, path.join(PUBLIC_DIR, url.pathname.slice(1)));
     return;
   }

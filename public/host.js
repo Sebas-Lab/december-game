@@ -101,6 +101,7 @@ let pendingReset = null;
 let currentState = null;
 let setupModeSavePending = false;
 let setupModeSaveRevision = 0;
+let setupPreviewSaveTimer = null;
 let currentAdminCategoryId = null;
 let adminListScrollTop = 0;
 let returnView = "setup";
@@ -200,7 +201,14 @@ async function saveSelectedGameMode(gameMode) {
     const response = await fetch("/api/setup-mode", {
       method: "POST",
       headers: { "Content-Type": "application/json", "X-Host-Token": hostToken },
-      body: JSON.stringify({ gameMode }),
+      body: JSON.stringify({
+        gameMode,
+        setupPreview: {
+          players: [document.querySelector("#player-one").value, document.querySelector("#player-two").value],
+          maxAttempts: maxAttemptsInput.value,
+          pointsToWin: pointsToWinInput.value,
+        },
+      }),
     });
     const result = await response.json();
     if (!response.ok) throw new Error(result.error || "No se pudo actualizar el modo de juego.");
@@ -229,6 +237,29 @@ function arenaSetupPath() {
 async function openArenaSetup() {
   const saved = await saveSelectedGameMode("arena");
   if (saved) window.location.assign(arenaSetupPath());
+}
+
+function dleSetupPath() {
+  const dleUrl = new URL(window.location.href);
+  dleUrl.pathname = "/dle";
+  dleUrl.search = "";
+  dleUrl.searchParams.set("host", "1");
+  dleUrl.searchParams.set("back", `${window.location.pathname}${window.location.search}`);
+  if (hostToken) dleUrl.searchParams.set("key", hostToken);
+  return `${dleUrl.pathname}${dleUrl.search}`;
+}
+
+async function openDleSetup() {
+  const saved = await saveSelectedGameMode("dle");
+  if (saved) window.location.assign(dleSetupPath());
+}
+
+function scheduleSetupPreviewSave() {
+  if (!selectedGameMode()) return;
+  window.clearTimeout(setupPreviewSaveTimer);
+  setupPreviewSaveTimer = window.setTimeout(() => {
+    void saveSelectedGameMode(selectedGameMode());
+  }, 180);
 }
 
 function isGameActive() {
@@ -1264,9 +1295,18 @@ gameModeInput.addEventListener("change", () => {
     void openArenaSetup();
     return;
   }
+  if (gameMode === "dle") {
+    void openDleSetup();
+    return;
+  }
   selectCompatibleDeck(gameMode);
   void saveSelectedGameMode(gameMode || null);
 });
+
+for (const previewInput of [document.querySelector("#player-one"), document.querySelector("#player-two"), maxAttemptsInput, pointsToWinInput]) {
+  previewInput.addEventListener("input", scheduleSetupPreviewSave);
+  previewInput.addEventListener("change", scheduleSetupPreviewSave);
+}
 
 setupForm.addEventListener("submit", async (event) => {
   event.preventDefault();

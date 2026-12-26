@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#080a10" />
+    <title>DLE · Panel del host</title>
+    <link rel="icon" type="image/png" sizes="128x128" href="/favicon.png" />
+    <link rel="stylesheet" href="/dle.css" />
+  </head>
+  <body class="dle-body">
+    <main class="dle-shell">
+      <header class="dle-topbar">
+        <a id="dle-back-link" class="dle-back" href="/host">‹ Panel del host</a>
+        <span class="dle-brand">DECEMBER <strong>DLE</strong></span>
+      </header>
+      <section class="dle-heading">
+        <p class="dle-eyebrow">RETO DE IDENTIFICACIÓN · CONTROL LOCAL DEL HOST</p>
+        <h1>Una respuesta.<br /><em>Un intento a la vez.</em></h1>
+        <p>Los participantes dicen un intento en voz alta por turno. El host organiza ese orden fuera de la app y registra aquí cada respuesta; la pantalla pública muestra las pistas y el resultado.</p>
+      </section>
+
+      <section id="dle-setup-panel" class="dle-card dle-setup-panel">
+        <div class="dle-card-heading"><div><span class="dle-step">01 / JUEGO</span><h2>Elige el reto</h2></div><span class="dle-circuit-mark" aria-hidden="true">◈</span></div>
+        <label class="dle-label" for="dle-game-select">Selector del juego</label>
+        <select id="dle-game-select" class="dle-select"><option value="">Cargando juegos…</option></select>
+        <div id="dle-game-summary" class="dle-game-summary"><strong>Selecciona un juego</strong><span>Se mostrará su base de prueba y su estructura de pistas.</span></div>
+        <button id="dle-prepare-button" class="dle-button dle-button-primary" type="button" disabled>Preparar reto <span>↗</span></button>
+      </section>
+
+      <section id="dle-ready-panel" class="dle-card dle-ready-panel" hidden>
+        <div class="dle-card-heading"><div><span class="dle-step">02 / LISTO</span><h2 id="dle-ready-title">Reto preparado</h2></div><span class="dle-ready-pulse" aria-hidden="true"></span></div>
+        <p id="dle-ready-description" class="dle-ready-description"></p>
+        <p class="dle-manual-note"><strong>Sin turnos, nombres ni puntuación en la app</strong><span>El host organiza por fuera quién habla y no registra quién hizo cada intento.</span></p>
+        <button id="dle-start-button" class="dle-button dle-button-primary" type="button">Iniciar reto <span>▶</span></button>
+        <button id="dle-change-game-button" class="dle-button dle-button-quiet" type="button">Cambiar juego</button>
+      </section>
+
+      <section id="dle-round-panel" class="dle-card dle-round-panel" hidden>
+        <div class="dle-card-heading"><div><span class="dle-step">RETO ACTUAL</span><h2 id="dle-round-title"></h2></div><span id="dle-attempt-count" class="dle-attempt-count">0 intentos</span></div>
+        <div id="dle-clue-list" class="dle-clue-list" hidden></div>
+        <form id="dle-guess-form" class="dle-guess-form">
+          <label class="dle-label" for="dle-guess-input">Intento escuchado</label>
+          <div class="dle-guess-row"><input id="dle-guess-input" type="text" maxlength="80" autocomplete="off" placeholder="Escribe la respuesta…" required /><button id="dle-guess-submit" class="dle-button dle-button-primary" type="submit">Enviar <span>↗</span></button></div>
+        </form>
+        <p id="dle-round-message" class="dle-round-message" aria-live="polite"></p>
+        <div class="dle-history-heading"><strong>Registro del reto</strong><span>Las comparaciones aparecen en la pantalla pública</span></div>
+        <div id="dle-guess-history" class="dle-guess-history"></div>
+        <section id="dle-solution-panel" class="dle-solution-panel" hidden><span>RESPUESTA CORRECTA</span><strong id="dle-solution-answer"></strong><p>El reto terminó. El host anuncia por su cuenta quién acertó.</p></section>
+        <div class="dle-host-actions"><button id="dle-reveal-button" class="dle-button dle-button-quiet" type="button">Revelar solución</button><button id="dle-next-button" class="dle-button dle-button-primary" type="button" hidden>Nuevo reto <span>↻</span></button><button id="dle-change-game-active-button" class="dle-button dle-button-quiet" type="button">Cambiar juego</button></div>
+      </section>
+      <p id="dle-error" class="dle-error" role="alert" hidden></p>
+      <footer class="dle-footer"><span>BASE DE PRUEBA</span><span>Las bases finales se cargarán después.</span></footer>
+    </main>
+    <script src="/dle.js" defer></script>
+  </body>
+</html>

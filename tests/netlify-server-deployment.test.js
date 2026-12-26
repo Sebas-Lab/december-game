@@ -61,6 +61,10 @@ test("el paquete real de Netlify incluye JSON en la raíz esperada, excluye imá
   assert.ok(fs.existsSync(entryPath), "Netlify entry is at the deployed archive path");
   assert.ok(fs.existsSync(path.join(packageRoot, "public/game-setup.js")), "the host mode selector helper is included");
   assert.ok(fs.existsSync(path.join(packageRoot, "content/catalog.json")), "catalog is at the runtime root");
+  assert.ok(fs.existsSync(path.join(packageRoot, "content/dle/datasets.json")), "the small reusable DLE datasets are included");
+  assert.ok(fs.existsSync(path.join(packageRoot, "public/dle.html")), "the DLE host control page is included");
+  assert.ok(fs.existsSync(path.join(packageRoot, "public/dle.css")), "the responsive DLE control styles are included");
+  assert.ok(fs.existsSync(path.join(packageRoot, "public/dle.js")), "the DLE host control script is included");
   assert.ok(fs.existsSync(path.join(packageRoot, "content/decks/pokemon-4ta-generacion/cards.json")), "deck JSON is included");
   for (const id of ["libros-de-la-biblia", "hazanas-biblicas", "universo-biblico"]) {
     assert.ok(fs.existsSync(path.join(packageRoot, `content/decks/${id}/cards.json`)), `${id} JSON is included in the server package`);
@@ -85,6 +89,9 @@ test("el paquete real de Netlify incluye JSON en la raíz esperada, excluye imá
       const catalog = await catalogResponse.json();
       const category = catalog.categories.find((item) => item.id === "pokemon-4ta-generacion");
       assert.equal(category?.totalCards, 80);
+      const dleCatalog = await fetch(base + "/api/dle/catalog").then((response) => response.json());
+      assert.deepEqual(dleCatalog.games.map((game) => game.name), ["LoLdle", "PokémonDle", "BibliaDle"]);
+      assert.equal((await fetch(base + "/dle?host=1")).status, 200, "el panel DLE responde en el modo host público de Netlify");
       assert.equal(category?.normalPlayable, true);
       for (const [id, count] of [["letra-de-canciones", 80], ["sonidos-populares", 70]]) {
         const audioDeck = catalog.categories.find((item) => item.id === id);

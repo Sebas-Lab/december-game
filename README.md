@@ -1,6 +1,6 @@
 # December Game
 
-Juego web local con pantalla pública y panel privado del anfitrión; ofrece los modos 1 vs 1, Batalla por equipos, Por intentos y Arena.
+Juego web local con pantalla pública y panel del anfitrión; ofrece 1 vs 1, Batalla por equipos, Por intentos, Arena y una base local de DLE (LoLdle, PokémonDle y BibliaDle).
 
 ## Ejecutar
 
@@ -28,6 +28,10 @@ El servidor muestra las URLs de la pantalla pública (`/principalscreen`) y del 
 `data/deck-usage.json` conserva los IDs usados por categoría. Es un archivo local ignorado por Git: iniciar otro duelo, recargar una pantalla o reiniciar el servidor no lo limpia. Haz una copia de seguridad si se cambia de equipo; borrar ese archivo equivale a borrar el registro de uso. En **Ver mazos**, fuera de una partida activa, el anfitrión puede reiniciar solo la categoría seleccionada. El diálogo presenta nombre y recuentos, enfoca Cancelar primero y exige confirmación explícita.
 
 El archivo `content/sources/versiculos-rvr1960.json` conserva el aviso: “Texto bíblico: Reina-Valera 1960 ® © Sociedades Bíblicas en América Latina, 1960.” Las condiciones oficiales para publicación pública siguen pendientes de verificación. La autoría y las licencias de redistribución de los lotes de imágenes de Marvel, DC y televisión/animación tampoco están verificadas; no publicar esos materiales hasta confirmar los permisos.
+
+## DLE
+
+DLE se controla desde `/dle` en el dispositivo del host. Los participantes dicen las respuestas en voz alta; el host organiza quién habla por fuera de la aplicación y registra cada intento. LoLdle y PokémonDle publican comparaciones de atributos; BibliaDle publica pistas progresivas. El primer acierto revela la solución y termina el reto. DLE no crea sala ni QR, y no guarda participantes, equipos, turnos o puntuación. `content/dle/datasets.json` contiene **tres registros de prueba por juego**, no las bases finales; las metas previstas son 60 para LoLdle/PokémonDle y 40 (ampliable a 60) para BibliaDle.
 
 ## Sonido
 

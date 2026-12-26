@@ -46,7 +46,7 @@ function makeControls() {
   };
 }
 
-test("la configuración comienza sin modo y presenta los tres modos internos más Arena", () => {
+test("la configuración comienza sin modo y presenta los tres modos internos, Arena y DLE", () => {
   const html = fs.readFileSync(path.join(ROOT, "public/host.html"), "utf8");
   const hostScript = fs.readFileSync(path.join(ROOT, "public/host.js"), "utf8");
   assert.match(html, /<option value="" selected>Selecciona un modo de juego<\/option>/);
@@ -57,13 +57,15 @@ test("la configuración comienza sin modo y presenta los tres modos internos má
   assert.match(hostScript, /const payload = buildStartPayload\(/);
   assert.match(hostScript, /if \(!GAME_MODES\.includes\(gameMode\)\)/);
   assert.match(hostScript, /await saveSelectedGameMode\("arena"\)/);
+  assert.match(hostScript, /await saveSelectedGameMode\("dle"\)/);
   assert.doesNotMatch(html, /id="arena-button"/);
   assert.deepEqual(getModePresentation(null), { label: "Selecciona un modo de juego", title: "Selecciona un modo de juego", start: "Empezar partida" });
   assert.deepEqual(getModePresentation("duel"), { label: "1 vs 1", title: "1 vs 1", start: "Empezar partida" });
   assert.deepEqual(getModePresentation("free-for-all"), { label: "Batalla por equipos", title: "Batalla por equipos", start: "Empezar partida" });
   assert.deepEqual(getModePresentation("attempts"), { label: "Por intentos", title: "Por intentos", start: "Empezar partida" });
   assert.deepEqual(getModePresentation("arena"), { label: "Arena", title: "Arena", start: "Abrir Arena" });
-  assert.deepEqual(GAME_MODES, ["duel", "free-for-all", "attempts"], "Arena es un flujo de UI y no cambia los IDs de los modos de partida");
+  assert.deepEqual(getModePresentation("dle"), { label: "DLE", title: "DLE", start: "Abrir DLE" });
+  assert.deepEqual(GAME_MODES, ["duel", "free-for-all", "attempts"], "Arena y DLE son flujos de UI y no cambian los IDs de los modos de partida");
   assert.equal(DEFAULT_MAX_ATTEMPTS, 2);
   assert.equal(DEFAULT_POINTS_TO_WIN, 7);
 });
@@ -86,11 +88,14 @@ test("el selector de modo es accesible por teclado y ofrece listbox personalizad
   const hostScript = fs.readFileSync(path.join(ROOT, "public/host.js"), "utf8");
   assert.match(html, /role="combobox" aria-haspopup="listbox" aria-expanded="false"/);
   assert.match(html, /id="mode-picker-listbox"[^>]*role="listbox"/);
-  assert.equal((html.match(/class="mode-picker-option" role="option"/g) || []).length, 4);
+  assert.equal((html.match(/class="mode-picker-option" role="option"/g) || []).length, 5);
   assert.match(html, /data-value="arena">Arena<\/div>/);
+  assert.match(html, /data-value="dle">DLE<\/div>/);
   assert.match(html, /data-value="free-for-all">Batalla por equipos<\/div>/);
   assert.match(hostScript, /event\.key === "ArrowDown"/);
   assert.match(hostScript, /event\.key === "Escape"/);
+  assert.match(hostScript, /function dleSetupPath\(\)/);
+  assert.match(hostScript, /dleUrl\.pathname = "\/dle"/);
   assert.match(hostScript, /document\.addEventListener\("pointerdown"/);
 });
 
@@ -199,6 +204,9 @@ test("los estilos mantienen el selector, los intentos y el estado disabled en m�
   assert.match(styles, /@media \(max-width: 999px\)[\s\S]*?#setup-view \.attempt-setting input \{[^}]*min-height:\s*48px;/);
   assert.match(styles, /host-card-counter/);
   assert.match(styles, /is-mode-panel\.is-duel-audio-mode \{ grid-template-columns: repeat\(3, minmax\(0, 1fr\)\); \}/);
+  for (const composition of ["mode-preview-versus", "mode-preview-teams", "mode-preview-attempts", "mode-preview-arena", "mode-preview-dle"]) assert.match(styles, new RegExp(`\\.${composition} \\{`));
+  assert.match(styles, /\.dle-public-view/);
+  assert.match(styles, /@media \(max-width:700px\)[\s\S]*?\.mode-preview-dle/);
 });
 
 test("el payload solo contiene parámetros del modo elegido", () => {

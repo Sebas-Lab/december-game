@@ -4,7 +4,28 @@ const closingView = document.querySelector("#closing-view");
 const translationBadge = document.querySelector("#translation-badge");
 const waitingConnection = document.querySelector("#screen-connection");
 const waitingCopy = document.querySelector("#waiting-copy");
+const modePreviewView = document.querySelector("#mode-preview-view");
+const modePreviewKicker = document.querySelector("#mode-preview-kicker");
+const modePreviewTitle = document.querySelector("#mode-preview-title");
+const modePreviewSubtitle = document.querySelector("#mode-preview-subtitle");
+const modePreviewDuel = document.querySelector("#mode-preview-duel");
+const modePreviewTeams = document.querySelector("#mode-preview-teams");
+const modePreviewAttempts = document.querySelector("#mode-preview-attempts");
+const modePreviewArena = document.querySelector("#mode-preview-arena");
+const modePreviewDle = document.querySelector("#mode-preview-dle");
+const dlePublicView = document.querySelector("#dle-public-view");
+const dleScreenGameName = document.querySelector("#dle-screen-game-name");
+const dleScreenReady = document.querySelector("#dle-screen-ready");
+const dleScreenReadyTitle = document.querySelector("#dle-screen-ready-title");
+const dleScreenReadyCopy = document.querySelector("#dle-screen-ready-copy");
+const dleScreenRound = document.querySelector("#dle-screen-round");
+const dleScreenHints = document.querySelector("#dle-screen-hints");
+const dleScreenFeedback = document.querySelector("#dle-screen-feedback");
+const dleScreenSolution = document.querySelector("#dle-screen-solution");
+const dleScreenAnswer = document.querySelector("#dle-screen-answer");
+let renderedDlePublicVersion = null;
 const gameModeBadge = document.querySelector("#game-mode-badge");
+const matchVersusMark = document.querySelector("#match-versus-mark");
 const roundImage = document.querySelector("#round-image");
 const ambientImage = document.querySelector("#ambient-image");
 const textPrompt = document.querySelector("#text-prompt");
@@ -183,6 +204,7 @@ function gameModeLabel(gameMode) {
     "free-for-all": "Batalla por equipos",
     attempts: "Por intentos",
     arena: "Arena",
+    dle: "DLE",
   })[gameMode] || "";
 }
 
@@ -713,6 +735,141 @@ function stopFinishTransition() {
   closingAttemptResult.hidden = true;
 }
 
+function renderPreviewAttemptLives(container, count) {
+  const total = Math.max(1, Math.min(8, Number(count) || 2));
+  container.replaceChildren(...Array.from({ length: total }, () => {
+    const marker = document.createElement("i");
+    return marker;
+  }));
+  container.setAttribute("aria-label", `${total} intentos por turno`);
+}
+
+function renderModePreview(state) {
+  const mode = state.selectedGameMode;
+  const labels = {
+    duel: { kicker: "COMBATE UNO CONTRA UNO", title: "1 vs 1", subtitle: "Dos lados. Un solo centro de batalla." },
+    "free-for-all": { kicker: "MODO GRUPAL", title: "Batalla por equipos", subtitle: "Dos frentes se encuentran en una batalla abierta para todo el grupo." },
+    attempts: { kicker: "SUPERVIVENCIA Y PUNTOS", title: "Por intentos", subtitle: "Administra tus oportunidades y alcanza la meta antes que tu rival." },
+    arena: { kicker: "MULTIJUGADOR EN PANTALLA COMPARTIDA", title: "December Arena", subtitle: "Una sala para todos. La invitación aparece al abrir el lobby." },
+    dle: { kicker: "RETO DE IDENTIFICACIÓN", title: "DLE", subtitle: "LoLdle · PokémonDle · BibliaDle" },
+  };
+  const config = labels[mode];
+  if (!config) {
+    modePreviewView.hidden = true;
+    return;
+  }
+  modePreviewView.dataset.mode = mode;
+  modePreviewKicker.textContent = config.kicker;
+  modePreviewTitle.textContent = config.title;
+  modePreviewSubtitle.textContent = config.subtitle;
+  for (const [key, section] of [["duel", modePreviewDuel], ["free-for-all", modePreviewTeams], ["attempts", modePreviewAttempts], ["arena", modePreviewArena], ["dle", modePreviewDle]]) {
+    section.hidden = key !== mode;
+  }
+  const players = Array.isArray(state.setupPreview?.players) ? state.setupPreview.players : [];
+  document.querySelector("#preview-player-one").textContent = String(players[0] || "Jugador 1").trim() || "Jugador 1";
+  document.querySelector("#preview-player-two").textContent = String(players[1] || "Jugador 2").trim() || "Jugador 2";
+  document.querySelector("#preview-attempt-player-one").textContent = String(players[0] || "JUGADOR 01").trim() || "JUGADOR 01";
+  document.querySelector("#preview-attempt-player-two").textContent = String(players[1] || "JUGADOR 02").trim() || "JUGADOR 02";
+  document.querySelector("#preview-points-to-win").textContent = String(Math.max(1, Number(state.setupPreview?.pointsToWin) || 7));
+  const maxAttempts = Math.max(1, Math.min(8, Number(state.setupPreview?.maxAttempts) || 2));
+  renderPreviewAttemptLives(document.querySelector("#preview-attempt-lives-one"), maxAttempts);
+  renderPreviewAttemptLives(document.querySelector("#preview-attempt-lives-two"), maxAttempts);
+  waitingView.hidden = true;
+  gameView.hidden = true;
+  closingView.hidden = true;
+  dlePublicView.hidden = true;
+  modePreviewView.hidden = false;
+}
+
+function renderDlePublic(state) {
+  if (renderedDlePublicVersion === state.version && !dlePublicView.hidden) return;
+  renderedDlePublicVersion = state.version;
+  waitingView.hidden = true;
+  modePreviewView.hidden = true;
+  gameView.hidden = true;
+  closingView.hidden = true;
+  dlePublicView.hidden = false;
+  dleScreenGameName.textContent = state.gameName || "";
+  const ready = state.status === "ready" || state.status === "idle";
+  dleScreenReady.hidden = !ready;
+  dleScreenRound.hidden = ready;
+  dleScreenReadyTitle.textContent = state.gameName || "DLE";
+  dleScreenReadyCopy.textContent = ready
+    ? state.status === "idle" ? "El host elegirá LoLdle, PokémonDle o BibliaDle desde su panel." : "El reto está preparado. El host puede iniciar cuando quiera."
+    : "El host registra cada intento que escucha en voz alta.";
+  if (ready) {
+    dleScreenSolution.hidden = true;
+    dleScreenFeedback.replaceChildren();
+    dleScreenHints.replaceChildren();
+    return;
+  }
+
+  const isClueGame = state.feedbackMode === "clues";
+  const clues = Array.isArray(state.revealedClues) ? state.revealedClues : [];
+  dleScreenHints.hidden = !isClueGame || clues.length === 0;
+  dleScreenHints.replaceChildren();
+  if (isClueGame) {
+    clues.forEach((clue, index) => {
+      const item = document.createElement("div");
+      item.className = "dle-screen-hint";
+      const label = document.createElement("span");
+      label.textContent = `PISTA ${index + 1}`;
+      const text = document.createElement("strong");
+      text.textContent = typeof clue === "string" ? clue : clue.text || "";
+      item.append(label, text);
+      dleScreenHints.append(item);
+    });
+  }
+
+  dleScreenFeedback.replaceChildren();
+  const guesses = Array.isArray(state.guesses) ? state.guesses : [];
+  if (guesses.length === 0) {
+    const empty = document.createElement("div");
+    empty.className = "dle-screen-empty";
+    empty.textContent = isClueGame ? "LEE LAS PISTAS Y ESCUCHA EL PRIMER INTENTO" : "ESPERANDO EL PRIMER INTENTO";
+    dleScreenFeedback.append(empty);
+  } else {
+    for (const guess of guesses) {
+      const feedback = Array.isArray(guess.feedback) ? guess.feedback : [];
+      const row = document.createElement("article");
+      row.className = "dle-screen-feedback-row";
+      row.style.setProperty("--feedback-count", String(Math.max(1, feedback.length)));
+      const name = document.createElement("strong");
+      name.className = "dle-screen-guess-name";
+      name.textContent = guess.name || "Intento";
+      row.append(name);
+      for (const item of feedback) {
+        const cell = document.createElement("div");
+        cell.className = `dle-screen-feedback-cell is-${item.result || "wrong"}`;
+        const fieldLabel = document.createElement("small");
+        fieldLabel.textContent = item.label || "PISTA";
+        const value = document.createElement("strong");
+        value.textContent = item.mark || (item.result === "correct" ? "✓" : "×");
+        if (item.value) {
+          const guessedValue = document.createElement("small");
+          guessedValue.textContent = item.value;
+          cell.append(fieldLabel, value, guessedValue);
+        } else cell.append(fieldLabel, value);
+        row.append(cell);
+      }
+      if (isClueGame) {
+        const result = document.createElement("div");
+        result.className = `dle-screen-feedback-cell is-${guess.correct ? "correct" : "wrong"}`;
+        const label = document.createElement("small");
+        label.textContent = "RESULTADO";
+        const mark = document.createElement("strong");
+        mark.textContent = guess.correct ? "✓" : "INTENTO";
+        result.append(label, mark);
+        row.append(result);
+      }
+      dleScreenFeedback.append(row);
+    }
+  }
+  const finished = state.status === "finished";
+  dleScreenSolution.hidden = !finished;
+  dleScreenAnswer.textContent = finished ? state.answer || "" : "";
+}
+
 function gameModeForState(state) {
   if (["duel", "free-for-all", "attempts"].includes(state.gameMode)) return state.gameMode;
   return state.mode === "free-for-all" ? "free-for-all" : "duel";
@@ -797,8 +954,10 @@ function renderMatch(state) {
   const playing = state.status === "playing";
   const maxAttempts = Number.isSafeInteger(state.maxAttempts) && state.maxAttempts > 0 ? state.maxAttempts : 0;
 
+  gameView.classList.toggle("is-duel", gameMode === "duel");
   gameView.classList.toggle("is-free-for-all", isFreeForAll);
   gameView.classList.toggle("is-attempts", isAttempts);
+  matchVersusMark.hidden = gameMode !== "duel" || state.phase === "revealing";
   scoreboard.hidden = isFreeForAll;
   scoreboard.setAttribute("aria-label", isAttempts ? "Nombres, puntuación e intentos" : "Nombres, tiempos y respuesta");
   playerOneAttempts.hidden = !isAttempts;
@@ -921,6 +1080,8 @@ function renderMatch(state) {
   document.querySelector("#revealed-answer").textContent = answer && !showPromptAnswer ? answer : "\u00a0";
   answerZone.classList.toggle("is-revealed", Boolean(answer && !showPromptAnswer));
   waitingView.hidden = true;
+  modePreviewView.hidden = true;
+  dlePublicView.hidden = true;
   gameView.hidden = false;
 }
 
@@ -981,6 +1142,8 @@ function renderGame(state) {
     renderedVersion = state.version;
     renderedStatus = state.status;
     waitingView.hidden = Boolean(state.countdownValue);
+    modePreviewView.hidden = true;
+    dlePublicView.hidden = true;
     gameView.hidden = true;
     if (audioActivated) hideAudioEnableButton();
     return;
@@ -989,12 +1152,14 @@ function renderGame(state) {
     stopFinishTransition();
     renderedVersion = state.version;
     renderedStatus = state.status;
-    const selectedModeLabel = gameModeLabel(state.selectedGameMode);
-    waitingCopy.textContent = selectedModeLabel
-      ? `El anfitrión está preparando la partida · Modo: ${selectedModeLabel}.`
-      : "El anfitrión está preparando la partida.";
-    waitingView.hidden = false;
     gameView.hidden = true;
+    dlePublicView.hidden = true;
+    if (state.selectedGameMode) renderModePreview(state);
+    else {
+      modePreviewView.hidden = true;
+      waitingCopy.textContent = "El anfitrión está preparando la partida.";
+      waitingView.hidden = false;
+    }
     if (audioActivated) hideAudioEnableButton();
     else showAudioEnableButton(Boolean(pendingAudioEvent));
     return;
@@ -1159,11 +1324,21 @@ async function syncScreen() {
     if (!response.ok) throw new Error("No se pudo leer el estado");
     setConnection(true);
     const state = await response.json();
+    if (state.selectedGameMode === "dle") {
+      leaveArenaPublic();
+      if (state.dle) renderDlePublic(state.dle);
+      else renderGame(state);
+      return;
+    }
     if (state.arena) {
       if (state.arena.code !== arenaRenderedCode || state.arena.version !== arenaRenderedVersion) renderArenaPublic(state.arena);
       return;
     }
     leaveArenaPublic();
+    if (state.dle) {
+      renderDlePublic(state.dle);
+      return;
+    }
     renderGame(state);
   } catch {
     setConnection(false);

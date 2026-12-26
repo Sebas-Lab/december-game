@@ -223,12 +223,29 @@ async function createScreenHarness(initialState) {
   };
 }
 
-test("la pantalla refleja el modo seleccionado antes de iniciar y muestra el modo activo durante la partida", async () => {
+test("la pantalla conserva la espera vacía y presenta cada modo con una composición distinta antes de iniciar", async () => {
   const html = fs.readFileSync(path.resolve(__dirname, "../public/screen.html"), "utf8");
   assert.match(html, /Esperando la <span class="waiting-title-emphasis">partida<\/span>/);
   assert.match(html, /id="arena-public-qr"/);
-  const screen = await createScreenHarness({ ...waitingState(), selectedGameMode: "arena" });
-  assert.equal(screen.elements.get("#waiting-copy").textContent, "El anfitrión está preparando la partida · Modo: Arena.");
+  const screen = await createScreenHarness(waitingState());
+  assert.equal(screen.elements.get("#waiting-view").hidden, false);
+  assert.equal(screen.elements.get("#mode-preview-view").hidden, true, "sin modo se conserva la pantalla original");
+  const previews = new Map([
+    ["duel", ["1 vs 1", "#mode-preview-duel"]],
+    ["free-for-all", ["Batalla por equipos", "#mode-preview-teams"]],
+    ["attempts", ["Por intentos", "#mode-preview-attempts"]],
+    ["arena", ["December Arena", "#mode-preview-arena"]],
+    ["dle", ["DLE", "#mode-preview-dle"]],
+  ]);
+  let previewVersion = 0;
+  for (const [gameMode, [title, layout]] of previews) {
+    await screen.poll({ ...waitingState(), version: ++previewVersion, selectedGameMode: gameMode, setupPreview: { players: ["Ada", "Rui"], maxAttempts: 3, pointsToWin: 9 } });
+    assert.equal(screen.elements.get("#mode-preview-view").hidden, false);
+    assert.equal(screen.elements.get("#waiting-view").hidden, true);
+    assert.equal(screen.elements.get("#mode-preview-title").textContent, title);
+    assert.equal(screen.elements.get(layout).hidden, false, `${gameMode} muestra su composición propia`);
+    if (gameMode === "attempts") assert.equal(screen.elements.get("#preview-points-to-win").textContent, "9");
+  }
   const labels = new Map([["duel", "1 vs 1"], ["free-for-all", "Batalla por equipos"], ["attempts", "Por intentos"]]);
   let version = 0;
   for (const [gameMode, label] of labels) {
@@ -240,6 +257,24 @@ test("la pantalla refleja el modo seleccionado antes de iniciar y muestra el mod
     assert.equal(screen.elements.get("#game-mode-badge").textContent, label);
     assert.equal(screen.elements.get("#game-mode-badge").hidden, false);
   }
+});
+
+test("la pantalla pública muestra el feedback DLE y revela la respuesta solo al terminar", async () => {
+  const dle = {
+    gameId: "loldle", gameName: "LoLdle", feedbackMode: "compare", status: "playing", version: 1,
+    fields: [{ id: "region", label: "REGIÓN", kind: "text" }], guessCount: 1, revealedClues: [], answer: null,
+    guesses: [{ number: 1, name: "Garen", correct: false, feedback: [{ fieldId: "region", label: "REGIÓN", result: "wrong", mark: "×", value: "Demacia" }] }],
+  };
+  const screen = await createScreenHarness({ ...waitingState(), selectedGameMode: "dle", dle });
+  assert.equal(screen.elements.get("#dle-public-view").hidden, false);
+  assert.equal(screen.elements.get("#dle-screen-game-name").textContent, "LoLdle");
+  assert.equal(screen.elements.get("#dle-screen-answer").textContent, "");
+  assert.equal(screen.elements.get("#dle-screen-feedback").children.length, 1);
+  const page = fs.readFileSync(path.resolve(__dirname, "../public/dle.html"), "utf8");
+  assert.doesNotMatch(page, /join-room-form|qrserver|dle-join/);
+  await screen.poll({ ...waitingState(), selectedGameMode: "dle", dle: { ...dle, version: 2, status: "finished", answer: "Ahri" } });
+  assert.equal(screen.elements.get("#dle-screen-solution").hidden, false);
+  assert.equal(screen.elements.get("#dle-screen-answer").textContent, "Ahri");
 });
 
 test("el gesto de pantalla desbloquea audio en silencio, sin un control visible", async () => {

@@ -108,12 +108,18 @@ test("el modo elegido se publica antes de iniciar y conserva los identificadores
   const denied = await server.post("/api/setup-mode", { gameMode: "duel" }, false);
   assert.equal(denied.status, 403);
 
-  for (const gameMode of ["duel", "free-for-all", "attempts", "arena"]) {
-    const selected = await server.post("/api/setup-mode", { gameMode });
+  for (const gameMode of ["duel", "free-for-all", "attempts", "arena", "dle"]) {
+    const selected = await server.post("/api/setup-mode", {
+      gameMode,
+      setupPreview: { players: ["Ada", "Rui"], maxAttempts: 3, pointsToWin: 9 },
+    });
     assert.equal(selected.status, 200, selected.body?.error);
     assert.equal(selected.body.status, "waiting");
     assert.equal(selected.body.selectedGameMode, gameMode);
     assert.equal(selected.body.gameMode, null, "elegir un modo no inicia ni altera el estado interno de partida");
+    assert.deepEqual(selected.body.setupPreview, gameMode === "dle"
+      ? null
+      : { players: ["Ada", "Rui"], maxAttempts: 3, pointsToWin: 9 });
   }
   const cleared = await server.post("/api/setup-mode", { gameMode: null });
   assert.equal(cleared.status, 200);
