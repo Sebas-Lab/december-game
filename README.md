@@ -1,6 +1,6 @@
 # December Game
 
-Juego web local con pantalla pública y panel privado del anfitrión; el motor admite duelos 1v1, Todos contra todos y Por intentos.
+Juego web local con pantalla pública y panel privado del anfitrión; ofrece los modos 1 vs 1, Batalla por equipos, Por intentos y Arena.
 
 ## Ejecutar
 
@@ -31,7 +31,7 @@ El archivo `content/sources/versiculos-rvr1960.json` conserva el aviso: “Texto
 
 ## Sonido
 
-El servidor es la fuente de verdad para `gameMode`: `duel` (1 vs 1), `free-for-all` (Todos contra todos) y `attempts` (Por intentos). El host ofrece los tres modos; los valores de cada modo se conservan al cambiar la selección. Por intentos usa `maxAttempts` (predeterminado 2) y `pointsToWin` (predeterminado 7). `POST /api/action` admite `correct`, `pass`, `wrong`, `repeat-audio`, `retry-image` y `end-game`; las acciones críticas llevan `actionId` para hacer idempotentes los reintentos. La API mantiene compatibilidad con el campo heredado `mode` en clientes anteriores.
+El servidor es la fuente de verdad para `gameMode`: `duel` (1 vs 1), `free-for-all` (Batalla por equipos) y `attempts` (Por intentos). Arena abre su flujo multijugador independiente desde el mismo selector y no modifica esos identificadores. El host conserva los valores de cada modo al cambiar la selección. Por intentos usa `maxAttempts` (predeterminado 2) y `pointsToWin` (predeterminado 7). `POST /api/action` admite `correct`, `pass`, `wrong`, `repeat-audio`, `retry-image` y `end-game`; las acciones críticas llevan `actionId` para hacer idempotentes los reintentos. La API mantiene compatibilidad con el campo heredado `mode` en clientes anteriores.
 
 Los relojes y los cambios de turno se sincronizan desde el servidor. En 1 vs 1 el tiempo se pausa durante el countdown, mientras se escucha el audio y durante la carga/decodificación de imágenes; los eventos de medios se identifican por partida y tarjeta para descartar avisos atrasados. Si falla una imagen, el host puede reintentarla o pasar sin consumir tiempo de carga. Los clips de audio pueden repetirse sin perder el tiempo conservado, no se superponen entre tarjetas y usan `/api/audio-playback` para sincronizar la pantalla pública y el host.
 

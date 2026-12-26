@@ -75,18 +75,16 @@ test('Arena solo habilita cuatro mazos de texto revisados y cada tarjeta activa 
   }
 });
 
-test('Arena pone el botón bajo el dropdown y mantiene una ruta de regreso privada', () => {
+test('Arena se selecciona desde el dropdown y mantiene una ruta de regreso privada', () => {
   const root = path.resolve(__dirname, '..');
   const host = fs.readFileSync(path.join(root, 'public/host.html'), 'utf8');
   const hostJs = fs.readFileSync(path.join(root, 'public/host.js'), 'utf8');
   const arenaHtml = fs.readFileSync(path.join(root, 'public/arena.html'), 'utf8');
   const arenaJs = fs.readFileSync(path.join(root, 'public/arena.js'), 'utf8');
-  const mode = host.indexOf('id="mode-picker-listbox"');
-  const button = host.indexOf('id="arena-button"');
-  const rowClose = host.indexOf('</div>\n            <div class="time-row">', button);
-  assert.ok(mode < button && button < rowClose, 'el botón se renderiza como hijo de la fila del dropdown');
-  assert.doesNotMatch(host, /id="arcade-button"/);
-  assert.match(hostJs, /arenaHostUrl\.pathname = "\/arena"/);
+  assert.match(host, /id="mode-option-arena"[^>]*data-value="arena">Arena/);
+  assert.doesNotMatch(host, /id="arena-button"|id="arcade-button"/);
+  assert.match(hostJs, /function arenaSetupPath\(\)/);
+  assert.match(hostJs, /arenaUrl\.pathname = "\/arena"/);
   assert.match(hostJs, /window\.location\.pathname\}\$\{window\.location\.search/);
   assert.match(arenaJs, /const hostPath = `\/arena\?key=/);
   assert.match(arenaJs, /role === 'host' \|\| !role \? returnToHost/);

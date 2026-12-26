@@ -21,6 +21,7 @@ const MIN_AUDIO_LISTEN_MS = 3_000;
 const DEFAULT_MAX_ATTEMPTS = 2;
 const DEFAULT_POINTS_TO_WIN = 7;
 const GAME_MODES = new Set(["duel", "free-for-all", "attempts"]);
+const SELECTABLE_SETUP_MODES = new Set([...GAME_MODES, "arena"]);
 const COUNTDOWN_STEP_MS = Math.max(1, Number(process.env.COUNTDOWN_STEP_MS) || 1_000);
 const configuredCountdownLeadIn = Number(process.env.COUNTDOWN_LEAD_IN_MS);
 const COUNTDOWN_LEAD_IN_MS = Number.isFinite(configuredCountdownLeadIn) && configuredCountdownLeadIn >= 0 ? configuredCountdownLeadIn : 300;
@@ -259,6 +260,7 @@ function createWaitingState(version = 0) {
     status: "waiting",
     version,
     categoryId: null,
+    selectedGameMode: null,
     gameMode: null,
     legacyMode: null,
     maxAttempts: null,
@@ -511,6 +513,7 @@ function publicState() {
     version: gameState.version,
     categoryId: gameState.categoryId,
     category: category?.name || "",
+    selectedGameMode: gameState.status === "waiting" ? gameState.selectedGameMode : gameState.gameMode,
     gameMode: gameState.gameMode,
     mode: gameState.legacyMode,
     maxAttempts: gameState.maxAttempts,
@@ -714,6 +717,33 @@ const server = http.createServer(async (req, res) => {
     return;
   }
 
+  if (req.method === "POST" && url.pathname === "/api/setup-mode") {
+    if (!hasHostAccess(req, url)) {
+      sendJson(res, 403, { error: "Acceso al panel no autorizado." });
+      return;
+    }
+    if (gameState.status !== "waiting") {
+      sendJson(res, 409, { error: "No se puede cambiar el modo con una partida activa." });
+      return;
+    }
+    try {
+      const payload = await readJson(req);
+      const selectedMode = payload.gameMode;
+      if (selectedMode !== null && (typeof selectedMode !== "string" || !SELECTABLE_SETUP_MODES.has(selectedMode))) {
+        sendJson(res, 400, { error: "Selecciona 1 vs 1, Batalla por equipos, Por intentos o Arena." });
+        return;
+      }
+      if (gameState.selectedGameMode !== selectedMode) {
+        gameState.selectedGameMode = selectedMode;
+        gameState.version++;
+      }
+      sendJson(res, 200, publicState());
+    } catch (error) {
+      sendJson(res, 400, { error: error.message || "No se pudo actualizar el modo de juego." });
+    }
+    return;
+  }
+
   const hostDeckCardsMatch = url.pathname.match(/^\/api\/host\/decks\/([a-z0-9-]+)\/cards$/);
   if (req.method === "GET" && hostDeckCardsMatch) {
     if (!hasHostAccess(req, url)) {
@@ -880,8 +910,8 @@ const server = http.createServer(async (req, res) => {
         if (!summary) reason = "Esta categoría todavía no tiene un mazo disponible.";
         else if (summary.readiness === "invalid") reason = "El mazo tiene errores de validación y no se puede iniciar.";
         else if (summary.activationPending) reason = "Esta categoría está pendiente de activar su modo compatible.";
-        else if (!hasExplicitGameMode && legacyMode === "free-for-all" && summary.gameMode !== "free-for-all") reason = "Esta categoría no admite Todos contra todos en el modo de compatibilidad.";
-        else if (!hasExplicitGameMode && legacyMode !== "free-for-all" && summary.gameMode === "free-for-all") reason = "Esta categoría debe iniciarse con gameMode explícito o en Todos contra todos.";
+        else if (!hasExplicitGameMode && legacyMode === "free-for-all" && summary.gameMode !== "free-for-all") reason = "Esta categoría no admite Batalla por equipos en el modo de compatibilidad.";
+        else if (!hasExplicitGameMode && legacyMode !== "free-for-all" && summary.gameMode === "free-for-all") reason = "Esta categoría debe iniciarse con gameMode explícito o en Batalla por equipos.";
         else if (summary.readiness === "exhausted") reason = "El mazo está agotado. No se reinició automáticamente; usa Ver mazos para decidir qué hacer.";
         else if (!hasExplicitGameMode && legacyMode === "normal" && summary.pilotOnly) {
           const missing = Math.max(0, summary.minimumNormalCards - summary.availableCards);
@@ -979,6 +1009,7 @@ const server = http.createServer(async (req, res) => {
       updateGame(now);
       const card = resolveCard(gameState.categoryId, gameState.currentCardId);
       const matchesCurrentPlayback = gameState.status === "playing"
+        && gameState.revealUntil === null
         && payload.gameId === gameState.gameId
         && payload.sequence === gameState.audioPlaySequence
         && card?.type === "audio";

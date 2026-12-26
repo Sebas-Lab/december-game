@@ -75,6 +75,8 @@ class FakeAudio {
     this.readyState = 0;
     this.paused = true;
     this.loop = false;
+    this.ended = false;
+    this.error = null;
     this.muted = false;
     this.playRequests = 0;
     this.rejectNextPlay = false;
@@ -94,11 +96,14 @@ class FakeAudio {
     this.events.get(type).push(callback);
   }
   emit(type) {
-    if (type === "ended") this.paused = true;
+    if (type === "ended") { this.paused = true; this.ended = true; }
+    if (type === "error") this.error = { code: 4 };
     for (const callback of this.events.get(type) || []) callback({ target: this });
   }
   play() {
     this.playRequests++;
+    this.ended = false;
+    this.error = null;
     this.playVolumes.push(this.volume);
     if (this.rejectNextPlay) {
       this.rejectNextPlay = false;
@@ -217,6 +222,25 @@ async function createScreenHarness(initialState) {
     setState(nextState) { state = structuredClone(nextState); },
   };
 }
+
+test("la pantalla refleja el modo seleccionado antes de iniciar y muestra el modo activo durante la partida", async () => {
+  const html = fs.readFileSync(path.resolve(__dirname, "../public/screen.html"), "utf8");
+  assert.match(html, /Esperando la <span class="waiting-title-emphasis">partida<\/span>/);
+  assert.match(html, /id="arena-public-qr"/);
+  const screen = await createScreenHarness({ ...waitingState(), selectedGameMode: "arena" });
+  assert.equal(screen.elements.get("#waiting-copy").textContent, "El anfitrión está preparando la partida · Modo: Arena.");
+  const labels = new Map([["duel", "1 vs 1"], ["free-for-all", "Batalla por equipos"], ["attempts", "Por intentos"]]);
+  let version = 0;
+  for (const [gameMode, label] of labels) {
+    await screen.poll({
+      ...waitingState(), status: "playing", phase: "turn", version: ++version, gameId: `mode-${gameMode}`,
+      gameMode, categoryId: "personajes-marvel", players: gameMode === "free-for-all" ? [] : [{ name: "Ada", remainingSeconds: 45 }, { name: "Rui", remainingSeconds: 45 }],
+      maxAttempts: 2, pointsToWin: 7, cardType: "text", prompt: "Pregunta",
+    });
+    assert.equal(screen.elements.get("#game-mode-badge").textContent, label);
+    assert.equal(screen.elements.get("#game-mode-badge").hidden, false);
+  }
+});
 
 test("el gesto de pantalla desbloquea audio en silencio, sin un control visible", async () => {
   const screen = await createScreenHarness(waitingState());

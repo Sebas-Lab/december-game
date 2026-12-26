@@ -6,22 +6,25 @@
   const MAX_DUEL_SECONDS = 600;
 
   const MODE_PRESENTATION = Object.freeze({
-    duel: Object.freeze({ label: "1 vs 1", title: "Duelo con tiempo", start: "Empezar partida" }),
-    "free-for-all": Object.freeze({ label: "Todos contra todos", title: "Todos contra todos", start: "Empezar partida" }),
-    attempts: Object.freeze({ label: "Por intentos", title: "Duelo con intentos", start: "Empezar partida" }),
+    none: Object.freeze({ label: "Selecciona un modo de juego", title: "Selecciona un modo de juego", start: "Empezar partida" }),
+    duel: Object.freeze({ label: "1 vs 1", title: "1 vs 1", start: "Empezar partida" }),
+    "free-for-all": Object.freeze({ label: "Batalla por equipos", title: "Batalla por equipos", start: "Empezar partida" }),
+    attempts: Object.freeze({ label: "Por intentos", title: "Por intentos", start: "Empezar partida" }),
+    arena: Object.freeze({ label: "Arena", title: "Arena", start: "Abrir Arena" }),
   });
 
   function getModePresentation(gameMode) {
-    return MODE_PRESENTATION[gameMode] || MODE_PRESENTATION.duel;
+    return MODE_PRESENTATION[gameMode] || MODE_PRESENTATION.none;
   }
 
   function updateModeControls(gameMode, elements) {
     const isDuel = gameMode === "duel";
     const isFreeForAll = gameMode === "free-for-all";
     const isAttempts = gameMode === "attempts";
+    const hasPlayerSettings = isDuel || isAttempts;
 
-    elements.playerGrid.hidden = isFreeForAll;
-    for (const playerInput of elements.playerInputs) playerInput.required = !isFreeForAll;
+    elements.playerGrid.hidden = !hasPlayerSettings;
+    for (const playerInput of elements.playerInputs) playerInput.required = hasPlayerSettings;
 
     elements.timeRow.hidden = !isDuel;
     elements.timeRow.classList.toggle("is-disabled", false);

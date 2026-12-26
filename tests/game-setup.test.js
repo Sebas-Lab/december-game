@@ -3,6 +3,7 @@ const assert = require("node:assert/strict");
 const fs = require("node:fs");
 const path = require("node:path");
 const {
+  GAME_MODES,
   DEFAULT_MAX_ATTEMPTS,
   DEFAULT_POINTS_TO_WIN,
   buildStartPayload,
@@ -45,19 +46,39 @@ function makeControls() {
   };
 }
 
-test("la configuración inicial y la presentación ofrecen los tres gameMode con 1v1 predeterminado", () => {
+test("la configuración comienza sin modo y presenta los tres modos internos más Arena", () => {
   const html = fs.readFileSync(path.join(ROOT, "public/host.html"), "utf8");
   const hostScript = fs.readFileSync(path.join(ROOT, "public/host.js"), "utf8");
-  assert.match(html, /<select id="game-mode"[^>]*>[\s\S]*?<option value="duel" selected>1 vs 1<\/option>/);
+  assert.match(html, /<option value="" selected>Selecciona un modo de juego<\/option>/);
+  assert.doesNotMatch(html, /<option value="(?:duel|free-for-all|attempts|arena)" selected>/);
+  assert.match(html, /id="setup-title">Selecciona un modo de juego<\/h1>/);
   assert.match(html, /<script src="\/game-setup\.js" defer><\/script>[\s\S]*?<script src="\/host\.js" defer><\/script>/);
   assert.match(hostScript, /setupForm\.noValidate = true/);
   assert.match(hostScript, /const payload = buildStartPayload\(/);
-  assert.match(hostScript, /if \(startPending\) return;/);
-  assert.deepEqual(getModePresentation("duel"), { label: "1 vs 1", title: "Duelo con tiempo", start: "Empezar partida" });
-  assert.deepEqual(getModePresentation("free-for-all"), { label: "Todos contra todos", title: "Todos contra todos", start: "Empezar partida" });
-  assert.deepEqual(getModePresentation("attempts"), { label: "Por intentos", title: "Duelo con intentos", start: "Empezar partida" });
+  assert.match(hostScript, /if \(!GAME_MODES\.includes\(gameMode\)\)/);
+  assert.match(hostScript, /await saveSelectedGameMode\("arena"\)/);
+  assert.doesNotMatch(html, /id="arena-button"/);
+  assert.deepEqual(getModePresentation(null), { label: "Selecciona un modo de juego", title: "Selecciona un modo de juego", start: "Empezar partida" });
+  assert.deepEqual(getModePresentation("duel"), { label: "1 vs 1", title: "1 vs 1", start: "Empezar partida" });
+  assert.deepEqual(getModePresentation("free-for-all"), { label: "Batalla por equipos", title: "Batalla por equipos", start: "Empezar partida" });
+  assert.deepEqual(getModePresentation("attempts"), { label: "Por intentos", title: "Por intentos", start: "Empezar partida" });
+  assert.deepEqual(getModePresentation("arena"), { label: "Arena", title: "Arena", start: "Abrir Arena" });
+  assert.deepEqual(GAME_MODES, ["duel", "free-for-all", "attempts"], "Arena es un flujo de UI y no cambia los IDs de los modos de partida");
   assert.equal(DEFAULT_MAX_ATTEMPTS, 2);
   assert.equal(DEFAULT_POINTS_TO_WIN, 7);
+});
+
+test("sin modo se ocultan los controles específicos y no se requieren nombres ni parámetros", () => {
+  const controls = makeControls();
+  const presentation = updateModeControls(null, controls);
+  assert.equal(presentation.label, "Selecciona un modo de juego");
+  assert.equal(controls.playerGrid.hidden, true);
+  assert.ok(controls.playerInputs.every((input) => !input.required));
+  assert.equal(controls.timeRow.hidden, true);
+  assert.ok(controls.timeControls.every((input) => input.disabled));
+  assert.equal(controls.durationInput.required, false);
+  assert.equal(controls.attemptSettings.hidden, true);
+  assert.ok(controls.attemptsInputs.every((input) => input.disabled && !input.required));
 });
 
 test("el selector de modo es accesible por teclado y ofrece listbox personalizado", () => {
@@ -65,7 +86,9 @@ test("el selector de modo es accesible por teclado y ofrece listbox personalizad
   const hostScript = fs.readFileSync(path.join(ROOT, "public/host.js"), "utf8");
   assert.match(html, /role="combobox" aria-haspopup="listbox" aria-expanded="false"/);
   assert.match(html, /id="mode-picker-listbox"[^>]*role="listbox"/);
-  assert.equal((html.match(/class="mode-picker-option" role="option"/g) || []).length, 3);
+  assert.equal((html.match(/class="mode-picker-option" role="option"/g) || []).length, 4);
+  assert.match(html, /data-value="arena">Arena<\/div>/);
+  assert.match(html, /data-value="free-for-all">Batalla por equipos<\/div>/);
   assert.match(hostScript, /event\.key === "ArrowDown"/);
   assert.match(hostScript, /event\.key === "Escape"/);
   assert.match(hostScript, /document\.addEventListener\("pointerdown"/);
@@ -142,11 +165,11 @@ test("el host conecta botones, marcador por intentos y resultado con el estado d
   assert.match(hostScript, /player\.score/);
   assert.match(hostScript, /wrongButton\.addEventListener\("click", \(\) => sendAction\("wrong"\)\)/);
   assert.match(hostScript, /endGameButton\.addEventListener\("click", \(\) => sendAction\("end-game"\)\)/);
-  assert.match(hostScript, /passButton\.hidden = isAttempts \|\| \(isMusicAudioCategory && !isDuel\)/);
+  assert.match(hostScript, /passButton\.hidden = isAttempts/);
   assert.match(hostScript, /const cardsRemaining = Math\.max\(0, \(state\.totalCards \|\| 0\) - \(state\.cardsUsed \|\| 0\)\)/);
   assert.match(hostScript, /hostCardProgress\.textContent = `\$\{cardsRemaining\}\/\$\{state\.totalCards \|\| 0\}`/);
   assert.match(hostScript, /is-duel-audio-mode/);
-  assert.match(hostScript, /const roundActionDisabled = actionPending \|\| stopped \|\| starting \|\| revealing \|\| audioClipPlaying/);
+  assert.match(hostScript, /const roundActionDisabled = actionPending \|\| stopped \|\| revealing/);
   assert.match(hostScript, /correctButton\.disabled = roundActionDisabled/);
   assert.match(hostScript, /passButton\.disabled = roundActionDisabled/);
   assert.match(hostScript, /repeatAudioButton\.disabled = roundActionDisabled/);
@@ -155,7 +178,7 @@ test("el host conecta botones, marcador por intentos y resultado con el estado d
   assert.match(hostScript, /endGameButton\.disabled = actionPending \|\| stopped \|\| starting \|\| revealing/);
   assert.match(hostScript, /endGameButton\.hidden = !\(freeForAll \|\| isAttempts\)/);
   assert.match(hostScript, /repeatAudioButton\.hidden = !hasAudio/);
-  assert.match(hostScript, /audioClipPlaying = hasAudio && \["pending", "playing"\]\.includes\(state\.audioPlaybackStatus\)/);
+  assert.doesNotMatch(hostScript, /audioClipPlaying/);
   assert.match(hostScript, /state\.winner/);
   assert.match(hostScript, /hostHymnStanza\.textContent = state\.hymnContinuation \|\| ""/);
   assert.match(hostScript, /hostHymnTitle\.textContent = state\.hymnTitle \|\| ""/);

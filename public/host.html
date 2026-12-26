@@ -35,7 +35,7 @@
           </svg>
         </div>
         <div class="section-heading">
-          <h1 id="setup-title">Duelo con tiempo</h1>
+          <h1 id="setup-title">Selecciona un modo de juego</h1>
         </div>
 
         <form id="setup-form">
@@ -79,21 +79,23 @@
             <div class="game-mode-row">
               <label class="field-label" for="game-mode">Modo de juego</label>
               <select id="game-mode" name="gameMode" class="game-mode-select mode-native-select" tabindex="-1" aria-hidden="true">
-                <option value="duel" selected>1 vs 1</option>
-                <option value="free-for-all">Todos contra todos</option>
+                <option value="" selected>Selecciona un modo de juego</option>
+                <option value="duel">1 vs 1</option>
+                <option value="free-for-all">Batalla por equipos</option>
                 <option value="attempts">Por intentos</option>
+                <option value="arena">Arena</option>
               </select>
               <div class="mode-picker">
                 <button id="mode-picker-trigger" class="mode-picker-trigger" type="button" role="combobox" aria-haspopup="listbox" aria-expanded="false" aria-controls="mode-picker-listbox" aria-label="Modo de juego">
-                  <span id="mode-picker-value">1 vs 1</span><span class="mode-picker-caret" aria-hidden="true"></span>
+                  <span id="mode-picker-value">Selecciona un modo de juego</span><span class="mode-picker-caret" aria-hidden="true"></span>
                 </button>
                 <div id="mode-picker-listbox" class="mode-picker-listbox" role="listbox" aria-label="Opciones de modo" hidden>
                   <div id="mode-option-duel" class="mode-picker-option" role="option" tabindex="-1" data-value="duel">1 vs 1</div>
-                  <div id="mode-option-free-for-all" class="mode-picker-option" role="option" tabindex="-1" data-value="free-for-all">Todos contra todos</div>
+                  <div id="mode-option-free-for-all" class="mode-picker-option" role="option" tabindex="-1" data-value="free-for-all">Batalla por equipos</div>
                   <div id="mode-option-attempts" class="mode-picker-option" role="option" tabindex="-1" data-value="attempts">Por intentos</div>
+                  <div id="mode-option-arena" class="mode-picker-option" role="option" tabindex="-1" data-value="arena">Arena</div>
                 </div>
               </div>
-              <a id="arena-button" class="arena-entry-button" href="/arena"><span aria-hidden="true">✦</span> December Arena · Multijugador local</a>
             </div>
             <div class="time-row">
               <label class="field-label" for="duration">Tiempo por jugador</label>
@@ -145,7 +147,7 @@
 
       <main id="control-view" class="host-view control-view" hidden>
         <header class="control-heading">
-          <h1 id="control-title">Duelo en curso</h1>
+          <h1 id="control-title">1 vs 1</h1>
           <p class="category-subtitle">
             <span id="summary-category">Personajes de Marvel</span>
           </p>

@@ -19,14 +19,15 @@
         <defs><linearGradient id="waiting-grid-fade" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#00a873" stop-opacity="0"/><stop offset=".35" stop-color="#00885b" stop-opacity=".35"/><stop offset="1" stop-color="#00b979" stop-opacity=".65"/></linearGradient></defs>
         <path fill="none" stroke="url(#waiting-grid-fade)" stroke-width="2" vector-effect="non-scaling-stroke" d="M-32 0 -480 180 M72 0 -320 180 M176 0 -160 180 M280 0 0 180 M384 0 160 180 M488 0 320 180 M592 0 480 180 M696 0 640 180 M800 0 800 180 M904 0 960 180 M1008 0 1120 180 M1112 0 1280 180 M1216 0 1440 180 M1320 0 1600 180 M1424 0 1760 180 M1528 0 1920 180 M1632 0 2080 180 M0 28H1600 M0 58H1600 M0 104H1600 M0 164H1600"/>
       </svg>
-      <h1>Esperando el <span class="waiting-title-emphasis">duelo</span></h1>
-      <p class="waiting-copy">El anfitrión está preparando la partida.</p>
+      <h1>Esperando la <span class="waiting-title-emphasis">partida</span></h1>
+      <p id="waiting-copy" class="waiting-copy">El anfitrión está preparando la partida.</p>
       <div id="screen-connection" class="connection-status sr-only" role="status">
         <span class="status-dot"></span><span class="connection-text">Conectando…</span>
       </div>
     </main>
 
     <main id="game-view" class="game-view" hidden>
+      <span id="game-mode-badge" class="translation-badge game-mode-badge" aria-label="Modo de juego" hidden></span>
       <span id="translation-badge" class="translation-badge" hidden>Reina-Valera 1960</span>
       <section class="image-stage" aria-label="Pista actual">
         <div class="image-backdrop" aria-hidden="true">
@@ -87,6 +88,7 @@
     </main>
 
     <main id="arena-public-view" class="arena-public-view" aria-live="polite" hidden>
+      <span class="arena-mode-badge">Arena</span>
       <div id="arena-public-counters" class="arena-public-counters" hidden><strong id="arena-public-round-counter"></strong><strong id="arena-public-clock"></strong></div>
       <section class="arena-public-shell">
         <section id="arena-public-lobby" class="arena-public-lobby" hidden>
@@ -114,6 +116,7 @@
       <strong id="screen-countdown-value">3</strong>
       <button id="enable-audio" class="countdown-audio-help" type="button" hidden>Toca para habilitar el sonido</button>
     </div>
+    <script src="/game-setup.js" defer></script>
     <script src="/screen.js" defer></script>
   </body>
 </html>

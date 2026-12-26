@@ -4,14 +4,6 @@ const deckAdminView = document.querySelector("#deck-admin-view");
 const setupForm = document.querySelector("#setup-form");
 setupForm.noValidate = true;
 const startButton = document.querySelector("#start-button");
-const arenaButton = document.querySelector("#arena-button");
-if (arenaButton) {
-  const arenaHostUrl = new URL(window.location.href);
-  arenaHostUrl.pathname = "/arena";
-  arenaHostUrl.searchParams.set("arena", "1");
-  arenaHostUrl.searchParams.set("back", `${window.location.pathname}${window.location.search}`);
-  arenaButton.href = `${arenaHostUrl.pathname}${arenaHostUrl.search}`;
-}
 const formError = document.querySelector("#form-error");
 const hostConnection = document.querySelector("#host-connection");
 const controlMessage = document.querySelector("#control-message");
@@ -98,7 +90,7 @@ const hostReferenceText = document.querySelector("#host-reference-text");
 const hostAcceptedAnswers = document.querySelector("#host-accepted-answers");
 const hostToken = new URLSearchParams(window.location.search).get("key") || "";
 const { reconcileKeyedElements, formatCardDetails, parsePokemonExpertAnswer, compactTextPreview } = window.DecemberAdminCardList;
-const { buildStartPayload, getModePresentation, updateModeControls, validateSetup } = window.DecemberGameSetup;
+const { buildStartPayload, GAME_MODES, getModePresentation, updateModeControls, validateSetup } = window.DecemberGameSetup;
 const decksById = new Map();
 const adminCardElementsById = new Map();
 const adminCardElementRefs = new WeakMap();
@@ -107,6 +99,8 @@ let actionPending = false;
 let startPending = false;
 let pendingReset = null;
 let currentState = null;
+let setupModeSavePending = false;
+let setupModeSaveRevision = 0;
 let currentAdminCategoryId = null;
 let adminListScrollTop = 0;
 let returnView = "setup";
@@ -116,11 +110,11 @@ let adminCategoryListSignature = null;
 let attemptsScoreboardSignature = null;
 
 function selectedGameMode() {
-  return gameModeInput.value || "duel";
+  return gameModeInput.value;
 }
 
 function canStartDeck(deck, gameMode = selectedGameMode()) {
-  if (!deck) return false;
+  if (!deck || !GAME_MODES.includes(gameMode)) return false;
   if (Array.isArray(deck.supportedGameModes)) return deck.supportedGameModes.includes(gameMode);
   if (typeof deck.availableForGameModes === "boolean") return deck.availableForGameModes;
   return Boolean(deck.normalPlayable || deck.testPlayable || deck.freeForAllPlayable);
@@ -128,30 +122,31 @@ function canStartDeck(deck, gameMode = selectedGameMode()) {
 
 function syncModePicker() {
   const selectedOption = modePickerOptions.find((option) => option.dataset.value === selectedGameMode());
-  if (selectedOption) {
-    modePickerValue.textContent = selectedOption.textContent.trim();
-    if (modePickerListbox.hidden || !modePickerActiveValue) {
-      modePickerActiveValue = selectedOption.dataset.value;
-      modePickerTrigger.setAttribute("aria-activedescendant", selectedOption.id);
-    }
+  const activeOption = selectedOption || modePickerOptions.find((option) => option.dataset.value === modePickerActiveValue) || modePickerOptions[0];
+  modePickerValue.textContent = selectedOption?.textContent.trim() || getModePresentation(selectedGameMode()).label;
+  if (activeOption) {
+    modePickerActiveValue = activeOption.dataset.value;
+    modePickerTrigger.setAttribute("aria-activedescendant", activeOption.id);
   }
   for (const option of modePickerOptions) {
     const selected = option.dataset.value === selectedGameMode();
     option.setAttribute("aria-selected", String(selected));
     option.classList.toggle("is-selected", selected);
+    option.classList.toggle("is-active", option.dataset.value === modePickerActiveValue && !modePickerListbox.hidden);
   }
 }
 
 function closeModePicker({ restoreFocus = false } = {}) {
   modePickerListbox.hidden = true;
-  modePickerActiveValue = selectedGameMode();
+  modePickerActiveValue = selectedGameMode() || modePickerOptions[0]?.dataset.value || null;
   modePickerTrigger.setAttribute("aria-expanded", "false");
   modePicker.classList.remove("is-open");
+  syncModePicker();
   if (restoreFocus) modePickerTrigger.focus();
 }
 
 function openModePicker() {
-  modePickerActiveValue = selectedGameMode();
+  modePickerActiveValue = selectedGameMode() || modePickerOptions[0]?.dataset.value || null;
   modePickerListbox.hidden = false;
   modePickerTrigger.setAttribute("aria-expanded", "true");
   modePicker.classList.add("is-open");
@@ -183,7 +178,57 @@ function updateSetupMode() {
   syncModePicker();
   const startLabel = startButton.querySelector("span");
   if (startLabel) startLabel.textContent = presentation.start;
-  startButton.disabled = startPending || !canStartDeck(decksById.get(categoryInput.value));
+  startButton.disabled = startPending || !GAME_MODES.includes(selectedGameMode()) || !canStartDeck(decksById.get(categoryInput.value));
+}
+
+function selectCompatibleDeck(gameMode) {
+  if (!GAME_MODES.includes(gameMode)) {
+    categoryInput.value = "";
+    updateSelectedCategory();
+    return;
+  }
+  if (!canStartDeck(decksById.get(categoryInput.value), gameMode)) {
+    categoryInput.value = decks.find((deck) => canStartDeck(deck, gameMode))?.id || "";
+  }
+  updateSelectedCategory();
+}
+
+async function saveSelectedGameMode(gameMode) {
+  const revision = ++setupModeSaveRevision;
+  setupModeSavePending = true;
+  try {
+    const response = await fetch("/api/setup-mode", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "X-Host-Token": hostToken },
+      body: JSON.stringify({ gameMode }),
+    });
+    const result = await response.json();
+    if (!response.ok) throw new Error(result.error || "No se pudo actualizar el modo de juego.");
+    if (revision === setupModeSaveRevision) renderState(result);
+    return result;
+  } catch (error) {
+    if (revision === setupModeSaveRevision) {
+      formError.textContent = error.message || "No se pudo guardar el modo de juego.";
+      formError.hidden = false;
+    }
+    return null;
+  } finally {
+    if (revision === setupModeSaveRevision) setupModeSavePending = false;
+  }
+}
+
+function arenaSetupPath() {
+  const arenaUrl = new URL(window.location.href);
+  arenaUrl.pathname = "/arena";
+  arenaUrl.search = "";
+  arenaUrl.searchParams.set("arena", "1");
+  arenaUrl.searchParams.set("back", `${window.location.pathname}${window.location.search}`);
+  return `${arenaUrl.pathname}${arenaUrl.search}`;
+}
+
+async function openArenaSetup() {
+  const saved = await saveSelectedGameMode("arena");
+  if (saved) window.location.assign(arenaSetupPath());
 }
 
 function isGameActive() {
@@ -274,11 +319,14 @@ function categoryCount(deck) {
 
 function updateSelectedCategory() {
   const deck = decksById.get(categoryInput.value);
+  const gameMode = selectedGameMode();
   categoryPickerName.textContent = deck?.name || "Elige una categoría";
-  categoryPickerDetail.textContent = deck
-    ? `${deck.availableCards} disponibles${isDeckInPreparation(deck) ? ` · ${deck.totalCards}/${deck.targetCards} tarjetas` : ""}`
-    : "Encuentra un mazo para jugar";
-  startButton.disabled = startPending || !canStartDeck(deck);
+  categoryPickerDetail.textContent = !GAME_MODES.includes(gameMode)
+    ? "Selecciona un modo de juego primero"
+    : deck
+      ? `${deck.availableCards} disponibles${isDeckInPreparation(deck) ? ` · ${deck.totalCards}/${deck.targetCards} tarjetas` : ""}`
+      : "Encuentra un mazo para jugar";
+  startButton.disabled = startPending || !GAME_MODES.includes(gameMode) || !canStartDeck(deck, gameMode);
   renderCategoryPickerList();
 }
 
@@ -286,6 +334,13 @@ function renderCategoryPickerList() {
   const query = normalizeSearch(categorySearch.value);
   document.querySelector('#category-minimum-note').hidden = true;
   categoryPickerList.replaceChildren();
+  if (!GAME_MODES.includes(selectedGameMode())) {
+    const hint = document.createElement("p");
+    hint.className = "admin-empty-state";
+    hint.textContent = "Selecciona un modo de juego para ver las categorías compatibles.";
+    categoryPickerList.append(hint);
+    return;
+  }
   const matches = decks.filter((deck) => normalizeSearch(deck.name).includes(query));
   if (!matches.length) {
     const empty = document.createElement("p");
@@ -451,7 +506,7 @@ function renderAdminCategoryList() {
       counts.textContent = isDeckInPreparation(deck)
         ? `En preparación · ${deck.totalCards}/${deck.targetCards} cargadas · ${deck.availableCards} disponibles`
         : deck.availableCards === 0 ? `Agotado · ${deck.usedCards} usadas de ${deck.totalCards}`
-          : `${deck.availableCards} disponibles${deck.freeForAllPlayable ? ' · Todos contra todos' : deck.testPlayable && !deck.normalPlayable ? ' · Solo prueba' : ''}`;
+          : `${deck.availableCards} disponibles${deck.freeForAllPlayable ? ' · Batalla por equipos' : deck.testPlayable && !deck.normalPlayable ? ' · Solo prueba' : ''}`;
       counts.classList.toggle('is-exhausted', !isDeckInPreparation(deck) && deck.totalCards > 0 && deck.availableCards === 0);
       counts.classList.toggle('is-planned', isDeckInPreparation(deck));
       counts.classList.toggle('is-available', deck.availableForGameModes);
@@ -489,7 +544,7 @@ function renderAdminDeckSummary(deck) {
   adminDeckName.textContent = deck.name;
   adminDeckCounts.textContent = `${deck.availableCards} disponibles · ${deck.usedCards} usadas · ${deck.totalCards} en total`;
   adminDeckTarget.textContent = deck.gameMode === "free-for-all"
-    ? `Todos contra todos · ${deck.totalCards} de ${deck.targetCards} tarjetas`
+    ? `Batalla por equipos · ${deck.totalCards} de ${deck.targetCards} tarjetas`
     : `${deck.totalCards} de ${deck.targetCards} cargadas`;
   document.querySelector('#admin-deck-icon').innerHTML = adminListIcon(deck);
   adminDeckEmptyVisual.hidden = deck.totalCards !== 0;
@@ -901,6 +956,11 @@ function renderState(state) {
   if (adminIsOpen) returnView = state.status === "waiting" ? "setup" : "control";
 
   if (state.status === "waiting") {
+    if (!setupModeSavePending && gameModeInput.value !== (state.selectedGameMode || "")) {
+      gameModeInput.value = state.selectedGameMode || "";
+      updateSetupMode();
+      selectCompatibleDeck(selectedGameMode());
+    }
     hostCardCounter.hidden = true;
     hostCountdown.hidden = true;
     if (!adminIsOpen && !controlView.hidden) {
@@ -947,18 +1007,18 @@ function renderState(state) {
   retryImageButton.hidden = state.cardType !== "image" || state.imageLoadStatus !== "error";
   wrongButton.hidden = !isAttempts;
   endGameButton.hidden = !(freeForAll || isAttempts) || stopped || starting;
-  passButton.hidden = isAttempts || (isMusicAudioCategory && !isDuel);
+  passButton.hidden = isAttempts;
   controlButtons.classList.toggle("is-duel-audio-mode", isDuel && hasAudio && isMusicAudioCategory);
   controlButtons.classList.toggle("is-audio-mode", hasAudio);
   controlButtons.classList.toggle("is-mode-panel", !isDuel);
   controlButtons.classList.toggle("is-attempts-mode", isAttempts);
 
   let controlTitle;
-  if (starting) controlTitle = isDuel ? "El duelo comienza…" : freeForAll ? "El juego comienza…" : "Por intentos comienza…";
+  if (starting) controlTitle = `${getModePresentation(gameMode).label} comienza…`;
   else if (exhausted) controlTitle = "Mazo agotado";
   else if (storageError) controlTitle = "Partida pausada";
-  else if (finished) controlTitle = freeForAll ? "Presentación finalizada" : isAttempts ? "Partida finalizada" : "Duelo finalizado";
-  else controlTitle = freeForAll ? "Todos contra todos" : isAttempts ? "Por intentos" : "Duelo en curso";
+  else if (finished) controlTitle = freeForAll ? "Presentación finalizada" : "Partida finalizada";
+  else controlTitle = getModePresentation(gameMode).label;
   document.querySelector("#control-title").textContent = controlTitle;
 
   if (isDuel) state.players.forEach((player, index) => {
@@ -1043,8 +1103,7 @@ function renderState(state) {
   controlMessage.classList.toggle("is-visible", Boolean(controlMessage.textContent));
 
   controlButtons.hidden = stopped || starting;
-  const audioClipPlaying = hasAudio && ["pending", "playing"].includes(state.audioPlaybackStatus);
-  const roundActionDisabled = actionPending || stopped || starting || revealing || audioClipPlaying;
+  const roundActionDisabled = actionPending || stopped || revealing;
   correctButton.disabled = roundActionDisabled;
   wrongButton.disabled = roundActionDisabled;
   passButton.disabled = roundActionDisabled;
@@ -1168,8 +1227,8 @@ modePickerTrigger.addEventListener("keydown", (event) => {
     : modePickerActiveValue || modePickerOptions.find((option) => option.id === modePickerTrigger.getAttribute("aria-activedescendant"))?.dataset.value || selectedGameMode();
   const currentIndex = modePickerOptions.findIndex((option) => option.dataset.value === activeValue);
   let nextIndex = currentIndex;
-  if (event.key === "ArrowDown" || event.key === "ArrowRight") nextIndex = (currentIndex + 1) % modePickerOptions.length;
-  else if (event.key === "ArrowUp" || event.key === "ArrowLeft") nextIndex = (currentIndex - 1 + modePickerOptions.length) % modePickerOptions.length;
+  if (event.key === "ArrowDown" || event.key === "ArrowRight") nextIndex = currentIndex < 0 ? 0 : (currentIndex + 1) % modePickerOptions.length;
+  else if (event.key === "ArrowUp" || event.key === "ArrowLeft") nextIndex = currentIndex < 0 ? modePickerOptions.length - 1 : (currentIndex - 1 + modePickerOptions.length) % modePickerOptions.length;
   else if (event.key === "Home") nextIndex = 0;
   else if (event.key === "End") nextIndex = modePickerOptions.length - 1;
   else if (event.key === "Escape") { closeModePicker(); return; }
@@ -1198,9 +1257,15 @@ document.addEventListener("keydown", (event) => {
 });
 
 gameModeInput.addEventListener("change", () => {
+  const gameMode = selectedGameMode();
   updateSetupMode();
   formError.hidden = true;
-  updateSelectedCategory();
+  if (gameMode === "arena") {
+    void openArenaSetup();
+    return;
+  }
+  selectCompatibleDeck(gameMode);
+  void saveSelectedGameMode(gameMode || null);
 });
 
 setupForm.addEventListener("submit", async (event) => {
@@ -1208,6 +1273,11 @@ setupForm.addEventListener("submit", async (event) => {
   if (startPending) return;
   formError.hidden = true;
   const gameMode = selectedGameMode();
+  if (!GAME_MODES.includes(gameMode)) {
+    formError.textContent = "Selecciona un modo de juego antes de iniciar.";
+    formError.hidden = false;
+    return;
+  }
   const selectedDeck = decksById.get(categoryInput.value);
   if (!canStartDeck(selectedDeck, gameMode)) {
     formError.textContent = "Selecciona una categoría disponible para este modo de juego.";

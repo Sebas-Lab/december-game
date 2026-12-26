@@ -207,7 +207,7 @@ test("Render: las rutas, APIs, mazos, medios y audio funcionan con host público
     body: JSON.stringify({ players: ["Ada", "Rui"], category: "sonidos-populares", mode: "normal", durationSeconds: 40 }),
   });
   assert.equal(wrongModeStart.status, 409, "el modo Normal no puede iniciar un mazo reservado para audio");
-  assert.match((await wrongModeStart.json()).error, /Todos contra todos/i);
+  assert.match((await wrongModeStart.json()).error, /Batalla por equipos/i);
 
   const start = await fetch(`${baseUrl}/api/start`, {
     method: "POST",

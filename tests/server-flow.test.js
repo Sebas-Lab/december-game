@@ -99,6 +99,27 @@ async function waitForStatus(server, expected, timeoutMs = 2_000) {
   throw new Error(`El servidor no alcanzó el estado ${expected}.`);
 }
 
+test("el modo elegido se publica antes de iniciar y conserva los identificadores internos", async (t) => {
+  const server = await startIsolatedServer();
+  t.after(() => server.close());
+  const initial = await server.get("/api/state");
+  assert.equal(initial.body.status, "waiting");
+  assert.equal(initial.body.selectedGameMode, null);
+  const denied = await server.post("/api/setup-mode", { gameMode: "duel" }, false);
+  assert.equal(denied.status, 403);
+
+  for (const gameMode of ["duel", "free-for-all", "attempts", "arena"]) {
+    const selected = await server.post("/api/setup-mode", { gameMode });
+    assert.equal(selected.status, 200, selected.body?.error);
+    assert.equal(selected.body.status, "waiting");
+    assert.equal(selected.body.selectedGameMode, gameMode);
+    assert.equal(selected.body.gameMode, null, "elegir un modo no inicia ni altera el estado interno de partida");
+  }
+  const cleared = await server.post("/api/setup-mode", { gameMode: null });
+  assert.equal(cleared.status, 200);
+  assert.equal(cleared.body.selectedGameMode, null);
+});
+
 test("el countdown sincroniza 3, 2, 1 y ¡YA!, mantiene el reloj detenido y revela la pista al arrancar", { timeout: 12_000 }, async (t) => {
   const server = await startIsolatedServer(1_000, 300);
   t.after(() => server.close());

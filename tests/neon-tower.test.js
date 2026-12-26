@@ -188,17 +188,18 @@ test("Neon Tower: el récord se lee y guarda sin depender de almacenamiento disp
   assert.equal(Engine.saveBestToStorage({ setItem() { throw new Error("bloqueado"); } }, 200), false);
 });
 
-test("Neon Tower queda sin botón en el menú y December Arena ocupa su lugar", () => {
+test("Neon Tower queda sin botón y December Arena está en el selector de modo", () => {
   const host = fs.readFileSync(path.join(ROOT, "public/host.html"), "utf8");
   const page = fs.readFileSync(path.join(ROOT, "public/neon-tower.html"), "utf8");
   const script = fs.readFileSync(path.join(ROOT, "public/neon-tower.js"), "utf8");
   const styles = fs.readFileSync(path.join(ROOT, "public/neon-tower.css"), "utf8");
   assert.equal((host.match(/id="arcade-button"/g) || []).length, 0);
-  assert.match(host, /id="arena-button"[^>]*href="\/arena"/);
+  assert.match(host, /id="mode-option-arena"[^>]*data-value="arena">Arena/);
+  assert.doesNotMatch(host, /id="arena-button"/);
   const hostScript = fs.readFileSync(path.join(ROOT, "public/host.js"), "utf8");
-  assert.match(hostScript, /arenaHostUrl\.searchParams\.set\("arena", "1"\)/);
-  assert.match(hostScript, /arenaHostUrl\.pathname = "\/arena"/);
-  assert.match(hostScript, /arenaButton\.href = `\$\{arenaHostUrl\.pathname\}\$\{arenaHostUrl\.search\}`/);
+  assert.match(hostScript, /function arenaSetupPath\(\)/);
+  assert.match(hostScript, /arenaUrl\.searchParams\.set\("arena", "1"\)/);
+  assert.match(hostScript, /arenaUrl\.pathname = "\/arena"/);
   assert.match(page, /<canvas id="neon-canvas"/);
   assert.match(page, /Volver a jugar/);
   assert.match(script, /addEventListener\("pointerdown"/);

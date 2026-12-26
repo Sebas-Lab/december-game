@@ -3,6 +3,8 @@ const gameView = document.querySelector("#game-view");
 const closingView = document.querySelector("#closing-view");
 const translationBadge = document.querySelector("#translation-badge");
 const waitingConnection = document.querySelector("#screen-connection");
+const waitingCopy = document.querySelector("#waiting-copy");
+const gameModeBadge = document.querySelector("#game-mode-badge");
 const roundImage = document.querySelector("#round-image");
 const ambientImage = document.querySelector("#ambient-image");
 const textPrompt = document.querySelector("#text-prompt");
@@ -172,6 +174,17 @@ roundImage.addEventListener("error", () => {
     sendImageDisplayEvent("error", request);
   }
 });
+
+function gameModeLabel(gameMode) {
+  const sharedPresentation = window.DecemberGameSetup?.getModePresentation(gameMode);
+  if (sharedPresentation && gameMode) return sharedPresentation.label;
+  return ({
+    duel: "1 vs 1",
+    "free-for-all": "Batalla por equipos",
+    attempts: "Por intentos",
+    arena: "Arena",
+  })[gameMode] || "";
+}
 
 function setConnection(online) {
   const dot = waitingConnection.querySelector(".status-dot");
@@ -483,7 +496,7 @@ function playRoundClip(state, fromGesture = false) {
 
 roundClip.addEventListener("ended", () => {
   const playback = activeRoundClipPlayback;
-  if (!playback || playback.endedSent) return;
+  if (!playback || playback.endedSent || !roundClip.ended) return;
   playback.endedSent = true;
   pendingAudioEvent = null;
   hideAudioEnableButton();
@@ -491,7 +504,7 @@ roundClip.addEventListener("ended", () => {
 });
 roundClip.addEventListener("error", () => {
   const playback = activeRoundClipPlayback;
-  if (playback) {
+  if (playback && roundClip.error) {
     if (playback.errorSent) return;
     playback.errorSent = true;
     pendingAudioEvent = { kind: "clip", key: playback.key, gameId: playback.gameId, sequence: playback.sequence };
@@ -760,6 +773,8 @@ function renderMatch(state) {
   renderedStatus = state.status;
 
   const gameMode = gameModeForState(state);
+  gameModeBadge.textContent = gameModeLabel(gameMode);
+  gameModeBadge.hidden = !gameModeBadge.textContent;
   const isFreeForAll = gameMode === "free-for-all";
   const isAttempts = gameMode === "attempts";
   const players = Array.isArray(state.players) ? state.players : [];
@@ -974,6 +989,10 @@ function renderGame(state) {
     stopFinishTransition();
     renderedVersion = state.version;
     renderedStatus = state.status;
+    const selectedModeLabel = gameModeLabel(state.selectedGameMode);
+    waitingCopy.textContent = selectedModeLabel
+      ? `El anfitrión está preparando la partida · Modo: ${selectedModeLabel}.`
+      : "El anfitrión está preparando la partida.";
     waitingView.hidden = false;
     gameView.hidden = true;
     if (audioActivated) hideAudioEnableButton();

@@ -199,6 +199,63 @@ test("eventos duplicados o de otra pestaña no finalizan dos veces; los errores 
   assert.equal(resumed.players[0].remainingSeconds, 45);
 });
 
+test("Correcto, Pasar y Repetir responden antes de ended y descartan callbacks de audio anteriores", { timeout: 12_000 }, async (t) => {
+  const server = await createAudioServer(t);
+  const first = await server.startDuel(45);
+  await server.request("/api/audio-playback", server.playbackPayload(first, "started", "first-play"));
+  const correct = await server.request("/api/action", { action: "correct" });
+  assert.equal(correct.status, 200, "Correcto se registra mientras sigue sonando el clip");
+  assert.equal(correct.body.phase, "revealing");
+  const endedAfterCorrect = await server.request("/api/audio-playback", server.playbackPayload(first, "ended", "first-play"));
+  assert.equal(endedAfterCorrect.status, 409, "el ended atrasado no modifica la respuesta revelada");
+
+  const next = await server.waitForState((state) => state.audioPlaySequence > first.audioPlaySequence && state.phase === "listening");
+  assert.notEqual(next.audioUrl, first.audioUrl, "la ronda avanza a otra pista de audio");
+  await server.request("/api/audio-playback", server.playbackPayload(next, "started", "second-play"));
+  const repeated = await server.request("/api/action", { action: "repeat-audio" });
+  assert.equal(repeated.status, 200, "Repetir funciona antes de que termine el segundo clip");
+  assert.equal(repeated.body.currentCardId, next.currentCardId, "Repetir conserva la tarjeta");
+  assert.equal(repeated.body.audioPlaySequence, next.audioPlaySequence + 1);
+  const endedAfterRepeat = await server.request("/api/audio-playback", server.playbackPayload(next, "ended", "second-play"));
+  assert.equal(endedAfterRepeat.status, 409, "el ended de la reproducción anterior no finaliza el reintento");
+
+  await server.request("/api/audio-playback", server.playbackPayload(repeated.body, "started", "repeat-play"));
+  const passed = await server.request("/api/action", { action: "pass" });
+  assert.equal(passed.status, 200, "Pasar responde antes de que termine el audio repetido");
+  assert.equal(passed.body.phase, "revealing");
+  const endedAfterPass = await server.request("/api/audio-playback", server.playbackPayload(repeated.body, "ended", "repeat-play"));
+  assert.equal(endedAfterPass.status, 409, "el callback tardío no cambia la tarjeta ni el turno durante la revelación");
+});
+
+test("Correcto durante audio en Por intentos suma el punto sin esperar ended", { timeout: 10_000 }, async (t) => {
+  const server = await createAudioServer(t);
+  const started = await server.request("/api/start", {
+    gameMode: "attempts", category: "sonidos-populares", players: ["Ada", "Rui"], maxAttempts: 2, pointsToWin: 7,
+  });
+  assert.equal(started.status, 200);
+  const audio = await server.waitForState((state) => state.status === "playing" && state.cardType === "audio");
+  await server.request("/api/audio-playback", server.playbackPayload(audio, "started", "attempts-playing"));
+  const correct = await server.request("/api/action", { action: "correct" });
+  assert.equal(correct.status, 200);
+  assert.equal(correct.body.phase, "revealing");
+  assert.equal(correct.body.players[0].score, 1);
+  const stale = await server.request("/api/audio-playback", server.playbackPayload(audio, "ended", "attempts-playing"));
+  assert.equal(stale.status, 409);
+});
+
+test("Recibir Pasar durante audio en Batalla por equipos lo revela sin esperar ended", { timeout: 10_000 }, async (t) => {
+  const server = await createAudioServer(t);
+  const started = await server.request("/api/start", { gameMode: "free-for-all", category: "sonidos-populares" });
+  assert.equal(started.status, 200);
+  const audio = await server.waitForState((state) => state.status === "playing" && state.cardType === "audio");
+  await server.request("/api/audio-playback", server.playbackPayload(audio, "started", "ffa-playing"));
+  const passed = await server.request("/api/action", { action: "pass", actionId: "ffa-pass-during-audio" });
+  assert.equal(passed.status, 200);
+  assert.equal(passed.body.phase, "revealing");
+  const stale = await server.request("/api/audio-playback", server.playbackPayload(audio, "ended", "ffa-playing"));
+  assert.equal(stale.status, 409);
+});
+
 test("recargar la pantalla reinicia la escucha del mismo audio sin aceptar el ended de la pestaña anterior", { timeout: 10_000 }, async (t) => {
   const server = await createAudioServer(t);
   const first = await server.startDuel(45);

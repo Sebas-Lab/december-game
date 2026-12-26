@@ -139,7 +139,7 @@ for (const expected of AUDIO_DECKS) {
       body: JSON.stringify({ category: expected.id, mode: "normal", players: ["Ada", "Rui"], durationSeconds: 45 }),
     });
     assert.equal(nonAudioStart.status, 409);
-    assert.match((await nonAudioStart.json()).error, /Todos contra todos/i);
+    assert.match((await nonAudioStart.json()).error, /Batalla por equipos/i);
 
     const started = await fetch(`${baseUrl}/api/start`, {
       method: "POST", headers: { "Content-Type": "application/json" },
